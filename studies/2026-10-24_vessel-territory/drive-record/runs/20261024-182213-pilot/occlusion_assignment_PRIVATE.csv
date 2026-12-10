@@ -1,0 +1,100 @@
+case,pseudonym,midline_x,has_occlusion_file,has_artery_file,label_side_check,n_components,status,side,arteries,territory_l1,union_eligible,union_reason,territory_l1_union
+sub-stroke0002,P01,-10.287956237792969,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0005,P02,-1.0500030517578125,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0006,P03,-7.3828125,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0008,P04,-12.130783081054688,True,True,failed (labels [12]),1,artery-label side check failed,R,BA-mid,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0009,P05,-39.36659240722656,True,True,passed,1,applicable,L,ACA-L,"[1, 3]",False,applicable (union row uses the primary territory),"[1, 3]"
+sub-stroke0012,P06,26.67327880859375,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0013,P07,4.879219055175781,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0014,P08,-23.131065368652344,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0015,P09,50.13537099957466,True,True,"failed (labels [4, 11])",2,artery-label side check failed,L,ICA-L+PCA-L,[],False,not an uncertain assignment; side check failed; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0019,P10,0.8203125,True,True,passed,3,uncertain: far (heuristic),L,BA-mid+MCA-L,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0021,P11,-9.28125,True,True,failed (labels [11]),1,artery-label side check failed,L,MCA-L,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0022,P12,5.37109375,True,True,passed,2,"uncertain: ambiguous junction, far (heuristic)",L,ICA-L+PCA-L,[],False,other flags; non-anterior or variant candidate,[]
+sub-stroke0025,P13,-10.030784606933594,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0026,P14,42.467444624751806,True,True,passed,1,applicable,L,ICA-L,"[1, 3, 5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[1, 3, 5, 7, 9, 11, 13, 15]"
+sub-stroke0028,P15,14.88671875,True,True,"failed (labels [6, 12])",1,artery-label side check failed,R,MCA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0030,P16,5.838287353515625,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0033,P17,-3.9276580810546875,True,True,failed (labels [11]),1,artery-label side check failed,L,ACA-L,[],False,not an uncertain assignment; side check failed; not a single side,[]
+sub-stroke0036,P18,-25.05890655517578,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0037,P19,21.541015625,True,True,failed (labels [12]),1,artery-label side check failed,R,ICA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0038,P20,-1.44140625,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0045,P21,-6.040779113769531,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0047,P22,-6.5625,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0048,P23,3.4551544189453125,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0055,P24,-18.601409912109375,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0057,P25,-8.551826477050781,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0068,P26,-3.8095321655273438,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0070,P27,-3.9765625,True,True,passed,1,uncertain: far (heuristic),R,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0071,P28,-2.8349990844726562,True,True,failed (labels [11]),1,artery-label side check failed,R,ICA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0074,P29,0.0234375,True,True,passed,1,uncertain: ambiguous junction,L,MCA-L,[],True,eligible,"[1, 3, 5, 7, 9, 11, 13, 15]"
+sub-stroke0075,P30,0.75140380859375,True,True,passed,2,"uncertain: ambiguous junction, far (heuristic)",both,BA-mid,[],False,other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0077,P31,9.660934448242188,True,True,passed,1,uncertain: far (heuristic),L,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0078,P32,-35.95085144042969,True,True,passed,2,uncertain: far (heuristic),L,BA-mid+ICA-L,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0079,P33,7.49298095703125,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0080,P34,-1.640625,True,True,passed,2,uncertain: far (heuristic),L,ACA-L+BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0081,P35,-7.271247863769531,True,True,passed,1,posterior circulation (not applied),R,PCA-R,[],False,not an uncertain assignment; no ambiguous-junction flag; non-anterior or variant candidate,[]
+sub-stroke0082,P36,-2.87109375,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0083,P37,-17.59406280517578,True,True,failed (labels [11]),1,artery-label side check failed,L,MCA-L,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0084,P38,22.45562744140625,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0086,P39,7.79296875,True,True,failed (labels [12]),2,artery-label side check failed,L,ICA-L+Pcom-L,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag; non-anterior or variant candidate,[]
+sub-stroke0088,P40,-3.84765625,True,True,failed (labels [11]),1,artery-label side check failed,both,ACA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag; other flags,[]
+sub-stroke0089,P41,21.073226928710938,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0090,P42,-12.672187805175781,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0092,P43,0.8203125,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0093,P44,-4.996467590332031,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0094,P45,-27.357872009277344,True,True,failed (labels [12]),1,artery-label side check failed,R,MCA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0095,P46,-8.89453125,True,True,failed (labels [12]),1,artery-label side check failed,R,ICA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0096,P47,-12.219139099121094,True,True,passed,4,no artery near an occlusion component,both,ACA-R+MCA-R,[],False,not an uncertain assignment; unassigned component; no ambiguous-junction flag; other flags,[]
+sub-stroke0098,P48,14.624526977539062,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0100,P49,1.21875,True,True,passed,0,"no occlusion annotated (file present, empty)",unknown,none,[],False,not an uncertain assignment; unassigned component; no ambiguous-junction flag; not a single side,[]
+sub-stroke0102,P50,2.060546875,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0104,P51,-5.920845031738281,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0105,P52,5.1328125,True,True,passed,1,posterior circulation (not applied),unknown,BA-mid,[],False,not an uncertain assignment; no ambiguous-junction flag; non-anterior or variant candidate; not a single side,[]
+sub-stroke0106,P53,-6.15234375,True,True,passed,1,uncertain: ambiguous junction,R,ACA-R,[],True,eligible,"[2, 4, 6, 8, 10, 12, 14, 16]"
+sub-stroke0107,P54,0.88922119140625,True,True,passed,1,applicable,L,ICA-L,"[1, 3, 5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[1, 3, 5, 7, 9, 11, 13, 15]"
+sub-stroke0109,P55,20.03515625,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0111,P56,-12.242340087890625,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0112,P57,8.335182189941406,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0113,P58,-4.3312530517578125,True,True,passed,1,applicable,L,ACA-L,"[1, 3]",False,applicable (union row uses the primary territory),"[1, 3]"
+sub-stroke0114,P59,13.21484375,True,True,passed,2,uncertain: far (heuristic),L,ACA-L+PCA-L,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate,[]
+sub-stroke0117,P60,0.02968597412109375,True,True,passed,1,posterior circulation (not applied),L,PCA-L,[],False,not an uncertain assignment; no ambiguous-junction flag; non-anterior or variant candidate,[]
+sub-stroke0119,P61,-0.44051361083984375,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0133,P62,2.5382453836500645,True,True,passed,1,applicable,L,ICA-L,"[1, 3, 5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[1, 3, 5, 7, 9, 11, 13, 15]"
+sub-stroke0134,P63,5.6802147794514894,True,True,failed (labels [12]),1,artery-label side check failed,R,MCA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0136,P64,-0.974484721198678,True,True,passed,1,uncertain: far (heuristic),L,MCA-L,[],False,no ambiguous-junction flag; other flags,[]
+sub-stroke0137,P65,0.2112296223640442,True,True,failed (labels [12]),1,artery-label side check failed,R,ICA-R,[],False,not an uncertain assignment; side check failed; non-anterior or variant candidate,[]
+sub-stroke0138,P66,1.1815312132239342,True,True,passed,1,uncertain: far (heuristic),L,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0139,P67,3.592705376446247,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0140,P68,3.5148187205195427,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0141,P69,-5.207993232412264,True,True,passed,0,"no occlusion annotated (file present, empty)",unknown,none,[],False,not an uncertain assignment; unassigned component; no ambiguous-junction flag; not a single side,[]
+sub-stroke0142,P70,-1.893112501129508,True,True,passed,1,uncertain: far (heuristic),unknown,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0145,P71,-12.892915550619364,True,True,passed,1,uncertain: far (heuristic),R,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0147,P72,11.390744291245937,True,True,passed,0,"no occlusion annotated (file present, empty)",unknown,none,[],False,not an uncertain assignment; unassigned component; no ambiguous-junction flag; not a single side,[]
+sub-stroke0148,P73,4.312358555675019,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0151,P74,-0.3049186021089554,True,True,passed,1,uncertain: far (heuristic),L,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0153,P75,1.752858368679881,True,True,passed,1,uncertain: far (heuristic),R,MCA-R,[],False,no ambiguous-junction flag; other flags,[]
+sub-stroke0154,P76,-19.98712956905365,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0155,P77,15.579934433102608,True,True,failed (labels [12]),1,artery-label side check failed,R,MCA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0156,P78,-3.329706785734743,True,True,passed,1,uncertain: far (heuristic),R,MCA-R,[],False,no ambiguous-junction flag; other flags,[]
+sub-stroke0157,P79,8.039027221500874,True,True,passed,1,posterior circulation (not applied),L,PCA-L,[],False,not an uncertain assignment; no ambiguous-junction flag; non-anterior or variant candidate,[]
+sub-stroke0161,P80,15.415990963578224,True,True,passed,1,uncertain: far (heuristic),R,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0163,P81,2.698870901018381,True,True,passed,0,"no occlusion annotated (file present, empty)",unknown,none,[],False,not an uncertain assignment; unassigned component; no ambiguous-junction flag; not a single side,[]
+sub-stroke0164,P82,16.43529388308525,True,True,failed (labels [12]),1,artery-label side check failed,R,MCA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0166,P83,6.136865389533341,True,True,passed,1,uncertain: far (heuristic),R,BA-mid,[],False,no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0167,P84,-13.839468661695719,True,True,passed,1,applicable,R,ICA-R,"[2, 4, 6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[2, 4, 6, 8, 10, 12, 14, 16]"
+sub-stroke0169,P85,-0.8420260325074196,True,True,failed (labels [12]),2,artery-label side check failed,R,BA-mid+ICA-R,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0170,P86,-7.034858584403992,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0174,P87,10.334574867039919,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0175,P88,4.34372366592288,True,True,failed (labels [11]),1,artery-label side check failed,L,MCA-L,[],False,not an uncertain assignment; side check failed; no ambiguous-junction flag,[]
+sub-stroke0179,P89,0.4243703931570053,True,True,passed,1,applicable,L,ICA-L,"[1, 3, 5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[1, 3, 5, 7, 9, 11, 13, 15]"
+sub-stroke0180,P90,2.4959553703665733,True,True,passed,1,uncertain: far (heuristic),L,MCA-L,[],False,no ambiguous-junction flag; other flags,[]
+sub-stroke0181,P91,-2.815268841572106,True,True,passed,2,no artery near an occlusion component,R,BA-mid,[],False,not an uncertain assignment; unassigned component; no ambiguous-junction flag; other flags; non-anterior or variant candidate; not a single side,[]
+sub-stroke0182,P92,2.567841313779354,True,True,passed,1,uncertain: ambiguous junction,L,MCA-L,[],True,eligible,"[1, 3, 5, 7, 9, 11, 13, 15]"
+sub-stroke0183,P93,-10.601715087890625,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"
+sub-stroke0184,P94,10.490158081054688,True,True,passed,1,uncertain: far (heuristic),L,ICA-L,[],False,no ambiguous-junction flag; other flags,[]
+sub-stroke0185,P95,4.04296875,True,True,passed,1,uncertain: ambiguous junction,L,BA-mid,[],False,non-anterior or variant candidate; not a single side,[]
+sub-stroke0186,P96,12.150466918945312,True,True,passed,1,posterior circulation (not applied),L,PCA-L,[],False,not an uncertain assignment; no ambiguous-junction flag; non-anterior or variant candidate,[]
+sub-stroke0187,P97,-13.4052734375,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0188,P98,1.6614456176757812,True,True,passed,1,applicable,R,MCA-R,"[6, 8, 10, 12, 14, 16]",False,applicable (union row uses the primary territory),"[6, 8, 10, 12, 14, 16]"
+sub-stroke0189,P99,8.203125,True,True,passed,1,applicable,L,MCA-L,"[5, 7, 9, 11, 13, 15]",False,applicable (union row uses the primary territory),"[5, 7, 9, 11, 13, 15]"

@@ -1,0 +1,63 @@
+{
+ "check": "R1 environment check for SynthStrip's child process (no patient data)",
+ "utc": "20261201T200935Z",
+ "passed": true,
+ "numpy_pin": "2.1.3",
+ "numpy_pin_installed": true,
+ "surfa_pin": "0.6.3",
+ "surfa_installed": true,
+ "child": {
+  "numpy": "2.1.3",
+  "numpy_file": "/content/synthstrip-numpy-2.1.3/numpy/__init__.py",
+  "surfa_module_version": "0.6.3",
+  "reorient_shape": [
+   4,
+   6,
+   5
+  ],
+  "reorient_world_positions_kept": true,
+  "reorient_output_ras": true,
+  "reorient_maps": [
+   [
+    [
+     0,
+     2,
+     1
+    ],
+    [
+     true,
+     false,
+     true
+    ]
+   ]
+  ],
+  "reorient_deprecation_warnings": 1,
+  "torch_bridge": [
+   0.0,
+   1.0,
+   2.0
+  ],
+  "versions_seen": {
+   "numpy": "2.1.3",
+   "scipy": "1.16.3",
+   "surfa": "0.6.3",
+   "torch": "2.14.1+cpu",
+   "nibabel": "5.4.2"
+  }
+ },
+ "child_returncode": 0,
+ "child_stderr_tail": "",
+ "environment": {
+  "python": "/usr/bin/python3",
+  "pythonpath": "/content/synthstrip-numpy-2.1.3:/env/python",
+  "numpy_dir": "/content/synthstrip-numpy-2.1.3",
+  "numpy_pin_record_sha256": "b2f5aafaf0ae8c388da4ce28e95356b4805abb39eb892e53dd4563c96adb209d",
+  "installed": {
+   "surfa": "0.6.3",
+   "scipy": "1.16.3",
+   "torch": "2.14.1+cpu",
+   "nibabel": "5.4.2"
+  }
+ },
+ "notebook_process_numpy": "2.4.6"
+}

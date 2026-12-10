@@ -1,0 +1,27 @@
+[+   0.1 min] arm A1_pnorm (N_ct_maps_cta_pnorm) | dataset Dataset774_ISLES24_A1_pnorm_smoke | trainer nnUNetTrainer_5epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity ec8beda1d5: 12 patients, 1 fold(s); local working folder /content/work-sprint12/A1_pnorm-ec8beda1d5
+[+   0.2 min] preflight passed for 12 patients in 0.1 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   0.2 min] true infarct inside the brain mask: min 83.3% of its voxels, median 99.6%
+[+   2.1 min]   wrote 10/12 patients (1.9 min)
+[+   2.5 min]   wrote 12/12 patients (2.3 min)
+[+   2.6 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A1_pnorm-SMOKE/qc (smallest, median, largest lesion)
+[+   2.6 min] true infarct inside the brain mask (reported only, not a rule): min 83.3%
+[+   2.6 min] per-patient normalization, cbf: reference / scale used {'brain with Tmax <= 6 s / MAD': 12}; median share clipped high 5.48%
+[+   2.6 min] per-patient normalization, cbv: reference / scale used {'brain with Tmax <= 6 s / MAD': 12}; median share clipped high 4.97%
+[+   2.6 min] per-patient normalization, mtt: reference / scale used {'brain with Tmax <= 6 s / MAD': 12}; median share clipped high 0.22%
+[+   2.6 min] per-patient normalization, tmax: reference / scale used {'brain with Tmax <= 6 s / MAD': 11, 'brain with Tmax <= 6 s / SD': 1}; median share clipped high 2.14%
+[+   2.6 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 10% (median), 0 patients >98% clipped; cbf clipped low 0% / high 5% (median), 0 patients >98% clipped; cbv clipped low 1% / high 5% (median), 0 patients >98% clipped; mtt clipped low 5% / high 0% (median), 0 patients >98% clipped; tmax clipped low 23% / high 2% (median), 0 patients >98% clipped; cta clipped low 1% / high 10% (median), 0 patients >98% clipped
+[+   3.8 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+   3.8 min]   imported plans from A1_ct_maps_cta run 105a9ae3ee (plans digest 3f10c38771b9)
+[+   3.8 min]   planned and preprocessed in 1 min
+[+   3.8 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+   3.8 min] fold 0: training from scratch (nnUNetTrainer_5epochs_ckpt1)
+[+   8.9 min]     final checkpoint mirrored to Drive
+[+   9.9 min] fold 0: done in 0.10 h (training from scratch); 5 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+   9.9 min] fold 0: validation-only (training already finished) (nnUNetTrainer_5epochs_ckpt1)
+[+  11.5 min] fold 0: done in 0.03 h (validation-only (training already finished)); 5 epochs in the local logs, median 35 s per epoch; peak GPU memory used 2.6 GB (nvidia-smi, sampled each minute)
+[+  11.5 min] recovery test passed: after a simulated lost VM, the mirrored final weights were restored and only validation was run
+[+  11.7 min] fold 0: scored 4 held-out patients; mean Dice 0.265 (2 mm grid), 0.264 (native grid)
+[+  11.7 min] scored folds: [np.int64(0)] (4 patients)
+[+  11.7 min] stage A1_pnorm smoke: PASSED

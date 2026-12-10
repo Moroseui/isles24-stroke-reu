@@ -1,0 +1,3348 @@
+{
+ "notebook": "reserve-prepare-r1",
+ "code_sha256": "821594b168ea3aeec13577d38b0a338f17ac2280e0934627b0d34a55ca7c38ab",
+ "utc": "2026-12-01T11:54:25.396795+00:00",
+ "test_mode": false,
+ "cohort": "reserve",
+ "reserve_roster_sha256": "70007843519528a221b38c0c84db931e4c36af264d31ef3adfa62b48ab399085",
+ "test_roster_sha256": "2601ff8950b1aed3f5d9f9698e958322c333c77d6c055f1bd2abdace7e6cf7d4",
+ "n_reserve": 24,
+ "archive": {
+  "route": "drive_direct",
+  "pinned_size_bytes": 99014629647,
+  "pinned_md5": "36ae28b9a17f7340b8bbef62b595cb57",
+  "md5_verified": null,
+  "route_notes": [],
+  "member_check": "every file matched the frozen manifest's size and CRC-32 after extraction and again after the copy to Drive"
+ },
+ "manifest": {
+  "sha256": "14b0fe422bc4053d73b5909a7e6c06fa42dc59c04454f3dc0d24f69411020c0a",
+  "source": "repository at the pinned commit"
+ },
+ "kinds": [
+  "cbf",
+  "cbv",
+  "mtt",
+  "tmax",
+  "cta",
+  "ncct",
+  "lvo",
+  "cow",
+  "lesion"
+ ],
+ "files": {
+  "selected": 216,
+  "already_in_mirror": 0,
+  "written": 216,
+  "payload_gb": 1.572,
+  "follow_up_masks": "copied as bytes into source-extract-v1/LOCKED and checked by size and CRC-32 only; never loaded as images"
+ },
+ "geometry": {
+  "volumes_checked": 192,
+  "outside_gate": [],
+  "cow_extent_exceptions": 0
+ },
+ "clinical": {
+  "source": "the archive's own listing (7z l -slt), matched by file name as in the 26 Oct outcome test",
+  "listed_from": "Drive archive (pinned size), listed in place",
+  "admission_folder": "PRIVATE-phenotype-reserve",
+  "outcome_folder_locked": "PRIVATE-phenotype-reserve-LOCKED",
+  "found": 48,
+  "absent_from_archive": [],
+  "already_in_place": 0,
+  "written": 48,
+  "known_answer_test": {
+   "run": true,
+   "passed": true,
+   "files_equal": 198,
+   "listing_rule": "phenotype-listing-v1:e0c027eb7451",
+   "manifest_sha256": "14b0fe422bc4053d73b5909a7e6c06fa42dc59c04454f3dc0d24f69411020c0a",
+   "linked_receipt": null,
+   "note": "every development patient's admission and outcome file extracted by this rule equals the existing copy byte for byte (the outcome test's known-answer test)"
+  },
+  "outcome_files": "copied as bytes into the locked folder; only the header line and the number of lines were read; no value was parsed",
+  "unexpected_structure": [],
+  "files": {
+   "sub-stroke0001/baseline": {
+    "sha256": "c243c9a489f6b9bc137b94f1f82d1464f837cb1659e8c9e409b2474a8a615f33",
+    "crc32": "184C4588",
+    "size": 405,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0001/outcome": {
+    "sha256": "54751f4a741ebd736917a0e3d0bb285c2dc931c49de51bdaf8bde3bf3d194717",
+    "crc32": "6F8FA8CD",
+    "size": 98,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0004/baseline": {
+    "sha256": "228634558e1de93103698d54394707aad4fa9771fafdb8efb081506338bd8234",
+    "crc32": "E274D510",
+    "size": 419,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0004/outcome": {
+    "sha256": "0de5efcabb05071c25df907f3b536b25e305f19fb78db98b4f328ec008f9b00c",
+    "crc32": "E85E4D0A",
+    "size": 93,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0010/baseline": {
+    "sha256": "c60a2da5a73324f0d00d2356704af1f3d570548671b64617c5ee091cd109a562",
+    "crc32": "DE6121F4",
+    "size": 457,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0010/outcome": {
+    "sha256": "3be0702b23fce117b50e6aa19ab495e3909c9c8e75ccaa96aeca3d92f9bcdf9e",
+    "crc32": "6355F957",
+    "size": 99,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0027/baseline": {
+    "sha256": "3665474800312445f4998b9d0c48b6ec130ad9363f743f39b0dce7bf1de2f7a4",
+    "crc32": "57118B0C",
+    "size": 399,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0027/outcome": {
+    "sha256": "455acb07bfcb911443314d8a0fe19990ce7ad97e0dd8e96bd0b77a6b24e0d438",
+    "crc32": "6D583FCB",
+    "size": 100,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0040/baseline": {
+    "sha256": "d77e03b5ef8ec09ae74308315a711d6895b57e65e80f781264aae5c2da33ba2b",
+    "crc32": "6BD704FE",
+    "size": 434,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0040/outcome": {
+    "sha256": "2605855eda75fb10990c54593b8857472de4831f54612e609dce77fd784eb880",
+    "crc32": "46967B0E",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0049/baseline": {
+    "sha256": "a5091b983eb58990126788e2c70429edb7bc72323b5c5a903308f53f2f04e321",
+    "crc32": "0B920DF5",
+    "size": 452,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0049/outcome": {
+    "sha256": "6792a1c0ff9df49bfc2b6d92e8747722f817bd029909b7645b47b0fb20f17add",
+    "crc32": "9C2E4EBB",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0052/baseline": {
+    "sha256": "334f96725ba083b100c227fc6df317d7a075c86fff6ce01b864fb9c4467da377",
+    "crc32": "29682773",
+    "size": 458,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0052/outcome": {
+    "sha256": "add4528ad10266e6a908c8a0e016e222b8a244ccaaa7073a92679bd18ac23ee5",
+    "crc32": "20D11107",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0053/baseline": {
+    "sha256": "1d0000a658c25638e1116c1204fcab48b6a0233cb6766f9b0f0f0aeb5cf05c06",
+    "crc32": "B0B65793",
+    "size": 451,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0053/outcome": {
+    "sha256": "7467f881ac7b214490a7bca99e18491a7a7cbef30895663e9e2d7b12ebf9790d",
+    "crc32": "D83EE732",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0066/baseline": {
+    "sha256": "e912dc45580862cdb981420e5733284099eb09c6f310f10fbccf4d052bcb92b1",
+    "crc32": "DC34F0DD",
+    "size": 386,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0066/outcome": {
+    "sha256": "0c3bc2d18b513e8645455e4f2c64b93c4f25d61bf8b5ebccae22c06f049651e8",
+    "crc32": "EF31EEBE",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0073/baseline": {
+    "sha256": "e25f9586e27a3596a31e177824d7d16a8c11966d5971e328e9579db2ee916017",
+    "crc32": "002B3AF5",
+    "size": 435,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0073/outcome": {
+    "sha256": "c3bb6fcde917c932e60fa290a7e25ae074cd494e0fd381cf6a9a145e94a26911",
+    "crc32": "45389311",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0076/baseline": {
+    "sha256": "5c10b8ab7dc205e5aa5b8b7a296b8b8306eb93c377c485dda54a5a89e98c6031",
+    "crc32": "555FC202",
+    "size": 456,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0076/outcome": {
+    "sha256": "aceb8de22718407b1d382cd054955a925cf24916acef12df8d77f123080f6fc2",
+    "crc32": "353CF2C5",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0085/baseline": {
+    "sha256": "5423fbfa142b18aaaa6e82932835c0a39fa45bda0f0d32a25b500b363dfefe65",
+    "crc32": "4DDD707C",
+    "size": 451,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0085/outcome": {
+    "sha256": "ade6da4e2c134a71bb3b0d003ecd74ae1f9906d6234f19992507183b827639c3",
+    "crc32": "0AE27447",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0087/baseline": {
+    "sha256": "ba2f29ec069a5dc5679e0d85b8a091405708056f8262440d91f6577000f5e1c6",
+    "crc32": "2B618830",
+    "size": 450,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0087/outcome": {
+    "sha256": "478567d8b185de994ff06d044a87981065fd8babe1ed2776732bde4021a73617",
+    "crc32": "D64E71A5",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0091/baseline": {
+    "sha256": "a358f6616bdb3158843b7a550bfb4c595d3c631fc7a53208c9acd31922af688d",
+    "crc32": "3170EEBE",
+    "size": 451,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0091/outcome": {
+    "sha256": "7626f7cf805cf98bd33c6520ff6152afb4e92738e7dff5f6c16868b7a7a75ecf",
+    "crc32": "69C1CA54",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0118/baseline": {
+    "sha256": "cf376466dd7731e6e63c77e307f8a6ba24840d21665adf312ec44daa97ebec36",
+    "crc32": "C9F73567",
+    "size": 451,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0118/outcome": {
+    "sha256": "5de882706574902f4b2fb5e14448d5d9ed73d611ea38f8cba56001ef9fcbabf6",
+    "crc32": "8B1DD12D",
+    "size": 97,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0143/baseline": {
+    "sha256": "28cb01441f7e4aec8a0ec7e63e70bb5c7eaab71176f093229136ea5c559c804a",
+    "crc32": "BAC34EA0",
+    "size": 396,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0143/outcome": {
+    "sha256": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+    "crc32": "B0FDA148",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0146/baseline": {
+    "sha256": "3f28fa35a364fe52509c71dd064d21298780fc92df835c5e4360cc5dfa796213",
+    "crc32": "45FB9770",
+    "size": 396,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0146/outcome": {
+    "sha256": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+    "crc32": "B0FDA148",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0149/baseline": {
+    "sha256": "5115d3d296082908273a1b6b0e04ae63e435018d081cdbe3a6ff05412a8c16c0",
+    "crc32": "3D7C0C19",
+    "size": 396,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0149/outcome": {
+    "sha256": "cc46866041282619efb5c5d9037d1714ddb32fd9f80201c016e7519ebcc75517",
+    "crc32": "E45FC3E4",
+    "size": 94,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0152/baseline": {
+    "sha256": "719700ad5a0dde4afa024c5393c5b6e049ca225dabd679dc50a738867e402e07",
+    "crc32": "74985911",
+    "size": 395,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0152/outcome": {
+    "sha256": "cc46866041282619efb5c5d9037d1714ddb32fd9f80201c016e7519ebcc75517",
+    "crc32": "E45FC3E4",
+    "size": 94,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0159/baseline": {
+    "sha256": "2aa9f810a53e5c6f8e7317e5c15d00ee471fb7db0911078fd465179f9ac580e4",
+    "crc32": "2AF72A5C",
+    "size": 397,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0159/outcome": {
+    "sha256": "53e3583d3bf0b5f0f8d0b7997e666652d6ce97a653873d69a5a3cffb619bcb6d",
+    "crc32": "82CBC3CA",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0162/baseline": {
+    "sha256": "856d82bcf85d10ce601f88bda9b16c87f4c41e181785f6e4dd3448b7da5ca23f",
+    "crc32": "C38162BE",
+    "size": 397,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0162/outcome": {
+    "sha256": "cc46866041282619efb5c5d9037d1714ddb32fd9f80201c016e7519ebcc75517",
+    "crc32": "E45FC3E4",
+    "size": 94,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0173/baseline": {
+    "sha256": "3b7e3af53b2c330ba9e14da2c60dcf22d9f7b0f64811d0c37eedf9b61e965b01",
+    "crc32": "9D2DBD83",
+    "size": 397,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0173/outcome": {
+    "sha256": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+    "crc32": "B0FDA148",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0177/baseline": {
+    "sha256": "186e965b4a31d3d7a05f9eeb6145ca73e43fd5c6894a6917c6d25ae359c341fb",
+    "crc32": "B881239F",
+    "size": 397,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0177/outcome": {
+    "sha256": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+    "crc32": "B0FDA148",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0178/baseline": {
+    "sha256": "9aaabc90bbc74e3f4b9ee1dc4ff54a2cbd1cc94b0ff4684a56ebc4d7c2d68e92",
+    "crc32": "99F7AB95",
+    "size": 397,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   },
+   "sub-stroke0178/outcome": {
+    "sha256": "53e3583d3bf0b5f0f8d0b7997e666652d6ce97a653873d69a5a3cffb619bcb6d",
+    "crc32": "82CBC3CA",
+    "size": 95,
+    "data_lines": 1,
+    "header_has_expected_columns": true,
+    "header_problem": null
+   }
+  }
+ },
+ "locked_masks": {
+  "digests_file": "locked_mask_digests_PRIVATE.json",
+  "digests_sha256": "410f56ab377d43edf01d52e0d607f6aab75c1c52370813ef2e6de570a87f6c9e",
+  "n": 24
+ },
+ "brain_masks": {
+  "recipe_hash": "c7aafde6db06",
+  "methods": {},
+  "failures": [
+   {
+    "case": "sub-stroke0001",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0004",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0010",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0027",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0040",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0049",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0052",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0053",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0066",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0073",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0076",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0085",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0087",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0091",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0118",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0143",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0146",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0149",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0152",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0159",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0162",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0173",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0177",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   },
+   {
+    "case": "sub-stroke0178",
+    "reason": "SynthStrip failed",
+    "error": "ocal/lib/python3.13/dist-packages/surfa/image/framed.py\", line 507, in reorient\n    world_axes_src[swapped_axis_idx], world_axes_src[i] = world_axes_src[i], world_axes_src[swapped_axis_idx]\n          "
+   }
+  ],
+  "fallback": "none (R1: the plain-CT fallback is not used)",
+  "per_patient": {}
+ },
+ "versions": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cpu",
+  "surfa": "0.6.3",
+  "nibabel": "5.4.2",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "7z": "7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20"
+ },
+ "checks": [
+  {
+   "check": "recipe: the brain-mask settings reproduce Sprint 6's saved recipe identity",
+   "ok": true,
+   "detail": "c7aafde6db06"
+  },
+  {
+   "check": "tools: 7z is installed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "roster: Sprint 6's seeded rule still reproduces the 25 test patients",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "roster: the test list is the one F3 froze (its SHA-256 equals the pin and F3's freeze record)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "roster: the reserve list is the one the plan names (24 patients, SHA-256 of the sorted list)",
+   "ok": true,
+   "detail": "24"
+  },
+  {
+   "check": "roster: no reserve patient is a development, test or excluded patient",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "manifest: every reserve patient has exactly one file of each of the nine kinds",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "manifest: the selection is 9 files for each reserve patient, and only reserve patients",
+   "ok": true,
+   "detail": "216"
+  },
+  {
+   "check": "clinical: the archive's own listing succeeded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: the archive has at least one phenotype file for the reserve patients",
+   "ok": true,
+   "detail": "none found: the listing rule does not match this archive"
+  },
+  {
+   "check": "clinical: the development patients' existing copies are present for the known-answer test",
+   "ok": true,
+   "detail": "PRIVATE-phenotype-raw not found"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "baseline: 1 matches"
+  },
+  {
+   "check": "clinical: no patient has two phenotype files of one kind in the archive",
+   "ok": true,
+   "detail": "outcome: 1 matches"
+  },
+  {
+   "check": "clinical: the archive has one admission and one outcome file for every development patient (known-answer test)",
+   "ok": true,
+   "detail": "0 missing"
+  },
+  {
+   "check": "extraction: every extracted file matches the frozen manifest's (images) or the archive listing's (clinical files) size and CRC-32",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/perfusion-maps/sub-stroke0001_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/perfusion-maps/sub-stroke0001_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/perfusion-maps/sub-stroke0001_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/perfusion-maps/sub-stroke0001_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/sub-stroke0001_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/sub-stroke0001_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0001/ses-01/sub-stroke0001_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0001/ses-02/sub-stroke0001_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/perfusion-maps/sub-stroke0004_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/perfusion-maps/sub-stroke0004_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/perfusion-maps/sub-stroke0004_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/perfusion-maps/sub-stroke0004_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/sub-stroke0004_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/sub-stroke0004_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0004/ses-01/sub-stroke0004_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0004/ses-02/sub-stroke0004_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/perfusion-maps/sub-stroke0010_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/perfusion-maps/sub-stroke0010_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/perfusion-maps/sub-stroke0010_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/perfusion-maps/sub-stroke0010_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/sub-stroke0010_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/sub-stroke0010_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0010/ses-01/sub-stroke0010_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0010/ses-02/sub-stroke0010_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/perfusion-maps/sub-stroke0027_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/perfusion-maps/sub-stroke0027_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/perfusion-maps/sub-stroke0027_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/perfusion-maps/sub-stroke0027_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/sub-stroke0027_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/sub-stroke0027_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0027/ses-01/sub-stroke0027_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0027/ses-02/sub-stroke0027_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/perfusion-maps/sub-stroke0040_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/perfusion-maps/sub-stroke0040_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/perfusion-maps/sub-stroke0040_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/perfusion-maps/sub-stroke0040_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/sub-stroke0040_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/sub-stroke0040_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0040/ses-01/sub-stroke0040_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0040/ses-02/sub-stroke0040_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/perfusion-maps/sub-stroke0049_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/perfusion-maps/sub-stroke0049_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/perfusion-maps/sub-stroke0049_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/perfusion-maps/sub-stroke0049_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/sub-stroke0049_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/sub-stroke0049_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0049/ses-01/sub-stroke0049_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0049/ses-02/sub-stroke0049_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/perfusion-maps/sub-stroke0052_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/perfusion-maps/sub-stroke0052_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/perfusion-maps/sub-stroke0052_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/perfusion-maps/sub-stroke0052_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/sub-stroke0052_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/sub-stroke0052_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0052/ses-01/sub-stroke0052_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0052/ses-02/sub-stroke0052_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/perfusion-maps/sub-stroke0053_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/perfusion-maps/sub-stroke0053_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/perfusion-maps/sub-stroke0053_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/perfusion-maps/sub-stroke0053_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/sub-stroke0053_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/sub-stroke0053_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0053/ses-01/sub-stroke0053_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0053/ses-02/sub-stroke0053_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/perfusion-maps/sub-stroke0066_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/perfusion-maps/sub-stroke0066_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/perfusion-maps/sub-stroke0066_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/perfusion-maps/sub-stroke0066_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/sub-stroke0066_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/sub-stroke0066_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0066/ses-01/sub-stroke0066_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0066/ses-02/sub-stroke0066_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/perfusion-maps/sub-stroke0073_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/perfusion-maps/sub-stroke0073_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/perfusion-maps/sub-stroke0073_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/perfusion-maps/sub-stroke0073_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/sub-stroke0073_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/sub-stroke0073_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0073/ses-01/sub-stroke0073_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0073/ses-02/sub-stroke0073_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/perfusion-maps/sub-stroke0076_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/perfusion-maps/sub-stroke0076_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/perfusion-maps/sub-stroke0076_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/perfusion-maps/sub-stroke0076_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/sub-stroke0076_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/sub-stroke0076_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0076/ses-01/sub-stroke0076_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0076/ses-02/sub-stroke0076_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/perfusion-maps/sub-stroke0085_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/perfusion-maps/sub-stroke0085_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/perfusion-maps/sub-stroke0085_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/perfusion-maps/sub-stroke0085_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/sub-stroke0085_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/sub-stroke0085_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0085/ses-01/sub-stroke0085_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0085/ses-02/sub-stroke0085_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/perfusion-maps/sub-stroke0087_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/perfusion-maps/sub-stroke0087_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/perfusion-maps/sub-stroke0087_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/perfusion-maps/sub-stroke0087_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/sub-stroke0087_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/sub-stroke0087_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0087/ses-01/sub-stroke0087_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0087/ses-02/sub-stroke0087_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/perfusion-maps/sub-stroke0091_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/perfusion-maps/sub-stroke0091_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/perfusion-maps/sub-stroke0091_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/perfusion-maps/sub-stroke0091_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/sub-stroke0091_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/sub-stroke0091_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0091/ses-01/sub-stroke0091_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0091/ses-02/sub-stroke0091_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/perfusion-maps/sub-stroke0118_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/perfusion-maps/sub-stroke0118_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/perfusion-maps/sub-stroke0118_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/perfusion-maps/sub-stroke0118_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/sub-stroke0118_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/sub-stroke0118_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0118/ses-01/sub-stroke0118_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0118/ses-02/sub-stroke0118_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/perfusion-maps/sub-stroke0143_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/perfusion-maps/sub-stroke0143_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/perfusion-maps/sub-stroke0143_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/perfusion-maps/sub-stroke0143_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/sub-stroke0143_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/sub-stroke0143_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0143/ses-01/sub-stroke0143_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0143/ses-02/sub-stroke0143_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/perfusion-maps/sub-stroke0146_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/perfusion-maps/sub-stroke0146_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/perfusion-maps/sub-stroke0146_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/perfusion-maps/sub-stroke0146_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/sub-stroke0146_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/sub-stroke0146_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0146/ses-01/sub-stroke0146_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0146/ses-02/sub-stroke0146_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/perfusion-maps/sub-stroke0149_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/perfusion-maps/sub-stroke0149_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/perfusion-maps/sub-stroke0149_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/perfusion-maps/sub-stroke0149_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/sub-stroke0149_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/sub-stroke0149_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0149/ses-01/sub-stroke0149_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0149/ses-02/sub-stroke0149_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/perfusion-maps/sub-stroke0152_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/perfusion-maps/sub-stroke0152_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/perfusion-maps/sub-stroke0152_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/perfusion-maps/sub-stroke0152_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/sub-stroke0152_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/sub-stroke0152_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0152/ses-01/sub-stroke0152_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0152/ses-02/sub-stroke0152_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/perfusion-maps/sub-stroke0159_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/perfusion-maps/sub-stroke0159_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/perfusion-maps/sub-stroke0159_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/perfusion-maps/sub-stroke0159_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/sub-stroke0159_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/sub-stroke0159_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0159/ses-01/sub-stroke0159_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0159/ses-02/sub-stroke0159_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/perfusion-maps/sub-stroke0162_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/perfusion-maps/sub-stroke0162_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/perfusion-maps/sub-stroke0162_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/perfusion-maps/sub-stroke0162_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/sub-stroke0162_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/sub-stroke0162_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0162/ses-01/sub-stroke0162_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0162/ses-02/sub-stroke0162_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/perfusion-maps/sub-stroke0173_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/perfusion-maps/sub-stroke0173_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/perfusion-maps/sub-stroke0173_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/perfusion-maps/sub-stroke0173_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/sub-stroke0173_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/sub-stroke0173_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0173/ses-01/sub-stroke0173_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0173/ses-02/sub-stroke0173_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/perfusion-maps/sub-stroke0177_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/perfusion-maps/sub-stroke0177_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/perfusion-maps/sub-stroke0177_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/perfusion-maps/sub-stroke0177_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/sub-stroke0177_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/sub-stroke0177_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0177/ses-01/sub-stroke0177_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0177/ses-02/sub-stroke0177_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/perfusion-maps/sub-stroke0178_ses-01_space-ncct_cbf.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/perfusion-maps/sub-stroke0178_ses-01_space-ncct_cbv.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/perfusion-maps/sub-stroke0178_ses-01_space-ncct_mtt.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/perfusion-maps/sub-stroke0178_ses-01_space-ncct_tmax.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/sub-stroke0178_ses-01_space-ncct_cow-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/sub-stroke0178_ses-01_space-ncct_cta.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/derivatives/sub-stroke0178/ses-01/sub-stroke0178_ses-01_space-ncct_lvo-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0178/ses-02/sub-stroke0178_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0001/ses-01/sub-stroke0001_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0004/ses-01/sub-stroke0004_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0010/ses-01/sub-stroke0010_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0027/ses-01/sub-stroke0027_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0040/ses-01/sub-stroke0040_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0049/ses-01/sub-stroke0049_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0052/ses-01/sub-stroke0052_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0053/ses-01/sub-stroke0053_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0066/ses-01/sub-stroke0066_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0073/ses-01/sub-stroke0073_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0076/ses-01/sub-stroke0076_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0085/ses-01/sub-stroke0085_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0087/ses-01/sub-stroke0087_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0091/ses-01/sub-stroke0091_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0118/ses-01/sub-stroke0118_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0143/ses-01/sub-stroke0143_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0146/ses-01/sub-stroke0146_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0149/ses-01/sub-stroke0149_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0152/ses-01/sub-stroke0152_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0159/ses-01/sub-stroke0159_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0162/ses-01/sub-stroke0162_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0173/ses-01/sub-stroke0173_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0177/ses-01/sub-stroke0177_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "mirror: each new file matches the frozen manifest after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "source-extract-v1/train/raw_data/sub-stroke0178/ses-01/sub-stroke0178_ses-01_ncct.nii.gz"
+  },
+  {
+   "check": "clinical: KNOWN-ANSWER TEST: every development file extracted now equals its existing copy in PRIVATE-phenotype-raw byte for byte",
+   "ok": true,
+   "detail": "0 of 198 differ"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0001_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0001_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0004_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0004_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0010_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0010_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0027_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0027_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0040_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0040_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0049_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0049_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0052_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0052_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0053_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0053_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0066_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0066_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0073_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0073_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0076_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0076_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0085_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0085_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0087_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0087_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0091_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0091_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0118_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0118_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0143_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0143_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0146_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0146_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0149_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0149_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0152_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0152_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0159_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0159_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0162_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0162_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0173_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0173_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0177_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0177_ses-02_outcome.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0178_ses-01_demographic_baseline.csv"
+  },
+  {
+   "check": "clinical: each new clinical file matches the archive listing after the copy (size and CRC-32)",
+   "ok": true,
+   "detail": "sub-stroke0178_ses-02_outcome.csv"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0001/ses-02/sub-stroke0001_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0004/ses-02/sub-stroke0004_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0010/ses-02/sub-stroke0010_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0027/ses-02/sub-stroke0027_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0040/ses-02/sub-stroke0040_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0049/ses-02/sub-stroke0049_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0052/ses-02/sub-stroke0052_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0053/ses-02/sub-stroke0053_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0066/ses-02/sub-stroke0066_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0073/ses-02/sub-stroke0073_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0076/ses-02/sub-stroke0076_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0085/ses-02/sub-stroke0085_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0087/ses-02/sub-stroke0087_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0091/ses-02/sub-stroke0091_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0118/ses-02/sub-stroke0118_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0143/ses-02/sub-stroke0143_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0146/ses-02/sub-stroke0146_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0149/ses-02/sub-stroke0149_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0152/ses-02/sub-stroke0152_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0159/ses-02/sub-stroke0159_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0162/ses-02/sub-stroke0162_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0173/ses-02/sub-stroke0173_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0177/ses-02/sub-stroke0177_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "locked masks: every reserve follow-up mask is in the locked area and matches the frozen manifest (size and CRC-32) before its digest is taken",
+   "ok": true,
+   "detail": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0178/ses-02/sub-stroke0178_ses-02_space-ncct_lesion-msk.nii.gz"
+  },
+  {
+   "check": "brain masks: the SynthStrip checkpoint loads safely and has the expected structure",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "brain masks: SynthStrip's script and weights match their pinned size and SHA-256",
+   "ok": true,
+   "detail": "verified on download"
+  }
+ ],
+ "ready_for_notebook_1": false,
+ "clinical_files_ready_for_notebook_3": true
+}

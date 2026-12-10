@@ -1,0 +1,30 @@
+
+$ /usr/bin/python3 /content/work-sprint13/A1_bigspec-f0fdc25e59/spec_check_scratch/spec_check.py 787 nnUNetResEncUNetMPlans 3d_fullres nnUNetTrainer_10epochs_ckpt1 /content/drive/MyDrive/isles-pilot/sprint13b-screen-PRIVATE/A1_bigspec-SMOKE/qc/specialist_loss_and_sampling.json 2 1
+Using device: cpu
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-10-18 00:02:47.616980: do_dummy_2d_data_aug: True
+2026-10-18 00:02:47.617452: Using splits from existing split file: /content/work-sprint13/A1_bigspec-f0fdc25e59/preprocessed/Dataset787_ISLES24_A1_bigspec_smoke/splits_final.json
+2026-10-18 00:02:47.617697: The split file contains 1 splits.
+2026-10-18 00:02:47.617785: Desired fold for training: 0
+2026-10-18 00:02:47.617867: This split has 8 training and 4 validation cases.
+{
+ "passed": true,
+ "checks": {
+  "batch Dice in the loaded configuration is as intended": true,
+  "the dataset declares the ignore label": true,
+  "the loss is wrapped for deep supervision with one weight per scale": true,
+  "the Dice loss uses the configured batch Dice setting": true,
+  "every deep-supervision output with a nonzero weight has ignored voxels in the controlled example": true,
+  "loss unchanged (within 1e-6) when foreground logits change only at ignored voxels, at every weighted output": true,
+  "positive control: the same change at valid voxels changes the loss, at every weighted output": true,
+  "preprocessed foreground sampling locations never point at an ignored voxel": true,
+  "the ignore label survives preprocessing": true,
+  "real training batch: one target per deep-supervision scale, with the expected shapes": true,
+  "real training batch: target values only background, infarct or ignore": true
+ }
+}

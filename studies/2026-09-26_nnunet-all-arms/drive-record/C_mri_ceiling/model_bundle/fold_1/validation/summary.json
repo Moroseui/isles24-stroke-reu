@@ -1,0 +1,346 @@
+{
+    "foreground_mean": {
+        "Dice": 0.7644370464299437,
+        "FN": 7848.5,
+        "FP": 9260.85,
+        "IoU": 0.6503420792376774,
+        "TN": 17835001.2,
+        "TP": 52119.85,
+        "n_pred": 61380.7,
+        "n_ref": 59968.35
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.7644370464299437,
+            "FN": 7848.5,
+            "FP": 9260.85,
+            "IoU": 0.6503420792376774,
+            "TN": 17835001.2,
+            "TP": 52119.85,
+            "n_pred": 61380.7,
+            "n_ref": 59968.35
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8278243761911872,
+                    "FN": 29384,
+                    "FP": 68633,
+                    "IoU": 0.706228963797501,
+                    "TN": 17492141,
+                    "TP": 235634,
+                    "n_pred": 304267,
+                    "n_ref": 265018
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0006.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0006.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8276906238599051,
+                    "FN": 7923,
+                    "FP": 1523,
+                    "IoU": 0.706034294961566,
+                    "TN": 25199227,
+                    "TP": 22687,
+                    "n_pred": 24210,
+                    "n_ref": 30610
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0028.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0028.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8783336323747696,
+                    "FN": 6629,
+                    "FP": 830,
+                    "IoU": 0.7830613966204228,
+                    "TN": 19167665,
+                    "TP": 26924,
+                    "n_pred": 27754,
+                    "n_ref": 33553
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0030.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0030.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.583432283299574,
+                    "FN": 10343,
+                    "FP": 1585,
+                    "IoU": 0.41186332034909523,
+                    "TN": 19198151,
+                    "TP": 8353,
+                    "n_pred": 9938,
+                    "n_ref": 18696
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0036.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0036.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.48054198834094847,
+                    "FN": 2677,
+                    "FP": 620,
+                    "IoU": 0.3162588137702198,
+                    "TN": 22072618,
+                    "TP": 1525,
+                    "n_pred": 2145,
+                    "n_ref": 4202
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0048.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0048.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7741979475640107,
+                    "FN": 3309,
+                    "FP": 3314,
+                    "IoU": 0.6315848028035823,
+                    "TN": 18594247,
+                    "TP": 11354,
+                    "n_pred": 14668,
+                    "n_ref": 14663
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0077.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0077.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9038877954866069,
+                    "FN": 42751,
+                    "FP": 24494,
+                    "IoU": 0.8246307191587907,
+                    "TN": 18228776,
+                    "TP": 316203,
+                    "n_pred": 340697,
+                    "n_ref": 358954
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0095.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0095.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8137600696712388,
+                    "FN": 2990,
+                    "FP": 1287,
+                    "IoU": 0.6859995595037075,
+                    "TN": 17812171,
+                    "TP": 9344,
+                    "n_pred": 10631,
+                    "n_ref": 12334
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0102.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0102.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7734501978470834,
+                    "FN": 6791,
+                    "FP": 19832,
+                    "IoU": 0.6305901289042446,
+                    "TN": 18015867,
+                    "TP": 45446,
+                    "n_pred": 65278,
+                    "n_ref": 52237
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0104.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0104.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8693371813905731,
+                    "FN": 5862,
+                    "FP": 3555,
+                    "IoU": 0.7688739446298841,
+                    "TN": 19620056,
+                    "TP": 31327,
+                    "n_pred": 34882,
+                    "n_ref": 37189
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0105.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0105.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.7366294985644655,
+                    "FN": 1072,
+                    "FP": 14706,
+                    "IoU": 0.583066881589726,
+                    "TN": 18050093,
+                    "TP": 22065,
+                    "n_pred": 36771,
+                    "n_ref": 23137
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0117.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0117.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9221003826906093,
+                    "FN": 862,
+                    "FP": 3372,
+                    "IoU": 0.8554603488888131,
+                    "TN": 12879251,
+                    "TP": 25059,
+                    "n_pred": 28431,
+                    "n_ref": 25921
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0139.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0139.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.908692696926214,
+                    "FN": 1237,
+                    "FP": 2390,
+                    "IoU": 0.8326643598615917,
+                    "TN": 17493845,
+                    "TP": 18048,
+                    "n_pred": 20438,
+                    "n_ref": 19285
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0148.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0148.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.07014441497200118,
+                    "FN": 3155,
+                    "FP": 0,
+                    "IoU": 0.036346976175931585,
+                    "TN": 13830454,
+                    "TP": 119,
+                    "n_pred": 119,
+                    "n_ref": 3274
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0151.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0151.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9078492091183996,
+                    "FN": 10342,
+                    "FP": 15012,
+                    "IoU": 0.8312489600319478,
+                    "TN": 10642715,
+                    "TP": 124891,
+                    "n_pred": 139903,
+                    "n_ref": 135233
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0155.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0155.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.9132797422607623,
+                    "FN": 8008,
+                    "FP": 8573,
+                    "IoU": 0.8404000346517022,
+                    "TN": 13830701,
+                    "TP": 87310,
+                    "n_pred": 95883,
+                    "n_ref": 95318
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0161.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0161.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8248103927310956,
+                    "FN": 1963,
+                    "FP": 370,
+                    "IoU": 0.70185303514377,
+                    "TN": 13972847,
+                    "TP": 5492,
+                    "n_pred": 5862,
+                    "n_ref": 7455
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0179.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0179.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6144686184976274,
+                    "FN": 3123,
+                    "FP": 5489,
+                    "IoU": 0.44348949919224556,
+                    "TN": 19653005,
+                    "TP": 6863,
+                    "n_pred": 12352,
+                    "n_ref": 9986
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0184.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0184.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.8106925621598549,
+                    "FN": 4467,
+                    "FP": 6177,
+                    "IoU": 0.6816509645580978,
+                    "TN": 20151653,
+                    "TP": 22791,
+                    "n_pred": 28968,
+                    "n_ref": 27258
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0185.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0185.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.847617314651948,
+                    "FN": 4082,
+                    "FP": 3455,
+                    "IoU": 0.7355345801607074,
+                    "TN": 20794541,
+                    "TP": 20962,
+                    "n_pred": 24417,
+                    "n_ref": 25044
+                }
+            },
+            "prediction_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/results/Dataset723_ISLES24_C_mri_ceiling/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_1/validation/sub-stroke0186.nii.gz",
+            "reference_file": "/content/work-sprint12/C_mri_ceiling-d3a3196063/preprocessed/Dataset723_ISLES24_C_mri_ceiling/gt_segmentations/sub-stroke0186.nii.gz"
+        }
+    ]
+}

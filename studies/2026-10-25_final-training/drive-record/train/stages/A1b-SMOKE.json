@@ -1,0 +1,134 @@
+{
+ "arm": "A1b",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "b980f6992e",
+ "plans_digest": "56a4dc770c8d",
+ "recipe": "NF_A1b",
+ "pipeline_sha256": "663329887e1793157fd2e683234e8bc43e75064db3c51e6c667c883ca83bb4a4",
+ "folds": [
+  "all"
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1b-SMOKE",
+ "checks": {
+  "folds_scored": null,
+  "recovery_test": true,
+  "recovery_detail": {
+   "passed": true,
+   "interrupt": {
+    "killed_after_drive_epoch": 8,
+    "finished_before_kill": false,
+    "utc": "2026-10-25T21:23:35.996815"
+   },
+   "resume": {
+    "mode": "resuming unfinished training",
+    "restored_from": "Drive latest (checkpoint_slot2.pth)",
+    "restored_epoch": 8,
+    "restored_optimizer_entries": 264,
+    "loaded_epoch": 8,
+    "loaded_optimizer_entries": 264,
+    "optimizer_state_matches": true
+   },
+   "resume_log": {
+    "resumed_logs": 1,
+    "first_epoch_logged": 8,
+    "last_epoch_logged": 9,
+    "epochs_logged": 2,
+    "first_lr_logged": 0.00235,
+    "lr_expected": 0.00235,
+    "ok": true
+   },
+   "checks": {
+    "killed before training finished": true,
+    "resumed from a verified Drive copy": true,
+    "restored epoch is the Drive copy's epoch or later": true,
+    "trainer loaded that epoch": true,
+    "trainer loaded the saved optimizer state": true,
+    "resumed log starts there with the scheduled learning rate and completes": true,
+    "fold finished and verified": true,
+    "validation-only recovery": true
+   },
+   "utc": "2026-10-25T21:27:04.581902"
+  },
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "105a9ae3ee",
+   "plans_digest": "3f10c38771b9"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 35.08,
+  "peak_gpu_gb": 7.23828125,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.003412003317790801,
+    "median_clip_high": 0.0956058774307465,
+    "median_sd": 0.22702669352293015,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.16480472199701707,
+    "median_clip_high": 0.07578160629004374,
+    "median_sd": 0.28679606318473816,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.19752215244475357,
+    "median_clip_high": 0.059449401453884484,
+    "median_sd": 0.25880393385887146,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.20096063191712987,
+    "median_clip_high": 0.034674083607903416,
+    "median_sd": 0.31043708324432373,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.2787899893434903,
+    "median_clip_high": 0.11893100502149899,
+    "median_sd": 0.32708093523979187,
+    "patients_over_98pct_clipped": 0
+   },
+   "cta": {
+    "median_clip_low": 0.012860822305912633,
+    "median_clip_high": 0.10171525602075243,
+    "median_sd": 0.24413950741291046,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately",
+  "final_model": {
+   "bundle_verified": true,
+   "checkpoint_final_sha256": "1cdd31ba40ee29a5f4f751cec2fa4f8ae39acebb69db0d207a9b8214d00398b6",
+   "checkpoint_final_size": 813813349,
+   "trainer": "nnUNetTrainer_10epochs_ckpt1_final",
+   "plans": "nnUNetResEncUNetMPlans",
+   "configuration": "3d_fullres",
+   "dataset": "Dataset890_ISLES24_A1b_final_smoke",
+   "training_patients": 12,
+   "prediction_path_check": {
+    "loaded checkpoint SHA-256 equals the final receipt": true,
+    "explicit fold all, checkpoint_final.pth, trainer, plans and configuration": true,
+    "segmentations on the plain-CT grid": true,
+    "probabilities agree with the segmentations (after the reader's axis order)": true
+   },
+   "prediction_path_passed": true
+  }
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2",
+  "dynamic_network_architectures": "0.4.4",
+  "batchgeneratorsv2": "0.3.6"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-10-25T21:28:00.446958"
+}

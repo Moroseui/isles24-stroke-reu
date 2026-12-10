@@ -22,6 +22,10 @@ Some study folders include per-patient tables that put a patient's segmentation 
 - **Small groups.** Each covers a few patients (9, 13, 24 or 25), the 85 development patients with a 3-month mRS, or the 99 development patients. Differences between a handful of patients can arise by chance.
 - **Dataset terms.** The values come from the ISLES'24 release and its clinical tables, under CC BY-NC-SA 4.0, with the credit and citations above. Patients are named only by the dataset's own case IDs (or labels such as T01). Do not attempt to identify any patient.
 
+## Pictures of scan slices
+
+The `drive-record/` folders of some studies hold pictures made during the work: single slices of patients' admission CT, CT angiography, perfusion maps and follow-up MRI, with outlines of the infarct and of the models' predictions, and review montages. They are adaptations of the ISLES'24 scans under the same licence. Before they were added, every picture was looked at: all show axial, coronal or sagittal slices cropped to the head, with no 3D surface views and no faces. Some slide pictures also print a case's age, NIHSS and mRS from the dataset's clinical tables next to its dataset case ID. Do not attempt to identify any patient.
+
 ## Changes from the original
 
 No dataset file is copied whole. The ISLES'24-derived files are adaptations: scores and volumes computed from the scans, per-case tables that repeat some clinical values next to those results, and figures drawn from them. Where a file here was built from ISLES'24, its folder's README says how (for example resampling, feature extraction or per-case scoring). The dataset's Circle of Willis masks are not used.

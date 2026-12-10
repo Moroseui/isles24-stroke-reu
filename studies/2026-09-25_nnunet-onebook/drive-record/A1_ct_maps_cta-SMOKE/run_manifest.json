@@ -1,0 +1,108 @@
+{
+ "fingerprint": "775f207cd2",
+ "identity": {
+  "code_version": "sprint12-nnunet-r5-onebook",
+  "arm": "A1_ct_maps_cta",
+  "channels": [
+   "ncct",
+   "cbf",
+   "cbv",
+   "mtt",
+   "tmax",
+   "cta"
+  ],
+  "windows": {
+   "ncct": [
+    0,
+    80
+   ],
+   "cbf": [
+    0,
+    35
+   ],
+   "cbv": [
+    0,
+    10
+   ],
+   "mtt": [
+    0,
+    20
+   ],
+   "tmax": [
+    0,
+    7
+   ],
+   "cta": [
+    0,
+    90
+   ]
+  },
+  "mri_clip_z": null,
+  "cases": [
+   "sub-stroke0002",
+   "sub-stroke0005",
+   "sub-stroke0006",
+   "sub-stroke0008",
+   "sub-stroke0012",
+   "sub-stroke0013",
+   "sub-stroke0014",
+   "sub-stroke0019",
+   "sub-stroke0074",
+   "sub-stroke0080",
+   "sub-stroke0140",
+   "sub-stroke0154"
+  ],
+  "splits": [
+   {
+    "train": [
+     "sub-stroke0002",
+     "sub-stroke0005",
+     "sub-stroke0006",
+     "sub-stroke0008",
+     "sub-stroke0012",
+     "sub-stroke0013",
+     "sub-stroke0014",
+     "sub-stroke0019"
+    ],
+    "val": [
+     "sub-stroke0074",
+     "sub-stroke0080",
+     "sub-stroke0140",
+     "sub-stroke0154"
+    ]
+   }
+  ],
+  "nnunet": {
+   "version": "2.8.1",
+   "planner": "nnUNetPlannerResEncM",
+   "plans": "nnUNetResEncUNetMPlans",
+   "configuration": "3d_fullres"
+  },
+  "trainer": "nnUNetTrainer_5epochs_ckpt1",
+  "base_trainer": "nnUNetTrainer_5epochs",
+  "plans_from": null,
+  "smoke": true,
+  "source_inventory": {
+   "brain": "c1350271e85e",
+   "cbf": "71a66fb0f81a",
+   "cbv": "1416dc1a7182",
+   "cta": "b10e4eec309d",
+   "lesion": "1396d9ff9dcc",
+   "mtt": "fd0b0ea21de7",
+   "ncct": "5f1d0a24576a",
+   "tmax": "692bbdeb18c4"
+  },
+  "scoring_cache_identity": "b14912d1bdd8",
+  "checks": {
+   "brain_ml": [
+    400,
+    2500
+   ],
+   "mri_min_finite": 0.95,
+   "lesion_agree_min": 0.999,
+   "affine_atol": 0.001
+  }
+ },
+ "created_utc": "2026-09-25T19:56:05.500017",
+ "gpu": "NVIDIA A100-SXM4-80GB"
+}

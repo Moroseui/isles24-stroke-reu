@@ -1,0 +1,135 @@
+{
+ "fingerprint": "7adde08a37",
+ "identity": {
+  "code_version": "sprint13b-screen-r1",
+  "arm": "A1_histeq",
+  "channels": [
+   "ncct",
+   "cbf",
+   "cbv",
+   "mtt",
+   "tmax",
+   "cta"
+  ],
+  "prep": "window_histeq",
+  "channel_sources": {
+   "ncct": "ncct",
+   "cbf": "cbf",
+   "cbv": "cbv",
+   "mtt": "mtt",
+   "tmax": "tmax",
+   "cta": "cta"
+  },
+  "histeq_bins": 256,
+  "zscore_min_sd": null,
+  "transform_region": "brain; perfusion maps: brain covered by the perfusion scan",
+  "windows": {
+   "ncct": [
+    0,
+    80
+   ],
+   "cbf": [
+    0,
+    35
+   ],
+   "cbv": [
+    0,
+    10
+   ],
+   "mtt": [
+    0,
+    20
+   ],
+   "tmax": [
+    0,
+    7
+   ],
+   "cta": [
+    0,
+    90
+   ]
+  },
+  "mri_clip_z": null,
+  "cases": [
+   "sub-stroke0002",
+   "sub-stroke0005",
+   "sub-stroke0006",
+   "sub-stroke0008",
+   "sub-stroke0012",
+   "sub-stroke0013",
+   "sub-stroke0014",
+   "sub-stroke0019",
+   "sub-stroke0074",
+   "sub-stroke0080",
+   "sub-stroke0140",
+   "sub-stroke0154"
+  ],
+  "splits": [
+   {
+    "train": [
+     "sub-stroke0002",
+     "sub-stroke0005",
+     "sub-stroke0006",
+     "sub-stroke0008",
+     "sub-stroke0012",
+     "sub-stroke0013",
+     "sub-stroke0014",
+     "sub-stroke0019",
+     "sub-stroke0074",
+     "sub-stroke0080",
+     "sub-stroke0140",
+     "sub-stroke0154"
+    ],
+    "val": []
+   }
+  ],
+  "nnunet": {
+   "version": "2.8.1",
+   "planner": "nnUNetPlannerResEncM",
+   "plans": "nnUNetResEncUNetMPlans",
+   "configuration": "3d_fullres"
+  },
+  "trainer": "nnUNetTrainer_10epochs_ckpt1_final",
+  "base_trainer": "nnUNetTrainer_10epochs",
+  "plans_from": "A1_ct_maps_cta",
+  "smoke": true,
+  "source_inventory": {
+   "brain": "c1350271e85e",
+   "cbf": "71a66fb0f81a",
+   "cbv": "1416dc1a7182",
+   "cta": "b10e4eec309d",
+   "lesion": "1396d9ff9dcc",
+   "mtt": "fd0b0ea21de7",
+   "ncct": "5f1d0a24576a",
+   "tmax": "692bbdeb18c4"
+  },
+  "scoring_cache_identity": "b14912d1bdd8",
+  "checks": {
+   "brain_ml": [
+    400,
+    2500
+   ],
+   "mri_min_finite": 0.95,
+   "lesion_agree_min": 0.999,
+   "affine_atol": 0.001
+  },
+  "pnorm": null,
+  "final": {
+   "plan": "final_run_plan_r2b",
+   "fold": "all",
+   "training_patients": 12,
+   "model": "checkpoint_final.pth",
+   "validation": "skipped (in-sample on fold all; never used)",
+   "members": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_L",
+    "A1_bigspec"
+   ]
+  }
+ },
+ "created_utc": "2026-10-25T21:49:03.449656",
+ "gpu": "NVIDIA A100-SXM4-80GB"
+}

@@ -1,0 +1,52 @@
+[+   0.0 min] arm A1_L (N13_cta_resencL) | dataset Dataset886_ISLES24_A1_L_final_smoke | trainer nnUNetTrainer_10epochs_ckpt1_final | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.0 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.0 min] run identity fe85c803f2: 12 patients, 1 fold(s); 6 channels, preparation window; nnU-Net nnUNetResEncUNetLPlans; local working folder /content/work-sprint13/A1_L-fe85c803f2; free disk 189 GB
+[+   0.2 min] preflight passed for 12 patients in 0.1 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   0.2 min] true infarct inside the brain mask: min 83.3% of its voxels, median 99.6%
+[+   1.6 min]   wrote 10/12 patients (1.4 min)
+[+   1.8 min]   wrote 12/12 patients (1.7 min)
+[+   1.9 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1_L-SMOKE/qc (smallest, median, largest lesion)
+[+   1.9 min] true infarct inside the brain mask (reported only, not a rule): min 83.3%
+[+   1.9 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 10% (median), 0 patients >98% clipped; cbf clipped low 16% / high 8% (median), 0 patients >98% clipped; cbv clipped low 20% / high 6% (median), 0 patients >98% clipped; mtt clipped low 20% / high 3% (median), 0 patients >98% clipped; tmax clipped low 28% / high 12% (median), 0 patients >98% clipped; cta clipped low 1% / high 10% (median), 0 patients >98% clipped
+[+   1.9 min]   inputs match Sprint 12 A1's: patients, folds, first windows, source files
+[+   3.3 min]   planned and preprocessed in 1 min
+[+   3.3 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [56, 320, 256], batch 2
+[+   3.3 min]   final A1_L: plans equal the screened A1_L plans (patch, spacing, batch size, architecture, normalisation, batch Dice)
+[+   3.3 min]   plans published for reuse: /content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/plans_handoff/A1_L_smoke_nnUNetResEncUNetLPlans.json
+[+   3.3 min] fold all: training from scratch (nnUNetTrainer_10epochs_ckpt1_final)
+[+   8.7 min]     checkpoint copy committed (15 s: hash 4, copy 4, verify 7, record 0.0)
+[+  10.2 min]     checkpoint copy committed (17 s: hash 5, copy 4, verify 7, record 0.0)
+[+  12.4 min]     checkpoint copy committed (20 s: hash 5, copy 4, verify 9, record 2.2)
+[+  12.6 min] fold all: rehearsal: training killed after Drive received a verified checkpoint from epoch 3
+[+  12.7 min] fold all: restored the committed latest copy (checkpoint_slot2.pth) from Drive (SHA-256 matches; epoch 3)
+[+  12.7 min] fold all: resuming unfinished training (nnUNetTrainer_10epochs_ckpt1_final)
+[+  17.0 min]     checkpoint copy committed (61 s: hash 4, copy 4, verify 52, record 0.1)
+[+  18.6 min]     checkpoint copy committed (62 s: hash 5, copy 4, verify 53, record 0.0)
+[+  21.0 min]     checkpoint copy committed (65 s: hash 5, copy 4, verify 56, record 0.0)
+[+  21.8 min]     checkpoint copy committed (17 s: hash 5, copy 4, verify 7, record 0.0)
+[+  24.5 min]     checkpoint copy committed (59 s: hash 5, copy 5, verify 49, record 0.0)
+[+  26.0 min]     checkpoint copy committed (58 s: hash 5, copy 4, verify 48, record 0.0)
+[+  26.7 min]     final checkpoint mirrored to Drive
+[+  27.1 min]     final checkpoint mirrored to Drive
+[+  27.7 min] fold all: done in 0.25 h (resuming unfinished training); 10 epochs in the local logs, median 101 s per epoch; peak GPU memory used 20.6 GB (nvidia-smi, sampled each minute); 6 committed checkpoint copies, 0 failed; median copy 60 s
+[+  27.7 min] fold all: validation-only (training already finished) (nnUNetTrainer_10epochs_ckpt1_final)
+[+  28.3 min] fold all: done in 0.01 h (validation-only (training already finished)); 10 epochs in the local logs, median 101 s per epoch; peak GPU memory used 2.2 GB (nvidia-smi, sampled each minute); 0 committed checkpoint copies, 0 failed; median copy nan s
+[+  28.3 min]     rehearsal check: killed before training finished: yes
+[+  28.3 min]     rehearsal check: resumed from a verified Drive copy: yes
+[+  28.3 min]     rehearsal check: restored epoch is the Drive copy's epoch or later: yes
+[+  28.3 min]     rehearsal check: trainer loaded that epoch: yes
+[+  28.3 min]     rehearsal check: trainer loaded the saved optimizer state: yes
+[+  28.3 min]     rehearsal check: resumed log starts there with the scheduled learning rate and completes: yes
+[+  28.3 min]     rehearsal check: fold finished and verified: yes
+[+  28.3 min]     rehearsal check: validation-only recovery: yes
+[+  28.3 min] recovery rehearsal passed: killed after Drive held epoch 3, resumed at epoch 3 with the saved optimizer state, finished; validation-only recovery also passed
+[+  28.3 min] fold all: already complete on Drive; not retrained
+[+  29.3 min]     prediction-path check: loaded checkpoint SHA-256 equals the final receipt: yes
+[+  29.3 min]     prediction-path check: explicit fold all, checkpoint_final.pth, trainer, plans and configuration: yes
+[+  29.3 min]     prediction-path check: segmentations on the plain-CT grid: yes
+[+  29.3 min]     prediction-path check: probabilities agree with the segmentations (after the reader's axis order): yes
+[+  29.3 min] stage A1_L smoke: PASSED
+[+   0.3 min] arm A1_L (N13_cta_resencL) | dataset Dataset886_ISLES24_A1_L_final_smoke | trainer nnUNetTrainer_10epochs_ckpt1_final | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.5 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   1.5 min] run identity fe85c803f2: 12 patients, 1 fold(s); 6 channels, preparation window; nnU-Net nnUNetResEncUNetLPlans; local working folder /content/work-sprint13/A1_L-fe85c803f2; free disk 207 GB
+[+   1.6 min] stage A1_L smoke already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/stages/A1_L-SMOKE.json); skipping

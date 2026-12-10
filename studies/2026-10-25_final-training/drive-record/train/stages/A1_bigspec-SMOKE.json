@@ -1,0 +1,171 @@
+{
+ "arm": "A1_bigspec",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "d94689cf46",
+ "plans_digest": "727f143a581d",
+ "recipe": "N13_cta_bigspec",
+ "pipeline_sha256": "663329887e1793157fd2e683234e8bc43e75064db3c51e6c667c883ca83bb4a4",
+ "folds": [
+  "all"
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1_bigspec-SMOKE",
+ "checks": {
+  "folds_scored": null,
+  "recovery_test": true,
+  "recovery_detail": {
+   "passed": true,
+   "interrupt": {
+    "killed_after_drive_epoch": 3,
+    "finished_before_kill": false,
+    "utc": "2026-10-25T22:42:13.278264"
+   },
+   "resume": {
+    "mode": "resuming unfinished training",
+    "restored_from": "Drive latest (checkpoint_slot2.pth)",
+    "restored_epoch": 3,
+    "restored_optimizer_entries": 264,
+    "loaded_epoch": 3,
+    "loaded_optimizer_entries": 264,
+    "optimizer_state_matches": true
+   },
+   "resume_log": {
+    "resumed_logs": 1,
+    "first_epoch_logged": 3,
+    "last_epoch_logged": 9,
+    "epochs_logged": 7,
+    "first_lr_logged": 0.00725,
+    "lr_expected": 0.00725,
+    "ok": true
+   },
+   "checks": {
+    "killed before training finished": true,
+    "resumed from a verified Drive copy": true,
+    "restored epoch is the Drive copy's epoch or later": true,
+    "trainer loaded that epoch": true,
+    "trainer loaded the saved optimizer state": true,
+    "resumed log starts there with the scheduled learning rate and completes": true,
+    "fold finished and verified": true,
+    "validation-only recovery": true
+   },
+   "utc": "2026-10-25T22:48:59.068041"
+  },
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "105a9ae3ee",
+   "plans_digest": "3f10c38771b9"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 37.38,
+  "peak_gpu_gb": 7.21875,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.003412003317790801,
+    "median_clip_high": 0.0956058774307465,
+    "median_sd": 0.22702669352293015,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.16480472199701707,
+    "median_clip_high": 0.07578160629004374,
+    "median_sd": 0.28679606318473816,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.19752215244475357,
+    "median_clip_high": 0.059449401453884484,
+    "median_sd": 0.25880393385887146,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.20096063191712987,
+    "median_clip_high": 0.034674083607903416,
+    "median_sd": 0.31043708324432373,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.2787899893434903,
+    "median_clip_high": 0.11893100502149899,
+    "median_sd": 0.32708093523979187,
+    "patients_over_98pct_clipped": 0
+   },
+   "cta": {
+    "median_clip_low": 0.012860822305912633,
+    "median_clip_high": 0.10171525602075243,
+    "median_sd": 0.24413950741291046,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately",
+  "final_model": {
+   "bundle_verified": true,
+   "checkpoint_final_sha256": "ee45edad040abea38326e7150e20ee47866666f4f472ae1d0b5b688ebc263eaf",
+   "checkpoint_final_size": 813813349,
+   "trainer": "nnUNetTrainer_10epochs_ckpt1_final",
+   "plans": "nnUNetResEncUNetMPlans",
+   "configuration": "3d_fullres",
+   "dataset": "Dataset887_ISLES24_A1_bigspec_final_smoke",
+   "training_patients": 12,
+   "prediction_path_check": {
+    "loaded checkpoint SHA-256 equals the final receipt": true,
+    "explicit fold all, checkpoint_final.pth, trainer, plans and configuration": true,
+    "segmentations on the plain-CT grid": true,
+    "probabilities agree with the segmentations (after the reader's axis order)": true
+   },
+   "prediction_path_passed": true
+  },
+  "specialist": {
+   "pre_training_checks_passed": true,
+   "batch_dice_in_training_logs": {
+    "all": {
+     "logs": {
+      "training_log_2026_10_25_22_38_45.txt": "training",
+      "training_log_2026_10_25_22_42_24.txt": "training",
+      "training_log_2026_10_25_22_48_33.txt": "validation-only"
+     },
+     "training_logs": 2,
+     "batch_dice_true_in_every_log": true
+    }
+   },
+   "native_recount": {
+    "fold 0": {
+     "training patients": 12,
+     "true components": 223,
+     "components set to ignore": 201,
+     "ml set to ignore": 16.45,
+     "share of training infarct ml set to ignore": 0.0209,
+     "patients whose labels become ignore-only (no infarct label left)": 2
+    }
+   },
+   "loss_and_sampling_checks": {
+    "batch Dice in the loaded configuration is as intended": true,
+    "the dataset declares the ignore label": true,
+    "the loss is wrapped for deep supervision with one weight per scale": true,
+    "the Dice loss uses the configured batch Dice setting": true,
+    "every deep-supervision output with a nonzero weight has ignored voxels in the controlled example": true,
+    "loss unchanged (within 1e-6) when foreground logits change only at ignored voxels, at every weighted output": true,
+    "positive control: the same change at valid voxels changes the loss, at every weighted output": true,
+    "preprocessed foreground sampling locations never point at an ignored voxel": true,
+    "the ignore label survives preprocessing": true,
+    "real training batch: one target per deep-supervision scale, with the expected shapes": true,
+    "real training batch: target values only background, infarct or ignore": true
+   }
+  }
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2",
+  "dynamic_network_architectures": "0.4.4",
+  "batchgeneratorsv2": "0.3.6"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-10-25T22:49:57.150774"
+}

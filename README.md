@@ -21,11 +21,9 @@ This repository does not copy the ISLES'24 scans. The notebooks download them fr
 
 ## Still to be added
 
-This repository is being completed in stages. Still to come:
+On 10 Dec 2026 about 3,300 more files from the project's Drive were added to the study folders, each under `drive-record/`: earlier, failed and smoke runs, run logs and records, per-fold tables, Colab notebook copies, and pictures of scan slices. [docs/DRIVE_RECORDS.md](docs/DRIVE_RECORDS.md) explains what they are and how they were checked. Still to come:
 
-- **Earlier, failed and stopped runs:** earlier notebook revisions and the outputs of runs that stopped or were replaced. The study READMEs already describe them.
-- **Run logs and records:** training logs, progress plots and per-fold tables from the neural-network and tree runs, and the records of the final run and of the final-test check.
-- **Pictures of scan slices:** the review pictures and case sheets used to look at individual patients, by dataset case ID.
+- **A second, smaller batch from Drive:** about 110 files of earlier runs (mostly September) and Colab notebooks, and a few large PDFs of scan pictures.
 - **A data release with the trained models:** the final networks and tree, the saved predictions, masks and caches, which are too large for GitHub. They will be published separately and linked here.
 
 Left out on purpose: the ISLES'24 scans, labels and clinical tables (download them from the dataset), a third-party brain atlas under its own licence (linked instead), and exact copies of files already here. [`INVENTORY.csv`](INVENTORY.csv) gives the status of every source.

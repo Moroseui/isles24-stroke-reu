@@ -60,3 +60,30 @@ In Drive the run folder is `sprint13b-screen-PRIVATE`; the files here keep their
 ## Claims
 
 C-SCR-01 to C-SCR-03 in `CLAIMS.csv`.
+
+## Drive record (added 10 Dec 2026)
+
+`drive-record/` holds 397 more files from this study's Drive folder (`Colab Notebooks`, `isles-pilot/sprint13b-screen-PRIVATE/`), copied as they were and kept in the same subfolders as on Drive. Some of the files that the notes above describe as left out, held back or kept in Drive are now here; archives, model weights, saved arrays and caches are still left out (see [held-privately.md](../../held-privately.md)). They were added so that every run of the study, including earlier, failed and smoke runs, can be followed. They include logs, run records, per-fold tables and, where present, picture panels of scan slices. The Result above rests on the files in the table; these extra files were checked for personal details and faces but were not all re-read for this summary.
+
+| Subfolder | Files |
+| --- | --- |
+| `drive-record/A1_L` | 37 |
+| `drive-record/A1_L-SMOKE` | 28 |
+| `drive-record/A1_bigspec` | 38 |
+| `drive-record/A1_bigspec-SMOKE` | 31 |
+| `drive-record/A1_histeq` | 37 |
+| `drive-record/A1_histeq-SMOKE` | 28 |
+| `drive-record/A1_multiwin` | 37 |
+| `drive-record/A1_multiwin-SMOKE` | 30 |
+| `drive-record/A1_occdist` | 37 |
+| `drive-record/A1_occdist-SMOKE` | 27 |
+| `drive-record/A1_repeat` | 34 |
+| `drive-record/A1_repeat-SMOKE` | 28 |
+| `drive-record/colab-notebooks` | 3 |
+| `drive-record/plans_handoff` | 2 |
+
+File types: .json 202, .png 66, .txt 49, .log 48, .csv 29, .ipynb 3.
+
+3 notebook(s) had the signed-in Colab account name and user ID removed from cell metadata, as for the other notebook snapshots; code and outputs are unchanged.
+
+Each file is listed in `MANIFEST.csv` with its Drive location and SHA-256, and in `INVENTORY.csv` at the top of the repository. Folder and file names ending in `_PRIVATE` are the working labels used on Drive; see [docs/DRIVE_RECORDS.md](../../docs/DRIVE_RECORDS.md).

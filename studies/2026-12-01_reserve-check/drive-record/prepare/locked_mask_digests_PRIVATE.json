@@ -1,0 +1,151 @@
+{
+ "cases": {
+  "sub-stroke0001": {
+   "crc32": "16070303",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0001/ses-02/sub-stroke0001_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "f4b1f38dc07a124e2ccaf565d635fa428a4308ae3c2b120cb0a15a6d964f7807",
+   "size": 806372
+  },
+  "sub-stroke0004": {
+   "crc32": "8cc59f9a",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0004/ses-02/sub-stroke0004_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "e0352687af49630bef30a291ca8424d1b41d4a6676cc45ccadf4900fd3ec69b4",
+   "size": 729348
+  },
+  "sub-stroke0010": {
+   "crc32": "318a407e",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0010/ses-02/sub-stroke0010_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "2e3af04284fca274b3240cababd896457cf22149bdafd81369970f462bdb10b3",
+   "size": 868095
+  },
+  "sub-stroke0027": {
+   "crc32": "23b7ae3b",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0027/ses-02/sub-stroke0027_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "dc3f49d953069364785cadc737c5a4d5b404187473bf13633370f99dc33fbc68",
+   "size": 778077
+  },
+  "sub-stroke0040": {
+   "crc32": "0cee8cb0",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0040/ses-02/sub-stroke0040_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "4ceffe6bb3f6c27b0a6847285f2c3165bb244a74665ffc14f6aadc70ce8e9dd9",
+   "size": 1653122
+  },
+  "sub-stroke0049": {
+   "crc32": "1dc050e4",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0049/ses-02/sub-stroke0049_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "4cbdeadf3a222739daedfb92d8fbf4d9cdf7e28523159c0431ce06338a70eb57",
+   "size": 814282
+  },
+  "sub-stroke0052": {
+   "crc32": "4adaaeae",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0052/ses-02/sub-stroke0052_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "472932f468d72cfbce4e028a365da318fe82f6997d41f5ce5f04f683acf99284",
+   "size": 772295
+  },
+  "sub-stroke0053": {
+   "crc32": "65822613",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0053/ses-02/sub-stroke0053_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "2c87b257ae27f5696aa310ed8696226f3ad3bc9ed54e097c59e32b0169974db1",
+   "size": 672412
+  },
+  "sub-stroke0066": {
+   "crc32": "5293d844",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0066/ses-02/sub-stroke0066_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "cc64912b518e2ff855f0f586b936d8629c01a1aac0cf7327d61d05d1bd69a83c",
+   "size": 761082
+  },
+  "sub-stroke0073": {
+   "crc32": "12ec3118",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0073/ses-02/sub-stroke0073_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "b7e4ccdaeb5e7ca9d2fda707192e21799e44c4fde6aec36222af5a7a3dfc01f6",
+   "size": 665201
+  },
+  "sub-stroke0076": {
+   "crc32": "94f170c2",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0076/ses-02/sub-stroke0076_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "1324e87c443c2b21b5679df8235312b38c1e20f2200bd71f3ae936cf435f5639",
+   "size": 867025
+  },
+  "sub-stroke0085": {
+   "crc32": "c6dd37b9",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0085/ses-02/sub-stroke0085_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "5f9030fb53f330f364baeafde3046fe25c808ba2a0366743f05137a92c18ac4e",
+   "size": 702906
+  },
+  "sub-stroke0087": {
+   "crc32": "56a3a2da",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0087/ses-02/sub-stroke0087_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "a2b86fb83aebec5b3035b716a103fd086d2e1e360f3736452672621f8f542757",
+   "size": 719315
+  },
+  "sub-stroke0091": {
+   "crc32": "62f5cacd",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0091/ses-02/sub-stroke0091_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "0c86479ae62e731d4f34f08134d81881c8f9cd028a95d1256f9615aea1291752",
+   "size": 905313
+  },
+  "sub-stroke0118": {
+   "crc32": "8208b71c",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0118/ses-02/sub-stroke0118_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "259b027ca8821f17fcaa2c897a9223f16dab3ec3b96f53b13517743c93260a34",
+   "size": 702574
+  },
+  "sub-stroke0143": {
+   "crc32": "42eb5aad",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0143/ses-02/sub-stroke0143_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "c91073c52e8ba1457fdcc44a23e4ff7b2b7034f10c3402cdc2d62f7f8728bb6c",
+   "size": 440584
+  },
+  "sub-stroke0146": {
+   "crc32": "14e20330",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0146/ses-02/sub-stroke0146_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "9091c2c036dc0a31b1a1514c19a69308a636e014f5cbaf4e97c62cd877384c03",
+   "size": 808739
+  },
+  "sub-stroke0149": {
+   "crc32": "2ee4502c",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0149/ses-02/sub-stroke0149_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "62df8167334dd816e6f8ee4ef65f5a283a65d2d7fc6dd4f5edfdf54f9390fdd3",
+   "size": 804040
+  },
+  "sub-stroke0152": {
+   "crc32": "5922be10",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0152/ses-02/sub-stroke0152_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "fc6a9294126c4475ff873384f17ebd5c11560613507ac633c16eacee7b35e5fb",
+   "size": 751255
+  },
+  "sub-stroke0159": {
+   "crc32": "36c74f61",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0159/ses-02/sub-stroke0159_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "984889da4c284194d76431d22f862145c2bc011c04602bf468031e371505b405",
+   "size": 390654
+  },
+  "sub-stroke0162": {
+   "crc32": "7c2a84ba",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0162/ses-02/sub-stroke0162_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "aecdca6b4f02fcada1da31f74d10be000b5ffb448f944b561ded1cd821d4d01a",
+   "size": 520022
+  },
+  "sub-stroke0173": {
+   "crc32": "04f924d6",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0173/ses-02/sub-stroke0173_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "a6ebebface04fabea559de892730d8e3c1d1e5220e39d4e2e261dadc24ae0050",
+   "size": 395126
+  },
+  "sub-stroke0177": {
+   "crc32": "35456474",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0177/ses-02/sub-stroke0177_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "9e44573438c8ff8bad0a9a92cfc52150b705d2b32911ace83526d0a1e438c8bb",
+   "size": 545409
+  },
+  "sub-stroke0178": {
+   "crc32": "085a4690",
+   "path": "source-extract-v1/LOCKED/train/derivatives/sub-stroke0178/ses-02/sub-stroke0178_ses-02_space-ncct_lesion-msk.nii.gz",
+   "sha256": "8e2979187c0930f31761dd91590c5062c0483a88ae7c479e2eafecb6291c13d7",
+   "size": 414470
+  }
+ },
+ "cohort": "reserve",
+ "reserve_roster_sha256": "70007843519528a221b38c0c84db931e4c36af264d31ef3adfa62b48ab399085",
+ "rule": "SHA-256 of each locked follow-up mask's bytes, taken after its size and CRC-32 matched Sprint 6's frozen archive manifest; no voxel was read"
+}

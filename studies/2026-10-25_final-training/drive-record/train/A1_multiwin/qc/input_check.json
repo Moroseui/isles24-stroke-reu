@@ -1,0 +1,78 @@
+{
+ "problems": [],
+ "clipping_report": {
+  "ncct": {
+   "median_clip_low": 0.002280286266081879,
+   "median_clip_high": 0.09223138912894108,
+   "median_sd": 0.21760554611682892,
+   "patients_over_98pct_clipped": 0
+  },
+  "cbf": {
+   "median_clip_low": 0.1419224731934783,
+   "median_clip_high": 0.0886124805382349,
+   "median_sd": 0.2878125011920929,
+   "patients_over_98pct_clipped": 0
+  },
+  "cbv": {
+   "median_clip_low": 0.18391642549915851,
+   "median_clip_high": 0.05918702942349911,
+   "median_sd": 0.2634353041648865,
+   "patients_over_98pct_clipped": 0
+  },
+  "mtt": {
+   "median_clip_low": 0.18713927289959553,
+   "median_clip_high": 0.034480643774973854,
+   "median_sd": 0.3000810444355011,
+   "patients_over_98pct_clipped": 0
+  },
+  "tmax": {
+   "median_clip_low": 0.27132023504437114,
+   "median_clip_high": 0.07747816672652492,
+   "median_sd": 0.30395182967185974,
+   "patients_over_98pct_clipped": 0
+  },
+  "cta": {
+   "median_clip_low": 0.008021014955177555,
+   "median_clip_high": 0.10718114652010861,
+   "median_sd": 0.23844507336616516,
+   "patients_over_98pct_clipped": 0
+  },
+  "ncct_w2": {
+   "median_clip_low": 0.13187811171594624,
+   "median_clip_high": 0.1267603165070855,
+   "median_sd": 0.3011658191680908,
+   "patients_over_98pct_clipped": 0
+  },
+  "cbf_w2": {
+   "median_clip_low": 0.14192274723275142,
+   "median_clip_high": 0.0148661026046376,
+   "median_sd": 0.17610278725624084,
+   "patients_over_98pct_clipped": 0
+  },
+  "cbv_w2": {
+   "median_clip_low": 0.18391642549915851,
+   "median_clip_high": 0.2592658159026086,
+   "median_sd": 0.37376564741134644,
+   "patients_over_98pct_clipped": 0
+  },
+  "mtt_w2": {
+   "median_clip_low": 0.18713927289959553,
+   "median_clip_high": 0.4276564280706374,
+   "median_sd": 0.3957926630973816,
+   "patients_over_98pct_clipped": 0
+  },
+  "tmax_w2": {
+   "median_clip_low": 0.27132135776768473,
+   "median_clip_high": 0.005042189971399244,
+   "median_sd": 0.16023476421833038,
+   "patients_over_98pct_clipped": 0
+  },
+  "cta_w2": {
+   "median_clip_low": 0.008021014955177555,
+   "median_clip_high": 0.030798229927799688,
+   "median_sd": 0.1812714785337448,
+   "patients_over_98pct_clipped": 0
+  }
+ },
+ "lesion_in_brain_min": 0.6217674739886888
+}

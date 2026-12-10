@@ -47,9 +47,31 @@ In Drive the folder name carries `-PRIVATE`; the files here keep their own names
 ## Claims
 
 C-PNCT-01 to C-PNCT-02 in `CLAIMS.csv`.
+
+## Drive record (added 10 Dec 2026)
+
+`drive-record/` holds 494 more files from this study's Drive folder (`isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/`), copied as they were and kept in the same subfolders as on Drive. Some of the files that the notes above describe as left out, held back or kept in Drive are now here; archives, model weights, saved arrays and caches are still left out (see [held-privately.md](../../held-privately.md)). They were added so that every run of the study, including earlier, failed and smoke runs, can be followed. They include logs, run records, per-fold tables and, where present, picture panels of scan slices. The Result above rests on the files in the table; these extra files were checked for personal details and faces but were not all re-read for this summary.
+
+| Subfolder | Files |
+| --- | --- |
+| `drive-record/A1_pnormct` | 494 |
+
+File types: .json 480, .py 7, .png 4, .log 2, .ipynb 1.
+
+1 notebook(s) had the signed-in Colab account name and user ID removed from cell metadata, as for the other notebook snapshots; code and outputs are unchanged.
+
+Each file is listed in `MANIFEST.csv` with its Drive location and SHA-256, and in `INVENTORY.csv` at the top of the repository. Folder and file names ending in `_PRIVATE` are the working labels used on Drive; see [docs/DRIVE_RECORDS.md](../../docs/DRIVE_RECORDS.md).
 ## In the public copy
 
 These files differ from the private record: private Drive locators were taken out (see [docs/PUBLIC_COPY.md](../../docs/PUBLIC_COPY.md)). Code, numbers and printed results are unchanged, but a SHA-256 that the run recorded for one of these files (a printed code SHA-256, a COMPLETE.json list or a pin file) matches the original, not this copy. The original and public SHA-256 of each are in PUBLIC_CHANGES.csv at the top of the repository.
 
+- `drive-record/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/execution.py`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold0/attempts/cedf9206d80c4542ba3daeb6a7025f07/executed-notebook.ipynb`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold0/attempts/cedf9206d80c4542ba3daeb6a7025f07/execution.py`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold0/preparation-attempts/1e16b5ae071d4484bd5ba80a7aec6613/execution.py`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold0/preparation-attempts/cedf9206d80c4542ba3daeb6a7025f07/execution.py`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold1/attempts/3144fde6a4ff462ba5cdc26849f90262/execution.py`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold2/attempts/c556ec6c283146459fe0012cc0d2d0e9/execution.py`: Drive IDs: 6
+- `drive-record/A1_pnormct/fold3/attempts/2ebfd61461a645ac9449cf49c0515933/execution.py`: Drive IDs: 6
 - `notebook/executed-notebook.ipynb`: Drive IDs: 6
 - `outputs/watchdog-failure-33f5c9162629426999c287f5536865cf.json`: Drive IDs: 2

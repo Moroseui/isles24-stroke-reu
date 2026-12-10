@@ -1,0 +1,56 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-10-17 03:28:05.408405: Using torch.compile... 
+2026-10-17 03:28:06.703501: do_dummy_2d_data_aug: True 
+2026-10-17 03:28:06.703935: Using splits from existing split file: /content/work-sprint13/A1_histeq-13a1b86d8f/preprocessed/Dataset782_ISLES24_A1_histeq_smoke/splits_final.json 
+2026-10-17 03:28:06.704167: The split file contains 1 splits. 
+2026-10-17 03:28:06.704310: Desired fold for training: 0 
+2026-10-17 03:28:06.704398: This split has 8 training and 4 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [32, 224, 192], 'median_image_size_in_voxels': [64.5, 412.5, 342.5], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset782_ISLES24_A1_histeq_smoke', 'plans_name': 'nnUNetResEncUNetMPlans', 'original_median_spacing_after_transp': [2.0, 0.41015625, 0.41015625], 'original_median_shape_after_transp': [63, 403, 342], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncM', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 1.0, 'mean': 0.3903385102748871, 'median': 0.3592069149017334, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.25165116786956787}, '1': {'max': 1.0, 'mean': 0.36756449937820435, 'median': 0.3117366433143616, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.22045397758483887}, '2': {'max': 1.0, 'mean': 0.42634353041648865, 'median': 0.38996586203575134, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.223766028881073}, '3': {'max': 1.0, 'mean': 0.6247202754020691, 'median': 0.6809160709381104, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.31126996874809265}, '4': {'max': 1.0, 'mean': 0.7371443510055542, 'median': 0.8728510141372681, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.3047112226486206}, '5': {'max': 1.0, 'mean': 0.40929344296455383, 'median': 0.37637242674827576, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.2709749639034271}}} 
+ 
+2026-10-17 03:28:09.582751: Unable to plot network architecture: nnUNet_compile is enabled! 
+2026-10-17 03:28:09.677828:  
+2026-10-17 03:28:09.681593: Epoch 0 
+2026-10-17 03:28:09.682175: Current learning rate: 0.01 
+2026-10-17 03:30:28.918696: train_loss 0.0967 
+2026-10-17 03:30:28.919089: val_loss 0.0044 
+2026-10-17 03:30:28.919293: Pseudo dice [np.float32(0.3771)] 
+2026-10-17 03:30:28.921225: Epoch time: 139.25 s 
+2026-10-17 03:30:29.914488: Yayy! New best EMA pseudo Dice: 0.37709999084472656 
+2026-10-17 03:30:31.932002:  
+2026-10-17 03:30:31.932602: Epoch 1 
+2026-10-17 03:30:31.932811: Current learning rate: 0.0091 
+2026-10-17 03:31:09.389757: train_loss -0.0013 
+2026-10-17 03:31:09.390197: val_loss -0.0706 
+2026-10-17 03:31:09.390427: Pseudo dice [np.float32(0.4317)] 
+2026-10-17 03:31:09.391759: Epoch time: 37.46 s 
+2026-10-17 03:31:10.948027: Yayy! New best EMA pseudo Dice: 0.38260000944137573 
+2026-10-17 03:31:13.951900:  
+2026-10-17 03:31:13.952345: Epoch 2 
+2026-10-17 03:31:13.952611: Current learning rate: 0.00818 
+2026-10-17 03:31:50.657180: train_loss -0.0968 
+2026-10-17 03:31:50.659179: val_loss -0.0735 
+2026-10-17 03:31:50.659868: Pseudo dice [np.float32(0.4699)] 
+2026-10-17 03:31:50.660313: Epoch time: 36.71 s 
+2026-10-17 03:31:52.060143: Yayy! New best EMA pseudo Dice: 0.3912999927997589 
+2026-10-17 03:31:59.600406:  
+2026-10-17 03:31:59.600772: Epoch 3 
+2026-10-17 03:31:59.600963: Current learning rate: 0.00725 
+2026-10-17 03:32:36.860161: train_loss -0.1827 
+2026-10-17 03:32:36.861714: val_loss 0.0172 
+2026-10-17 03:32:36.862381: Pseudo dice [np.float32(0.4507)] 
+2026-10-17 03:32:36.862871: Epoch time: 37.26 s 
+2026-10-17 03:32:40.337050: Yayy! New best EMA pseudo Dice: 0.39719998836517334 
+2026-10-17 03:32:43.232769:  
+2026-10-17 03:32:43.233359: Epoch 4 
+2026-10-17 03:32:43.233681: Current learning rate: 0.00631 

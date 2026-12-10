@@ -1,0 +1,458 @@
+{
+ "sub-stroke0002": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.009968574057611628,
+   "share_at_window_ceiling": 0.10331648965205321,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.19573605327594004,
+   "share_at_window_ceiling": 0.10651990829551303,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.28135498058297853,
+   "share_at_window_ceiling": 0.06615160872752227,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.3045088039426691,
+   "share_at_window_ceiling": 0.006664951106536284,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.35631326127980784,
+   "share_at_window_ceiling": 0.03259915157753552,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.013807529749372261,
+   "share_at_window_ceiling": 0.10355081956986228,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0005": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.003747277083551131,
+   "share_at_window_ceiling": 0.08823849441122066,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.10263421497865405,
+   "share_at_window_ceiling": 0.07518663045356694,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.12007688171928305,
+   "share_at_window_ceiling": 0.05918702942349911,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.12617397435924788,
+   "share_at_window_ceiling": 0.023837119991807248,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.2230673960491309,
+   "share_at_window_ceiling": 0.04984403902651337,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.015561427501616149,
+   "share_at_window_ceiling": 0.08813475156120988,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0006": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.0012897031947625326,
+   "share_at_window_ceiling": 0.12971180242286842,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.12825799461756154,
+   "share_at_window_ceiling": 0.15223293119269593,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.238171214364479,
+   "share_at_window_ceiling": 0.10920185879195873,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.2438717410414787,
+   "share_at_window_ceiling": 0.09086190343997964,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.26121477895759593,
+   "share_at_window_ceiling": 0.1851716905329231,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.003981404369182841,
+   "share_at_window_ceiling": 0.10838037183550404,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0008": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.0007737282627329773,
+   "share_at_window_ceiling": 0.07954360002106621,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.16278939225053712,
+   "share_at_window_ceiling": 0.11779915271336966,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.20051937322375724,
+   "share_at_window_ceiling": 0.08381557699213897,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.20404666383327522,
+   "share_at_window_ceiling": 0.028446108742847618,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.27114299170160183,
+   "share_at_window_ceiling": 0.12858366765835366,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.011914114862453005,
+   "share_at_window_ceiling": 0.12669009235541306,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0012": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.00745814243540266,
+   "share_at_window_ceiling": 0.08036665663966744,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.5030535196424937,
+   "share_at_window_ceiling": 0.07594004222832781,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.5316125647067457,
+   "share_at_window_ceiling": 0.06028996667219957,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.5346650897534309,
+   "share_at_window_ceiling": 0.08046943153987081,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.6408337718764111,
+   "share_at_window_ceiling": 0.11426005055641004,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.049991479629241206,
+   "share_at_window_ceiling": 0.08959805289083692,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0013": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.003113821765871484,
+   "share_at_window_ceiling": 0.08892918060491041,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.11324137527835888,
+   "share_at_window_ceiling": 0.07562317035175967,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.16262379521481324,
+   "share_at_window_ceiling": 0.05971177348426986,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.16963470370972775,
+   "share_at_window_ceiling": 0.06461748562202856,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.23858200809148936,
+   "share_at_window_ceiling": 0.12360195948658793,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.021416737685188446,
+   "share_at_window_ceiling": 0.07629175632989271,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0014": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.0037101848697101178,
+   "share_at_window_ceiling": 0.11307774430564614,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.20618176964453755,
+   "share_at_window_ceiling": 0.07280541450787016,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.25539976740594794,
+   "share_at_window_ceiling": 0.04654777882484964,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.2621565377134164,
+   "share_at_window_ceiling": 0.04090205847295921,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.3238661597046292,
+   "share_at_window_ceiling": 0.16107884599657682,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.01959356428881327,
+   "share_at_window_ceiling": 0.08734087150794169,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0019": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.006173276352681036,
+   "share_at_window_ceiling": 0.09939278505718599,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.17276835251623698,
+   "share_at_window_ceiling": 0.10976943258333165,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.2210628656610616,
+   "share_at_window_ceiling": 0.07018307127398044,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.22272958719516295,
+   "share_at_window_ceiling": 0.019473931036168547,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.2864369869853788,
+   "share_at_window_ceiling": 0.05477806976890428,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.011368598177783499,
+   "share_at_window_ceiling": 0.09987969247164258,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0074": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.006987109661941687,
+   "share_at_window_ceiling": 0.10316734192050099,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.166820051743497,
+   "share_at_window_ceiling": 0.04451342778498767,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.19452493166574994,
+   "share_at_window_ceiling": 0.03445322414233176,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.19325081695528226,
+   "share_at_window_ceiling": 0.020164145998626724,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.3376871327895353,
+   "share_at_window_ceiling": 0.024148862613705677,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.0068397161896750274,
+   "share_at_window_ceiling": 0.11415294888801811,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0080": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.002884326424810486,
+   "share_at_window_ceiling": 0.07998345066199668,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.17427578124312662,
+   "share_at_window_ceiling": 0.03896063304227675,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.18456470934704203,
+   "share_at_window_ceiling": 0.03971077091483944,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.18663731250604856,
+   "share_at_window_ceiling": 0.11531818579618569,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.30637552364948556,
+   "share_at_window_ceiling": 0.12787859620495062,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.026229357895872527,
+   "share_at_window_ceiling": 0.08361513667095295,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0140": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.0006825895597735248,
+   "share_at_window_ceiling": 0.091818969804307,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.09188985621007337,
+   "share_at_window_ceiling": 0.09107644154622135,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.11599807648780029,
+   "share_at_window_ceiling": 0.05698391207020327,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.1183493703562904,
+   "share_at_window_ceiling": 0.049944536177109825,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.1940620729538803,
+   "share_at_window_ceiling": 0.12565094384291353,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.0031143490780525013,
+   "share_at_window_ceiling": 0.2930282535697053,
+   "no_coverage_share": 0.0
+  }
+ },
+ "sub-stroke0154": {
+  "ncct": {
+   "fallback": null,
+   "share_at_window_floor": 0.0028066970023812752,
+   "share_at_window_ceiling": 0.10262593151742222,
+   "no_coverage_share": 0.0
+  },
+  "cbf": {
+   "fallback": null,
+   "share_at_window_floor": 0.14174480535648265,
+   "share_at_window_ceiling": 0.07390321053699293,
+   "no_coverage_share": 0.0
+  },
+  "cbv": {
+   "fallback": null,
+   "share_at_window_floor": 0.19074321118989393,
+   "share_at_window_ceiling": 0.04086072041406359,
+   "no_coverage_share": 0.0
+  },
+  "mtt": {
+   "fallback": null,
+   "share_at_window_floor": 0.19787460000098453,
+   "share_at_window_ceiling": 0.013179272880746856,
+   "no_coverage_share": 0.0
+  },
+  "tmax": {
+   "fallback": null,
+   "share_at_window_floor": 0.2569688760542602,
+   "share_at_window_ceiling": 0.04728246802793069,
+   "no_coverage_share": 0.0
+  },
+  "cta": {
+   "fallback": null,
+   "share_at_window_floor": 0.004812813026514776,
+   "share_at_window_ceiling": 0.17012371696534728,
+   "no_coverage_share": 0.0
+  }
+ }
+}

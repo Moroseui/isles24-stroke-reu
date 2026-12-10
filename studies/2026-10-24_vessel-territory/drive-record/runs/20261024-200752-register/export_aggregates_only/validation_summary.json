@@ -1,0 +1,161 @@
+{
+ "stage": "register",
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: folders holding train/raw_data, train/derivatives and the brain masks were found (never a LOCKED folder)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: every development patient has its admission CT and brain mask": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: the brain mask is not empty": {
+   "passed": 190,
+   "failed": 0
+  },
+  "atlas: each file matches the pinned SHA-256": {
+   "passed": 3,
+   "failed": 0
+  },
+  "atlas: the expected 182 x 218 x 182 grid with level-1 labels 0-32 and level-2 labels 0-10": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: the lookup table names 32 level-1 territories, left = odd and right = even": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: each level-1 territory lies inside its expected level-2 territory (>= 99% of voxels)": {
+   "passed": 32,
+   "failed": 0
+  },
+  "atlas: with the FSL affine, odd (left) labels lie at x < 0 and even (right) labels at x > 0 (>= 90%)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "template: the same files as every earlier stage (SHA-256 recorded at first use)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: the atlas's brain coverage matches the template brain mask (Dice >= 0.90): atlas and template share one space": {
+   "passed": 1,
+   "failed": 0
+  },
+  "settings: every RECHECK pseudonym is a development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: pilot_review.json exists (written by Partho after looking at the lesion-blind montage)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: pilot review is complete, for these exact registration parameters": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the pilot review approved proceeding and judged every pilot and recheck patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the pilot review lists exactly the expected patients, once each": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 107,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 107,
+   "failed": 0
+  },
+  "registration: digest matches stored identity, QC and array hashes": {
+   "passed": 16,
+   "failed": 0
+  },
+  "registration: the stored analysis-grid labels match their recorded SHA-256": {
+   "passed": 16,
+   "failed": 0
+  },
+  "review: each pilot-reviewed registration is the one stored now (digest)": {
+   "passed": 8,
+   "failed": 0
+  },
+  "review: the missing input files were checked and are the same ones found now": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the QC thresholds name the three label-blind checks": {
+   "passed": 1,
+   "failed": 0
+  },
+  "registration: a stored registration with matching inputs exists (this stage never computes or overwrites one)": {
+   "passed": 91,
+   "failed": 0
+  },
+  "registration: the atlas labels on the analysis grid are integers 0-32": {
+   "passed": 91,
+   "failed": 0
+  },
+  "registration: the display grid round-trips through NIfTI with the same shape": {
+   "passed": 91,
+   "failed": 0
+  },
+  "registration: the stored display arrays match their recorded SHA-256": {
+   "passed": 8,
+   "failed": 0
+  }
+ },
+ "warnings": {},
+ "reg_hash": "af3cc0c5346fa8a5",
+ "qc_flagged": 4,
+ "qc_quantiles": {
+  "brain_dice": {
+   "0.1": 0.904,
+   "0.5": 0.92,
+   "0.9": 0.944
+  },
+  "midline_share": {
+   "0.1": 0.89,
+   "0.5": 0.954,
+   "0.9": 0.98
+  },
+  "ventricle_csf": {
+   "0.1": 0.395,
+   "0.5": 0.812,
+   "0.9": 0.95
+  }
+ }
+}

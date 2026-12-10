@@ -1,0 +1,11 @@
+{
+ "requested": "synthstrip",
+ "method": "synthstrip",
+ "seconds": 10.4,
+ "weights_hash": "37417f802196186441aae3e7f385d94f8a98c64a88acaeaa2723af995c653e33",
+ "script_hash": "291c253ab2f7c0cbcb84afa769ae10909549537e727db5b92d268754b7cc7871",
+ "output_hash": "94f9c2251f1e800d",
+ "input_hash": "a7a5b5c27702ae88",
+ "case": "sub-stroke0097",
+ "recipe_hash": "c7aafde6db06"
+}

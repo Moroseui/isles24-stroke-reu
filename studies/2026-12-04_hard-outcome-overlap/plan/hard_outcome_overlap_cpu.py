@@ -63,25 +63,25 @@ NUM_RE = re.compile(r"^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?$")
 # Drive readers report different times for the same revision ID (Claude's reader gives these values; ChatGPT's gives the file's modification time), so it is recorded only.
 P_, F_, O_ = f"predictability-PRIVATE/{RUNS['predictability']}", f"predictability-followup-PRIVATE/{RUNS['followup']}", f"outcome-prediction-PRIVATE/{RUNS['outcome']}"
 PINS = {
-    "predictability rows": {"path": f"{P_}/predictability_rows_PRIVATE.csv", "file_id": "DRIVE-ID-REDACTED-016", "parent_id": "DRIVE-ID-REDACTED-017",
+    "predictability rows": {"path": f"{P_}/predictability_rows_PRIVATE.csv", "file_id": "DRIVE-ID-REDACTED-021", "parent_id": "DRIVE-ID-REDACTED-022",
                             "size": 223377, "modified": "2026-11-01T20:23:40.397Z", "head_revision": "DRIVE-REVISION-REDACTED",
                             "revision_modified": "2026-11-01T20:23:46.545Z", "sha256": None},
-    "predictability factors": {"path": f"{P_}/patient_factors_PRIVATE.csv", "file_id": "DRIVE-ID-REDACTED-018", "parent_id": "DRIVE-ID-REDACTED-017",
+    "predictability factors": {"path": f"{P_}/patient_factors_PRIVATE.csv", "file_id": "DRIVE-ID-REDACTED-023", "parent_id": "DRIVE-ID-REDACTED-022",
                                "size": 11097, "modified": "2026-11-01T20:23:40.427Z", "head_revision": "DRIVE-REVISION-REDACTED",
                                "revision_modified": "2026-11-01T20:23:46.710Z", "sha256": None},
-    "predictability receipt": {"path": f"{P_}/export/predictability_receipt.json", "file_id": "DRIVE-ID-REDACTED-019", "parent_id": "DRIVE-ID-REDACTED-020",
+    "predictability receipt": {"path": f"{P_}/export/predictability_receipt.json", "file_id": "DRIVE-ID-REDACTED-024", "parent_id": "DRIVE-ID-REDACTED-025",
                                "size": 12838, "modified": "2026-11-01T20:24:45.472Z", "head_revision": "DRIVE-REVISION-REDACTED",
                                "revision_modified": "2026-11-01T20:24:55.268Z", "sha256": "907441d0f3986e64fedafe266fa328f3895cd39dd4cc58b9307633d5445c9a34"},
-    "follow-up receipt": {"path": f"{F_}/export/followup_receipt.json", "file_id": "DRIVE-ID-REDACTED-021", "parent_id": "DRIVE-ID-REDACTED-022",
+    "follow-up receipt": {"path": f"{F_}/export/followup_receipt.json", "file_id": "DRIVE-ID-REDACTED-026", "parent_id": "DRIVE-ID-REDACTED-027",
                           "size": 10467, "modified": "2026-11-02T00:15:14.151Z", "head_revision": "DRIVE-REVISION-REDACTED",
                           "revision_modified": "2026-11-02T00:15:22.936Z", "sha256": "b8e585a452e6512633e3f9d7affbdb74a78576dca7726b8438a614b062576692"},
-    "outcome per-patient": {"path": f"{O_}/per_patient_PRIVATE.csv", "file_id": "DRIVE-ID-REDACTED-023", "parent_id": "DRIVE-ID-REDACTED-024",
+    "outcome per-patient": {"path": f"{O_}/per_patient_PRIVATE.csv", "file_id": "DRIVE-ID-REDACTED-028", "parent_id": "DRIVE-ID-REDACTED-029",
                             "size": 52567, "modified": "2026-10-16T18:44:52.650Z", "head_revision": "DRIVE-REVISION-REDACTED",
                             "revision_modified": "2026-10-16T18:45:00.479Z", "sha256": None},
-    "outcome summary": {"path": f"{O_}/export_aggregates_only/outcome_summary.json", "file_id": "DRIVE-ID-REDACTED-025", "parent_id": "DRIVE-ID-REDACTED-026",
+    "outcome summary": {"path": f"{O_}/export_aggregates_only/outcome_summary.json", "file_id": "DRIVE-ID-REDACTED-030", "parent_id": "DRIVE-ID-REDACTED-031",
                         "size": 172873, "modified": "2026-10-16T18:44:52.682Z", "head_revision": "DRIVE-REVISION-REDACTED",
                         "revision_modified": "2026-10-16T18:45:00.487Z", "sha256": "0a557630567af3ede1fb715cddf6582cebd9af1be8e3581030819c7dd99443a6"},
-    "roster": {"path": f"sprint8-seeds-features-PRIVATE/{RUNS['roster']}/run_manifest.json", "file_id": "DRIVE-ID-REDACTED-027", "parent_id": "DRIVE-ID-REDACTED-028",
+    "roster": {"path": f"sprint8-seeds-features-PRIVATE/{RUNS['roster']}/run_manifest.json", "file_id": "DRIVE-ID-REDACTED-032", "parent_id": "DRIVE-ID-REDACTED-033",
                "size": 14808, "modified": "2026-09-22T06:18:08.262Z", "head_revision": "DRIVE-REVISION-REDACTED",
                "revision_modified": "2026-09-22T06:18:15.343Z", "sha256": None}}
 if TEST_MODE:

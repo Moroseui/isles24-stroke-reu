@@ -1,0 +1,393 @@
+{
+ "checks": {
+  "batch Dice in the loaded configuration is as intended": true,
+  "the dataset declares the ignore label": true,
+  "the loss is wrapped for deep supervision with one weight per scale": true,
+  "the Dice loss uses the configured batch Dice setting": true,
+  "every deep-supervision output with a nonzero weight has ignored voxels in the controlled example": true,
+  "loss unchanged (within 1e-6) when foreground logits change only at ignored voxels, at every weighted output": true,
+  "positive control: the same change at valid voxels changes the loss, at every weighted output": true,
+  "preprocessed foreground sampling locations never point at an ignored voxel": true,
+  "the ignore label survives preprocessing": true,
+  "real training batch: one target per deep-supervision scale, with the expected shapes": true,
+  "real training batch: target values only background, infarct or ignore": true
+ },
+ "detail": {
+  "batch Dice in the loaded configuration is as intended": {
+   "batch_dice": true
+  },
+  "the dataset declares the ignore label": {
+   "ignore_label": 2,
+   "foreground_labels": [
+    "1"
+   ]
+  },
+  "the loss is wrapped for deep supervision with one weight per scale": {
+   "scales": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ],
+    [
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1.0,
+     0.25,
+     0.25
+    ],
+    [
+     0.5,
+     0.125,
+     0.125
+    ],
+    [
+     0.25,
+     0.0625,
+     0.0625
+    ]
+   ],
+   "weights": [
+    0.5333333333333333,
+    0.26666666666666666,
+    0.13333333333333333,
+    0.06666666666666667,
+    0.0
+   ]
+  },
+  "per_output": [
+   {
+    "scale": [
+     1.0,
+     1.0,
+     1.0
+    ],
+    "weight": 0.5333333333333333,
+    "tested": true,
+    "ignored_voxels": 262122,
+    "change_when_ignored_logits_shift": 0.0,
+    "change_when_valid_logits_shift": 2.134197175502777,
+    "change_when_every_class_shifts": 0.0
+   },
+   {
+    "scale": [
+     1.0,
+     0.5,
+     0.5
+    ],
+    "weight": 0.26666666666666666,
+    "tested": true,
+    "ignored_voxels": 65823,
+    "change_when_ignored_logits_shift": 0.0,
+    "change_when_valid_logits_shift": 1.0666647553443909,
+    "change_when_every_class_shifts": 0.0
+   },
+   {
+    "scale": [
+     1.0,
+     0.25,
+     0.25
+    ],
+    "weight": 0.13333333333333333,
+    "tested": true,
+    "ignored_voxels": 16433,
+    "change_when_ignored_logits_shift": 0.0,
+    "change_when_valid_logits_shift": 0.533720076084137,
+    "change_when_every_class_shifts": 0.0
+   },
+   {
+    "scale": [
+     0.5,
+     0.125,
+     0.125
+    ],
+    "weight": 0.06666666666666667,
+    "tested": true,
+    "ignored_voxels": 2114,
+    "change_when_ignored_logits_shift": 0.0,
+    "change_when_valid_logits_shift": 0.26692503690719604,
+    "change_when_every_class_shifts": 0.0
+   },
+   {
+    "scale": [
+     0.25,
+     0.0625,
+     0.0625
+    ],
+    "weight": 0.0,
+    "tested": false
+   }
+  ],
+  "loss_reference": 0.8586886525154114,
+  "note": "adding the same constant to every class leaves softmax unchanged even without masking (see change_when_every_class_shifts), so the test shifts the foreground logit relative to background",
+  "preprocessed foreground sampling locations never point at an ignored voxel": {
+   "cases": 12,
+   "foreground_locations": 97845,
+   "on_ignored_voxels": 0,
+   "ignored_voxels_after_preprocessing": 48827,
+   "cases_without_foreground_locations": 2
+  },
+  "real training batch: one target per deep-supervision scale, with the expected shapes": {
+   "expected_spatial_shapes": [
+    [
+     32,
+     224,
+     192
+    ],
+    [
+     32,
+     112,
+     96
+    ],
+    [
+     32,
+     56,
+     48
+    ],
+    [
+     16,
+     28,
+     24
+    ],
+    [
+     8,
+     14,
+     12
+    ]
+   ]
+  },
+  "real_batches": [
+   [
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      224,
+      192
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 938
+    },
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      112,
+      96
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 238
+    },
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      56,
+      48
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 63
+    },
+    {
+     "shape": [
+      2,
+      1,
+      16,
+      28,
+      24
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 6
+    },
+    {
+     "shape": [
+      2,
+      1,
+      8,
+      14,
+      12
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 1
+    }
+   ],
+   [
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      224,
+      192
+     ],
+     "values": [
+      0,
+      1
+     ],
+     "ignored": 0
+    },
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      112,
+      96
+     ],
+     "values": [
+      0,
+      1
+     ],
+     "ignored": 0
+    },
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      56,
+      48
+     ],
+     "values": [
+      0,
+      1
+     ],
+     "ignored": 0
+    },
+    {
+     "shape": [
+      2,
+      1,
+      16,
+      28,
+      24
+     ],
+     "values": [
+      0,
+      1
+     ],
+     "ignored": 0
+    },
+    {
+     "shape": [
+      2,
+      1,
+      8,
+      14,
+      12
+     ],
+     "values": [
+      0,
+      1
+     ],
+     "ignored": 0
+    }
+   ],
+   [
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      224,
+      192
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 2186
+    },
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      112,
+      96
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 546
+    },
+    {
+     "shape": [
+      2,
+      1,
+      32,
+      56,
+      48
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 143
+    },
+    {
+     "shape": [
+      2,
+      1,
+      16,
+      28,
+      24
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 16
+    },
+    {
+     "shape": [
+      2,
+      1,
+      8,
+      14,
+      12
+     ],
+     "values": [
+      0,
+      1,
+      2
+     ],
+     "ignored": 2
+    }
+   ]
+  ],
+  "real_batch_note": "small ignored regions may legitimately vanish at coarse scales; retention there is not required"
+ },
+ "passed": true
+}

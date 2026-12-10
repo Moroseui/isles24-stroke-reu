@@ -50,3 +50,17 @@ In Drive the folder name, the per-patient table and the alias keys carry `_PRIVA
 ## Claims
 
 C-MAPS-01 to C-MAPS-03 in `CLAIMS.csv`.
+
+## Drive record (added 10 Dec 2026)
+
+`drive-record/` holds 1 more files from this study's Drive folder (`Colab Notebooks`), copied as they were and kept in the same subfolders as on Drive. Some of the files that the notes above describe as left out, held back or kept in Drive are now here; archives, model weights, saved arrays and caches are still left out (see [held-privately.md](../../held-privately.md)). They were added so that every run of the study, including earlier, failed and smoke runs, can be followed. They include logs, run records, per-fold tables and, where present, picture panels of scan slices. The Result above rests on the files in the table; these extra files were checked for personal details and faces but were not all re-read for this summary.
+
+| Subfolder | Files |
+| --- | --- |
+| `drive-record/colab-notebooks` | 1 |
+
+File types: .ipynb 1.
+
+1 notebook(s) had the signed-in Colab account name and user ID removed from cell metadata, as for the other notebook snapshots; code and outputs are unchanged.
+
+Each file is listed in `MANIFEST.csv` with its Drive location and SHA-256, and in `INVENTORY.csv` at the top of the repository. Folder and file names ending in `_PRIVATE` are the working labels used on Drive; see [docs/DRIVE_RECORDS.md](../../docs/DRIVE_RECORDS.md).

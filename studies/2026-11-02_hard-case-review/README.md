@@ -39,3 +39,15 @@ No recovery (outcome) data is used or included here. In Drive the key and the ID
 ## Claims
 
 C-HCR-01 to C-HCR-02 in `CLAIMS.csv`.
+
+## Drive record (added 10 Dec 2026)
+
+`drive-record/` holds 136 more files from this study's Drive folder (`isles-pilot/hard-case-review-PRIVATE/`), copied as they were and kept in the same subfolders as on Drive. Some of the files that the notes above describe as left out, held back or kept in Drive are now here; archives, model weights, saved arrays and caches are still left out (see [held-privately.md](../../held-privately.md)). They were added so that every run of the study, including earlier, failed and smoke runs, can be followed. They include logs, run records, per-fold tables and, where present, picture panels of scan slices. The Result above rests on the files in the table; these extra files were checked for personal details and faces but were not all re-read for this summary.
+
+| Subfolder | Files |
+| --- | --- |
+| `drive-record/20261102-004800` | 136 |
+
+File types: .png 136.
+
+Each file is listed in `MANIFEST.csv` with its Drive location and SHA-256, and in `INVENTORY.csv` at the top of the repository. Folder and file names ending in `_PRIVATE` are the working labels used on Drive; see [docs/DRIVE_RECORDS.md](../../docs/DRIVE_RECORDS.md).

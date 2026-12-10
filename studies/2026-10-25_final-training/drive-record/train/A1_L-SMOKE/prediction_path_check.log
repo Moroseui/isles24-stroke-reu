@@ -1,0 +1,26 @@
+
+$ nnUNetv2_predict -i /content/work-sprint13/A1_L-fe85c803f2/predcheck/in -o /content/work-sprint13/A1_L-fe85c803f2/predcheck/out -d 886 -tr nnUNetTrainer_10epochs_ckpt1_final -p nnUNetResEncUNetLPlans -c 3d_fullres -f all -chk checkpoint_final.pth --save_probabilities
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 2 cases in the source folder
+I am process 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 2 cases that I would like to predict
+
+Predicting sub-stroke0002:
+perform_everything_on_device: True
+  0%|          | 0/8 [00:00<?, ?it/s] 12%|█▎        | 1/8 [00:02<00:20,  2.90s/it] 25%|██▌       | 2/8 [00:03<00:09,  1.56s/it] 38%|███▊      | 3/8 [00:04<00:05,  1.18s/it] 50%|█████     | 4/8 [00:04<00:03,  1.00it/s] 62%|██████▎   | 5/8 [00:05<00:02,  1.11it/s] 75%|███████▌  | 6/8 [00:06<00:01,  1.19it/s] 88%|████████▊ | 7/8 [00:07<00:00,  1.25it/s]100%|██████████| 8/8 [00:07<00:00,  1.28it/s]100%|██████████| 8/8 [00:07<00:00,  1.02it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0002
+
+Predicting sub-stroke0005:
+perform_everything_on_device: True
+  0%|          | 0/8 [00:00<?, ?it/s] 12%|█▎        | 1/8 [00:00<00:04,  1.60it/s] 25%|██▌       | 2/8 [00:01<00:04,  1.46it/s] 38%|███▊      | 3/8 [00:02<00:03,  1.42it/s] 50%|█████     | 4/8 [00:02<00:02,  1.40it/s] 62%|██████▎   | 5/8 [00:03<00:02,  1.39it/s] 75%|███████▌  | 6/8 [00:04<00:01,  1.39it/s] 88%|████████▊ | 7/8 [00:04<00:00,  1.38it/s]100%|██████████| 8/8 [00:05<00:00,  1.38it/s]100%|██████████| 8/8 [00:05<00:00,  1.40it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0005
+GPU prediction completed. Waiting for remaining segmentation exports to finish...
+Collecting results:   0%|          | 0/2 [00:00<?, ?it/s]Collecting results: 100%|██████████| 2/2 [00:04<00:00,  2.24s/it]Collecting results: 100%|██████████| 2/2 [00:04<00:00,  2.24s/it]
+Segmentation export complete.

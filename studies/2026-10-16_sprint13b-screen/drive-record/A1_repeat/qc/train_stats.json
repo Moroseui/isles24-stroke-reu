@@ -1,0 +1,16 @@
+{
+ "0": {
+  "epochs_logged": 250,
+  "median_epoch_s": 35.45,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.23828125
+ },
+ "1": {
+  "epochs_logged": 250,
+  "median_epoch_s": 35.855000000000004,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.23828125
+ }
+}

@@ -1,0 +1,23 @@
+{
+    "channel_names": {
+        "0": "noNorm",
+        "1": "noNorm",
+        "2": "noNorm",
+        "3": "noNorm",
+        "4": "noNorm"
+    },
+    "channel_descriptions": {
+        "0": "ncct",
+        "1": "cbf",
+        "2": "cbv",
+        "3": "mtt",
+        "4": "tmax"
+    },
+    "labels": {
+        "background": 0,
+        "infarct": 1
+    },
+    "numTraining": 12,
+    "file_ending": ".nii.gz",
+    "note": "channels pre-windowed (CT) or brain-standardised (MRI) to [0, 1] and brain-masked; nnU-Net normalisation off (noNorm)"
+}

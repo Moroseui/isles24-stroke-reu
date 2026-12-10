@@ -64,3 +64,27 @@ In Drive the folder carries `_PRIVATE` in its name; file names here are unchange
 ## Claims
 
 C-NAA-01 to C-NAA-04 in `CLAIMS.csv`.
+
+## Drive record (added 10 Dec 2026)
+
+`drive-record/` holds 357 more files from this study's Drive folder (`Colab Notebooks`, `isles-pilot/sprint12-nnunet-r8-PRIVATE/`), copied as they were and kept in the same subfolders as on Drive. Some of the files that the notes above describe as left out, held back or kept in Drive are now here; archives, model weights, saved arrays and caches are still left out (see [held-privately.md](../../held-privately.md)). They were added so that every run of the study, including earlier, failed and smoke runs, can be followed. They include logs, run records, per-fold tables and, where present, picture panels of scan slices. The Result above rests on the files in the table; these extra files were checked for personal details and faces but were not all re-read for this summary.
+
+| Subfolder | Files |
+| --- | --- |
+| `drive-record/A0_ct_maps` | 59 |
+| `drive-record/A0_ct_maps-SMOKE` | 23 |
+| `drive-record/A1_ct_maps_cta` | 57 |
+| `drive-record/A1_ct_maps_cta-SMOKE` | 23 |
+| `drive-record/A1_pnorm-SMOKE` | 24 |
+| `drive-record/A1_pnorm_v2` | 59 |
+| `drive-record/A1_pnorm_v2-SMOKE` | 25 |
+| `drive-record/C_mri_ceiling` | 59 |
+| `drive-record/C_mri_ceiling-SMOKE` | 23 |
+| `drive-record/colab-notebooks` | 2 |
+| `drive-record/plans_handoff` | 3 |
+
+File types: .json 149, .png 72, .txt 57, .log 42, .csv 35, .ipynb 2.
+
+2 notebook(s) had the signed-in Colab account name and user ID removed from cell metadata, as for the other notebook snapshots; code and outputs are unchanged.
+
+Each file is listed in `MANIFEST.csv` with its Drive location and SHA-256, and in `INVENTORY.csv` at the top of the repository. Folder and file names ending in `_PRIVATE` are the working labels used on Drive; see [docs/DRIVE_RECORDS.md](../../docs/DRIVE_RECORDS.md).

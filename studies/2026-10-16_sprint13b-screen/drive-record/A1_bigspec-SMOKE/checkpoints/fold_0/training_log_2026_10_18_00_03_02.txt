@@ -1,0 +1,56 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-10-18 00:03:06.092946: Using torch.compile... 
+2026-10-18 00:03:09.341546: do_dummy_2d_data_aug: True 
+2026-10-18 00:03:09.341961: Using splits from existing split file: /content/work-sprint13/A1_bigspec-f0fdc25e59/preprocessed/Dataset787_ISLES24_A1_bigspec_smoke/splits_final.json 
+2026-10-18 00:03:09.342161: The split file contains 1 splits. 
+2026-10-18 00:03:09.342257: Desired fold for training: 0 
+2026-10-18 00:03:09.342332: This split has 8 training and 4 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [32, 224, 192], 'median_image_size_in_voxels': [64.5, 412.5, 342.5], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': True} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset787_ISLES24_A1_bigspec_smoke', 'plans_name': 'nnUNetResEncUNetMPlans', 'original_median_spacing_after_transp': [2.0, 0.41015625, 0.41015625], 'original_median_shape_after_transp': [63, 403, 342], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncM', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 1.0, 'mean': 0.34483036398887634, 'median': 0.32499998807907104, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.1720419079065323}, '1': {'max': 1.0, 'mean': 0.23434756696224213, 'median': 0.20189732313156128, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.21389120817184448}, '2': {'max': 1.0, 'mean': 0.19300958514213562, 'median': 0.16914062201976776, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.1884557008743286}, '3': {'max': 1.0, 'mean': 0.5583770871162415, 'median': 0.6499999761581421, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.3598477840423584}, '4': {'max': 1.0, 'mean': 0.6055025458335876, 'median': 0.7405133843421936, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.4134729206562042}, '5': {'max': 1.0, 'mean': 0.4662691652774811, 'median': 0.4444444477558136, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.23621594905853271}}} 
+ 
+2026-10-18 00:03:11.908693: Unable to plot network architecture: nnUNet_compile is enabled! 
+2026-10-18 00:03:12.772027:  
+2026-10-18 00:03:12.772531: Epoch 0 
+2026-10-18 00:03:12.772918: Current learning rate: 0.01 
+2026-10-18 00:06:01.404639: train_loss 0.0354 
+2026-10-18 00:06:01.405146: val_loss -0.0417 
+2026-10-18 00:06:01.405471: Pseudo dice [np.float32(0.3627)] 
+2026-10-18 00:06:01.405859: Epoch time: 168.64 s 
+2026-10-18 00:06:02.348870: Yayy! New best EMA pseudo Dice: 0.3626999855041504 
+2026-10-18 00:06:04.323071:  
+2026-10-18 00:06:04.323518: Epoch 1 
+2026-10-18 00:06:04.323853: Current learning rate: 0.0091 
+2026-10-18 00:06:41.205835: train_loss -0.1237 
+2026-10-18 00:06:41.206236: val_loss -0.182 
+2026-10-18 00:06:41.206590: Pseudo dice [np.float32(0.4731)] 
+2026-10-18 00:06:41.206838: Epoch time: 36.89 s 
+2026-10-18 00:06:42.685930: Yayy! New best EMA pseudo Dice: 0.37369999289512634 
+2026-10-18 00:06:45.394901:  
+2026-10-18 00:06:45.395276: Epoch 2 
+2026-10-18 00:06:45.395479: Current learning rate: 0.00818 
+2026-10-18 00:07:22.289417: train_loss -0.2035 
+2026-10-18 00:07:22.289893: val_loss -0.1488 
+2026-10-18 00:07:22.290074: Pseudo dice [np.float32(0.4657)] 
+2026-10-18 00:07:22.290389: Epoch time: 36.9 s 
+2026-10-18 00:07:23.761238: Yayy! New best EMA pseudo Dice: 0.3828999996185303 
+2026-10-18 00:07:26.553376:  
+2026-10-18 00:07:26.553810: Epoch 3 
+2026-10-18 00:07:26.553997: Current learning rate: 0.00725 
+2026-10-18 00:08:03.845937: train_loss -0.2151 
+2026-10-18 00:08:03.846355: val_loss -0.2433 
+2026-10-18 00:08:03.846621: Pseudo dice [np.float32(0.5096)] 
+2026-10-18 00:08:03.846830: Epoch time: 37.3 s 
+2026-10-18 00:08:05.373930: Yayy! New best EMA pseudo Dice: 0.39559999108314514 
+2026-10-18 00:08:13.504958:  
+2026-10-18 00:08:13.505370: Epoch 4 
+2026-10-18 00:08:13.505591: Current learning rate: 0.00631 

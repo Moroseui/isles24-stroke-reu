@@ -1,0 +1,346 @@
+{
+    "foreground_mean": {
+        "Dice": 0.17693490573208004,
+        "FN": 53686.8,
+        "FP": 27613.5,
+        "IoU": 0.11792536197059462,
+        "TN": 16838910.1,
+        "TP": 27476.0,
+        "n_pred": 55089.5,
+        "n_ref": 81162.8
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.17693490573208004,
+            "FN": 53686.8,
+            "FP": 27613.5,
+            "IoU": 0.11792536197059462,
+            "TN": 16838910.1,
+            "TP": 27476.0,
+            "n_pred": 55089.5,
+            "n_ref": 81162.8
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.40853753706883095,
+                    "FN": 14558,
+                    "FP": 15758,
+                    "IoU": 0.25670573235914285,
+                    "TN": 19036334,
+                    "TP": 10470,
+                    "n_pred": 26228,
+                    "n_ref": 25028
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0009.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0009.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 12173,
+                    "FP": 2006,
+                    "IoU": 0.0,
+                    "TN": 18860189,
+                    "TP": 0,
+                    "n_pred": 2006,
+                    "n_ref": 12173
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0015.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0015.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.06982934084859872,
+                    "FN": 15705,
+                    "FP": 2118,
+                    "IoU": 0.03617780661907852,
+                    "TN": 20100036,
+                    "TP": 669,
+                    "n_pred": 2787,
+                    "n_ref": 16374
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0021.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0021.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.1305398871877518,
+                    "FN": 2926,
+                    "FP": 311,
+                    "IoU": 0.06982758620689655,
+                    "TN": 18566760,
+                    "TP": 243,
+                    "n_pred": 554,
+                    "n_ref": 3169
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0038.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0038.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 6402,
+                    "FP": 112,
+                    "IoU": 0.0,
+                    "TN": 18881166,
+                    "TP": 0,
+                    "n_pred": 112,
+                    "n_ref": 6402
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0074.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0074.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.10999024975624391,
+                    "FN": 5110,
+                    "FP": 42356,
+                    "IoU": 0.05819559911903014,
+                    "TN": 21962529,
+                    "TP": 2933,
+                    "n_pred": 45289,
+                    "n_ref": 8043
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0075.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0075.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6729284974093265,
+                    "FN": 76086,
+                    "FP": 239538,
+                    "IoU": 0.5070777995727083,
+                    "TN": 20235976,
+                    "TP": 324688,
+                    "n_pred": 564226,
+                    "n_ref": 400774
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0080.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0080.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.15294962154827493,
+                    "FN": 274929,
+                    "FP": 4734,
+                    "IoU": 0.08280749855696069,
+                    "TN": 23147760,
+                    "TP": 25249,
+                    "n_pred": 29983,
+                    "n_ref": 300178
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0098.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0098.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.17824604515435416,
+                    "FN": 47598,
+                    "FP": 86163,
+                    "IoU": 0.09784309493619661,
+                    "TN": 17939668,
+                    "TP": 14507,
+                    "n_pred": 100670,
+                    "n_ref": 62105
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0111.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0111.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5571862648307524,
+                    "FN": 18827,
+                    "FP": 108106,
+                    "IoU": 0.3861803164532477,
+                    "TN": 23018552,
+                    "TP": 79859,
+                    "n_pred": 187965,
+                    "n_ref": 98686
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0113.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0113.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.08267293218111585,
+                    "FN": 40899,
+                    "FP": 5171,
+                    "IoU": 0.04311884684085905,
+                    "TN": 15757294,
+                    "TP": 2076,
+                    "n_pred": 7247,
+                    "n_ref": 42975
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0133.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0133.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 17696,
+                    "FP": 328,
+                    "IoU": 0.0,
+                    "TN": 13830552,
+                    "TP": 0,
+                    "n_pred": 328,
+                    "n_ref": 17696
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0134.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0134.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5770549046634504,
+                    "FN": 55366,
+                    "FP": 36688,
+                    "IoU": 0.40553560819363005,
+                    "TN": 12484892,
+                    "TP": 62798,
+                    "n_pred": 99486,
+                    "n_ref": 118164
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0140.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0140.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0035769568673388276,
+                    "FN": 285340,
+                    "FP": 470,
+                    "IoU": 0.0017916828197525173,
+                    "TN": 12329357,
+                    "TP": 513,
+                    "n_pred": 983,
+                    "n_ref": 285853
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0153.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0153.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.00454495674077319,
+                    "FN": 34680,
+                    "FP": 1678,
+                    "IoU": 0.0022776542904969677,
+                    "TN": 21983655,
+                    "TP": 83,
+                    "n_pred": 1761,
+                    "n_ref": 34763
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0154.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0154.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5741150827236786,
+                    "FN": 33497,
+                    "FP": 3236,
+                    "IoU": 0.4026377414948286,
+                    "TN": 10211276,
+                    "TP": 24759,
+                    "n_pred": 27995,
+                    "n_ref": 58256
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0157.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0157.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 28741,
+                    "FP": 354,
+                    "IoU": 0.0,
+                    "TN": 12251225,
+                    "TP": 0,
+                    "n_pred": 354,
+                    "n_ref": 28741
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0163.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0163.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.01634559252772913,
+                    "FN": 78824,
+                    "FP": 2056,
+                    "IoU": 0.00824014125956445,
+                    "TN": 12390768,
+                    "TP": 672,
+                    "n_pred": 2728,
+                    "n_ref": 79496
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0166.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0166.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 13393,
+                    "FP": 979,
+                    "IoU": 0.0,
+                    "TN": 12625372,
+                    "TP": 0,
+                    "n_pred": 979,
+                    "n_ref": 13393
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0175.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0175.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0001802451333813987,
+                    "FN": 10986,
+                    "FP": 108,
+                    "IoU": 9.013068949977468e-05,
+                    "TN": 11164841,
+                    "TP": 1,
+                    "n_pred": 109,
+                    "n_ref": 10987
+                }
+            },
+            "prediction_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/results/Dataset721_ISLES24_A1_ct_maps_cta/nnUNetTrainer_250epochs_ckpt10__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0180.nii.gz",
+            "reference_file": "/content/work-sprint12/A1_ct_maps_cta-92a75bb3d6/preprocessed/Dataset721_ISLES24_A1_ct_maps_cta/gt_segmentations/sub-stroke0180.nii.gz"
+        }
+    ]
+}

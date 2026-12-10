@@ -1,0 +1,100 @@
+[+   0.1 min] arm A1_bigspec (N13_cta_bigspec) | dataset Dataset737_ISLES24_A1_bigspec | trainer nnUNetTrainer_250epochs_ckpt10 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   6.2 min] run identity 41905a1ad3: 99 patients, 5 fold(s); 6 channels, preparation window; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1_bigspec-41905a1ad3; free disk 202 GB
+[+  22.0 min] preflight passed for 99 patients in 15.8 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+  22.0 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+  24.0 min]   wrote 10/99 patients (2.0 min)
+[+  28.6 min]   wrote 20/99 patients (6.5 min)
+[+  32.4 min]   wrote 30/99 patients (10.4 min)
+[+  36.3 min]   wrote 40/99 patients (14.3 min)
+[+  40.6 min]   wrote 50/99 patients (18.5 min)
+[+  44.8 min]   wrote 60/99 patients (22.8 min)
+[+  48.3 min]   wrote 70/99 patients (26.3 min)
+[+  52.0 min]   wrote 80/99 patients (29.9 min)
+[+  55.9 min]   wrote 90/99 patients (33.8 min)
+[+  59.6 min]   wrote 99/99 patients (37.6 min)
+[+  59.7 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint13b-screen-PRIVATE/A1_bigspec/qc (smallest, median, largest lesion)
+[+  59.7 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  59.7 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 9% (median), 0 patients >98% clipped; cbf clipped low 14% / high 9% (median), 0 patients >98% clipped; cbv clipped low 18% / high 6% (median), 0 patients >98% clipped; mtt clipped low 19% / high 3% (median), 0 patients >98% clipped; tmax clipped low 27% / high 8% (median), 0 patients >98% clipped; cta clipped low 1% / high 11% (median), 0 patients >98% clipped
+[+  61.6 min]   A1_bigspec: A1_ct_maps_cta's published plans have 3d_fullres batch_dice False and no 3d_lowres; this arm's copy sets batch_dice True
+[+  65.5 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+  65.5 min]   imported plans from A1_ct_maps_cta run 92a75bb3d6 (plans digest 46838066a978)
+[+  65.5 min]   planned and preprocessed in 6 min
+[+  65.5 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  65.8 min]   A1_bigspec native-grid recount, fold 0: training patients 79, true components 766, components set to ignore 670, ml set to ignore 74.56, share of training infarct ml set to ignore 0.028, patients whose labels become ignore-only (no infarct label left) 14
+[+  65.8 min]   A1_bigspec native-grid recount, fold 1: training patients 79, true components 889, components set to ignore 782, ml set to ignore 83.43, share of training infarct ml set to ignore 0.0287, patients whose labels become ignore-only (no infarct label left) 13
+[+  65.8 min]   A1_bigspec native-grid recount, fold 2: training patients 79, true components 893, components set to ignore 794, ml set to ignore 90.14, share of training infarct ml set to ignore 0.0358, patients whose labels become ignore-only (no infarct label left) 14
+[+  65.8 min]   A1_bigspec native-grid recount, fold 3: training patients 79, true components 916, components set to ignore 808, ml set to ignore 91.3, share of training infarct ml set to ignore 0.0332, patients whose labels become ignore-only (no infarct label left) 11
+[+  65.8 min]   A1_bigspec native-grid recount, fold 4: training patients 80, true components 844, components set to ignore 738, ml set to ignore 84.97, share of training infarct ml set to ignore 0.0328, patients whose labels become ignore-only (no infarct label left) 12
+[+  65.8 min]   A1_bigspec check [pass] batch Dice in the loaded configuration is as intended
+[+  65.8 min]   A1_bigspec check [pass] the dataset declares the ignore label
+[+  65.8 min]   A1_bigspec check [pass] the loss is wrapped for deep supervision with one weight per scale
+[+  65.8 min]   A1_bigspec check [pass] the Dice loss uses the configured batch Dice setting
+[+  65.8 min]   A1_bigspec check [pass] every deep-supervision output with a nonzero weight has ignored voxels in the controlled example
+[+  65.8 min]   A1_bigspec check [pass] loss unchanged (within 1e-6) when foreground logits change only at ignored voxels, at every weighted output
+[+  65.8 min]   A1_bigspec check [pass] positive control: the same change at valid voxels changes the loss, at every weighted output
+[+  65.8 min]   A1_bigspec check [pass] preprocessed foreground sampling locations never point at an ignored voxel
+[+  65.8 min]   A1_bigspec check [pass] the ignore label survives preprocessing
+[+  65.8 min]   A1_bigspec check [pass] real training batch: one target per deep-supervision scale, with the expected shapes
+[+  65.8 min]   A1_bigspec check [pass] real training batch: target values only background, infarct or ignore
+[+  65.8 min] fold 0: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+  76.3 min]     checkpoint copy committed (11 s: hash 3, copy 4, verify 4, record 0.0)
+[+  81.8 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+  87.4 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.3)
+[+  92.9 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.4)
+[+ 104.3 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.6)
+[+ 110.4 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.6)
+[+ 116.4 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.1)
+[+ 122.5 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 0.9)
+[+ 128.6 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.5)
+[+ 134.6 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 140.6 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 146.7 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 6, record 0.0)
+[+ 152.8 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 158.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.3)
+[+ 164.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 0.7)
+[+ 171.0 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.2)
+[+ 177.1 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.6)
+[+ 183.2 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 189.3 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 195.3 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 201.4 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.5)
+[+ 212.8 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 1.1)
+[+ 218.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.7)
+[+ 224.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 0.9)
+[+ 226.9 min]     final checkpoint mirrored to Drive
+[+ 228.0 min]     final checkpoint mirrored to Drive
+[+ 228.8 min]     final checkpoint mirrored to Drive
+[+ 229.5 min] fold 0: done in 2.73 h (training from scratch); 250 epochs in the local logs, median 37 s per epoch; peak GPU memory used 7.2 GB (nvidia-smi, sampled each minute); 24 committed checkpoint copies, 0 failed; median copy 11 s
+[+ 229.5 min] fold 1: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 240.0 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+ 245.5 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.6)
+[+ 251.0 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.4)
+[+ 261.9 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 267.9 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.4)
+[+ 274.0 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.9)
+[+ 280.1 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.3)
+[+ 286.2 min]     checkpoint copy committed (10 s: hash 3, copy 2, verify 5, record 0.0)
+[+ 292.3 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.3)
+[+ 298.4 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 4, record 1.6)
+[+ 304.5 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.6)
+[+ 310.6 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 4, record 1.9)
+[+ 316.7 min]     checkpoint copy committed (13 s: hash 3, copy 3, verify 7, record 0.0)
+[+ 322.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 4, record 2.1)
+[+ 329.0 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 335.0 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 4, record 0.5)
+[+ 341.0 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 347.1 min]     checkpoint copy committed (13 s: hash 3, copy 3, verify 5, record 1.9)
+[+ 358.5 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 0.4)
+[+ 364.6 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.6)
+[+ 370.6 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.3)
+[+ 376.7 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 382.8 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 4, record 2.0)
+[+ 388.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.6)
+[+ 392.8 min]     final checkpoint mirrored to Drive
+[+ 393.8 min]     final checkpoint mirrored to Drive
+[+ 394.6 min] fold 1: done in 2.75 h (training from scratch); 250 epochs in the local logs, median 37 s per epoch; peak GPU memory used 7.2 GB (nvidia-smi, sampled each minute); 24 committed checkpoint copies, 0 failed; median copy 12 s
+[+ 395.3 min] fold 0: scored 20 held-out patients; mean Dice 0.170 (2 mm grid), 0.170 (native grid)
+[+ 395.9 min] fold 1: scored 20 held-out patients; mean Dice 0.215 (2 mm grid), 0.215 (native grid)
+[+ 395.9 min] scored folds: [np.int64(0), np.int64(1)] (40 patients)
+[+ 396.2 min] stage A1_bigspec full: PASSED

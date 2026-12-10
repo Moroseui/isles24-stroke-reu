@@ -1,0 +1,21 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-09-26 03:45:25.677431: Using torch.compile... 
+2026-09-26 03:45:31.090541: Using splits from existing split file: /content/work-sprint12/A1_pnorm-ec8beda1d5/preprocessed/Dataset774_ISLES24_A1_pnorm_smoke/splits_final.json 
+2026-09-26 03:45:31.091002: The split file contains 1 splits. 
+2026-09-26 03:45:31.091444: Desired fold for training: 0 
+2026-09-26 03:45:31.091763: This split has 8 training and 4 validation cases. 
+2026-09-26 03:45:31.092119: predicting sub-stroke0074 
+2026-09-26 03:45:31.398044: sub-stroke0074, shape torch.Size([6, 62, 433, 343]), rank 0 
+2026-09-26 03:46:01.230565: predicting sub-stroke0080 
+2026-09-26 03:46:01.406846: sub-stroke0080, shape torch.Size([6, 65, 412, 337]), rank 0 
+2026-09-26 03:46:06.606472: predicting sub-stroke0140 
+2026-09-26 03:46:06.772149: sub-stroke0140, shape torch.Size([6, 66, 406, 321]), rank 0 
+2026-09-26 03:46:12.000019: predicting sub-stroke0154 
+2026-09-26 03:46:12.225040: sub-stroke0154, shape torch.Size([6, 68, 416, 344]), rank 0 
+2026-09-26 03:46:30.758596: Validation complete 
+2026-09-26 03:46:30.758799: Mean Validation Dice:  0.2643443476942972 

@@ -1,0 +1,17 @@
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.7 min]   loaded 25/99 caches
+[+   1.5 min]   loaded 50/99 caches
+[+   2.2 min]   loaded 75/99 caches
+[+   2.8 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   2.9 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   6.2 min] arms: ['T_ref', 'T_cta', 'T_adm', 'T_hist', 'T_glu', 'T_exp', 'T_exp_no_adm', 'T_exp_no_hist', 'T_exp_no_glu', 'T_centre', 'T_cta_exp', 'V_ref', 'V_adm', 'V_exp'] | expanded candidates (selection happens inside each training split): ['hypertension', 'diabetes', 'atrial_fibrillation', 'anticoagulation', 'wake_up', 'hyperlipidemia', 'lipid_lowering_drugs', 'pais', 'in_house', 'referral', 'glucose', 'crp', 'inr', 'leucocytes', 'mrs_premorbid', 'mrs_admission']
+[+   8.6 min] run fingerprint 4aed9a7b65 -> /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-4aed9a7b65
+[+   8.6 min] partitions identical to Sprint 8 for all 10 shuffle/fold pairs
+[+  10.6 min]   angiogram features: 20/99 patients (20 computed, 2.0 min)
+[+  12.1 min]   angiogram features: 40/99 patients (40 computed, 3.5 min)
+[+  13.7 min]   angiogram features: 60/99 patients (60 computed, 5.1 min)
+[+  15.2 min]   angiogram features: 80/99 patients (80 computed, 6.5 min)
+[+  16.6 min] angiogram features ready: cta_mean median 44.5 (5-95%: 15.5 to 87.3); rel_cta median 0.964 (5-95%: 0.275 to 3); vessel_frac median 0 (5-95%: 0 to 0.00346); vessel_frac_10mm median 0 (5-95%: 0 to 0.165); vessel_asym_10mm median 0 (5-95%: -0.155 to 0.0865)
+[+  16.6 min] brain-mask coverage of the eligible tissue mask: min 81%, median 99%
+[+  16.6 min] coverage pictures for the 3 lowest-coverage patients saved in /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-4aed9a7b65/qc
+[+  16.6 min] QC images saved in /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-4aed9a7b65/qc

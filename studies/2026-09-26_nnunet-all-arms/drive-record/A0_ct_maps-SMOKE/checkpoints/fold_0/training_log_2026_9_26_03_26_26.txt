@@ -1,0 +1,74 @@
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+ 
+2026-09-26 03:26:29.544436: Using torch.compile... 
+2026-09-26 03:26:30.753375: do_dummy_2d_data_aug: True 
+2026-09-26 03:26:30.753841: Using splits from existing split file: /content/work-sprint12/A0_ct_maps-66ecbe5bed/preprocessed/Dataset772_ISLES24_A0_ct_maps_smoke/splits_final.json 
+2026-09-26 03:26:30.754094: The split file contains 1 splits. 
+2026-09-26 03:26:30.754185: Desired fold for training: 0 
+2026-09-26 03:26:30.754263: This split has 8 training and 4 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [32, 224, 192], 'median_image_size_in_voxels': [64.5, 412.5, 342.5], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset772_ISLES24_A0_ct_maps_smoke', 'plans_name': 'nnUNetResEncUNetMPlans', 'original_median_spacing_after_transp': [2.0, 0.41015625, 0.41015625], 'original_median_shape_after_transp': [63, 403, 342], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncM', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 1.0, 'mean': 0.34483036398887634, 'median': 0.32499998807907104, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.1720419079065323}, '1': {'max': 1.0, 'mean': 0.23434756696224213, 'median': 0.20189732313156128, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.21389120817184448}, '2': {'max': 1.0, 'mean': 0.19300958514213562, 'median': 0.16914062201976776, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.1884557008743286}, '3': {'max': 1.0, 'mean': 0.5583770871162415, 'median': 0.6499999761581421, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.3598477840423584}, '4': {'max': 1.0, 'mean': 0.6055025458335876, 'median': 0.7405133843421936, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.4134729206562042}, '5': {'max': 1.0, 'mean': 0.4662691652774811, 'median': 0.4444444477558136, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.23621594905853271}}} 
+ 
+2026-09-26 03:26:38.219989: Unable to plot network architecture: nnUNet_compile is enabled! 
+2026-09-26 03:26:38.298018:  
+2026-09-26 03:26:38.300546: Epoch 0 
+2026-09-26 03:26:38.300908: Current learning rate: 0.01 
+2026-09-26 03:29:02.929747: train_loss 0.1046 
+2026-09-26 03:29:02.930717: val_loss 0.0079 
+2026-09-26 03:29:02.931258: Pseudo dice [np.float32(0.3575)] 
+2026-09-26 03:29:02.931676: Epoch time: 144.69 s 
+2026-09-26 03:29:03.852921: Yayy! New best EMA pseudo Dice: 0.35749998688697815 
+2026-09-26 03:29:05.761217:  
+2026-09-26 03:29:05.761720: Epoch 1 
+2026-09-26 03:29:05.762072: Current learning rate: 0.00818 
+2026-09-26 03:29:39.234796: train_loss -0.0302 
+2026-09-26 03:29:39.235461: val_loss -0.0308 
+2026-09-26 03:29:39.236019: Pseudo dice [np.float32(0.4102)] 
+2026-09-26 03:29:39.236439: Epoch time: 33.48 s 
+2026-09-26 03:29:40.749641: Yayy! New best EMA pseudo Dice: 0.3628000020980835 
+2026-09-26 03:29:43.635503:  
+2026-09-26 03:29:43.635871: Epoch 2 
+2026-09-26 03:29:43.636045: Current learning rate: 0.00631 
+2026-09-26 03:30:17.641081: train_loss -0.1086 
+2026-09-26 03:30:17.641490: val_loss -0.0439 
+2026-09-26 03:30:17.643207: Pseudo dice [np.float32(0.3879)] 
+2026-09-26 03:30:17.643611: Epoch time: 34.01 s 
+2026-09-26 03:30:19.142047: Yayy! New best EMA pseudo Dice: 0.3652999997138977 
+2026-09-26 03:30:26.610176:  
+2026-09-26 03:30:26.610617: Epoch 3 
+2026-09-26 03:30:26.610798: Current learning rate: 0.00438 
+2026-09-26 03:31:00.583849: train_loss -0.1592 
+2026-09-26 03:31:00.584257: val_loss 0.0148 
+2026-09-26 03:31:00.584492: Pseudo dice [np.float32(0.3189)] 
+2026-09-26 03:31:00.584677: Epoch time: 33.98 s 
+2026-09-26 03:31:03.406007:  
+2026-09-26 03:31:03.406409: Epoch 4 
+2026-09-26 03:31:03.406600: Current learning rate: 0.00235 
+2026-09-26 03:31:36.974490: train_loss -0.2282 
+2026-09-26 03:31:36.976290: val_loss -0.0191 
+2026-09-26 03:31:36.976986: Pseudo dice [np.float32(0.3228)] 
+2026-09-26 03:31:36.977437: Epoch time: 33.57 s 
+2026-09-26 03:31:39.802380: Training done. 
+2026-09-26 03:31:39.817918: Using splits from existing split file: /content/work-sprint12/A0_ct_maps-66ecbe5bed/preprocessed/Dataset772_ISLES24_A0_ct_maps_smoke/splits_final.json 
+2026-09-26 03:31:39.818276: The split file contains 1 splits. 
+2026-09-26 03:31:39.818467: Desired fold for training: 0 
+2026-09-26 03:31:39.818638: This split has 8 training and 4 validation cases. 
+2026-09-26 03:31:39.818856: predicting sub-stroke0074 
+2026-09-26 03:31:40.049730: sub-stroke0074, shape torch.Size([5, 62, 433, 343]), rank 0 
+2026-09-26 03:32:19.679172: predicting sub-stroke0080 
+2026-09-26 03:32:19.831123: sub-stroke0080, shape torch.Size([5, 65, 412, 337]), rank 0 
+2026-09-26 03:32:25.053900: predicting sub-stroke0140 
+2026-09-26 03:32:25.195942: sub-stroke0140, shape torch.Size([5, 66, 406, 321]), rank 0 
+2026-09-26 03:32:30.430932: predicting sub-stroke0154 
+2026-09-26 03:32:30.608832: sub-stroke0154, shape torch.Size([5, 68, 416, 344]), rank 0 
+2026-09-26 03:32:48.998613: Validation complete 
+2026-09-26 03:32:48.998825: Mean Validation Dice:  0.223834274101751 

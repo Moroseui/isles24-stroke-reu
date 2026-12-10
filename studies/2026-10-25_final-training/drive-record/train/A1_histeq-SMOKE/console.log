@@ -1,0 +1,54 @@
+[+   0.0 min] arm A1_histeq (N13_cta_window_histeq) | dataset Dataset882_ISLES24_A1_histeq_final_smoke | trainer nnUNetTrainer_10epochs_ckpt1_final | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.0 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.0 min] run identity 7adde08a37: 12 patients, 1 fold(s); 6 channels, preparation window_histeq; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1_histeq-7adde08a37; free disk 193 GB
+[+   0.2 min] preflight passed for 12 patients in 0.1 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   0.2 min] true infarct inside the brain mask: min 83.3% of its voxels, median 99.6%
+[+   3.5 min]   wrote 10/12 patients (3.3 min)
+[+   4.0 min]   wrote 12/12 patients (3.9 min)
+[+   4.2 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1_histeq-SMOKE/qc (smallest, median, largest lesion)
+[+   4.2 min] true infarct inside the brain mask (reported only, not a rule): min 83.3%
+[+   4.2 min] window_histeq, ncct: fallbacks {'None': 12} (None = transform applied)
+[+   4.2 min] window_histeq, cbf: fallbacks {'None': 12} (None = transform applied)
+[+   4.2 min] window_histeq, cbv: fallbacks {'None': 12} (None = transform applied)
+[+   4.2 min] window_histeq, mtt: fallbacks {'None': 12} (None = transform applied)
+[+   4.2 min] window_histeq, tmax: fallbacks {'None': 12} (None = transform applied)
+[+   4.2 min] window_histeq, cta: fallbacks {'None': 12} (None = transform applied)
+[+   4.2 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 10% (median), 0 patients >98% clipped; cbf clipped low 16% / high 8% (median), 0 patients >98% clipped; cbv clipped low 20% / high 6% (median), 0 patients >98% clipped; mtt clipped low 20% / high 3% (median), 0 patients >98% clipped; tmax clipped low 28% / high 12% (median), 0 patients >98% clipped; cta clipped low 1% / high 10% (median), 0 patients >98% clipped
+[+   5.4 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+   5.4 min]   imported plans from A1_ct_maps_cta run 105a9ae3ee (plans digest 3f10c38771b9)
+[+   5.4 min]   planned and preprocessed in 1 min
+[+   5.4 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+   5.4 min] fold all: training from scratch (nnUNetTrainer_10epochs_ckpt1_final)
+[+   7.1 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.2)
+[+   7.9 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 4, record 1.6)
+[+   8.5 min]     checkpoint copy to Drive failed while idle (1 so far): OSError("stage 'verify copy': the copy in checkpoint_slot2.pth does not match the local checkpoint (SHA-256 5c300bd7d839 against e77e0853c66d)")
+[+   9.2 min]     checkpoint copy to Drive failed while idle (2 so far): OSError("stage 'verify copy': the copy in checkpoint_slot2.pth does not match the local checkpoint (SHA-256 4d707620ae7c against 4f70471b1a1e)")
+[+  10.2 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+  10.8 min] fold all: rehearsal: training killed after Drive received a verified checkpoint from epoch 6
+[+  10.9 min] fold all: restored the committed latest copy (checkpoint_slot2.pth) from Drive (SHA-256 matches; epoch 6)
+[+  10.9 min] fold all: resuming unfinished training (nnUNetTrainer_10epochs_ckpt1_final)
+[+  12.8 min]     checkpoint copy to Drive failed while idle (1 so far): OSError("stage 'verify copy': the copy in checkpoint_slot0.pth does not match the local checkpoint (SHA-256 7fd336b9a517 against a056e04b887e)")
+[+  13.9 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+  14.7 min]     final checkpoint mirrored to Drive
+[+  15.1 min] fold all: done in 0.07 h (resuming unfinished training); 11 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.2 GB (nvidia-smi, sampled each minute); 1 committed checkpoint copies, 1 failed; median copy 11 s
+[+  15.2 min] fold all: validation-only (training already finished) (nnUNetTrainer_10epochs_ckpt1_final)
+[+  15.7 min] fold all: done in 0.01 h (validation-only (training already finished)); 11 epochs in the local logs, median 35 s per epoch; peak GPU memory used 1.7 GB (nvidia-smi, sampled each minute); 0 committed checkpoint copies, 0 failed; median copy nan s
+[+  15.7 min]     rehearsal check: killed before training finished: yes
+[+  15.7 min]     rehearsal check: resumed from a verified Drive copy: yes
+[+  15.7 min]     rehearsal check: restored epoch is the Drive copy's epoch or later: yes
+[+  15.7 min]     rehearsal check: trainer loaded that epoch: yes
+[+  15.7 min]     rehearsal check: trainer loaded the saved optimizer state: yes
+[+  15.7 min]     rehearsal check: resumed log starts there with the scheduled learning rate and completes: yes
+[+  15.7 min]     rehearsal check: fold finished and verified: yes
+[+  15.7 min]     rehearsal check: validation-only recovery: yes
+[+  15.7 min] recovery rehearsal passed: killed after Drive held epoch 6, resumed at epoch 6 with the saved optimizer state, finished; validation-only recovery also passed
+[+  15.7 min] fold all: already complete on Drive; not retrained
+[+  16.7 min]     prediction-path check: loaded checkpoint SHA-256 equals the final receipt: yes
+[+  16.7 min]     prediction-path check: explicit fold all, checkpoint_final.pth, trainer, plans and configuration: yes
+[+  16.7 min]     prediction-path check: segmentations on the plain-CT grid: yes
+[+  16.7 min]     prediction-path check: probabilities agree with the segmentations (after the reader's axis order): yes
+[+  16.7 min] stage A1_histeq smoke: PASSED
+[+   0.0 min] arm A1_histeq (N13_cta_window_histeq) | dataset Dataset882_ISLES24_A1_histeq_final_smoke | trainer nnUNetTrainer_10epochs_ckpt1_final | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.0 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity 7adde08a37: 12 patients, 1 fold(s); 6 channels, preparation window_histeq; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1_histeq-7adde08a37; free disk 207 GB
+[+   0.1 min] stage A1_histeq smoke already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/stages/A1_histeq-SMOKE.json); skipping

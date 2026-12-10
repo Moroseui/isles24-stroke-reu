@@ -1,0 +1,54 @@
+[+   0.0 min] arm A1_multiwin (N13_cta_multiwindow) | dataset Dataset833_ISLES24_A1_multiwin_final | trainer nnUNetTrainer_250epochs_ckpt10_final | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.0 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   4.2 min] run identity 97a66232f4: 99 patients, 1 fold(s); 12 channels, preparation window; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1_multiwin-97a66232f4; free disk 207 GB
+[+  21.8 min] preflight passed for 99 patients in 17.6 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+  21.8 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+  26.5 min]   wrote 10/99 patients (4.7 min)
+[+  31.0 min]   wrote 20/99 patients (9.2 min)
+[+  36.0 min]   wrote 30/99 patients (14.2 min)
+[+  40.9 min]   wrote 40/99 patients (19.2 min)
+[+  46.0 min]   wrote 50/99 patients (24.2 min)
+[+  50.9 min]   wrote 60/99 patients (29.1 min)
+[+  55.5 min]   wrote 70/99 patients (33.7 min)
+[+  59.9 min]   wrote 80/99 patients (38.1 min)
+[+  64.5 min]   wrote 90/99 patients (42.7 min)
+[+  69.1 min]   wrote 99/99 patients (47.3 min)
+[+  69.4 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1_multiwin/qc (smallest, median, largest lesion)
+[+  69.4 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  69.4 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 9% (median), 0 patients >98% clipped; cbf clipped low 14% / high 9% (median), 0 patients >98% clipped; cbv clipped low 18% / high 6% (median), 0 patients >98% clipped; mtt clipped low 19% / high 3% (median), 0 patients >98% clipped; tmax clipped low 27% / high 8% (median), 0 patients >98% clipped; cta clipped low 1% / high 11% (median), 0 patients >98% clipped; ncct_w2 clipped low 13% / high 13% (median), 0 patients >98% clipped; cbf_w2 clipped low 14% / high 1% (median), 0 patients >98% clipped; cbv_w2 clipped low 18% / high 26% (median), 0 patients >98% clipped; mtt_w2 clipped low 19% / high 43% (median), 0 patients >98% clipped; tmax_w2 clipped low 27% / high 1% (median), 0 patients >98% clipped; cta_w2 clipped low 1% / high 3% (median), 0 patients >98% clipped
+[+  79.2 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+  79.2 min]   imported plans from A1_ct_maps_cta run 92a75bb3d6 (plans digest 46838066a978)
+[+  79.2 min]   planned and preprocessed in 10 min
+[+  79.2 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  79.2 min] fold all: training from scratch (nnUNetTrainer_250epochs_ckpt10_final)
+[+  95.0 min]     checkpoint copy committed (12 s: hash 4, copy 3, verify 5, record 0.0)
+[+ 105.9 min]     checkpoint copy committed (14 s: hash 4, copy 3, verify 6, record 1.6)
+[+ 111.5 min]     checkpoint copy committed (12 s: hash 4, copy 3, verify 5, record 0.0)
+[+ 122.4 min]     checkpoint copy committed (14 s: hash 4, copy 3, verify 7, record 0.0)
+[+ 133.9 min]     checkpoint copy committed (13 s: hash 3, copy 3, verify 7, record 0.1)
+[+ 140.2 min]     checkpoint copy committed (14 s: hash 4, copy 3, verify 7, record 0.0)
+[+ 151.8 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 163.4 min]     checkpoint copy committed (14 s: hash 4, copy 3, verify 7, record 0.0)
+[+ 169.6 min]     checkpoint copy committed (13 s: hash 4, copy 3, verify 6, record 0.0)
+[+ 181.2 min]     checkpoint copy committed (14 s: hash 4, copy 3, verify 7, record 0.0)
+[+ 193.6 min]     checkpoint copy committed (62 s: hash 3, copy 3, verify 56, record 0.0)
+[+ 199.2 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 210.7 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 6, record 0.0)
+[+ 222.3 min]     checkpoint copy committed (15 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 228.6 min]     checkpoint copy committed (12 s: hash 4, copy 4, verify 4, record 0.0)
+[+ 240.2 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 4, record 2.1)
+[+ 246.4 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 258.0 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 7, record 0.0)
+[+ 269.7 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 281.3 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 287.6 min]     checkpoint copy committed (13 s: hash 4, copy 3, verify 6, record 0.0)
+[+ 299.2 min]     checkpoint copy committed (14 s: hash 4, copy 4, verify 6, record 0.0)
+[+ 310.8 min]     checkpoint copy committed (15 s: hash 4, copy 4, verify 7, record 0.0)
+[+ 317.0 min]     checkpoint copy committed (12 s: hash 4, copy 4, verify 4, record 0.0)
+[+ 325.6 min]     final checkpoint mirrored to Drive
+[+ 326.0 min] fold all: done in 4.11 h (training from scratch); 250 epochs in the local logs, median 55 s per epoch; peak GPU memory used 7.3 GB (nvidia-smi, sampled each minute); 24 committed checkpoint copies, 0 failed; median copy 14 s
+[+ 327.2 min]     prediction-path check: loaded checkpoint SHA-256 equals the final receipt: yes
+[+ 327.2 min]     prediction-path check: explicit fold all, checkpoint_final.pth, trainer, plans and configuration: yes
+[+ 327.2 min]     prediction-path check: segmentations on the plain-CT grid: yes
+[+ 327.2 min]     prediction-path check: probabilities agree with the segmentations (after the reader's axis order): yes
+[+ 327.2 min] stage A1_multiwin full: PASSED

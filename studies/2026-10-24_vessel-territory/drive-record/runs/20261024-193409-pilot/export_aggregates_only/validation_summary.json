@@ -1,0 +1,172 @@
+{
+ "stage": "pilot",
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: folders holding train/raw_data, train/derivatives and the brain masks were found (never a LOCKED folder)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: every development patient has its admission CT and brain mask": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: the brain mask is not empty": {
+   "passed": 107,
+   "failed": 0
+  },
+  "atlas: each file matches the pinned SHA-256": {
+   "passed": 3,
+   "failed": 0
+  },
+  "atlas: the expected 182 x 218 x 182 grid with level-1 labels 0-32 and level-2 labels 0-10": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: the lookup table names 32 level-1 territories, left = odd and right = even": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: each level-1 territory lies inside its expected level-2 territory (>= 99% of voxels)": {
+   "passed": 32,
+   "failed": 0
+  },
+  "atlas: with the FSL affine, odd (left) labels lie at x < 0 and even (right) labels at x > 0 (>= 90%)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "template: the same files as every earlier stage (SHA-256 recorded at first use)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: the atlas's brain coverage matches the template brain mask (Dice >= 0.90): atlas and template share one space": {
+   "passed": 1,
+   "failed": 0
+  },
+  "settings: every RECHECK pseudonym is a development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 8,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 8,
+   "failed": 0
+  },
+  "registration: a stored registration with matching inputs exists (this stage never computes or overwrites one)": {
+   "passed": 8,
+   "failed": 0
+  },
+  "registration: the atlas labels on the analysis grid are integers 0-32": {
+   "passed": 8,
+   "failed": 0
+  },
+  "registration: the display grid round-trips through NIfTI with the same shape": {
+   "passed": 8,
+   "failed": 0
+  }
+ },
+ "warnings": {},
+ "reg_hash": "af3cc0c5346fa8a5",
+ "assignment": {
+  "patients": 99,
+  "status": {
+   "applicable": 59,
+   "uncertain: far (heuristic)": 19,
+   "uncertain: ambiguous junction": 6,
+   "posterior circulation (not applied)": 5,
+   "no occlusion annotated (file present, empty)": 4,
+   "uncertain: ambiguous junction, far (heuristic)": 3,
+   "no artery near an occlusion component": 2,
+   "uncertain: communicating or variant segment": 1
+  },
+  "side": {
+   "L": 50,
+   "R": 41,
+   "unknown": 6,
+   "both": 2
+  },
+  "arteries": {
+   "MCA-L": 28,
+   "MCA-R": 26,
+   "BA-mid": 13,
+   "ICA-L": 5,
+   "ICA-R": 5,
+   "none": 4,
+   "PCA-L": 3,
+   "ACA-L": 3,
+   "ICA-L+PCA-L": 2,
+   "ACA-R": 2,
+   "ACA-L+BA-mid": 1,
+   "BA-mid+ICA-L": 1,
+   "BA-mid+MCA-L": 1,
+   "PCA-R": 1,
+   "ACA-R+MCA-R": 1,
+   "ICA-L+Pcom-L": 1,
+   "ACA-L+PCA-L": 1,
+   "BA-mid+ICA-R": 1
+  },
+  "label_side_check_failed": 0,
+  "union_sensitivity_eligible": 3,
+  "missing_files": {
+   "occlusion mask": 0,
+   "artery labels": 0
+  },
+  "components_per_patient": {
+   "0": 4,
+   "1": 84,
+   "2": 9,
+   "3": 1,
+   "4": 1
+  },
+  "nearest_distance_mm_quantiles": {
+   "0.1": 0.0,
+   "0.25": 0.0,
+   "0.5": 2.4,
+   "0.75": 14.7,
+   "0.9": 38.3
+  },
+  "rule": "nearest TopCoW label to each occlusion component (Euclidean, mm, physical CT grid); competing labels within 3.0 mm recorded; 'ambiguous junction' if the runner-up artery is within 2.0 mm of the nearest and maps to a different territory; 'far' (> 15.0 mm) is a heuristic flag; label sides checked by left/right pair order in physical (RAS) coordinates; a component's side is taken against the vessel midline (mean midpoint of the ICA, MCA, PCA, ACA pairs)",
+  "midline_source": {
+   "vessel pairs": 99
+  },
+  "vessel_minus_brain_midline_mm_quantiles": {
+   "0.05": -6.2,
+   "0.5": 0.3,
+   "0.95": 8.4
+  }
+ },
+ "missing_inputs_patients": 0
+}

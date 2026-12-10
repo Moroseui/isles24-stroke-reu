@@ -1,0 +1,65 @@
+{
+ "cases": [
+  {
+   "dev_patient": "D045",
+   "group": "shared-hard",
+   "image_id": "C01",
+   "pair": 1
+  },
+  {
+   "dev_patient": "D025",
+   "group": "comparison",
+   "image_id": "C02",
+   "pair": 1
+  },
+  {
+   "dev_patient": "D061",
+   "group": "shared-hard",
+   "image_id": "C03",
+   "pair": 3
+  },
+  {
+   "dev_patient": "D074",
+   "group": "comparison",
+   "image_id": "C04",
+   "pair": 3
+  },
+  {
+   "dev_patient": "D071",
+   "group": "shared-hard",
+   "image_id": "C05",
+   "pair": 7
+  },
+  {
+   "dev_patient": "D030",
+   "group": "comparison",
+   "image_id": "C06",
+   "pair": 7
+  },
+  {
+   "dev_patient": "D029",
+   "group": "shared-hard",
+   "image_id": "C07",
+   "pair": 11
+  },
+  {
+   "dev_patient": "D009",
+   "group": "comparison",
+   "image_id": "C08",
+   "pair": 11
+  },
+  {
+   "dev_patient": "D033",
+   "group": "shared-hard",
+   "image_id": "C09",
+   "pair": 12
+  },
+  {
+   "dev_patient": "D010",
+   "group": "comparison",
+   "image_id": "C10",
+   "pair": 12
+  }
+ ],
+ "rule": "5 of the hard-case review's nearest-volume pairs drawn with numpy default_rng(2026) before any image was drawn; each pair = one shared-hard and its comparison patient"
+}

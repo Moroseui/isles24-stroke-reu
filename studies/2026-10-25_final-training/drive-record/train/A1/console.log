@@ -1,0 +1,55 @@
+[+   0.0 min] arm A1 (NF_A1) | dataset Dataset839_ISLES24_A1_final | trainer nnUNetTrainer_250epochs_ckpt10_final | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.0 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   4.6 min] run identity 75aed6075a: 99 patients, 1 fold(s); 6 channels, preparation window; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1-75aed6075a; free disk 207 GB
+[+  22.2 min] preflight passed for 99 patients in 17.6 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+  22.2 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+  25.9 min]   wrote 10/99 patients (3.6 min)
+[+  29.4 min]   wrote 20/99 patients (7.2 min)
+[+  33.4 min]   wrote 30/99 patients (11.2 min)
+[+  37.3 min]   wrote 40/99 patients (15.1 min)
+[+  41.4 min]   wrote 50/99 patients (19.2 min)
+[+  45.5 min]   wrote 60/99 patients (23.2 min)
+[+  49.5 min]   wrote 70/99 patients (27.3 min)
+[+  53.2 min]   wrote 80/99 patients (31.0 min)
+[+  57.1 min]   wrote 90/99 patients (34.8 min)
+[+  60.5 min]   wrote 99/99 patients (38.3 min)
+[+  60.7 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1/qc (smallest, median, largest lesion)
+[+  60.7 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  60.7 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 9% (median), 0 patients >98% clipped; cbf clipped low 14% / high 9% (median), 0 patients >98% clipped; cbv clipped low 18% / high 6% (median), 0 patients >98% clipped; mtt clipped low 19% / high 3% (median), 0 patients >98% clipped; tmax clipped low 27% / high 8% (median), 0 patients >98% clipped; cta clipped low 1% / high 11% (median), 0 patients >98% clipped
+[+  66.1 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+  66.1 min]   imported plans from A1_ct_maps_cta run 92a75bb3d6 (plans digest 46838066a978)
+[+  66.1 min]   planned and preprocessed in 5 min
+[+  66.1 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  66.1 min] fold all: training from scratch (nnUNetTrainer_250epochs_ckpt10_final)
+[+  76.6 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.4)
+[+  82.2 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+  93.0 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.4)
+[+  98.6 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 104.7 min]     checkpoint copy committed (9 s: hash 2, copy 2, verify 5, record 0.0)
+[+ 110.8 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 116.9 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.6)
+[+ 123.0 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 1.1)
+[+ 129.1 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 135.2 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.6)
+[+ 141.3 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.9)
+[+ 147.3 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 4, record 0.2)
+[+ 153.4 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 159.5 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.1)
+[+ 165.6 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+ 171.6 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 177.7 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 183.8 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.2)
+[+ 189.8 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 196.0 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 4, record 2.6)
+[+ 202.1 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.0)
+[+ 208.2 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 5, record 0.3)
+[+ 214.3 min]     checkpoint copy committed (11 s: hash 3, copy 3, verify 4, record 0.8)
+[+ 220.4 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+ 226.3 min]     final checkpoint mirrored to Drive
+[+ 226.6 min]     final checkpoint mirrored to Drive
+[+ 227.1 min] fold all: done in 2.68 h (training from scratch); 250 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.2 GB (nvidia-smi, sampled each minute); 24 committed checkpoint copies, 0 failed; median copy 11 s
+[+ 228.0 min]     prediction-path check: loaded checkpoint SHA-256 equals the final receipt: yes
+[+ 228.0 min]     prediction-path check: explicit fold all, checkpoint_final.pth, trainer, plans and configuration: yes
+[+ 228.0 min]     prediction-path check: segmentations on the plain-CT grid: yes
+[+ 228.0 min]     prediction-path check: probabilities agree with the segmentations (after the reader's axis order): yes
+[+ 228.0 min] stage A1 full: PASSED

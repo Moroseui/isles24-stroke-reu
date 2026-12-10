@@ -1,0 +1,35 @@
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset772_ISLES24_A0_ct_maps_smoke | trainer nnUNetTrainer_5epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity 66ecbe5bed: 12 patients, 1 fold(s); local working folder /content/work-sprint12/A0_ct_maps-66ecbe5bed
+[+   0.2 min] preflight passed for 12 patients in 0.1 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   0.2 min] true infarct inside the brain mask: min 83.3% of its voxels, median 99.6%
+[+   1.3 min]   wrote 10/12 patients (1.1 min)
+[+   1.5 min]   wrote 12/12 patients (1.3 min)
+[+   1.6 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A0_ct_maps-SMOKE/qc (smallest, median, largest lesion)
+[+   1.6 min] true infarct inside the brain mask (reported only, not a rule): min 83.3%
+[+   1.6 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 10% (median), 0 patients >98% clipped; cbf clipped low 16% / high 8% (median), 0 patients >98% clipped; cbv clipped low 20% / high 6% (median), 0 patients >98% clipped; mtt clipped low 20% / high 3% (median), 0 patients >98% clipped; tmax clipped low 28% / high 12% (median), 0 patients >98% clipped
+[+   2.7 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+   2.7 min]   imported plans from A1_ct_maps_cta run 105a9ae3ee (plans digest 3f10c38771b9)
+[+   2.7 min]   planned and preprocessed in 1 min
+[+   2.7 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+   2.7 min] fold 0: training from scratch (nnUNetTrainer_5epochs_ckpt1)
+[+   9.2 min]     final checkpoint mirrored to Drive
+[+   9.7 min] fold 0: done in 0.12 h (training from scratch); 5 epochs in the local logs, median 34 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+   9.8 min] fold 0: validation-only (training already finished) (nnUNetTrainer_5epochs_ckpt1)
+[+  11.4 min] fold 0: done in 0.03 h (validation-only (training already finished)); 5 epochs in the local logs, median 34 s per epoch; peak GPU memory used 2.6 GB (nvidia-smi, sampled each minute)
+[+  11.5 min] recovery test passed: after a simulated lost VM, the mirrored final weights were restored and only validation was run
+[+  11.7 min] fold 0: scored 4 held-out patients; mean Dice 0.223 (2 mm grid), 0.224 (native grid)
+[+  11.7 min] scored folds: [np.int64(0)] (4 patients)
+[+  11.7 min] stage A0_ct_maps smoke: PASSED
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset772_ISLES24_A0_ct_maps_smoke | trainer nnUNetTrainer_5epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity 66ecbe5bed: 12 patients, 1 fold(s); local working folder /content/work-sprint12/A0_ct_maps-66ecbe5bed
+[+   0.5 min] stage A0_ct_maps smoke already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/stages/A0_ct_maps-SMOKE.json); skipping
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset772_ISLES24_A0_ct_maps_smoke | trainer nnUNetTrainer_5epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity 66ecbe5bed: 12 patients, 1 fold(s); local working folder /content/work-sprint12/A0_ct_maps-66ecbe5bed
+[+   0.4 min] stage A0_ct_maps smoke already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/stages/A0_ct_maps-SMOKE.json); skipping
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset772_ISLES24_A0_ct_maps_smoke | trainer nnUNetTrainer_5epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity 66ecbe5bed: 12 patients, 1 fold(s); local working folder /content/work-sprint12/A0_ct_maps-66ecbe5bed
+[+   0.4 min] stage A0_ct_maps smoke already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/stages/A0_ct_maps-SMOKE.json); skipping

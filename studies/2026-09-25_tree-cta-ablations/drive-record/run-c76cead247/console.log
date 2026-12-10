@@ -1,0 +1,9 @@
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.7 min]   loaded 25/99 caches
+[+   1.5 min]   loaded 50/99 caches
+[+   2.2 min]   loaded 75/99 caches
+[+   2.9 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   2.9 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   6.3 min] arms: ['T_ref', 'T_cta', 'T_adm', 'T_hist', 'T_glu', 'T_exp', 'T_exp_no_adm', 'T_exp_no_hist', 'T_exp_no_glu', 'T_centre', 'T_cta_exp', 'V_ref', 'V_adm', 'V_exp'] | expanded candidates (selection happens inside each training split): ['hypertension', 'diabetes', 'atrial_fibrillation', 'anticoagulation', 'wake_up', 'hyperlipidemia', 'lipid_lowering_drugs', 'pais', 'in_house', 'referral', 'glucose', 'crp', 'inr', 'leucocytes', 'mrs_premorbid', 'mrs_admission']
+[+   8.9 min] run fingerprint c76cead247 -> /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-c76cead247
+[+   8.9 min] partitions identical to Sprint 8 for all 10 shuffle/fold pairs

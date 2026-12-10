@@ -1,0 +1,46 @@
+[+   0.4 min] arm A1_repeat (N13_cta_repeat) | dataset Dataset785_ISLES24_A1_repeat_smoke | trainer nnUNetTrainer_10epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.5 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   1.2 min] run identity 2544046999: 12 patients, 1 fold(s); 6 channels, preparation window; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1_repeat-2544046999; free disk 207 GB
+[+   3.4 min] preflight passed for 12 patients in 2.2 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   3.4 min] true infarct inside the brain mask: min 83.3% of its voxels, median 99.6%
+[+   7.3 min]   wrote 10/12 patients (3.9 min)
+[+   8.2 min]   wrote 12/12 patients (4.8 min)
+[+   8.3 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint13b-screen-PRIVATE/A1_repeat-SMOKE/qc (smallest, median, largest lesion)
+[+   8.3 min] true infarct inside the brain mask (reported only, not a rule): min 83.3%
+[+   8.3 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 10% (median), 0 patients >98% clipped; cbf clipped low 16% / high 8% (median), 0 patients >98% clipped; cbv clipped low 20% / high 6% (median), 0 patients >98% clipped; mtt clipped low 20% / high 3% (median), 0 patients >98% clipped; tmax clipped low 28% / high 12% (median), 0 patients >98% clipped; cta clipped low 1% / high 10% (median), 0 patients >98% clipped
+[+   9.6 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+   9.6 min]   imported plans from A1_ct_maps_cta run 105a9ae3ee (plans digest 3f10c38771b9)
+[+   9.6 min]   planned and preprocessed in 1 min
+[+   9.6 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+   9.6 min] fold 0: training from scratch (nnUNetTrainer_10epochs_ckpt1)
+[+  13.4 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+  14.9 min]     checkpoint copy committed (15 s: hash 3, copy 3, verify 3, record 5.7)
+[+  15.2 min] fold 0: rehearsal: training killed after Drive received a verified checkpoint from epoch 3
+[+  15.3 min] fold 0: restored the committed latest copy (checkpoint_slot1.pth) from Drive (SHA-256 matches; epoch 3)
+[+  15.3 min] fold 0: resuming unfinished training (nnUNetTrainer_10epochs_ckpt1)
+[+  17.2 min]     checkpoint copy committed (10 s: hash 3, copy 3, verify 4, record 0.0)
+[+  18.0 min]     checkpoint copy to Drive failed while idle (1 so far): OSError("stage 'verify copy': the copy in checkpoint_slot0.pth does not match the local checkpoint (SHA-256 c786b0fe3faa against ff4a9b5f7869)")
+[+  19.0 min]     checkpoint copy committed (12 s: hash 3, copy 3, verify 5, record 1.0)
+[+  20.7 min]     checkpoint copy committed (11 s: hash 3, copy 2, verify 6, record 0.2)
+[+  21.8 min]     final checkpoint mirrored to Drive
+[+  22.4 min]     final checkpoint mirrored to Drive
+[+  22.9 min] fold 0: done in 0.13 h (resuming unfinished training); 11 epochs in the local logs, median 37 s per epoch; peak GPU memory used 7.2 GB (nvidia-smi, sampled each minute); 3 committed checkpoint copies, 1 failed; median copy 11 s
+[+  22.9 min] fold 0: validation-only (training already finished) (nnUNetTrainer_10epochs_ckpt1)
+[+  24.2 min] fold 0: done in 0.02 h (validation-only (training already finished)); 11 epochs in the local logs, median 37 s per epoch; peak GPU memory used 2.6 GB (nvidia-smi, sampled each minute); 0 committed checkpoint copies, 0 failed; median copy nan s
+[+  24.3 min]     rehearsal check: killed before training finished: yes
+[+  24.3 min]     rehearsal check: resumed from a verified Drive copy: yes
+[+  24.3 min]     rehearsal check: restored epoch is the Drive copy's epoch or later: yes
+[+  24.3 min]     rehearsal check: trainer loaded that epoch: yes
+[+  24.3 min]     rehearsal check: trainer loaded the saved optimizer state: yes
+[+  24.3 min]     rehearsal check: resumed log starts there with the scheduled learning rate and completes: yes
+[+  24.3 min]     rehearsal check: fold finished and verified: yes
+[+  24.3 min]     rehearsal check: validation-only recovery: yes
+[+  24.3 min] recovery rehearsal passed: killed after Drive held epoch 3, resumed at epoch 3 with the saved optimizer state, finished; validation-only recovery also passed
+[+  24.3 min] fold 0: already complete on Drive; not retrained
+[+  24.4 min] fold 0: scored 4 held-out patients; mean Dice 0.256 (2 mm grid), 0.256 (native grid)
+[+  24.4 min] scored folds: [np.int64(0)] (4 patients)
+[+  24.5 min] stage A1_repeat smoke: PASSED
+[+   0.1 min] arm A1_repeat (N13_cta_repeat) | dataset Dataset785_ISLES24_A1_repeat_smoke | trainer nnUNetTrainer_10epochs_ckpt1 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | SMOKE | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu130', 'cuda': '13.0', 'numpy': '2.1.3', 'nibabel': '5.4.2', 'dynamic_network_architectures': '0.4.4', 'batchgeneratorsv2': '0.3.6'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity 2544046999: 12 patients, 1 fold(s); 6 channels, preparation window; nnU-Net nnUNetResEncUNetMPlans; local working folder /content/work-sprint13/A1_repeat-2544046999; free disk 202 GB
+[+   0.1 min] stage A1_repeat smoke already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/sprint13b-screen-PRIVATE/stages/A1_repeat-SMOKE.json); skipping

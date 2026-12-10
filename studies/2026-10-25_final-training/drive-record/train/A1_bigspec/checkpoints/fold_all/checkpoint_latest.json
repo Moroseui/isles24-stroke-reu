@@ -1,0 +1,16 @@
+{
+ "latest": {
+  "slot": "checkpoint_slot2.pth",
+  "sha256": "73900e0b2be034fad7905eabba85c0ba8cd190e3109b03c841d82c89a45572f0",
+  "size": 813890299,
+  "local_mtime": 1793005876.4467142,
+  "utc": "2026-10-26T09:11:42.091033"
+ },
+ "prev": {
+  "slot": "checkpoint_slot1.pth",
+  "sha256": "539b8e090a8dc7f1af205caaa1a4c6a926bf06a41732b907b1e771d73b887264",
+  "size": 813887035,
+  "local_mtime": 1793005455.28254,
+  "utc": "2026-10-26T09:05:39.505490"
+ }
+}

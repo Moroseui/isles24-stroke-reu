@@ -1,0 +1,60 @@
+{
+ "patients": 99,
+ "status": {
+  "applicable": 47,
+  "artery-label side check failed": 18,
+  "uncertain: far (heuristic)": 17,
+  "posterior circulation (not applied)": 5,
+  "no occlusion annotated (file present, empty)": 4,
+  "uncertain: ambiguous junction": 4,
+  "uncertain: ambiguous junction, far (heuristic)": 2,
+  "no artery near an occlusion component": 2
+ },
+ "side": {
+  "L": 50,
+  "R": 40,
+  "unknown": 6,
+  "both": 3
+ },
+ "arteries": {
+  "MCA-L": 28,
+  "MCA-R": 26,
+  "BA-mid": 13,
+  "ICA-L": 5,
+  "ICA-R": 5,
+  "none": 4,
+  "PCA-L": 3,
+  "ACA-L": 3,
+  "ICA-L+PCA-L": 2,
+  "ACA-R": 2,
+  "ACA-L+BA-mid": 1,
+  "BA-mid+ICA-L": 1,
+  "BA-mid+MCA-L": 1,
+  "PCA-R": 1,
+  "ACA-R+MCA-R": 1,
+  "ICA-L+Pcom-L": 1,
+  "ACA-L+PCA-L": 1,
+  "BA-mid+ICA-R": 1
+ },
+ "label_side_check_failed": 18,
+ "union_sensitivity_eligible": 3,
+ "missing_files": {
+  "occlusion mask": 0,
+  "artery labels": 0
+ },
+ "components_per_patient": {
+  "0": 4,
+  "1": 84,
+  "2": 9,
+  "3": 1,
+  "4": 1
+ },
+ "nearest_distance_mm_quantiles": {
+  "0.1": 0.0,
+  "0.25": 0.0,
+  "0.5": 2.4,
+  "0.75": 14.7,
+  "0.9": 38.3
+ },
+ "rule": "nearest TopCoW label to each occlusion component (Euclidean, mm, physical CT grid); competing labels within 3.0 mm recorded; 'ambiguous junction' if the runner-up artery is within 2.0 mm of the nearest and maps to a different territory; 'far' (> 15.0 mm) is a heuristic flag; laterality checked in physical (RAS) coordinates against the brain-mask midline"
+}

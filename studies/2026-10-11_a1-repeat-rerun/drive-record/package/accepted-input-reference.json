@@ -1,0 +1,45 @@
+{
+  "colab": {
+    "authorized_input_roots": {
+      "baseline": "/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A1_ct_maps_cta/model_bundle",
+      "cache": "/content/drive/MyDrive/isles-pilot/feature-cache-2mm-v2",
+      "handoff": "/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/plans_handoff",
+      "source": "/content/drive/MyDrive/isles-pilot/source-extract-v1"
+    },
+    "development_manifest": {
+      "bytes": 3461,
+      "path": "/content/drive/MyDrive/isles-pilot/colab-1ad5fafc220b3d65f576ce08/package/cohort.json",
+      "sha256": "45c5746f60e2275383a2c4f4096295fe7a171da85a73737c5a35a8cc6fc9fe86"
+    },
+    "exclusions": {
+      "bytes": 1360,
+      "path": "/content/drive/MyDrive/isles-pilot/colab-1ad5fafc220b3d65f576ce08/package/exclusions.json",
+      "sha256": "caf00dacaf4a0fb6a3a616b572fe39d2cdff7da87ff5faf3cdac507b068c19f4"
+    },
+    "frozen_inventory": {
+      "bytes": 162097,
+      "path": "/content/drive/MyDrive/isles-pilot/colab-1ad5fafc220b3d65f576ce08/package/input-inventory.json",
+      "sha256": "b84b5f872711720d16b6d7f8858b3bff65a0543ff0580195eaf228f20878c0b2"
+    },
+    "input_mapping": {
+      "bytes": 316115,
+      "path": "/content/drive/MyDrive/isles-pilot/colab-1ad5fafc220b3d65f576ce08/package/input-mapping.json",
+      "sha256": "1d4bec6390c05ef359fc86cf6e636fd1e9143332083d8bf2c51aeb203d5e2dc4"
+    },
+    "metadata_root": "/content/drive/MyDrive/isles-pilot/colab-1ad5fafc220b3d65f576ce08/package",
+    "preprocessing_references": []
+  },
+  "fit_lock_ids": {
+    "0": "DRIVE-ID-REDACTED-002",
+    "1": "DRIVE-ID-REDACTED-003",
+    "2": "DRIVE-ID-REDACTED-004",
+    "3": "DRIVE-ID-REDACTED-005",
+    "4": "DRIVE-ID-REDACTED-006"
+  },
+  "frozen_partitions": {
+    "bytes": 56278,
+    "path": "/content/drive/MyDrive/isles-pilot/colab-1ad5fafc220b3d65f576ce08/package/frozen-partitions.json",
+    "sha256": "2c197a9addf40af4d75dd220a095b62130b0ca58ffbe5dce8eb73dff570f64f8"
+  },
+  "schema": "colab-accepted-input-reference/v1"
+}

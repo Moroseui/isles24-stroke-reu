@@ -1,0 +1,37 @@
+{
+ "passed": true,
+ "interrupt": {
+  "killed_after_drive_epoch": 3,
+  "finished_before_kill": false,
+  "utc": "2026-10-16T17:46:13.847193"
+ },
+ "resume": {
+  "mode": "resuming unfinished training",
+  "restored_from": "Drive latest (checkpoint_slot2.pth)",
+  "restored_epoch": 3,
+  "restored_optimizer_entries": 264,
+  "loaded_epoch": 3,
+  "loaded_optimizer_entries": 264,
+  "optimizer_state_matches": true
+ },
+ "resume_log": {
+  "resumed_logs": 1,
+  "first_epoch_logged": 3,
+  "last_epoch_logged": 9,
+  "epochs_logged": 7,
+  "first_lr_logged": 0.00725,
+  "lr_expected": 0.00725,
+  "ok": true
+ },
+ "checks": {
+  "killed before training finished": true,
+  "resumed from a verified Drive copy": true,
+  "restored epoch is the Drive copy's epoch or later": true,
+  "trainer loaded that epoch": true,
+  "trainer loaded the saved optimizer state": true,
+  "resumed log starts there with the scheduled learning rate and completes": true,
+  "fold finished and verified": true,
+  "validation-only recovery": true
+ },
+ "utc": "2026-10-16T17:57:39.208361"
+}

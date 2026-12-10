@@ -1,0 +1,30 @@
+{
+ "lesion_agreement": {
+  "sub-stroke0002": 1.0,
+  "sub-stroke0005": 1.0,
+  "sub-stroke0006": 1.0,
+  "sub-stroke0008": 1.0,
+  "sub-stroke0012": 1.0,
+  "sub-stroke0013": 1.0,
+  "sub-stroke0014": 1.0,
+  "sub-stroke0019": 1.0,
+  "sub-stroke0074": 1.0,
+  "sub-stroke0080": 1.0,
+  "sub-stroke0140": 1.0,
+  "sub-stroke0154": 1.0
+ },
+ "lesion_in_brain": {
+  "sub-stroke0002": 0.996485558088296,
+  "sub-stroke0005": 0.8328859906688524,
+  "sub-stroke0006": 0.9796466655095125,
+  "sub-stroke0008": 0.9984405041657766,
+  "sub-stroke0012": 0.9961966807395545,
+  "sub-stroke0013": 1.0,
+  "sub-stroke0014": 0.9717530077082833,
+  "sub-stroke0019": 0.9982218270726828,
+  "sub-stroke0074": 0.9968759762574195,
+  "sub-stroke0080": 0.9802881424443701,
+  "sub-stroke0140": 0.8998933685386412,
+  "sub-stroke0154": 1.0
+ }
+}

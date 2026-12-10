@@ -1,0 +1,1 @@
+{"historical_files_modified":false,"policy":"Only an unreferenced current-attempt slot may be overwritten; no deletion.","repair_sha256":"885832532971aa1b9e5481a2b5d7c25ec29748f91ffa7d9c4df8bbc23e5650ae","schema":"colab-storage-reliability/v1","slots":4}
