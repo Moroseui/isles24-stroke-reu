@@ -1,0 +1,6 @@
+{
+  "cutoff_tuned": 0.1,
+  "dev_dice_ge5_at_cutoff": 0.2549044825771318,
+  "oof_expected_vs_true_median_signed_err_ml": 5.9852716217041015,
+  "oof_expected_vs_true_spearman": 0.3608794542674149
+}

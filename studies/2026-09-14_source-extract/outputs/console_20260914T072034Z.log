@@ -1,0 +1,45 @@
+[07:20:34 +  0.0m] start | config e41eaa3acd9a | feature config 6e63b7e4349d
+[07:22:24 +  1.8m] hardware/versions: {'gpu': 'NVIDIA A100-SXM4-80GB', 'gpu_gb': 85.1, 'host_ram_gb': 179.4, 'local_disk_free_gb': 201.4, 'torch': '2.11.0+cu128', 'nnunet_installed': True, 'nnunet_version': '2.8.1', 'nnunet_error': None, 'surfa': True, 'panoptica': '1.1.19', 'nibabel': '5.4.2', 'xgboost': '3.4.1', 'trainer_variants': {'nnUNetTrainer_250epochs_ckpt10': '/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_250epochs_ckpt10.py', 'nnUNetTrainer_5epochs_ckpt2': '/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_5epochs_ckpt2.py'}, 'apt_tools': True, 'panoptica_installed': True}
+[07:22:24 +  1.8m] official-metric backend: fixture-checked fallback aligned with the pinned evaluator (official backend unavailable or rejected: ModuleNotFoundError("No module named 'ruamel'"))
+[07:22:24 +  1.8m] stage complete: preflight
+[07:26:00 +  5.4m]   roster: {'dev_train': 69, 'dev_val': 30, 'test': 25, 'reserve': 24} | freshness scan: hits 0, folders missing 0, unreadable 0
+[07:26:00 +  5.4m] stage complete: P_roster
+[07:26:00 +  5.4m] ===== ROSTER: 69 dev-train / 30 dev-val / 25 fresh test (labels locked) / 24 reserve | roster hash fc4abbdd0185 =====
+[07:26:01 +  5.5m]   inventory: 1314 members, 12.96 GB | route download_or_copy {'payload_gb': 12.964189975, 'space_needed_gb': 126.978819622, 'partial_gb': 0.0, 'mirror_valid_fraction': 0.0} | free 201 GB
+[07:26:02 +  5.5m]   Zenodo download attempt 1 (aria2c, resumable, timeout 90 min)
+[08:10:57 + 50.4m]   archive verified (size + MD5)
+[08:10:57 + 50.4m]   extracting 1314 members (solid archive; count printed every minute)
+[08:11:57 + 51.4m]     extracting... 100/1314 (1 min)
+[08:12:57 + 52.4m]     extracting... 214/1314 (2 min)
+[08:13:57 + 53.4m]     extracting... 302/1314 (3 min)
+[08:14:57 + 54.4m]     extracting... 400/1314 (4 min)
+[08:15:57 + 55.4m]     extracting... 500/1314 (5 min)
+[08:16:57 + 56.4m]     extracting... 612/1314 (6 min)
+[08:17:57 + 57.4m]     extracting... 724/1314 (7 min)
+[08:18:57 + 58.4m]     extracting... 845/1314 (8 min)
+[08:19:57 + 59.4m]     extracting... 956/1314 (9 min)
+[08:20:57 + 60.4m]     extracting... 1080/1314 (10 min)
+[08:21:57 + 61.4m]     extracting... 1186/1314 (11 min)
+[08:22:57 + 62.4m]     extracting... 1248/1314 (12 min)
+[08:23:57 + 63.4m]     extracting... 1309/1314 (13 min)
+[08:24:57 + 64.4m]     extracting... 1314/1314 (14 min)
+[08:25:04 + 64.5m]   mirroring validated files to Drive
+[08:26:41 + 66.1m]   mirror: 1314 file(s) written and validated
+[08:26:41 + 66.1m] stage complete: D_data
+[08:26:44 + 66.2m]   SynthStrip assets unavailable (<HTTPError 404: 'Not Found'>); HU fallback for every patient
+[08:32:33 + 72.0m] Q_qc FAILED: AssertionError("GEOMETRY GATE: 24 volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. [('sub-stroke0133', 'adc', {'shape_ok': True, 'affine_ok': True, 'finite_ok': False, 'ndim': 3}), ('sub-stroke0134', 'adc', {'shape_ok': True, 'affine_ok': True, 'finite_ok': False, 'ndim': 3}), ('sub-stroke0138', 'adc', {'shape_ok': True, 'affine_ok': True, 'finite_ok': False, 'ndim': 3})]")
+Traceback (most recent call last):
+  File "/tmp/ipykernel_1446/102798849.py", line 121, in run_stage
+    fn()
+    ~~^^
+  File "/tmp/ipykernel_1446/431348225.py", line 87, in Q
+    assert not failures, f"GEOMETRY GATE: {len(failures)} volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. {failures[:3]}"
+           ^^^^^^^^^^^^
+AssertionError: GEOMETRY GATE: 24 volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. [('sub-stroke0133', 'adc', {'shape_ok': True, 'affine_ok': True, 'finite_ok': False, 'ndim': 3}), ('sub-stroke0134', 'adc', {'shape_ok': True, 'affine_ok': True, 'finite_ok': False, 'ndim': 3}), ('sub-stroke0138', 'adc', {'shape_ok': True, 'affine_ok': True, 'finite_ok': False, 'ndim': 3})]
+
+[08:32:33 + 72.0m] H_tree: SKIPPED (upstream not completed: ['Q_qc'])
+[08:32:33 + 72.0m] H1_tree_1mm: SKIPPED (upstream not completed: ['Q_qc'])
+[08:32:33 + 72.0m] R0_maps: SKIPPED (upstream not completed: ['Q_qc'])
+[08:32:33 + 72.0m] R1_maps_cta: SKIPPED (upstream not completed: ['Q_qc'])
+[08:32:33 + 72.0m] C_compare: SKIPPED (upstream not completed: ['Q_qc'])
+[08:32:33 + 72.0m] F_final: SKIPPED (upstream not completed: ['C_compare'])

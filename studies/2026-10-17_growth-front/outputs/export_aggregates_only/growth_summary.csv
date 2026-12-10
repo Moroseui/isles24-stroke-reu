@@ -1,0 +1,19 @@
+amount,ordering,mean Dice (95% CI),mean lesion F1,mean recall,mean precision,median false-positive ml,mean false-alarm components,median predicted ml
+tree's predicted voxel count (PRIMARY),tree (smoothed),0.208 (0.170 to 0.248),0.109,0.265,0.258,16.8,2.74,25.5
+tree's predicted voxel count (PRIMARY),nnU-Net + CTA (smoothed),0.237 (0.193 to 0.281),0.134,0.302,0.284,16.0,2.9,25.5
+tree's predicted voxel count (PRIMARY),"average, probability ranking",0.247 (0.203 to 0.294),0.134,0.319,0.298,15.8,2.75,25.5
+tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p)",0.241 (0.199 to 0.284),0.142,0.313,0.29,16.0,2.48,25.5
+tree's predicted voxel count (PRIMARY),distance growth from the same seeds,0.225 (0.187 to 0.265),0.133,0.294,0.274,16.6,2.52,25.5
+tree's predicted voxel count (PRIMARY),"geodesic, Tmax-based cost (secondary)",0.219 (0.180 to 0.259),0.116,0.286,0.269,16.7,2.52,25.5
+average's own summed probability (secondary),tree (smoothed),0.207 (0.167 to 0.248),0.124,0.228,0.273,10.0,2.65,14.6
+average's own summed probability (secondary),nnU-Net + CTA (smoothed),0.241 (0.195 to 0.289),0.135,0.264,0.306,9.0,2.31,14.6
+average's own summed probability (secondary),"average, probability ranking",0.249 (0.204 to 0.298),0.138,0.277,0.32,9.0,2.32,14.6
+average's own summed probability (secondary),"FRONT: geodesic, cost 1/(0.05 + p)",0.242 (0.199 to 0.287),0.146,0.269,0.312,9.5,2.13,14.6
+average's own summed probability (secondary),distance growth from the same seeds,0.226 (0.186 to 0.267),0.147,0.251,0.295,9.9,2.13,14.6
+average's own summed probability (secondary),"geodesic, Tmax-based cost (secondary)",0.219 (0.179 to 0.260),0.131,0.243,0.289,9.9,2.14,14.6
+true volume (ORACLE),tree (smoothed),0.255 (0.209 to 0.305),0.131,0.247,0.247,9.1,2.53,13.4
+true volume (ORACLE),nnU-Net + CTA (smoothed),0.296 (0.244 to 0.352),0.17,0.288,0.288,8.5,2.27,13.4
+true volume (ORACLE),"average, probability ranking",0.305 (0.254 to 0.362),0.16,0.298,0.298,8.1,2.39,13.4
+true volume (ORACLE),"FRONT: geodesic, cost 1/(0.05 + p)",0.294 (0.245 to 0.348),0.172,0.287,0.287,9.0,1.95,13.4
+true volume (ORACLE),distance growth from the same seeds,0.272 (0.227 to 0.322),0.168,0.265,0.265,9.0,1.96,13.4
+true volume (ORACLE),"geodesic, Tmax-based cost (secondary)",0.266 (0.220 to 0.315),0.155,0.259,0.259,10.0,1.99,13.4

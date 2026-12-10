@@ -1,0 +1,81 @@
+case,pseudonym,fold,group,true_ml,S,status,registration_ok,applicable_TAR,applicable_UNION,applicable_HEMI,recipe,prior_applied,tp,k,n_true,dice,lesion_f1
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,8-network ensemble,False,5101,8435,11055,0.5234479220112879,1.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,5088,8435,11055,0.5221139045664444,1.0
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,8-network ensemble,False,821,2570,1399,0.41370622323003275,0.14285714285714285
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,821,2570,1399,0.41370622323003275,0.14285714285714285
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,8-network ensemble,False,220,3467,455,0.11218765935747067,0.0
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,220,3467,455,0.11218765935747067,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,8-network ensemble,False,66,718,879,0.08265497808390733,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,66,718,879,0.08265497808390733,0.0
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,8-network ensemble,False,928,1588,1826,0.5436438195664909,0.6666666666666666
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,928,1588,1826,0.5436438195664909,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,8-network ensemble,False,1407,2551,1747,0.6547231270358306,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,1428,2551,1747,0.6644951140065146,0.6666666666666666
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,8-network ensemble,False,59,1706,787,0.047332531087043724,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,59,1706,787,0.047332531087043724,0.0
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,8-network ensemble,False,19,550,186,0.051630434782608696,0.14285714285714285
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,19,550,186,0.051630434782608696,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,8-network ensemble,False,0,1864,176,0.0,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,0,1864,176,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,8-network ensemble,False,0,708,378,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,"8-network ensemble + territory prior, alpha 0.5",False,0,708,378,0.0,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,8-network ensemble,False,175,1968,340,0.15164644714038128,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,175,1968,340,0.15164644714038128,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,8-network ensemble,False,9,1135,672,0.00996126175982291,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,9,1135,672,0.00996126175982291,0.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,8-network ensemble,False,13239,22158,17028,0.6757005052824988,1.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,13239,22158,17028,0.6757005052824988,1.0
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,8-network ensemble,False,4970,5479,14681,0.4930555555555556,0.16666666666666666
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,4973,5479,14681,0.4933531746031746,0.16666666666666666
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,8-network ensemble,False,1339,1487,12662,0.18927132659551912,0.0
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,1339,1487,12662,0.18927132659551912,0.0
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,8-network ensemble,False,362,859,534,0.5197415649676956,0.25
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,362,859,534,0.5197415649676956,0.25
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,8-network ensemble,False,566,4157,1837,0.1888555221888555,0.0
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,566,4157,1837,0.1888555221888555,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,8-network ensemble,False,213,1020,1710,0.15604395604395604,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,213,1020,1710,0.15604395604395604,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,8-network ensemble,False,797,5197,2614,0.20407118166688004,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,796,5197,2614,0.20381513250544103,0.0
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,8-network ensemble,False,3802,8973,4177,0.5782509505703423,0.4
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,3802,8973,4177,0.5782509505703423,0.4
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,8-network ensemble,False,85,1158,798,0.0869120654396728,0.0
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,85,1158,798,0.0869120654396728,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,8-network ensemble,False,219,715,2511,0.13577185368877867,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,219,715,2511,0.13577185368877867,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,8-network ensemble,False,30,1121,1022,0.027998133457769483,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,34,1121,1022,0.03173121791880541,0.0
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,8-network ensemble,False,1727,4614,1807,0.5379224419872294,1.0
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,1738,4614,1807,0.5413486995795047,1.0
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,8-network ensemble,False,3591,5387,5549,0.6567300658376006,0.3333333333333333
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,3044,5387,5549,0.556693489392831,0.3333333333333333
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,8-network ensemble,False,753,2451,1381,0.3930062630480167,0.2
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,714,2451,1381,0.37265135699373697,0.2222222222222222
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,8-network ensemble,False,89,1812,176,0.08953722334004025,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,89,1812,176,0.08953722334004025,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,8-network ensemble,False,2155,2230,22602,0.17356636597938144,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,2155,2230,22602,0.17356636597938144,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,8-network ensemble,False,378,975,1717,0.28083209509658247,0.03773584905660377
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,378,975,1717,0.28083209509658247,0.03773584905660377
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,8-network ensemble,False,3940,6617,8478,0.5220271613116926,0.4
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,3940,6617,8478,0.5220271613116926,0.4
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,8-network ensemble,False,2726,3237,5553,0.6202502844141069,0.16666666666666666
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,2726,3237,5553,0.6202502844141069,0.16666666666666666
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,8-network ensemble,False,2500,3172,6044,0.5425347222222222,0.11764705882352941
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,2500,3172,6044,0.5425347222222222,0.11764705882352941
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,8-network ensemble,False,408,451,1671,0.38454288407163056,0.1
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,408,451,1671,0.38454288407163056,0.1
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,8-network ensemble,False,97,538,4684,0.03715051704327844,0.0
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,97,538,4684,0.03715051704327844,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,8-network ensemble,False,3,527,705,0.00487012987012987,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,19,527,705,0.030844155844155844,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,8-network ensemble,False,176,605,419,0.34375,0.5
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,"8-network ensemble + territory prior, alpha 0.5",True,177,605,419,0.345703125,0.5
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,8-network ensemble,False,185,975,555,0.24183006535947713,0.2857142857142857
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,185,975,555,0.24183006535947713,0.2857142857142857
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,8-network ensemble,False,53,1030,417,0.07325501036627505,0.0
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,53,1030,417,0.07325501036627505,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,8-network ensemble,False,318,881,1123,0.31736526946107785,0.16666666666666666
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,318,881,1123,0.31736526946107785,0.16666666666666666
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,8-network ensemble,False,588,1750,1073,0.4165781083953241,0.3333333333333333
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,"8-network ensemble + territory prior, alpha 0.5",False,588,1750,1073,0.4165781083953241,0.3333333333333333

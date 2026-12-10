@@ -1,0 +1,37 @@
+{
+ "0": {
+  "epochs_logged": 250,
+  "median_epoch_s": 36.27,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.685546875
+ },
+ "1": {
+  "epochs_logged": 250,
+  "median_epoch_s": 36.27,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.677734375
+ },
+ "2": {
+  "epochs_logged": 250,
+  "median_epoch_s": 36.47,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.720703125
+ },
+ "3": {
+  "epochs_logged": 250,
+  "median_epoch_s": 36.51,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.677734375
+ },
+ "4": {
+  "epochs_logged": 250,
+  "median_epoch_s": 36.53,
+  "losses_logged": 250,
+  "losses_finite": true,
+  "peak_gpu_gb": 7.720703125
+ }
+}

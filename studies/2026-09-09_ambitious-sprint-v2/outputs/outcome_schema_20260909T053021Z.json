@@ -1,0 +1,9 @@
+{
+  "status": "ready",
+  "columns": {
+    "mrs": "ses-02_outcome::mRS 3 months",
+    "nihss": "ses-01_demographic_baseline::NIHSS at admission",
+    "age": "ses-01_demographic_baseline::Age"
+  },
+  "warnings": []
+}

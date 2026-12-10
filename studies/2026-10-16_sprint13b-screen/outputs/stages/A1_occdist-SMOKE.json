@@ -1,0 +1,132 @@
+{
+ "arm": "A1_occdist",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "ec6528d1c4",
+ "plans_digest": "c096d584f18a",
+ "recipe": "N13_cta_occprox",
+ "folds": [
+  0
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/sprint13b-screen-PRIVATE/A1_occdist-SMOKE",
+ "checks": {
+  "folds_scored": true,
+  "recovery_test": true,
+  "recovery_detail": {
+   "passed": true,
+   "interrupt": {
+    "killed_after_drive_epoch": 3,
+    "finished_before_kill": false,
+    "utc": "2026-10-25T01:07:51.424905"
+   },
+   "resume": {
+    "mode": "resuming unfinished training",
+    "restored_from": "Drive latest (checkpoint_slot2.pth)",
+    "restored_epoch": 3,
+    "restored_optimizer_entries": 264,
+    "loaded_epoch": 3,
+    "loaded_optimizer_entries": 264,
+    "optimizer_state_matches": true
+   },
+   "resume_log": {
+    "resumed_logs": 1,
+    "first_epoch_logged": 3,
+    "last_epoch_logged": 9,
+    "epochs_logged": 7,
+    "first_lr_logged": 0.00725,
+    "lr_expected": 0.00725,
+    "ok": true
+   },
+   "checks": {
+    "killed before training finished": true,
+    "resumed from a verified Drive copy": true,
+    "restored epoch is the Drive copy's epoch or later": true,
+    "trainer loaded that epoch": true,
+    "trainer loaded the saved optimizer state": true,
+    "resumed log starts there with the scheduled learning rate and completes": true,
+    "fold finished and verified": true,
+    "validation-only recovery": true
+   },
+   "utc": "2026-10-25T01:16:49.000668"
+  },
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "105a9ae3ee",
+   "plans_digest": "3f10c38771b9"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 37.19,
+  "peak_gpu_gb": 7.232421875,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.003412003317790801,
+    "median_clip_high": 0.0956058774307465,
+    "median_sd": 0.22702669352293015,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.16480472199701707,
+    "median_clip_high": 0.07578160629004374,
+    "median_sd": 0.28679606318473816,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.19752215244475357,
+    "median_clip_high": 0.059449401453884484,
+    "median_sd": 0.25880393385887146,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.20096063191712987,
+    "median_clip_high": 0.034674083607903416,
+    "median_sd": 0.31043708324432373,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.2787899893434903,
+    "median_clip_high": 0.11893100502149899,
+    "median_sd": 0.32708093523979187,
+    "patients_over_98pct_clipped": 0
+   },
+   "cta": {
+    "median_clip_low": 0.012860822305912633,
+    "median_clip_high": 0.10171525602075243,
+    "median_sd": 0.24413950741291046,
+    "patients_over_98pct_clipped": 0
+   },
+   "occprox": {
+    "median_clip_low": 0.08049290053885969,
+    "median_clip_high": 4.6601237307735486e-06,
+    "median_sd": 0.22283302247524261,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately",
+  "occlusion": {
+   "patients": 12,
+   "annotated": 12,
+   "empty annotation": 0,
+   "gate exceptions applied": 0,
+   "median annotated voxels": 24.5,
+   "annotated with no voxel inside the brain mask": 1,
+   "median share of the brain within 100 mm (annotated)": 0.92,
+   "min share of the brain within 100 mm (annotated)": 0.615
+  }
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2",
+  "dynamic_network_architectures": "0.4.4",
+  "batchgeneratorsv2": "0.3.6"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-10-25T01:17:08.876828"
+}

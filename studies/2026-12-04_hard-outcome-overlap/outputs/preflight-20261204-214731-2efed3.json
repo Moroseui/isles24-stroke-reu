@@ -1,0 +1,79 @@
+{
+ "access": {
+  "inputs": "Drive API, file records only (files.get and revisions.list), with read-only metadata access requested; no input file is opened",
+  "note": "Google Drive is mounted only to write this note"
+ },
+ "api_methods_called": [
+  "files.get",
+  "revisions.list"
+ ],
+ "code_sha256": "74d73f48c0f55ddd20cb4f2210fbf476c83bea16f655f0f670662585fa6cc455",
+ "details": [],
+ "files_opened": [],
+ "inputs": {
+  "follow-up receipt": {
+   "anchors": "passed",
+   "drive_md5": "cf057e0c344f4ab5f785d6aa3be601e6",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-02T00:15:14.151Z"
+   }
+  },
+  "outcome per-patient": {
+   "anchors": "passed",
+   "drive_md5": "17bd2151133ae2742df73a607a03a655",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-10-16T18:44:52.650Z"
+   }
+  },
+  "outcome summary": {
+   "anchors": "passed",
+   "drive_md5": "331754fca3813c14c4490708a5091647",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-10-16T18:44:52.682Z"
+   }
+  },
+  "predictability factors": {
+   "anchors": "passed",
+   "drive_md5": "9433fb0c834130a78d0632ced7a729b8",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-01T20:23:40.427Z"
+   }
+  },
+  "predictability receipt": {
+   "anchors": "passed",
+   "drive_md5": "9420721f0377a1ca63ef5b2d7ca70cac",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-01T20:24:45.472Z"
+   }
+  },
+  "predictability rows": {
+   "anchors": "passed",
+   "drive_md5": "465ab5b0d731c7031d03708600aa40b5",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-01T20:23:40.397Z"
+   }
+  },
+  "roster": {
+   "anchors": "passed",
+   "drive_md5": "7f6c388fed3f3ccc119da9eb7049d67d",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-09-22T06:18:08.262Z"
+   }
+  }
+ },
+ "mode": "metadata preflight",
+ "note_id": "20261204-214731-2efed3",
+ "notebook": "hard-outcome-overlap-cpu-r5",
+ "prespec_sha256": "deade1f05ff73c92dcb2d9c89a0efbfac651cd71ef703f2f59a19e0bb025a59b",
+ "result": "all anchors passed",
+ "stamp": "20261204-214731",
+ "status": "metadata only, awaiting review: the full check needs this note's SHA-256 in APPROVED_PREFLIGHT_SHA256 and Partho's separate yes",
+ "test_mode": false
+}

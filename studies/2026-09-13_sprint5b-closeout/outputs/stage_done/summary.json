@@ -1,0 +1,17 @@
+{
+  "stage": "summary",
+  "fingerprint": "4e04c672e41e",
+  "utc": "2026-09-13T23:18:10.212675",
+  "session": "20260913T231256Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint5b-closeout-r1-PRIVATE/meeting-export/paired_comparison_vs_references.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint5b-closeout-r1-PRIVATE/meeting-export/closeout_table.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint5b-closeout-r1-PRIVATE/decisions_md_note.txt",
+    "/content/drive/MyDrive/isles-pilot/sprint5b-closeout-r1-PRIVATE/meeting-export/decisions_md_note.txt"
+  ],
+  "inputs": {},
+  "expected_cases": {},
+  "ledger_rows": [],
+  "gates": {},
+  "not_run": {}
+}

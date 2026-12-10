@@ -1,0 +1,551 @@
+{
+ "checks": {
+  "40-panel rows cover exactly the folds 0-1 patients": {
+   "failed": 0,
+   "passed": 18
+  },
+  "40-panel rows equal Step 0's saved subsets exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 14
+  },
+  "99-panel rows cover exactly the development patients": {
+   "failed": 0,
+   "passed": 21
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 10
+  },
+  "Step 0 baselines cover exactly the development patients": {
+   "failed": 0,
+   "passed": 10
+  },
+  "Step 0 baselines: unique keys": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 subsets cover exactly the folds 0-1 patients": {
+   "failed": 0,
+   "passed": 14
+  },
+  "Step 0 subsets: unique keys": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0's per-patient tables exist": {
+   "failed": 0,
+   "passed": 1
+  },
+  "amount rule: the shared S-own rule equals the element-wise rule on every development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 198
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "every 99-panel network has all five folds; every E6 member has folds 0-1": {
+   "failed": 0,
+   "passed": 1
+  },
+  "fold tables reproduced (native Dice, 1e-12) for A1, A0 and A1 + perfusion norm": {
+   "failed": 0,
+   "passed": 1
+  },
+  "historical: S-own integers equal the rehearsal (40 patients, exact)": {
+   "failed": 0,
+   "passed": 3
+  },
+  "historical: native Dice equals the arm's own fold table (per patient, 1e-12)": {
+   "failed": 0,
+   "passed": 15
+  },
+  "module byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 794
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 794
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 794
+  },
+  "rows at S equal the verbatim module's rows exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 7
+  },
+  "rows equal Step 0's saved baselines exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 10
+  },
+  "rows: one per (row, amount, patient)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the rehearsal's S-own integers reproduced exactly for A1, the tree and mean(tree, A1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the repaired tree's scores pass their control on every fold (S_TD is the primary amount)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "bf682f1681145c70a93e60fe3923a44ddfad312701c7a242875ebece75fcd552",
+ "exclusions": [],
+ "notebook": "predictability-cpu-r1b",
+ "results": {
+  "A1": {
+   "40-patient E6 panel (six members) | S | all patients": {
+    "bottom_quarter_share": 0.125,
+    "model_share": 0.001,
+    "n": 40,
+    "patient_share": 0.926,
+    "perm_mean": 0.005
+   },
+   "40-patient E6 panel (six members) | S | lesion patients only": {
+    "bottom_quarter_share": 0.125,
+    "model_share": 0.001,
+    "n": 40,
+    "patient_share": 0.926,
+    "perm_mean": 0.005
+   },
+   "40-patient E6 panel (six members) | S_TD | all patients": {
+    "bottom_quarter_share": 0.15,
+    "model_share": 0.002,
+    "n": 40,
+    "patient_share": 0.94,
+    "perm_mean": 0.005
+   },
+   "40-patient E6 panel (six members) | S_TD | lesion patients only": {
+    "bottom_quarter_share": 0.15,
+    "model_share": 0.002,
+    "n": 40,
+    "patient_share": 0.94,
+    "perm_mean": 0.004
+   },
+   "99-patient panel (single models) | S | all patients": {
+    "bottom_quarter_share": 0.162,
+    "model_share": 0.007,
+    "n": 99,
+    "patient_share": 0.922,
+    "perm_mean": 0.016
+   },
+   "99-patient panel (single models) | S | lesion patients only": {
+    "bottom_quarter_share": 0.153,
+    "model_share": 0.007,
+    "n": 98,
+    "patient_share": 0.921,
+    "perm_mean": 0.017
+   },
+   "99-patient panel (single models) | S_TD | all patients": {
+    "bottom_quarter_share": 0.172,
+    "model_share": 0.006,
+    "n": 99,
+    "patient_share": 0.928,
+    "perm_mean": 0.017
+   },
+   "99-patient panel (single models) | S_TD | lesion patients only": {
+    "bottom_quarter_share": 0.173,
+    "model_share": 0.007,
+    "n": 98,
+    "patient_share": 0.927,
+    "perm_mean": 0.017
+   }
+  },
+  "A2": {
+   "S_TD_minus_S_ml": {
+    "median": -0.13600000000000279,
+    "p10_p90": [
+     -3.3264,
+     2.4592
+    ]
+   },
+   "amount": {
+    "S": {
+     "by_size_group_median_signed_ml": {
+      "5 to 50 ml": -1.2919999999999998,
+      "50 ml or more": -39.980000000000004,
+      "under 5 ml": 9.376
+     },
+     "median_abs_error_ml": 9.76,
+     "median_signed_error_ml": 1.488,
+     "spearman_K_vs_N": 0.5256776563572608
+    },
+    "S_TD": {
+     "by_size_group_median_signed_ml": {
+      "5 to 50 ml": -0.011999999999999122,
+      "50 ml or more": -41.008,
+      "under 5 ml": 8.936
+     },
+     "median_abs_error_ml": 10.896,
+     "median_signed_error_ml": 1.536,
+     "spearman_K_vs_N": 0.5298704993360366
+    }
+   },
+   "primary_rows": [
+    {
+     "amount": "S_TD",
+     "mean_dice": 0.238,
+     "mean_loss_amount": 0.371,
+     "mean_loss_coverage": 0.023,
+     "mean_loss_placement": 0.367,
+     "median_efficiency": 0.32,
+     "panel": "40",
+     "patients": 40,
+     "row": "A1",
+     "share_main_amount": 0.45,
+     "share_main_coverage": 0.0,
+     "share_main_placement": 0.55
+    },
+    {
+     "amount": "S_TD",
+     "mean_dice": 0.277,
+     "mean_loss_amount": 0.371,
+     "mean_loss_coverage": 0.023,
+     "mean_loss_placement": 0.328,
+     "median_efficiency": 0.49,
+     "panel": "40",
+     "patients": 40,
+     "row": "E6",
+     "share_main_amount": 0.475,
+     "share_main_coverage": 0.0,
+     "share_main_placement": 0.525
+    },
+    {
+     "amount": "S_TD",
+     "mean_dice": 0.243,
+     "mean_loss_amount": 0.411,
+     "mean_loss_coverage": 0.023,
+     "mean_loss_placement": 0.323,
+     "median_efficiency": 0.352,
+     "panel": "99",
+     "patients": 98,
+     "row": "A1",
+     "share_main_amount": 0.561,
+     "share_main_coverage": 0.01,
+     "share_main_placement": 0.429
+    },
+    {
+     "amount": "S_TD",
+     "mean_dice": 0.257,
+     "mean_loss_amount": 0.411,
+     "mean_loss_coverage": 0.023,
+     "mean_loss_placement": 0.308,
+     "median_efficiency": 0.374,
+     "panel": "99",
+     "patients": 98,
+     "row": "mean(tree_TD, A1)",
+     "share_main_amount": 0.561,
+     "share_main_coverage": 0.01,
+     "share_main_placement": 0.429
+    }
+   ]
+  },
+  "A3": {
+   "eligible": [
+    "core_ml",
+    "tmax6_ml",
+    "mismatch_ml",
+    "age",
+    "nihss",
+    "true_ml",
+    "lesion_pieces",
+    "center"
+   ],
+   "joint": {
+    "factors": [
+     "log_true_ml",
+     "core_ml",
+     "tmax6_ml"
+    ],
+    "n": 98,
+    "r2": 0.4680089498312211,
+    "status": "fitted"
+   },
+   "not_eligible": [
+    "onset_to_imaging_min",
+    "perfusion_coverage",
+    "occlusion_annotated",
+    "reperfusion"
+   ],
+   "reperfusion": {
+    "eligible": false,
+    "groups": {
+     "successful (2b-3)": 68
+    },
+    "kind": "retrospective (treatment)",
+    "missing": 30,
+    "note": "compared only if both the successful and the unsuccessful group have at least 10 patients; otherwise counts and eligibility only"
+   }
+  },
+  "A4": {
+   "A1 fold 0 mean at S_TD": {
+    "ci95": [
+     0.1088,
+     0.3005
+    ],
+    "max_abs_loo_change": 0.025,
+    "value": 0.1982
+   },
+   "A1 fold 1 mean at S_TD": {
+    "ci95": [
+     0.1791,
+     0.3785
+    ],
+    "max_abs_loo_change": 0.0218,
+    "value": 0.2787
+   },
+   "A1 fold 2 mean at S_TD": {
+    "ci95": [
+     0.216,
+     0.4506
+    ],
+    "max_abs_loo_change": 0.0224,
+    "value": 0.3289
+   },
+   "A1 fold 3 mean at S_TD": {
+    "ci95": [
+     0.0958,
+     0.2706
+    ],
+    "max_abs_loo_change": 0.0221,
+    "value": 0.1791
+   },
+   "A1 fold 4 mean at S_TD": {
+    "ci95": [
+     0.1223,
+     0.3146
+    ],
+    "max_abs_loo_change": 0.0232,
+    "value": 0.2144
+   },
+   "E6 minus A1 at S (40)": {
+    "ci95": [
+     0.0182,
+     0.0767
+    ],
+    "max_abs_loo_change": 0.0087,
+    "value": 0.0449
+   },
+   "E6 minus A1 at S_TD (40)": {
+    "ci95": [
+     0.0169,
+     0.0659
+    ],
+    "max_abs_loo_change": 0.0085,
+    "value": 0.0388
+   },
+   "mean(TD, A1) at S_TD minus mean(tree, A1) at S (99)": {
+    "ci95": [
+     -0.0005,
+     0.0116
+    ],
+    "max_abs_loo_change": 0.0011,
+    "value": 0.0052
+   },
+   "mean(tree_TD, A1) fold 0 mean at S_TD": {
+    "ci95": [
+     0.1284,
+     0.3215
+    ],
+    "max_abs_loo_change": 0.0239,
+    "value": 0.2194
+   },
+   "mean(tree_TD, A1) fold 1 mean at S_TD": {
+    "ci95": [
+     0.1885,
+     0.4045
+    ],
+    "max_abs_loo_change": 0.0201,
+    "value": 0.2972
+   },
+   "mean(tree_TD, A1) fold 2 mean at S_TD": {
+    "ci95": [
+     0.2302,
+     0.4575
+    ],
+    "max_abs_loo_change": 0.0209,
+    "value": 0.3393
+   },
+   "mean(tree_TD, A1) fold 3 mean at S_TD": {
+    "ci95": [
+     0.1056,
+     0.2937
+    ],
+    "max_abs_loo_change": 0.0234,
+    "value": 0.1955
+   },
+   "mean(tree_TD, A1) fold 4 mean at S_TD": {
+    "ci95": [
+     0.1228,
+     0.3296
+    ],
+    "max_abs_loo_change": 0.0236,
+    "value": 0.22
+   }
+  },
+  "clinical_columns": {
+   "baseline": [
+    "age",
+    "alert to door",
+    "anticoagulation",
+    "atrial fibrillation",
+    "center",
+    "crp",
+    "diabetes",
+    "door to first series",
+    "door to groin",
+    "door to imaging",
+    "door to recanalization",
+    "glucose",
+    "hyperlipidemia",
+    "hypertension",
+    "in-house",
+    "inr",
+    "leucocytes",
+    "lipid lowering drugs",
+    "mrs at admission",
+    "mrs premorbid",
+    "nihss at admission",
+    "onset to door",
+    "pais",
+    "referral",
+    "sex",
+    "time of intervention",
+    "wake-up"
+   ],
+   "outcome_file_columns_listed_only": [
+    "mrs 24h",
+    "mrs 3 months",
+    "mrs discharge",
+    "nihss 24h",
+    "nihss discharge",
+    "tici postinterventional"
+   ]
+  },
+  "clinical_parsing": {
+   "age": {
+    "header_found": 99,
+    "missing": 0,
+    "parse_failures": 0,
+    "parsed": 99,
+    "raw_present": 99
+   },
+   "center": {
+    "header_found": 99,
+    "missing": 1,
+    "parse_failures": 0,
+    "parsed": 98,
+    "raw_present": 98
+   },
+   "door_to_imaging": {
+    "header_found": 99,
+    "missing": 99,
+    "parse_failures": 0,
+    "parsed": 0,
+    "raw_present": 0
+   },
+   "mrs_pre": {
+    "header_found": 99,
+    "missing": 37,
+    "parse_failures": 0,
+    "parsed": 62,
+    "raw_present": 62
+   },
+   "nihss": {
+    "header_found": 99,
+    "missing": 2,
+    "parse_failures": 0,
+    "parsed": 97,
+    "raw_present": 97
+   },
+   "onset_to_door": {
+    "header_found": 99,
+    "missing": 99,
+    "parse_failures": 0,
+    "parsed": 0,
+    "raw_present": 0
+   },
+   "tici": {
+    "header_found": 99,
+    "missing": 31,
+    "parse_failures": 0,
+    "parsed": 68,
+    "raw_present": 68
+   },
+   "wake_up": {
+    "header_found": 99,
+    "missing": 1,
+    "parse_failures": 0,
+    "parsed": 98,
+    "raw_present": 98
+   }
+  },
+  "gates": {
+   "S_own_valid": true,
+   "fold_tables": {
+    "A0_ct_maps fold 0": "reproduced",
+    "A0_ct_maps fold 1": "reproduced",
+    "A0_ct_maps fold 2": "reproduced",
+    "A0_ct_maps fold 3": "reproduced",
+    "A0_ct_maps fold 4": "reproduced",
+    "A1 fold 0": "reproduced",
+    "A1 fold 1": "reproduced",
+    "A1 fold 2": "reproduced",
+    "A1 fold 3": "reproduced",
+    "A1 fold 4": "reproduced",
+    "A1_pnorm_v2 fold 0": "reproduced",
+    "A1_pnorm_v2 fold 1": "reproduced",
+    "A1_pnorm_v2 fold 2": "reproduced",
+    "A1_pnorm_v2 fold 3": "reproduced",
+    "A1_pnorm_v2 fold 4": "reproduced"
+   },
+   "rehearsal": {
+    "A1": "reproduced exactly (40 patients)",
+    "mean(tree, A1)": "reproduced exactly (40 patients)",
+    "tree": "reproduced exactly (40 patients)"
+   },
+   "td_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "perfusion_coverage": {
+   "cache_metadata_keys_mentioning_cover": [],
+   "field_used": null,
+   "status": "not available: no explicitly identified coverage field with known units"
+  },
+  "sections": {
+   "A1 shared versus model-specific difficulty": "completed",
+   "A2 amount versus placement": "completed",
+   "A3 patient factors": "completed",
+   "A4 influence summaries": "completed",
+   "F targeted fingerprint pass": "skipped (RUN_FINGERPRINTS is False; run it separately if wanted)",
+   "P0 inventory, gates and Step 0 tables": "completed",
+   "P1 per-patient rows and factors": "completed"
+  },
+  "step0_run": "20261101-081806"
+ },
+ "stamp": "20261101-193936",
+ "test_mode": false,
+ "warnings": []
+}

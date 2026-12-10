@@ -1,0 +1,265 @@
+{
+ "notebook_version": "meeting-r4-lesionf1",
+ "all_checks_passed": true,
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed growth-front r2 run is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed ensemble-diagnostics r2 run is available (reproduction, the amount rule and the case-B candidate)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: the ensemble-diagnostics r2 run passed every check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed specialist-combination r1c run is available (E_3 and A1_bigspec rows to reproduce)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: the specialist-combination run passed every check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: last week's case-review r3 run (its saved selection) is available": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a saved outcome evaluation with out-of-fold predictions is available": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: result files found": {
+   "passed": 2,
+   "failed": 0
+  },
+  "identity: every table row matches the run's saved identity": {
+   "passed": 2,
+   "failed": 0
+  },
+  "tables: one row per development patient": {
+   "passed": 2,
+   "failed": 0
+  },
+  "folds: each patient's table fold matches the saved partition": {
+   "passed": 2,
+   "failed": 0
+  },
+  "Sprint 14: one saved primary row per patient for each reproduced ranking": {
+   "passed": 3,
+   "failed": 0
+  },
+  "growth r2: one saved row per patient for the average ranking at this amount": {
+   "passed": 2,
+   "failed": 0
+  },
+  "cases: the saved selection is last week's r3 draw (9 patients, seed 2026, no override)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cases: last week's summary lists the same 9 patients in the same order, with the same folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: every required saved file exists": {
+   "passed": 1,
+   "failed": 0
+  },
+  "two-fold models: the screen arm scored folds 0 and 1": {
+   "passed": 5,
+   "failed": 0
+  },
+  "two-fold models: known image reader in the arm's plans": {
+   "passed": 5,
+   "failed": 0
+  },
+  "two-fold models: each arm's published plans have the intended 3d_fullres batch Dice (A1_repeat False, A1_bigspec True)": {
+   "passed": 2,
+   "failed": 0
+  },
+  "two-fold models: the ignore label is declared only where intended (A1_bigspec yes, A1_repeat no)": {
+   "passed": 2,
+   "failed": 0
+  },
+  "two-fold models: each fold receipt belongs to the arm's run and holds exactly that fold's patients": {
+   "passed": 10,
+   "failed": 0
+  },
+  "two-fold models: both fold receipts name one plans digest": {
+   "passed": 5,
+   "failed": 0
+  },
+  "two-fold models: every validation probability and segmentation exists": {
+   "passed": 5,
+   "failed": 0
+  },
+  "two-fold models: every current-pipeline arm is available (a recipe is never silently shrunk)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "recipes: every key recipe exists (all its members are available)": {
+   "passed": 5,
+   "failed": 0
+  },
+  "reproduction: ensemble diagnostics r2 holds the screen rows this notebook must reproduce (A1, A1_repeat, their mean, the 5- and the all-network ensembles, the current recipe)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "reproduction: the specialist-combination run holds E_3, A1_bigspec alone and E_plain for the fold 0-1 patients": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 44,
+   "failed": 0
+  },
+  "cache: one finite feature row per tissue voxel": {
+   "passed": 44,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 44,
+   "failed": 0
+  },
+  "cache: true infarct volume matches the saved tree table": {
+   "passed": 44,
+   "failed": 0
+  },
+  "identity: tree scores belong to the Sprint 8 run and hold exactly the fold's patients": {
+   "passed": 4,
+   "failed": 0
+  },
+  "scores: one finite tree score per tissue voxel": {
+   "passed": 44,
+   "failed": 0
+  },
+  "cache: reused nnU-Net probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 44,
+   "failed": 0
+  },
+  "masks: identity, fold and grid match": {
+   "passed": 57,
+   "failed": 0
+  },
+  "lesion F1: this notebook's lesion-wise F1 equals Sprint 8's saved value for the saved tree mask (validates the implementation)": {
+   "passed": 44,
+   "failed": 0
+  },
+  "tree: saved mask reproduces the saved Dice and volume": {
+   "passed": 44,
+   "failed": 0
+  },
+  "reproduction: A1 alone at the tree's amount equals Sprint 14 for this patient": {
+   "passed": 44,
+   "failed": 0
+  },
+  "reproduction: A1 alone at S equals ensemble diagnostics r2 (all 99) for this patient": {
+   "passed": 44,
+   "failed": 0
+  },
+  "reproduction: mean(tree, A1) equals Sprint 14 (tree's amount) and growth r2 (S and true amounts) for this patient": {
+   "passed": 132,
+   "failed": 0
+  },
+  "reproduction: mean(tree, A1) at S equals ensemble diagnostics r2 (all 99) for this patient": {
+   "passed": 44,
+   "failed": 0
+  },
+  "cache: reused two-fold probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 280,
+   "failed": 0
+  },
+  "two-fold models: interim files match the SHA-256 in their run summary": {
+   "passed": 80,
+   "failed": 0
+  },
+  "scores: every model's per-voxel score is finite and lies in [0, 1]": {
+   "passed": 368,
+   "failed": 0
+  },
+  "lesion F1: the official rule's global Dice equals this notebook's Dice at S": {
+   "passed": 1172,
+   "failed": 0
+  },
+  "reproduction: every ensemble-diagnostics r2 screen recipe gives the same true positives and amount at S for this patient": {
+   "passed": 760,
+   "failed": 0
+  },
+  "reproduction: E_3, A1_bigspec alone and E_plain give the specialist-combination r1c true positives and amount at S for this patient": {
+   "passed": 120,
+   "failed": 0
+  },
+  "A1 as reported: the saved 0.5 mask reproduces the saved Dice and volume": {
+   "passed": 13,
+   "failed": 0
+  },
+  "lesion F1: equals Sprint 12's saved value for A1 as reported": {
+   "passed": 13,
+   "failed": 0
+  },
+  "case masks: each saved S-mask has exactly S voxels and its Dice equals the scored row": {
+   "passed": 147,
+   "failed": 0
+  },
+  "sweep: one row per recipe for every fold 0-1 patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: one row per patient for every recipe and amount": {
+   "passed": 35,
+   "failed": 0
+  },
+  "case metrics: every case patient has the current recipe, the tree, A1 and A1 as reported": {
+   "passed": 1,
+   "failed": 0
+  },
+  "privacy: no patient ID in the shareable tables or the Case-N deck table": {
+   "passed": 1,
+   "failed": 0
+  }
+ },
+ "networks": [
+  "A1",
+  "A1_repeat",
+  "A1_multiwin",
+  "A1_histeq",
+  "A1_L",
+  "A1_pnorm_v2",
+  "A1_pnormct",
+  "A1_bigspec"
+ ],
+ "warnings_by_category": {}
+}

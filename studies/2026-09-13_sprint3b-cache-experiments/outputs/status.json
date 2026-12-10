@@ -1,0 +1,43 @@
+{
+  "session": "20260913T191633Z",
+  "planned": [
+    "preflight",
+    "E0_baselines",
+    "E1_calibrated",
+    "E3_territory",
+    "E2_hybrid",
+    "E4_treatment_explanatory",
+    "E5_ablations",
+    "E6_refined",
+    "summary"
+  ],
+  "completed": [
+    "preflight",
+    "E0_baselines",
+    "E1_calibrated",
+    "E3_territory",
+    "E2_hybrid",
+    "E4_treatment_explanatory",
+    "E5_ablations",
+    "E6_refined",
+    "summary"
+  ],
+  "failed": {},
+  "skipped": {},
+  "fingerprints": {
+    "preflight": "c6e6b65f140d",
+    "E0_baselines": "1a2ee237fa6a",
+    "E1_calibrated": "d37aea8bae35",
+    "E3_territory": "f8b18af2f227",
+    "E2_hybrid": "0e2f581138c7",
+    "E4_treatment_explanatory": "2cf35b56cd92",
+    "E5_ablations": "2210532deb6a",
+    "E6_refined": "6ad5add5369c",
+    "summary": "10eed2ca3443"
+  },
+  "notes": [
+    "E4 is explanatory/association only; see E4_treatment_test.json for estimability"
+  ],
+  "elapsed_min": 18.2,
+  "utc": "2026-09-13T19:34:46.484873"
+}

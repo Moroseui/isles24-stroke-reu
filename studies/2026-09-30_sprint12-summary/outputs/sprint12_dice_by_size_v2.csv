@@ -1,0 +1,19 @@
+model,infarct size,patients,mean Dice,mean recall
+small U-Net,under 5 ml,28,0.031,0.195
+small U-Net,5 to under 50 ml,50,0.177,0.339
+small U-Net,50 ml or more,20,0.474,0.444
+tree,under 5 ml,28,0.028,0.138
+tree,5 to under 50 ml,50,0.221,0.3
+tree,50 ml or more,20,0.44,0.356
+nnU-Net no CTA,under 5 ml,28,0.042,0.043
+nnU-Net no CTA,5 to under 50 ml,50,0.191,0.174
+nnU-Net no CTA,50 ml or more,20,0.431,0.363
+nnU-Net + CTA,under 5 ml,28,0.038,0.043
+nnU-Net + CTA,5 to under 50 ml,50,0.2,0.189
+nnU-Net + CTA,50 ml or more,20,0.435,0.37
+nnU-Net + CTA + norm.,under 5 ml,28,0.034,0.038
+nnU-Net + CTA + norm.,5 to under 50 ml,50,0.205,0.195
+nnU-Net + CTA + norm.,50 ml or more,20,0.441,0.377
+follow-up MRI (positive control),under 5 ml,28,0.646,0.702
+follow-up MRI (positive control),5 to under 50 ml,50,0.774,0.756
+follow-up MRI (positive control),50 ml or more,20,0.869,0.845

@@ -1,0 +1,46 @@
+{
+ "notebook_version": "sprint14-diagnostics-r1",
+ "cohort": "99 development patients, split 101, first training run (seed 1); reserved patients not read",
+ "inputs": {
+  "tree": "Sprint 8 D scores and masks",
+  "small U-Net": "Sprint 9 U_base scores and masks",
+  "nnU-Net": "Sprint 12 A1_ct_maps_cta fold-model probabilities (resampled linearly to the 2 mm grid; Sprint 13a cache reused only when its identity matches) and reported masks"
+ },
+ "test1": {
+  "question": "does combining place infarct better, at the same predicted amount?",
+  "amount": "each patient's tree predicted voxel count (its self-volume rule)",
+  "primary": "Dice, average tree + nnU-Net minus tree, both ranked with the tree's fold smoothing width inside the tissue mask and marking the tree's voxel count",
+  "sensitivities": [
+   "no smoothing, tissue mask",
+   "no smoothing, tissue mask plus any-nnU-Net-probability voxels (tree zero there)"
+  ],
+  "secondary": "nnU-Net minus tree, average minus nnU-Net, lesion F1, matched-lesion recall, false-alarm components"
+ },
+ "test2": {
+  "groups": "true patient total infarct volume: none, under 5 ml, 5 to 50 ml, 50 ml or more (descriptive)",
+  "lesion audit": "official matching (26-connected, greedy one-to-one, IoU >= 0.2) plus missed lesions, false-alarm components, merges and splits; lesion sizes are individual components",
+  "router": "fixed before results: union of reported tree and nnU-Net masks when the tree's predicted volume is under 5 ml, otherwise the tree; true volume never used for routing",
+  "geometry sensitivity": "nnU-Net 50% rule before (reported) and after resampling"
+ },
+ "calibration": {
+  "models": [
+   "tree",
+   "small U-Net",
+   "nnU-Net + CTA",
+   "average tree + nnU-Net"
+  ],
+  "domains": [
+   "tissue mask (where the tree and U-Net score)",
+   "whole 2 mm grid (zero where a model gives no score)"
+  ],
+  "bins": "10 equal-width probability bins",
+  "averaging": "per patient first, then across patients",
+  "no recalibration fitted": true
+ },
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "intervals": "95% percentile, patient resampling (within the group for group rows)"
+ },
+ "limits": "exploratory development diagnostics on patients used throughout the project; one fixed router, not tuned; no specialist models trained; intervals ignore training and selection uncertainty"
+}

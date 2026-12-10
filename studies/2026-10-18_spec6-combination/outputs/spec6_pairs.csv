@@ -1,0 +1,241 @@
+case,m1,m2,n_true,tp_both,tp_only_m1,tp_only_m2,missed_by_both,fp_both,fp_only_m1,fp_only_m2,group
+sub-stroke0006,A1,A1_repeat,11055,4555,349,563,5588,2836,695,481,50 ml or more
+sub-stroke0006,A1,A1_bigspec,11055,4344,560,620,5531,2732,799,739,50 ml or more
+sub-stroke0006,A1,tree,11055,2863,2041,728,5423,2297,1234,2547,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,11055,4471,647,493,5444,2948,369,523,50 ml or more
+sub-stroke0006,A1_repeat,tree,11055,2918,2200,673,5264,2156,1161,2688,50 ml or more
+sub-stroke0006,A1_bigspec,tree,11055,2944,2020,647,5444,2253,1218,2591,50 ml or more
+sub-stroke0009,A1,A1_repeat,1399,762,11,48,578,1043,754,717,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,1399,535,238,19,607,685,1112,1331,5 to 50 ml
+sub-stroke0009,A1,tree,1399,408,365,24,602,390,1407,1748,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,1399,554,256,0,589,513,1247,1503,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,1399,407,403,25,564,184,1576,1954,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,1399,299,255,133,712,815,1201,1323,5 to 50 ml
+sub-stroke0015,A1,A1_repeat,455,6,0,189,260,589,2872,2683,under 5 ml
+sub-stroke0015,A1,A1_bigspec,455,6,0,270,179,870,2591,2321,under 5 ml
+sub-stroke0015,A1,tree,455,6,0,193,256,53,3408,3215,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,455,184,11,92,168,951,2321,2240,under 5 ml
+sub-stroke0015,A1_repeat,tree,455,145,50,54,206,551,2721,2717,under 5 ml
+sub-stroke0015,A1_bigspec,tree,455,168,108,31,148,663,2528,2605,under 5 ml
+sub-stroke0021,A1,A1_repeat,879,49,10,11,809,508,151,150,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,879,59,0,7,813,473,186,179,5 to 50 ml
+sub-stroke0021,A1,tree,879,30,29,27,793,194,465,467,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,879,50,10,16,803,377,281,275,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,879,23,37,34,785,126,532,535,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,879,33,33,24,789,234,418,427,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,1826,833,52,112,829,515,188,128,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,1826,758,127,157,784,400,303,273,5 to 50 ml
+sub-stroke0028,A1,tree,1826,431,454,56,885,294,409,807,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,1826,739,206,176,705,330,313,343,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,1826,429,516,58,823,251,392,850,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,1826,419,496,68,843,194,479,907,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,1747,1414,41,9,283,894,202,234,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,1747,1358,97,13,279,959,137,221,5 to 50 ml
+sub-stroke0030,A1,tree,1747,922,533,17,275,455,641,1157,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,1747,1344,79,27,297,993,135,187,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,1747,921,502,18,306,554,574,1058,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,1747,925,446,14,362,589,591,1023,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,787,35,25,6,721,717,929,948,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,787,14,46,85,642,358,1288,1249,5 to 50 ml
+sub-stroke0036,A1,tree,787,0,60,35,692,50,1596,1621,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,787,6,35,93,653,369,1296,1238,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,787,0,41,35,711,0,1665,1671,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,787,0,99,35,653,0,1607,1671,5 to 50 ml
+sub-stroke0038,A1,A1_repeat,186,53,7,0,126,221,269,276,under 5 ml
+sub-stroke0038,A1,A1_bigspec,186,0,60,0,126,105,385,445,under 5 ml
+sub-stroke0038,A1,tree,186,0,60,0,126,0,490,550,under 5 ml
+sub-stroke0038,A1_repeat,A1_bigspec,186,0,53,0,133,36,461,514,under 5 ml
+sub-stroke0038,A1_repeat,tree,186,0,53,0,133,0,497,550,under 5 ml
+sub-stroke0038,A1_bigspec,tree,186,0,0,0,186,7,543,543,under 5 ml
+sub-stroke0048,A1,A1_repeat,176,0,1,0,175,1254,609,610,under 5 ml
+sub-stroke0048,A1,A1_bigspec,176,0,1,20,155,957,906,887,under 5 ml
+sub-stroke0048,A1,tree,176,0,1,2,173,331,1532,1531,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,176,0,0,20,156,752,1112,1092,under 5 ml
+sub-stroke0048,A1_repeat,tree,176,0,0,2,174,418,1446,1444,under 5 ml
+sub-stroke0048,A1_bigspec,tree,176,1,19,1,155,648,1196,1214,under 5 ml
+sub-stroke0074,A1,A1_repeat,378,0,0,10,368,52,656,646,under 5 ml
+sub-stroke0074,A1,A1_bigspec,378,0,0,0,378,0,708,708,under 5 ml
+sub-stroke0074,A1,tree,378,0,0,1,377,0,708,707,under 5 ml
+sub-stroke0074,A1_repeat,A1_bigspec,378,0,10,0,368,0,698,708,under 5 ml
+sub-stroke0074,A1_repeat,tree,378,0,10,1,367,0,698,707,under 5 ml
+sub-stroke0074,A1_bigspec,tree,378,0,0,1,377,0,708,707,under 5 ml
+sub-stroke0075,A1,A1_repeat,340,62,102,11,165,877,927,1018,under 5 ml
+sub-stroke0075,A1,A1_bigspec,340,158,6,7,169,843,961,960,under 5 ml
+sub-stroke0075,A1,tree,340,16,148,1,175,42,1762,1909,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,340,63,10,102,165,859,1036,944,under 5 ml
+sub-stroke0075,A1_repeat,tree,340,16,57,1,266,42,1853,1909,under 5 ml
+sub-stroke0075,A1_bigspec,tree,340,16,149,1,174,42,1761,1909,under 5 ml
+sub-stroke0077,A1,A1_repeat,672,0,13,48,611,617,505,470,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,672,0,13,41,618,18,1104,1076,5 to 50 ml
+sub-stroke0077,A1,tree,672,0,13,32,627,0,1122,1103,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,672,0,48,41,583,31,1056,1063,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,672,0,48,32,592,0,1087,1103,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,672,0,41,32,599,14,1080,1089,5 to 50 ml
+sub-stroke0080,A1,A1_repeat,17028,12920,255,211,3642,8263,720,764,50 ml or more
+sub-stroke0080,A1,A1_bigspec,17028,12641,534,313,3540,8197,786,1007,50 ml or more
+sub-stroke0080,A1,tree,17028,12121,1054,538,3315,7372,1611,2127,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,17028,12645,486,309,3588,8330,697,874,50 ml or more
+sub-stroke0080,A1_repeat,tree,17028,12203,928,456,3441,7690,1337,1809,50 ml or more
+sub-stroke0080,A1_bigspec,tree,17028,12016,938,643,3431,7721,1483,1778,50 ml or more
+sub-stroke0095,A1,A1_repeat,14681,4594,377,407,9303,384,124,94,50 ml or more
+sub-stroke0095,A1,A1_bigspec,14681,4284,687,561,9149,356,152,278,50 ml or more
+sub-stroke0095,A1,tree,14681,3364,1607,1855,7855,87,421,173,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,14681,4165,836,680,9000,309,169,325,50 ml or more
+sub-stroke0095,A1_repeat,tree,14681,3450,1551,1769,7911,96,382,164,50 ml or more
+sub-stroke0095,A1_bigspec,tree,14681,3075,1770,2144,7692,30,604,230,50 ml or more
+sub-stroke0098,A1,A1_repeat,12662,918,360,416,10968,104,105,49,50 ml or more
+sub-stroke0098,A1,A1_bigspec,12662,927,351,455,10929,92,117,13,50 ml or more
+sub-stroke0098,A1,tree,12662,446,832,771,10613,29,180,241,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,12662,945,389,437,10891,96,57,9,50 ml or more
+sub-stroke0098,A1_repeat,tree,12662,358,976,859,10469,30,123,240,50 ml or more
+sub-stroke0098,A1_bigspec,tree,12662,561,821,656,10624,29,76,241,50 ml or more
+sub-stroke0102,A1,A1_repeat,534,339,3,52,140,370,147,98,under 5 ml
+sub-stroke0102,A1,A1_bigspec,534,330,12,41,151,353,164,135,under 5 ml
+sub-stroke0102,A1,tree,534,53,289,23,169,3,514,780,under 5 ml
+sub-stroke0102,A1_repeat,A1_bigspec,534,368,23,3,140,426,42,62,under 5 ml
+sub-stroke0102,A1_repeat,tree,534,53,338,23,120,3,465,780,under 5 ml
+sub-stroke0102,A1_bigspec,tree,534,53,318,23,140,3,485,780,under 5 ml
+sub-stroke0104,A1,A1_repeat,1837,509,1,77,1250,3002,645,569,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,1837,440,70,22,1305,2755,892,940,5 to 50 ml
+sub-stroke0104,A1,tree,1837,302,208,353,974,2153,1494,1349,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,1837,460,126,2,1249,2715,856,980,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,1837,319,267,336,915,2042,1529,1460,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,1837,292,170,363,1012,1696,1999,1806,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,1710,0,0,477,1233,3,1017,540,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,1710,0,0,231,1479,0,1020,789,5 to 50 ml
+sub-stroke0105,A1,tree,1710,0,0,4,1706,76,944,940,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,1710,186,291,45,1188,126,417,663,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,1710,2,475,2,1231,73,470,943,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,1710,4,227,0,1479,2,787,1014,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,2614,717,16,62,1819,3476,988,942,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,2614,663,70,149,1732,3009,1455,1376,5 to 50 ml
+sub-stroke0111,A1,tree,2614,505,228,1,1880,2732,1732,1959,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,2614,693,86,119,1716,2893,1525,1492,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,2614,497,282,9,1826,2883,1535,1808,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,2614,481,331,25,1777,2466,1919,2225,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,4177,3626,125,207,219,3789,1433,1351,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,4177,3166,585,162,264,2927,2295,2718,5 to 50 ml
+sub-stroke0113,A1,tree,4177,2961,790,115,311,2580,2642,3317,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,4177,3201,632,127,217,3046,2094,2599,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,4177,2942,891,134,210,2475,2665,3422,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,4177,2708,620,368,481,2246,3399,3651,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,798,0,72,0,726,70,1016,1088,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,798,6,66,15,711,206,880,931,5 to 50 ml
+sub-stroke0117,A1,tree,798,55,17,224,502,104,982,775,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,798,0,0,21,777,0,1158,1137,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,798,0,0,279,519,194,964,685,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,798,15,6,264,513,74,1063,805,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,2511,189,36,109,2177,334,156,83,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,2511,164,61,6,2280,446,44,99,5 to 50 ml
+sub-stroke0133,A1,tree,2511,0,225,76,2210,0,490,639,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,2511,166,132,4,2209,361,56,184,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,2511,0,298,76,2137,0,417,639,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,2511,0,170,76,2265,0,545,639,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,1022,0,0,0,1022,458,663,663,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,1022,0,0,83,939,241,880,797,5 to 50 ml
+sub-stroke0134,A1,tree,1022,0,0,107,915,166,955,848,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,1022,0,0,83,939,316,805,722,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,1022,0,0,107,915,208,913,806,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,1022,57,26,50,889,482,556,532,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,1807,1544,96,52,115,1642,1332,1376,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,1807,1640,0,147,20,2132,842,695,5 to 50 ml
+sub-stroke0139,A1,tree,1807,1208,432,120,47,975,1999,2311,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,1807,1596,0,191,20,1904,1114,923,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,1807,1135,461,193,18,453,2565,2833,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,1807,1320,467,8,12,922,1905,2364,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,5549,3173,162,402,1812,1343,709,469,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,5549,3046,289,270,1944,1382,670,689,5 to 50 ml
+sub-stroke0140,A1,tree,5549,2649,686,341,1873,1117,935,1280,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,5549,3206,369,110,1864,1483,329,588,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,5549,2796,779,194,1780,950,862,1447,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,5549,2665,651,325,1908,1195,876,1202,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,1381,175,400,582,224,186,1690,1508,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,1381,361,214,70,736,764,1112,1256,5 to 50 ml
+sub-stroke0148,A1,tree,1381,156,419,346,460,34,1842,1915,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,1381,34,723,397,227,14,1680,2006,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,1381,392,365,110,514,724,970,1225,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,1381,48,383,454,496,101,1919,1848,5 to 50 ml
+sub-stroke0151,A1,A1_repeat,176,0,0,72,104,1186,626,554,under 5 ml
+sub-stroke0151,A1,A1_bigspec,176,0,0,113,63,490,1322,1209,under 5 ml
+sub-stroke0151,A1,tree,176,0,0,60,116,782,1030,970,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,176,72,0,41,63,893,847,806,under 5 ml
+sub-stroke0151,A1_repeat,tree,176,60,12,0,104,900,840,852,under 5 ml
+sub-stroke0151,A1_bigspec,tree,176,60,53,0,63,769,930,983,under 5 ml
+sub-stroke0153,A1,A1_repeat,22602,634,547,1292,20129,82,967,222,50 ml or more
+sub-stroke0153,A1,A1_bigspec,22602,602,579,1523,19898,13,1036,92,50 ml or more
+sub-stroke0153,A1,tree,22602,856,325,1273,20148,42,1007,59,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,22602,659,1267,1466,19210,18,286,87,50 ml or more
+sub-stroke0153,A1_repeat,tree,22602,769,1157,1360,19316,13,291,88,50 ml or more
+sub-stroke0153,A1_bigspec,tree,22602,1051,1074,1078,19399,40,65,61,50 ml or more
+sub-stroke0154,A1,A1_repeat,1717,16,12,2,1687,665,282,292,5 to 50 ml
+sub-stroke0154,A1,A1_bigspec,1717,7,21,438,1251,0,947,530,5 to 50 ml
+sub-stroke0154,A1,tree,1717,0,28,184,1505,0,947,791,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,1717,0,18,445,1254,0,957,530,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,1717,0,18,184,1515,0,957,791,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,1717,102,343,82,1190,173,357,618,5 to 50 ml
+sub-stroke0155,A1,A1_repeat,8478,3384,548,181,4365,1745,940,1307,50 ml or more
+sub-stroke0155,A1,A1_bigspec,8478,3111,821,327,4219,1899,786,1280,50 ml or more
+sub-stroke0155,A1,tree,8478,2340,1592,1468,3078,710,1975,2099,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,8478,3200,365,238,4675,2079,973,1100,50 ml or more
+sub-stroke0155,A1_repeat,tree,8478,2236,1329,1572,3341,638,2414,2171,50 ml or more
+sub-stroke0155,A1_bigspec,tree,8478,2065,1373,1743,3297,687,2492,2122,50 ml or more
+sub-stroke0157,A1,A1_repeat,5553,2599,140,71,2743,472,26,95,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,5553,2581,158,140,2674,425,73,91,5 to 50 ml
+sub-stroke0157,A1,tree,5553,1636,1103,373,2441,57,441,1171,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,5553,2573,97,148,2735,465,102,51,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,5553,1643,1027,366,2517,56,511,1172,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,5553,1650,1071,359,2473,52,464,1176,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,6044,2197,164,119,3564,696,115,160,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,6044,2148,213,197,3486,693,118,134,5 to 50 ml
+sub-stroke0161,A1,tree,6044,1534,827,756,2927,111,700,771,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,6044,2062,254,283,3445,705,151,122,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,6044,1441,875,849,2879,113,743,769,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,6044,1592,753,698,3001,115,712,767,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,1671,0,0,0,1671,12,439,439,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,1671,0,0,0,1671,3,448,448,5 to 50 ml
+sub-stroke0163,A1,tree,1671,0,0,0,1671,0,451,451,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,1671,0,0,0,1671,69,382,382,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,1671,0,0,0,1671,0,451,451,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,1671,0,0,0,1671,48,403,403,5 to 50 ml
+sub-stroke0166,A1,A1_repeat,4684,0,114,12,4558,0,424,526,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,4684,91,23,79,4491,108,316,260,5 to 50 ml
+sub-stroke0166,A1,tree,4684,0,114,0,4570,0,424,538,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,4684,0,12,170,4502,0,526,368,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,4684,0,12,0,4672,0,526,538,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,4684,0,170,0,4514,0,368,538,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,705,0,0,51,654,32,495,444,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,705,0,0,0,705,0,527,527,5 to 50 ml
+sub-stroke0175,A1,tree,705,0,0,5,700,0,527,522,5 to 50 ml
+sub-stroke0175,A1_repeat,A1_bigspec,705,0,51,0,654,0,476,527,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,705,0,51,5,649,0,476,522,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,705,0,0,5,700,0,527,522,5 to 50 ml
+sub-stroke0179,A1,A1_repeat,419,118,17,24,260,345,125,118,under 5 ml
+sub-stroke0179,A1,A1_bigspec,419,1,134,56,228,10,460,538,under 5 ml
+sub-stroke0179,A1,tree,419,0,135,0,284,13,457,592,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,419,0,142,57,220,0,463,548,under 5 ml
+sub-stroke0179,A1_repeat,tree,419,0,142,0,277,10,453,595,under 5 ml
+sub-stroke0179,A1_bigspec,tree,419,0,57,0,362,2,546,603,under 5 ml
+sub-stroke0180,A1,A1_repeat,555,55,0,16,484,462,458,442,under 5 ml
+sub-stroke0180,A1,A1_bigspec,555,55,0,2,498,497,423,421,under 5 ml
+sub-stroke0180,A1,tree,555,0,55,38,462,0,920,937,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,555,57,14,0,484,655,249,263,under 5 ml
+sub-stroke0180,A1_repeat,tree,555,0,71,38,446,0,904,937,under 5 ml
+sub-stroke0180,A1_bigspec,tree,555,0,57,38,460,13,905,924,under 5 ml
+sub-stroke0184,A1,A1_repeat,417,58,0,1,358,631,341,340,under 5 ml
+sub-stroke0184,A1,A1_bigspec,417,5,53,43,316,60,912,922,under 5 ml
+sub-stroke0184,A1,tree,417,0,58,0,359,7,965,1023,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,417,5,54,43,315,62,909,920,under 5 ml
+sub-stroke0184,A1_repeat,tree,417,0,59,0,358,24,947,1006,under 5 ml
+sub-stroke0184,A1_bigspec,tree,417,0,48,0,369,0,982,1030,under 5 ml
+sub-stroke0185,A1,A1_repeat,1123,0,0,6,1117,65,816,810,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,1123,0,0,460,663,0,881,421,5 to 50 ml
+sub-stroke0185,A1,tree,1123,0,0,0,1123,156,725,725,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,1123,0,6,460,657,0,875,421,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,1123,0,6,0,1117,0,875,881,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,1123,0,460,0,663,0,421,881,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,1073,521,43,67,442,976,210,186,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,1073,498,66,118,391,757,429,377,5 to 50 ml
+sub-stroke0186,A1,tree,1073,436,128,58,451,427,759,829,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,1073,517,71,99,386,722,440,412,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,1073,459,129,35,450,446,716,810,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,1073,411,205,83,374,344,790,912,5 to 50 ml

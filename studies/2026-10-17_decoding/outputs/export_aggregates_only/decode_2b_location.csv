@@ -1,0 +1,60 @@
+category,descriptor,level,pooled ml,share of the category
+captured infarct,side,affected side,1180.5,0.994
+captured infarct,side,other side,6.8,0.006
+captured infarct,distance to occlusion mask (geometric),0-10 mm,0.7,0.001
+captured infarct,distance to occlusion mask (geometric),10-20 mm,5.8,0.005
+captured infarct,distance to occlusion mask (geometric),20-40 mm,31.6,0.027
+captured infarct,distance to occlusion mask (geometric),40-60 mm,59.3,0.05
+captured infarct,distance to occlusion mask (geometric),over 60 mm,1089.9,0.918
+captured infarct,anterior-posterior third of the region,anterior,152.9,0.129
+captured infarct,anterior-posterior third of the region,middle,823.8,0.694
+captured infarct,anterior-posterior third of the region,posterior,210.5,0.177
+captured infarct,inferior-superior third of the region,inferior,186.5,0.157
+captured infarct,inferior-superior third of the region,middle,802.9,0.676
+captured infarct,inferior-superior third of the region,superior,197.8,0.167
+captured infarct,depth,deeper,927.2,0.781
+captured infarct,depth,within 6 mm of the region surface,260.0,0.219
+missed within 8 mm,side,affected side,805.3,0.987
+missed within 8 mm,side,other side,10.6,0.013
+missed within 8 mm,distance to occlusion mask (geometric),0-10 mm,2.3,0.003
+missed within 8 mm,distance to occlusion mask (geometric),10-20 mm,7.5,0.009
+missed within 8 mm,distance to occlusion mask (geometric),20-40 mm,29.4,0.036
+missed within 8 mm,distance to occlusion mask (geometric),40-60 mm,32.1,0.039
+missed within 8 mm,distance to occlusion mask (geometric),over 60 mm,744.5,0.913
+missed within 8 mm,anterior-posterior third of the region,anterior,121.4,0.149
+missed within 8 mm,anterior-posterior third of the region,middle,541.9,0.664
+missed within 8 mm,anterior-posterior third of the region,posterior,152.5,0.187
+missed within 8 mm,inferior-superior third of the region,inferior,144.6,0.177
+missed within 8 mm,inferior-superior third of the region,middle,534.0,0.654
+missed within 8 mm,inferior-superior third of the region,superior,137.3,0.168
+missed within 8 mm,depth,deeper,647.9,0.794
+missed within 8 mm,depth,within 6 mm of the region surface,168.0,0.206
+missed over 8 mm,side,affected side,1087.0,0.951
+missed over 8 mm,side,other side,55.7,0.049
+missed over 8 mm,distance to occlusion mask (geometric),0-10 mm,1.7,0.001
+missed over 8 mm,distance to occlusion mask (geometric),10-20 mm,8.5,0.007
+missed over 8 mm,distance to occlusion mask (geometric),20-40 mm,45.5,0.04
+missed over 8 mm,distance to occlusion mask (geometric),40-60 mm,45.2,0.04
+missed over 8 mm,distance to occlusion mask (geometric),over 60 mm,1041.9,0.912
+missed over 8 mm,anterior-posterior third of the region,anterior,165.7,0.145
+missed over 8 mm,anterior-posterior third of the region,middle,681.9,0.597
+missed over 8 mm,anterior-posterior third of the region,posterior,295.1,0.258
+missed over 8 mm,inferior-superior third of the region,inferior,203.5,0.178
+missed over 8 mm,inferior-superior third of the region,middle,662.7,0.58
+missed over 8 mm,inferior-superior third of the region,superior,276.5,0.242
+missed over 8 mm,depth,deeper,808.4,0.707
+missed over 8 mm,depth,within 6 mm of the region surface,334.3,0.293
+"healthy tissue, affected side, not marked",side,affected side,53376.6,1.0
+"healthy tissue, affected side, not marked",distance to occlusion mask (geometric),0-10 mm,21.1,0.0
+"healthy tissue, affected side, not marked",distance to occlusion mask (geometric),10-20 mm,126.5,0.002
+"healthy tissue, affected side, not marked",distance to occlusion mask (geometric),20-40 mm,890.3,0.017
+"healthy tissue, affected side, not marked",distance to occlusion mask (geometric),40-60 mm,1930.2,0.036
+"healthy tissue, affected side, not marked",distance to occlusion mask (geometric),over 60 mm,50408.5,0.944
+"healthy tissue, affected side, not marked",anterior-posterior third of the region,anterior,12877.7,0.241
+"healthy tissue, affected side, not marked",anterior-posterior third of the region,middle,24222.1,0.454
+"healthy tissue, affected side, not marked",anterior-posterior third of the region,posterior,16276.8,0.305
+"healthy tissue, affected side, not marked",inferior-superior third of the region,inferior,15169.6,0.284
+"healthy tissue, affected side, not marked",inferior-superior third of the region,middle,24128.6,0.452
+"healthy tissue, affected side, not marked",inferior-superior third of the region,superior,14078.4,0.264
+"healthy tissue, affected side, not marked",depth,deeper,33261.0,0.623
+"healthy tissue, affected side, not marked",depth,within 6 mm of the region surface,20115.6,0.377

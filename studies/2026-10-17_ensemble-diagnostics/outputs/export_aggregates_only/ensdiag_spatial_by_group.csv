@@ -1,0 +1,7 @@
+ensemble,group,gained true infarct,lost true infarct,false alarms removed,false alarms added,"net true-positive change, ml (= minus the net false-positive change)","gross turnover, ml (voxels that changed)"
+ensemble A1 + A1_repeat,5 to 50 ml,13.6,3.8,51.4,41.6,9.8,110.4
+ensemble A1 + A1_repeat,50 ml or more,18.4,11.4,19.4,12.4,7.0,61.5
+ensemble A1 + A1_repeat,under 5 ml,2.2,0.5,36.8,35.1,1.7,74.6
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",5 to 50 ml,22.0,7.3,92.5,77.8,14.7,199.7
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",50 ml or more,26.2,14.8,26.1,14.7,11.4,81.8
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",under 5 ml,4.2,0.5,51.0,47.3,3.7,102.9

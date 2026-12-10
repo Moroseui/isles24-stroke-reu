@@ -1,0 +1,70 @@
+[+   0.1 min] arm C_mri_ceiling (N_mri_ceiling) | dataset Dataset723_ISLES24_C_mri_ceiling | trainer nnUNetTrainer_250epochs_ckpt10 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity d3a3196063: 99 patients, 5 fold(s); local working folder /content/work-sprint12/C_mri_ceiling-d3a3196063
+[+   5.8 min] preflight passed for 99 patients in 5.7 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   5.8 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+   7.7 min]   wrote 10/99 patients (1.9 min)
+[+   9.6 min]   wrote 20/99 patients (3.7 min)
+[+  11.3 min]   wrote 30/99 patients (5.5 min)
+[+  13.2 min]   wrote 40/99 patients (7.3 min)
+[+  15.0 min]   wrote 50/99 patients (9.1 min)
+[+  16.8 min]   wrote 60/99 patients (10.9 min)
+[+  18.3 min]   wrote 70/99 patients (12.5 min)
+[+  19.8 min]   wrote 80/99 patients (14.0 min)
+[+  21.3 min]   wrote 90/99 patients (15.5 min)
+[+  22.9 min]   wrote 99/99 patients (17.1 min)
+[+  23.0 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/C_mri_ceiling/qc (smallest, median, largest lesion)
+[+  23.0 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  23.0 min] input check (clipping reported for inspection, not a rule): dwi clipped low 0% / high 0% (median), 0 patients >98% clipped; adc clipped low 0% / high 0% (median), 0 patients >98% clipped
+[+  26.2 min]   planned and preprocessed in 3 min
+[+  26.2 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  26.2 min]   plans published for reuse: /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/plans_handoff/C_mri_ceiling_nnUNetResEncUNetMPlans.json
+[+  26.2 min] fold 0: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 170.3 min]     final checkpoint mirrored to Drive
+[+ 171.4 min]     final checkpoint mirrored to Drive
+[+ 173.3 min] fold 0: done in 2.45 h (training from scratch); 250 epochs in the local logs, median 32 s per epoch; peak GPU memory used 7.6 GB (nvidia-smi, sampled each minute)
+[+ 173.3 min] fold 1: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+   0.1 min] arm C_mri_ceiling (N_mri_ceiling) | dataset Dataset723_ISLES24_C_mri_ceiling | trainer nnUNetTrainer_250epochs_ckpt10 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity d3a3196063: 99 patients, 5 fold(s); local working folder /content/work-sprint12/C_mri_ceiling-d3a3196063
+[+  10.9 min] preflight passed for 99 patients in 10.8 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+  10.9 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+  13.1 min]   wrote 10/99 patients (2.2 min)
+[+  15.2 min]   wrote 20/99 patients (4.3 min)
+[+  17.4 min]   wrote 30/99 patients (6.5 min)
+[+  19.5 min]   wrote 40/99 patients (8.6 min)
+[+  21.7 min]   wrote 50/99 patients (10.7 min)
+[+  23.9 min]   wrote 60/99 patients (13.0 min)
+[+  25.8 min]   wrote 70/99 patients (14.9 min)
+[+  27.7 min]   wrote 80/99 patients (16.8 min)
+[+  29.6 min]   wrote 90/99 patients (18.6 min)
+[+  31.4 min]   wrote 99/99 patients (20.5 min)
+[+  31.6 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/C_mri_ceiling/qc (smallest, median, largest lesion)
+[+  31.6 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  31.6 min] input check (clipping reported for inspection, not a rule): dwi clipped low 0% / high 0% (median), 0 patients >98% clipped; adc clipped low 0% / high 0% (median), 0 patients >98% clipped
+[+  34.8 min]   planned and preprocessed in 3 min
+[+  34.8 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  34.8 min]   plans published for reuse: /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/plans_handoff/C_mri_ceiling_nnUNetResEncUNetMPlans.json
+[+  36.1 min] fold 0: already complete on Drive; not retrained
+[+  36.4 min] fold 1: resuming unfinished training (nnUNetTrainer_250epochs_ckpt10)
+[+ 141.4 min]     final checkpoint mirrored to Drive
+[+ 142.5 min]     final checkpoint mirrored to Drive
+[+ 143.4 min] fold 1: done in 1.78 h (resuming unfinished training); 259 epochs in the local logs, median 32 s per epoch; peak GPU memory used 7.6 GB (nvidia-smi, sampled each minute)
+[+ 143.4 min] fold 2: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 284.3 min]     final checkpoint mirrored to Drive
+[+ 285.4 min]     final checkpoint mirrored to Drive
+[+ 287.1 min] fold 2: done in 2.40 h (training from scratch); 250 epochs in the local logs, median 32 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 287.1 min] fold 3: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 428.6 min]     final checkpoint mirrored to Drive
+[+ 429.7 min]     final checkpoint mirrored to Drive
+[+ 431.1 min] fold 3: done in 2.40 h (training from scratch); 250 epochs in the local logs, median 32 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 431.1 min] fold 4: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 573.1 min]     final checkpoint mirrored to Drive
+[+ 574.9 min] fold 4: done in 2.40 h (training from scratch); 250 epochs in the local logs, median 32 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 575.6 min] fold 0: scored 20 held-out patients; mean Dice 0.814 (2 mm grid), 0.813 (native grid)
+[+ 576.3 min] fold 1: scored 20 held-out patients; mean Dice 0.762 (2 mm grid), 0.764 (native grid)
+[+ 577.0 min] fold 2: scored 20 held-out patients; mean Dice 0.759 (2 mm grid), 0.759 (native grid)
+[+ 577.8 min] fold 3: scored 20 held-out patients; mean Dice 0.719 (2 mm grid), 0.715 (native grid)
+[+ 578.5 min] fold 4: scored 19 held-out patients; mean Dice 0.743 (2 mm grid), 0.734 (native grid)
+[+ 578.5 min] scored folds: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] (99 patients)
+[+ 578.6 min] stage C_mri_ceiling full: PASSED

@@ -1,0 +1,122 @@
+{
+ "checks": {
+  "A1 has all five folds": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 5
+  },
+  "a comparison patient is available for every hard case": {
+   "failed": 0,
+   "passed": 17
+  },
+  "a completed follow-up r1b run exists (0 failed checks, all six sections completed, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 34
+  },
+  "case sheets: the plain CT exists": {
+   "failed": 0,
+   "passed": 34
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every lesion patient has all five single-model rows": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every review ID has a blind sheet and a montage": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "module byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 34
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 34
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 34
+  },
+  "re-decoded mean(TD, A1) at S_TD equals the predictability run exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 34
+  },
+  "shared-hard count equals the follow-up run's (17)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the follow-up's predictability run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "160fcb52f29c76e165a2ebdd71e3a0dd991d1a1683a0c93d8a5ec1b70ce0fcbf",
+ "exclusions": [],
+ "notebook": "hard-case-review-cpu-r1c",
+ "results": {
+  "followup_run": "20261101-233757",
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "predictability_run": "20261101-193936",
+  "sections": {
+   "H0 inputs, shared-hard set and comparison set": "completed",
+   "H1 image sheets (blind and unblinded)": "completed",
+   "H2 review pack": "completed"
+  },
+  "selection": {
+   "blind_order": "random permutation with a private seed stored only with the unblinding key; review IDs R01 onward carry no group information",
+   "matching_note": "nearest-volume matching reduces size imbalance; it does not guarantee that size is controlled",
+   "median_true_ml_comparison": 3.336,
+   "median_true_ml_hard": 1.408,
+   "pair_volume_ratio_larger_over_smaller": {
+    "max": 7.357142857142858,
+    "median": 2.3693181818181817,
+    "pairs_within_1.25x": 7,
+    "pairs_within_1.5x": 8
+   },
+   "pairs": 17,
+   "rule_comparison": "hard cases in increasing true volume; each takes the unused non-hard lesion patient nearest in log true volume; ties by pseudonym",
+   "rule_shared_hard": "bottom quarter of mean Dice at S_TD for at least four of the five single models, on the r1b lesion cohort (true volume > 0)"
+  },
+  "sheets": {
+   "images_not_on_drive": {},
+   "montages": 34,
+   "occlusion_mask": {
+    "file present, mask empty": 2,
+    "present": 32
+   },
+   "patients": 34,
+   "slices_per_sheet": {
+    "2": 1,
+    "3": 5,
+    "4": 28
+   },
+   "zooms": 34
+  }
+ },
+ "stamp": "20261102-004800",
+ "test_mode": false,
+ "warnings": []
+}

@@ -1,0 +1,18 @@
+{
+ "cases": [
+  "sub-stroke0013",
+  "sub-stroke0147",
+  "sub-stroke0048",
+  "sub-stroke0088",
+  "sub-stroke0104",
+  "sub-stroke0021",
+  "sub-stroke0153",
+  "sub-stroke0155",
+  "sub-stroke0187"
+ ],
+ "random_seed": 2026,
+ "per_group": 3,
+ "override": false,
+ "notebook_version": "meeting-case-review-r3",
+ "rule": "random within true-volume groups (<5, 5-50, >=50 ml), development cohort of split 101 only; replaces the earlier 6-slot fusion-sign rule; seed fixed, no redraws"
+}

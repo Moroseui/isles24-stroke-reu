@@ -1,0 +1,122 @@
+{
+ "age": {
+  "distinct": 63,
+  "eligible": true,
+  "kind": "admission",
+  "median": 76.0,
+  "non_missing": 98,
+  "range": [
+   29.93972603,
+   97.0
+  ]
+ },
+ "center": {
+  "eligible": true,
+  "groups": {
+   "1": 67,
+   "2": 30
+  },
+  "kind": "admission",
+  "missing": 1
+ },
+ "core_ml": {
+  "distinct": 98,
+  "eligible": true,
+  "kind": "admission",
+  "median": 77.50800000000001,
+  "non_missing": 98,
+  "range": [
+   26.36,
+   307.56
+  ]
+ },
+ "lesion_pieces": {
+  "distinct": 28,
+  "eligible": true,
+  "kind": "retrospective (follow-up)",
+  "median": 7.0,
+  "non_missing": 98,
+  "range": [
+   1.0,
+   50.0
+  ]
+ },
+ "mismatch_ml": {
+  "distinct": 98,
+  "eligible": true,
+  "kind": "admission",
+  "median": 46.048,
+  "non_missing": 98,
+  "range": [
+   -192.24800000000002,
+   308.0
+  ]
+ },
+ "nihss": {
+  "distinct": 24,
+  "eligible": true,
+  "kind": "admission",
+  "median": 10.0,
+  "non_missing": 96,
+  "range": [
+   0.0,
+   24.0
+  ]
+ },
+ "occlusion_annotated": {
+  "eligible": false,
+  "groups": {
+   "False": 3,
+   "True": 95
+  },
+  "kind": "admission",
+  "missing": 0
+ },
+ "onset_to_imaging_min": {
+  "distinct": 0,
+  "eligible": false,
+  "kind": "admission",
+  "median": null,
+  "non_missing": 0,
+  "range": null
+ },
+ "perfusion_coverage": {
+  "distinct": 0,
+  "eligible": false,
+  "kind": "admission",
+  "median": null,
+  "non_missing": 0,
+  "range": null
+ },
+ "reperfusion": {
+  "eligible": false,
+  "groups": {
+   "successful (2b-3)": 68
+  },
+  "kind": "retrospective (treatment)",
+  "missing": 30,
+  "note": "compared only if both the successful and the unsuccessful group have at least 10 patients; otherwise counts and eligibility only"
+ },
+ "tmax6_ml": {
+  "distinct": 98,
+  "eligible": true,
+  "kind": "admission",
+  "median": 130.99200000000002,
+  "non_missing": 98,
+  "range": [
+   11.648,
+   364.704
+  ]
+ },
+ "true_ml": {
+  "distinct": 95,
+  "eligible": true,
+  "kind": "retrospective (follow-up)",
+  "median": 13.524000000000001,
+  "non_missing": 98,
+  "range": [
+   0.112,
+   222.632
+  ]
+ }
+}

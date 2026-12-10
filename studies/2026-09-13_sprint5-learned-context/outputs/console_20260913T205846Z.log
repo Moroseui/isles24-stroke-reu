@@ -1,0 +1,58 @@
+[20:58:46 +  0.0m] start | config 0c119b29b0a1 | feature config 6e63b7e4349d
+[20:58:57 +  0.2m] versions: numpy 2.1.3 pandas 2.2.3 xgboost 3.4.1 torch 2.11.0+cu128 device cuda | repo c17281a1
+[20:58:58 +  0.2m] XGBoost 3.4.1 preflight fit OK on cuda (0.5s)
+[21:03:00 +  4.2m] torch capability: {'usable': True, 'reason': None, 'device': 'cuda', 'torch': '2.11.0+cu128', 'host_ram_available_gb': 174.1, 'gpu': 'NVIDIA A100-SXM4-80GB', 'gpu_total_gb': 85.1, 'effective_batch': 8, 'smoke': {'parameters': 348529, 'loss': 1.4456037282943726, 'seconds': 1.6204605102539062, 'batch': 8, 'peak_gpu_gb': 0.459788288}}
+[21:03:00 +  4.2m] ===== COHORT 69 dev / 30 pseudo-test | incumbent (smoothed) S2B_smoothing/scale_2mm__chosen_on_dev | zero-prediction baseline 13.9 ml =====
+[21:03:00 +  4.2m] stage complete: preflight
+[21:03:05 +  4.3m]   replay verified against all fold markers (held sets, row counts and positive fractions identical)
+[21:03:05 +  4.3m]   actual training draws: median positives per fold (all patients) 524; small-lesion patients 21: median 102, fraction below 100 = 0.48 -> weighted-sampling gate closed
+[21:03:06 +  4.3m]   [E0_baselines/M1_v2_cutoff] Dice-all 0.173 (0.109-0.245) | <5ml 0.010 (n=8) | >=5ml 0.233 (n=22) | abs vol err 32.5 ml [zero-pred baseline for these 30: 13.9] (signed +29.8) | ASD 18.9 mm (n=30, empty 0)
+[21:03:06 +  4.3m]   [E6_refined/self_volume_matched] Dice-all 0.194 (0.132-0.261) | <5ml 0.011 (n=8) | >=5ml 0.260 (n=22) | abs vol err 15.3 ml [zero-pred baseline for these 30: 13.9] (signed +10.0) | ASD 16.5 mm (n=30, empty 0)
+[21:03:06 +  4.3m]   [S2B_smoothing/scale_2mm__chosen_on_dev] Dice-all 0.215 (0.148-0.287) | <5ml 0.010 (n=8) | >=5ml 0.290 (n=22) | abs vol err 15.3 ml [zero-pred baseline for these 30: 13.9] (signed +10.0) | ASD 16.8 mm (n=30, empty 0)
+[21:03:06 +  4.3m] stage complete: S0_repairs
+[21:04:39 +  5.9m]   tie-rule check on the 30 test patients: shared lexsort rule vs the historical argpartition rule differ in {'raw': 0, 'smoothed': 0} cases (historical references are kept unchanged)
+[21:04:39 +  5.9m]   dev: Dice raw 0.172 -> smoothed 0.187 | small-lesion 0.02987076537066969 -> 0.035391259112031365 | predicted components 5479 -> 599 (false-positive 5133 -> 487) | detected 134 -> 122 of 641 | best-prefix 0.228 -> 0.253 | ASD 15.1 -> 15.5 mm
+[21:04:39 +  5.9m]   test: Dice raw 0.194 -> smoothed 0.215 | small-lesion 0.010859247677805276 -> 0.00978532162403187 | predicted components 2189 -> 245 (false-positive 2060 -> 202) | detected 70 -> 60 of 334 | best-prefix 0.232 -> 0.258 | ASD 16.5 -> 16.8 mm
+[21:04:41 +  5.9m]   contact sheet written for 7 predeclared development cases (private)
+[21:04:41 +  5.9m] stage complete: S1_smoothing_eval
+[21:04:44 +  6.0m]   gate closed under the replayed counts; S2 not run
+[21:04:44 +  6.0m] stage complete: S2_weighted
+[21:04:47 +  6.0m]   inner split: 55 train / 14 validation development patients; patch (48, 48, 32), stride (24, 24, 16), batch 8, selection metric val_dice_self_volume
+[21:04:55 +  6.2m]     dense volumes for 69 patients: 3.9 GB float16 (host RAM available 171.0 GB)
+[21:05:00 +  6.2m]     [inner] epoch 1: loss 1.286 [5s incl. validation]
+[21:05:20 +  6.6m]     [inner] epoch 2: loss 1.118, inner-val Dice own-volume 0.136 / incumbent-volume 0.199 (best 0.136 @ 2) [21s incl. validation]
+[21:05:20 +  6.6m]     [inner] measured: ~13 s/epoch -> up to 60 epochs ≈ 13 min if no early stop
+[21:05:25 +  6.7m]     [inner] epoch 3: loss 1.030 [5s incl. validation]
+[21:05:46 +  7.0m]     [inner] epoch 4: loss 0.977, inner-val Dice own-volume 0.161 / incumbent-volume 0.193 (best 0.161 @ 4) [20s incl. validation]
+[21:05:50 +  7.1m]     [inner] epoch 5: loss 0.925 [5s incl. validation]
+[21:06:10 +  7.4m]     [inner] epoch 6: loss 0.851, inner-val Dice own-volume 0.196 / incumbent-volume 0.207 (best 0.196 @ 6) [20s incl. validation]
+[21:06:15 +  7.5m]     [inner] epoch 7: loss 0.849 [5s incl. validation]
+[21:06:35 +  7.8m]     [inner] epoch 8: loss 0.874, inner-val Dice own-volume 0.224 / incumbent-volume 0.237 (best 0.224 @ 8) [20s incl. validation]
+[21:06:40 +  7.9m]     [inner] epoch 9: loss 0.843 [5s incl. validation]
+[21:07:01 +  8.2m]     [inner] epoch 10: loss 0.794, inner-val Dice own-volume 0.217 / incumbent-volume 0.217 (best 0.224 @ 8) [20s incl. validation]
+[21:07:05 +  8.3m]     [inner] epoch 11: loss 0.825 [5s incl. validation]
+[21:07:26 +  8.7m]     [inner] epoch 12: loss 0.827, inner-val Dice own-volume 0.221 / incumbent-volume 0.221 (best 0.224 @ 8) [20s incl. validation]
+[21:07:30 +  8.7m]     [inner] epoch 13: loss 0.763 [5s incl. validation]
+[21:07:51 +  9.1m]     [inner] epoch 14: loss 0.744, inner-val Dice own-volume 0.222 / incumbent-volume 0.214 (best 0.224 @ 8) [20s incl. validation]
+[21:07:56 +  9.2m]     [inner] epoch 15: loss 0.711 [5s incl. validation]
+[21:08:16 +  9.5m]     [inner] epoch 16: loss 0.709, inner-val Dice own-volume 0.210 / incumbent-volume 0.207 (best 0.224 @ 8) [20s incl. validation]
+[21:08:21 +  9.6m]     [inner] epoch 17: loss 0.675 [5s incl. validation]
+[21:08:41 +  9.9m]     [inner] epoch 18: loss 0.662, inner-val Dice own-volume 0.207 / incumbent-volume 0.193 (best 0.224 @ 8) [20s incl. validation]
+[21:08:41 +  9.9m]     [inner] early stop at epoch 18
+[21:08:41 +  9.9m]   inner run: best val_dice_self_volume 0.224 at epoch 8 (3.8 min)
+[21:08:50 + 10.1m]     dense volumes for 69 patients: 3.9 GB float16 (host RAM available 170.9 GB)
+[21:08:54 + 10.1m]     [final] epoch 1: loss 1.287 [5s incl. validation]
+[21:08:59 + 10.2m]     [final] epoch 2: loss 1.125 [5s incl. validation]
+[21:08:59 + 10.2m]     [final] measured: ~5 s/epoch -> up to 8 epochs ≈ 1 min if no early stop
+[21:09:04 + 10.3m]     [final] epoch 3: loss 1.012 [5s incl. validation]
+[21:09:08 + 10.4m]     [final] epoch 4: loss 1.013 [5s incl. validation]
+[21:09:13 + 10.5m]     [final] epoch 5: loss 0.954 [5s incl. validation]
+[21:09:18 + 10.5m]     [final] epoch 6: loss 0.960 [5s incl. validation]
+[21:09:22 + 10.6m]     [final] epoch 7: loss 0.894 [5s incl. validation]
+[21:09:27 + 10.7m]     [final] epoch 8: loss 0.831 [5s incl. validation]
+[21:10:13 + 11.5m]   [S3_cnn/self_volume] Dice-all 0.220 (0.151-0.297) | <5ml 0.012 (n=8) | >=5ml 0.296 (n=22) | abs vol err 38.6 ml [zero-pred baseline for these 30: 13.9] (signed +31.5) | ASD 21.0 mm (n=30, empty 0)
+[21:10:23 + 11.6m]   [S3_cnn/incumbent_volume] Dice-all 0.218 (0.154-0.289) | <5ml 0.007 (n=8) | >=5ml 0.295 (n=22) | abs vol err 15.3 ml [zero-pred baseline for these 30: 13.9] (signed +10.0) | ASD 19.1 mm (n=30, empty 0)
+[21:10:34 + 11.8m]   [S3_cnn/self_volume_smoothed2mm] Dice-all 0.226 (0.155-0.304) | <5ml 0.011 (n=8) | >=5ml 0.304 (n=22) | abs vol err 38.6 ml [zero-pred baseline for these 30: 13.9] (signed +31.5) | ASD 20.6 mm (n=30, empty 0)
+[21:10:35 + 11.8m]   answer-informed maximum over ranked prefixes for the network's ordering (test): 0.259 (small lesions 0.015) — a bound for this ordering only
+[21:10:35 + 11.8m] stage complete: S3_cnn
+[21:10:38 + 11.9m] stage complete: summary

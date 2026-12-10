@@ -1,0 +1,925 @@
+{
+ "case_mix": {
+  "age": {
+   "development": {
+    "iqr": [
+     63.0,
+     81.14520548
+    ],
+    "median": 74.0,
+    "n": 85
+   },
+   "test": {
+    "iqr": [
+     65.5,
+     81.75
+    ],
+    "median": 74.5,
+    "n": 22
+   },
+   "test_minus_development_median": {
+    "ci": [
+     -9.62739726000001,
+     8.498664381624998
+    ],
+    "difference": 0.5
+   }
+  },
+  "centre": {
+   "development": {
+    "1.0": 57,
+    "2.0": 27,
+    "nan": 1
+   },
+   "good_by_centre_development": {
+    "1.0": [
+     29,
+     57
+    ],
+    "2.0": [
+     23,
+     27
+    ],
+    "nan": [
+     0,
+     1
+    ]
+   },
+   "good_by_centre_test": {
+    "1": [
+     8,
+     15
+    ],
+    "2": [
+     6,
+     7
+    ]
+   },
+   "test_with_mrs": {
+    "1": 15,
+    "2": 7
+   }
+  },
+  "cohorts": {
+   "development": "the 85 development patients with a 3-month mRS (the outcome models' training set)",
+   "test_all": "all 25 test patients",
+   "test_with_mrs": "the 22 test patients with a 3-month mRS"
+  },
+  "correlations": {
+   "log_volume_vs_mrs_0_6": {
+    "development": {
+     "ci": [
+      0.0670140319636287,
+      0.4735713900632555
+     ],
+     "n": 85,
+     "rho": 0.2787095781157704
+    },
+    "test_with_mrs": {
+     "ci": [
+      -0.03676568711122707,
+      0.6884595451564998
+     ],
+     "n": 22,
+     "rho": 0.3804378246118927
+    }
+   },
+   "nihss_vs_log_volume": {
+    "development": {
+     "ci": [
+      0.09325602519842086,
+      0.501905504245485
+     ],
+     "n": 84,
+     "rho": 0.3095856827375623
+    },
+    "test_all": {
+     "ci": [
+      -0.27928699192057677,
+      0.6180087972781942
+     ],
+     "n": 24,
+     "rho": 0.17995685409948603
+    }
+   },
+   "nihss_vs_mrs_0_6": {
+    "development": {
+     "ci": [
+      0.19603314928791366,
+      0.5855179622983366
+     ],
+     "n": 84,
+     "rho": 0.400071788482175
+    },
+    "test_with_mrs": {
+     "ci": [
+      -0.42627534730816546,
+      0.4612918725601578
+     ],
+     "n": 21,
+     "rho": 0.02555033646819178
+    }
+   }
+  },
+  "glucose": {
+   "development": {
+    "iqr": [
+     90.89984991817143,
+     125.98966382511875
+    ],
+    "median": 108.12,
+    "n": 76
+   },
+   "test": {
+    "iqr": [
+     80.83027659978077,
+     125.85486614388512
+    ],
+    "median": 111.851143387886,
+    "n": 19
+   },
+   "test_minus_development_median": {
+    "ci": [
+     -20.533602889557145,
+     12.722498759945095
+    ],
+    "difference": 3.731143387885993
+   }
+  },
+  "good_outcome": {
+   "ci": [
+    -0.20588235294117652,
+    0.24010695187165776
+   ],
+   "development": 0.611764705882353,
+   "difference": 0.024598930481283365,
+   "test": 0.6363636363636364
+  },
+  "mrs_distribution": {
+   "development": {
+    "0": 28,
+    "1": 16,
+    "2": 8,
+    "3": 5,
+    "4": 14,
+    "5": 2,
+    "6": 12
+   },
+   "test_with_mrs": {
+    "0": 10,
+    "1": 3,
+    "2": 1,
+    "3": 3,
+    "4": 2,
+    "6": 3
+   }
+  },
+  "mrs_pre_3_or_more": {
+   "development": 10,
+   "development_good": 0,
+   "test_good": 0,
+   "test_with_mrs": 1
+  },
+  "mrs_pre_recorded": {
+   "development": 53,
+   "test_with_mrs": 13
+  },
+  "nihss": {
+   "development": {
+    "iqr": [
+     5.0,
+     16.0
+    ],
+    "median": 9.0,
+    "n": 84
+   },
+   "test": {
+    "iqr": [
+     7.0,
+     16.0
+    ],
+    "median": 12.0,
+    "n": 21
+   },
+   "test_minus_development_median": {
+    "ci": [
+     -2.5,
+     7.0
+    ],
+    "difference": 3.0
+   }
+  },
+  "nihss_above_13": {
+   "ci": [
+    -0.16666666666666669,
+    0.29761904761904756
+   ],
+   "development": 0.36904761904761907,
+   "difference": 0.05952380952380948,
+   "test": 0.42857142857142855
+  },
+  "sex": {
+   "development": {
+    "F": 41,
+    "M": 43,
+    "not recorded": 1
+   },
+   "test_all": {
+    "F": 13,
+    "M": 12
+   }
+  },
+  "size_groups": {
+   "development": {
+    "5 to 50 ml": 46,
+    "50 ml or more": 15,
+    "under 5 ml": 24
+   },
+   "test_all": {
+    "5 to 50 ml": 13,
+    "50 ml or more": 7,
+    "under 5 ml": 5
+   }
+  },
+  "true_volume_ml": {
+   "development": {
+    "iqr": [
+     4.44,
+     37.472
+    ],
+    "median": 13.368,
+    "n": 85
+   },
+   "test_all": {
+    "iqr": [
+     8.384,
+     52.944
+    ],
+    "median": 13.816,
+    "n": 25
+   },
+   "test_minus_development_median": {
+    "ci": [
+     -5.527999999999999,
+     29.384
+    ],
+    "difference": 0.4480000000000004
+   },
+   "test_with_mrs": {
+    "iqr": [
+     7.622,
+     41.902
+    ],
+    "median": 11.84,
+    "n": 22
+   }
+  }
+ },
+ "checks": {
+  "F3 reproduction: every recipe's mean Dice equals results.json (from the per-patient file)": {
+   "failed": 0,
+   "passed": 19
+  },
+  "F3 reproduction: marked voxels, true positives and true voxels recomputed from the sealed masks equal the per-patient file (integers)": {
+   "failed": 0,
+   "passed": 75
+  },
+  "F3 reproduction: mean lesion F1 recomputed from the masks equals results.json": {
+   "failed": 0,
+   "passed": 2
+  },
+  "F3 reproduction: the primary change and better/worse/tied counts": {
+   "failed": 0,
+   "passed": 1
+  },
+  "F3: results.json is the recorded F3 result (results SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "F3: the receipt belongs to this seal and this result": {
+   "failed": 0,
+   "passed": 1
+  },
+  "case figures: the plain CT exists": {
+   "failed": 0,
+   "passed": 25
+  },
+  "development reproduction: recomputed out-of-fold AUC and 0-6 MAE equal the development report exactly": {
+   "failed": 0,
+   "passed": 3
+  },
+  "development: the feature table is the 85-patient outcome cohort the models were trained on": {
+   "failed": 0,
+   "passed": 1
+  },
+  "lesions: each follow-up lesion is the file F3 scored": {
+   "failed": 0,
+   "passed": 25
+  },
+  "models: each model file matches the receipt": {
+   "failed": 0,
+   "passed": 4
+  },
+  "models: the models receipt is the one the outcome stage used": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome reproduction: AUC, Brier and 0-6 MAE equal results.json": {
+   "failed": 0,
+   "passed": 5
+  },
+  "outcome reproduction: patients with an mRS, good outcomes and location availability": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: results.json is the recorded test_outcome result (results SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: the blinded review is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: the per-patient file lists the predicted patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: the receipt belongs to this seal and this result": {
+   "failed": 0,
+   "passed": 1
+  },
+  "privacy: the per-case table has no patient identifier": {
+   "failed": 0,
+   "passed": 1
+  },
+  "privacy: the summary has no patient identifier": {
+   "failed": 0,
+   "passed": 1
+  },
+  "pseudonyms: the key covers exactly the predicted patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rehearsal reproduction: the 40 development patients' mean Dice equals the rehearsal report": {
+   "failed": 0,
+   "passed": 2
+  },
+  "seal: each mask file matches the manifest": {
+   "failed": 0,
+   "passed": 25
+  },
+  "seal: the F2 manifest is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "deck_sample": [
+  "T10",
+  "T13",
+  "T03",
+  "T08",
+  "T19",
+  "T24"
+ ],
+ "follow_up_dwi_missing": 25,
+ "inputs_verified": {
+  "f3_results_sha256": "d589a26e9d248d38bc9d52bbf09e89aa1d45944e0f7cc36426698f49625e3980",
+  "manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8",
+  "outcome_results_sha256": "566699bacda11e5850cc15c7b5b49e2b161b2c75405857974ab8c430f2a1e0db",
+  "test_review_sha256": "89ce223cb0447bc06f21d6f0fdea2a40b3b922edc7dda3c4ee912787136d28f5"
+ },
+ "intervals": "95% percentile bootstrap, 2000 resamples, seed 0 (class-stratified for AUC; independent cohorts for development-test differences)",
+ "notebook": "test-case-review-r1b",
+ "outcome": {
+  "A3_by_stratum": {
+   "development": {
+    "NIHSS <= 13": {
+     "auc": 0.6788461538461539,
+     "calibration_in_the_large": 0.05725885396281927,
+     "ci": [
+      0.47110576923076924,
+      0.8711538461538461
+     ],
+     "good": 40,
+     "mae_0_6": 1.2264150943396226,
+     "mean_p_good": 0.6974581271692563,
+     "n": 53,
+     "observed_good": 0.7547169811320755
+    },
+    "NIHSS > 13": {
+     "auc": 0.5863636363636364,
+     "calibration_in_the_large": -0.11969367625758481,
+     "ci": [
+      0.36363636363636365,
+      0.7909090909090909
+     ],
+     "good": 11,
+     "mae_0_6": 1.5161290322580645,
+     "mean_p_good": 0.4745323859350042,
+     "n": 31,
+     "observed_good": 0.3548387096774194
+    },
+    "NIHSS not recorded": {
+     "auc": null,
+     "calibration_in_the_large": 0.3509079265877514,
+     "ci": null,
+     "good": 1,
+     "mae_0_6": 2.0,
+     "mean_p_good": 0.6490920734122486,
+     "n": 1,
+     "note": "not computed (fewer than 3 patients in a class)",
+     "observed_good": 1.0
+    },
+    "all": {
+     "auc": 0.7505827505827506,
+     "calibration_in_the_large": -0.003822079733740602,
+     "ci": [
+      0.6293706293706294,
+      0.8578088578088577
+     ],
+     "good": 52,
+     "mae_0_6": 1.3411764705882352,
+     "mean_p_good": 0.6155867856160936,
+     "n": 85,
+     "observed_good": 0.611764705882353
+    },
+    "pre-stroke mRS 3 or more removed (subset)": {
+     "auc": 0.6555183946488294,
+     "calibration_in_the_large": 0.027798621222949182,
+     "ci": [
+      0.5016722408026756,
+      0.8001672240802675
+     ],
+     "good": 52,
+     "mae_0_6": 1.3866666666666667,
+     "mean_p_good": 0.6655347121103842,
+     "n": 75,
+     "observed_good": 0.6933333333333334
+    }
+   },
+   "test": {
+    "NIHSS <= 13": {
+     "auc": 0.6,
+     "calibration_in_the_large": -0.0905777605970064,
+     "ci": [
+      0.2571428571428571,
+      0.9142857142857143
+     ],
+     "good": 7,
+     "mae_0_6": 1.75,
+     "mean_p_good": 0.6739110939303398,
+     "n": 12,
+     "observed_good": 0.5833333333333334
+    },
+    "NIHSS > 13": {
+     "auc": 0.5555555555555556,
+     "calibration_in_the_large": 0.060380734238976386,
+     "ci": [
+      0.16666666666666666,
+      1.0
+     ],
+     "good": 6,
+     "mae_0_6": 2.0,
+     "mean_p_good": 0.6062859324276902,
+     "n": 9,
+     "observed_good": 0.6666666666666666
+    },
+    "NIHSS not recorded": {
+     "auc": null,
+     "calibration_in_the_large": 0.5092271591771199,
+     "ci": null,
+     "good": 1,
+     "mae_0_6": 3.0,
+     "mean_p_good": 0.4907728408228801,
+     "n": 1,
+     "note": "not computed (fewer than 3 patients in a class)",
+     "observed_good": 1.0
+    },
+    "all": {
+     "auc": 0.5535714285714286,
+     "calibration_in_the_large": -0.001558152719825845,
+     "ci": [
+      0.2857142857142857,
+      0.8035714285714286
+     ],
+     "good": 14,
+     "mae_0_6": 1.9090909090909092,
+     "mean_p_good": 0.6379217890834622,
+     "n": 22,
+     "observed_good": 0.6363636363636364
+    },
+    "pre-stroke mRS 3 or more removed (subset)": {
+     "auc": 0.489795918367347,
+     "calibration_in_the_large": 0.013020547146214034,
+     "ci": [
+      0.23469387755102045,
+      0.7448979591836734
+     ],
+     "good": 14,
+     "mae_0_6": 1.9047619047619047,
+     "mean_p_good": 0.6536461195204526,
+     "n": 21,
+     "observed_good": 0.6666666666666666
+    }
+   }
+  },
+  "A3_by_true_outcome_band": {
+   "development": {
+    "mRS 0-2": {
+     "mae_0_6": 1.0192307692307692,
+     "mean_expected_mrs": 1.580958922043931,
+     "mean_p_good": 0.6853641413556211,
+     "n": 52
+    },
+    "mRS 3-4": {
+     "mae_0_6": 1.5263157894736843,
+     "mean_expected_mrs": 2.58330646154439,
+     "mean_p_good": 0.5625024109045602,
+     "n": 19
+    },
+    "mRS 5-6": {
+     "mae_0_6": 2.2857142857142856,
+     "mean_expected_mrs": 3.5069895176387456,
+     "mean_p_good": 0.4284568299777873,
+     "n": 14
+    }
+   },
+   "test": {
+    "mRS 0-2": {
+     "mae_0_6": 1.5,
+     "mean_expected_mrs": 1.806723208457855,
+     "mean_p_good": 0.6503209535212086,
+     "n": 14
+    },
+    "mRS 3-4": {
+     "mae_0_6": 2.0,
+     "mean_expected_mrs": 2.000140493000645,
+     "mean_p_good": 0.6326116443503778,
+     "n": 5
+    },
+    "mRS 5-6": {
+     "mae_0_6": 3.6666666666666665,
+     "mean_expected_mrs": 2.1387049376136535,
+     "mean_p_good": 0.5889092629291203,
+     "n": 3
+    }
+   }
+  },
+  "A3_spread_sd_of_logit_p_good": {
+   "development": 0.943580566508624,
+   "note": "descriptive only: AUC depends on the ordering of predictions, so a narrower spread does not by itself lower it",
+   "test": 0.5647668257195798
+  },
+  "AL_vs_A3": {
+   "development_auc": [
+    0.7505827505827506,
+    0.7086247086247087
+   ],
+   "test_auc": [
+    0.5535714285714286,
+    0.4821428571428571
+   ],
+   "test_median_abs_change_p_good_location_available": 0.033286751925469815,
+   "test_median_abs_change_p_good_location_imputed": 0.012606945062784813,
+   "test_moved_away": 13,
+   "test_moved_towards_truth": 9
+  },
+  "good_outcome_by_size_group": {
+   "development": {
+    "5 to 50 ml": [
+     29,
+     46
+    ],
+    "50 ml or more": [
+     5,
+     15
+    ],
+    "under 5 ml": [
+     18,
+     24
+    ]
+   },
+   "test": {
+    "5 to 50 ml": [
+     9,
+     12
+    ],
+    "50 ml or more": [
+     2,
+     5
+    ],
+    "under 5 ml": [
+     3,
+     5
+    ]
+   }
+  },
+  "note": "development = out-of-fold predictions of the 85 (recomputed and checked against the development report); test = the frozen models on the 22 test patients with an mRS",
+  "strata_note": "strata are subsets of the same predictions (development: out-of-fold); nothing is refitted. 'pre-stroke mRS 3 or more removed (subset)' is therefore not the refitted S1 sensitivity analysis (A3 AUC 0.63 in development) and is not expected to reproduce it. The NIHSS 13 cut (the development tree's 13.5 split for integer NIHSS) is exploratory.",
+  "univariable_auc_for_good_outcome": {
+   "age": {
+    "development": {
+     "auc": 0.6928904428904429,
+     "ci": [
+      0.5728146853146853,
+      0.8100305944055944
+     ],
+     "good": 52,
+     "n": 85
+    },
+    "test": {
+     "auc": 0.5982142857142857,
+     "ci": [
+      0.3482142857142857,
+      0.8571428571428571
+     ],
+     "good": 14,
+     "n": 22
+    }
+   },
+   "glucose": {
+    "development": {
+     "auc": 0.543010752688172,
+     "ci": [
+      0.4024910394265232,
+      0.67171146953405
+     ],
+     "good": 45,
+     "n": 76
+    },
+    "test": {
+     "auc": 0.5705128205128205,
+     "ci": [
+      0.2692307692307693,
+      0.8592948717948701
+     ],
+     "good": 13,
+     "n": 19
+    }
+   },
+   "log_true_vol": {
+    "development": {
+     "auc": 0.6488927738927739,
+     "ci": [
+      0.5279428904428903,
+      0.7628205128205128
+     ],
+     "good": 52,
+     "n": 85
+    },
+    "test": {
+     "auc": 0.6785714285714286,
+     "ci": [
+      0.41941964285714284,
+      0.9196428571428571
+     ],
+     "good": 14,
+     "n": 22
+    }
+   },
+   "mrs_pre": {
+    "development": {
+     "auc": 0.7464285714285714,
+     "ci": [
+      0.6228214285714286,
+      0.8621607142857143
+     ],
+     "good": 28,
+     "n": 53
+    },
+    "test": {
+     "auc": 0.5952380952380952,
+     "ci": [
+      0.35714285714285715,
+      0.8333333333333334
+     ],
+     "good": 7,
+     "n": 13
+    }
+   },
+   "nihss": {
+    "development": {
+     "auc": 0.7192513368983957,
+     "ci": [
+      0.6102198455139632,
+      0.824725193107546
+     ],
+     "good": 51,
+     "n": 84
+    },
+    "test": {
+     "auc": 0.4951923076923077,
+     "ci": [
+      0.2355769230769231,
+      0.7692307692307692
+     ],
+     "good": 13,
+     "n": 21
+    }
+   },
+   "note": "each variable alone, higher value scored as worse (sign flipped), on patients with the value recorded"
+  }
+ },
+ "segmentation": {
+  "E6_minus_A1_by_size_group": {
+   "5 to 50 ml": {
+    "development": 0.06301536740305215,
+    "test": 0.0029040891117770137
+   },
+   "50 ml or more": {
+    "development": 0.01941300509990486,
+    "test": 0.025235153668145795
+   },
+   "under 5 ml": {
+    "development": 0.01680572321138161,
+    "test": -0.0022883295194508157
+   }
+  },
+  "interpretation": "descriptive. The within-group part also contains size differences remaining inside the broad groups, other patient differences, the different training-set sizes (about 80 vs 99) and development selection; it is not a measure of improved modelling alone.",
+  "note": "development = the 40 rehearsal patients (folds 0-1, models trained without them, selection-informed); test = the 25 held-out patients (models trained on all 99)",
+  "recipes": {
+   "A1 alone": {
+    "by_size_group": {
+     "5 to 50 ml": {
+      "development": {
+       "mean_dice": 0.24514000165257852,
+       "median_ml": 13.708,
+       "n": 24
+      },
+      "test": {
+       "mean_dice": 0.37792386186745486,
+       "median_ml": 12.576,
+       "n": 13
+      }
+     },
+     "50 ml or more": {
+      "development": {
+       "mean_dice": 0.41092607319528374,
+       "median_ml": 109.372,
+       "n": 6
+      },
+      "test": {
+       "mean_dice": 0.39848595941518866,
+       "median_ml": 78.392,
+       "n": 7
+      }
+     },
+     "under 5 ml": {
+      "development": {
+       "mean_dice": 0.12159576402192049,
+       "median_ml": 3.1799999999999997,
+       "n": 10
+      },
+      "test": {
+       "mean_dice": 0.10822747731524832,
+       "median_ml": 1.064,
+       "n": 5
+      }
+     }
+    },
+    "decomposition": {
+     "mix": 0.02194364654545017,
+     "mix_ci": [
+      -0.033475952840163734,
+      0.08495857047516339
+     ],
+     "resamples_with_an_empty_group": 10,
+     "test_standardised_to_development_mix": 0.31358408036156327,
+     "total": 0.09062011929405925,
+     "total_ci": [
+      -0.02805321160974476,
+      0.21762194363503318
+     ],
+     "within_group": 0.06867647274860905,
+     "within_group_ci": [
+      -0.041804513529237905,
+      0.1900363744920698
+     ]
+    },
+    "dice_vs_log_volume_rho": {
+     "development": {
+      "ci": [
+       0.33793034185492876,
+       0.7248932806059472
+      ],
+      "n": 40,
+      "rho": 0.5681249312172398
+     },
+     "test": {
+      "ci": [
+       0.030853586620784388,
+       0.7359528516395341
+      ],
+      "n": 25,
+      "rho": 0.4304674055393457
+     }
+    },
+    "mean_dice": {
+     "development": 0.2391218529763198,
+     "test": 0.32974197227037905
+    },
+    "model_adjusted_test_minus_development": {
+     "ci": [
+      -0.028744934485645173,
+      0.18962246586985881
+     ],
+     "dice_per_unit_log_volume": 0.09404531931792814,
+     "difference": 0.07743487088635378,
+     "note": "descriptive: OLS of Dice on log(1 + ml) with a common linear slope plus a test indicator; a model-adjusted difference, not a removal of every size effect"
+    }
+   },
+   "E6": {
+    "by_size_group": {
+     "5 to 50 ml": {
+      "development": {
+       "mean_dice": 0.3081553690556307,
+       "median_ml": 13.708,
+       "n": 24
+      },
+      "test": {
+       "mean_dice": 0.38082795097923194,
+       "median_ml": 12.576,
+       "n": 13
+      }
+     },
+     "50 ml or more": {
+      "development": {
+       "mean_dice": 0.4303390782951886,
+       "median_ml": 109.372,
+       "n": 6
+      },
+      "test": {
+       "mean_dice": 0.4237211130833344,
+       "median_ml": 78.392,
+       "n": 7
+      }
+     },
+     "under 5 ml": {
+      "development": {
+       "mean_dice": 0.13840148723330212,
+       "median_ml": 3.1799999999999997,
+       "n": 10
+      },
+      "test": {
+       "mean_dice": 0.1059391477957975,
+       "median_ml": 1.064,
+       "n": 5
+      }
+     }
+    },
+    "decomposition": {
+     "mix": 0.021846063762482028,
+     "mix_ci": [
+      -0.03588684372819785,
+      0.0861010502108635
+     ],
+     "resamples_with_an_empty_group": 10,
+     "test_standardised_to_development_mix": 0.3185397244989887,
+     "total": 0.05381582074571145,
+     "total_ci": [
+      -0.061582167053259515,
+      0.17906387372825602
+     ],
+     "within_group": 0.03196975698322954,
+     "within_group_ci": [
+      -0.07283649594376818,
+      0.14464493458240324
+     ]
+    },
+    "dice_vs_log_volume_rho": {
+     "development": {
+      "ci": [
+       0.3903110976821669,
+       0.7914617155740573
+      ],
+      "n": 40,
+      "rho": 0.6368796322356695
+     },
+     "test": {
+      "ci": [
+       0.03932432432432433,
+       0.7460350976795525
+      ],
+      "n": 25,
+      "rho": 0.4404693291711803
+     }
+    },
+    "mean_dice": {
+     "development": 0.28404445498598224,
+     "test": 0.3378602757316937
+    },
+    "model_adjusted_test_minus_development": {
+     "ci": [
+      -0.06187309312590415,
+      0.14940651289804113
+     ],
+     "dice_per_unit_log_volume": 0.09746363086065804,
+     "difference": 0.040151321619812955,
+     "note": "descriptive: OLS of Dice on log(1 + ml) with a common linear slope plus a test indicator; a model-adjusted difference, not a removal of every size effect"
+    }
+   }
+  }
+ },
+ "status": "POST HOC and EXPLORATORY: these questions were asked after the held-out results were seen; nothing here changes the frozen F3 or test_outcome results",
+ "warnings": []
+}

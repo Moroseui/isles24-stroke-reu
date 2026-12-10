@@ -1,0 +1,149 @@
+{
+ "notebook_version": "amount-r2",
+ "all_checks_passed": true,
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed growth-front r2 run is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: every required saved file exists": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: result files found": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: every table row matches the run's saved identity": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: one row per development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "folds: each patient's table fold matches the saved partition": {
+   "passed": 1,
+   "failed": 0
+  },
+  "Sprint 14: one saved primary row per patient for each reproduced ranking": {
+   "passed": 3,
+   "failed": 0
+  },
+  "growth r2: one saved row per patient for the average ranking at this amount": {
+   "passed": 2,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: one finite feature row per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: true infarct volume matches the saved tree table": {
+   "passed": 99,
+   "failed": 0
+  },
+  "identity: tree scores belong to the Sprint 8 run and hold exactly the fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "scores: one finite tree score per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: reused nnU-Net probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 99,
+   "failed": 0
+  },
+  "masks: identity, fold and grid match": {
+   "passed": 99,
+   "failed": 0
+  },
+  "tree: saved mask reproduces the saved Dice and volume": {
+   "passed": 99,
+   "failed": 0
+  },
+  "curves: Dice read from the cumulative curve equals Dice of the explicitly built mask": {
+   "passed": 594,
+   "failed": 0
+  },
+  "reproduction: Dice at the tree / summed-probability / true amount equals Sprint 14 or growth r2 for this patient": {
+   "passed": 396,
+   "failed": 0
+  },
+  "clinical: the clinical CSV folder was found": {
+   "passed": 1,
+   "failed": 0
+  },
+  "model: no input column is derived from the outcome": {
+   "passed": 1,
+   "failed": 0
+  },
+  "folds: no test patient is used for fitting or tuning": {
+   "passed": 5,
+   "failed": 0
+  },
+  "folds: test patients' true volumes do not influence their own predictions": {
+   "passed": 1,
+   "failed": 0
+  },
+  "model: one finite prediction per patient": {
+   "passed": 3,
+   "failed": 0
+  },
+  "amounts: every scored mask lies within the region, and clipping is recorded exactly when the requested amount exceeded it": {
+   "passed": 1,
+   "failed": 0
+  }
+ },
+ "note": "every check stops the notebook on its first failure, so a saved summary means every listed check passed",
+ "probability_cache": {
+  "reused (Sprint 13a cache)": 99,
+  "reused (Sprint 14 cache)": 0,
+  "rebuilt from source": 0
+ },
+ "reproduction_reference": {
+  "sprint14": "sprint14_test1_per_patient_PRIVATE.csv",
+  "growth_r2_run": "20261017-054517"
+ },
+ "warnings_by_category": {}
+}

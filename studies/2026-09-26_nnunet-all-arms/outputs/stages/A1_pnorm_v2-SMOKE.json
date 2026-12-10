@@ -1,0 +1,77 @@
+{
+ "arm": "A1_pnorm_v2",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "4e5ba87aa6",
+ "plans_digest": "1d47f9a0dd9d",
+ "recipe": "N_ct_maps_cta_pnorm",
+ "folds": [
+  0
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A1_pnorm_v2-SMOKE",
+ "checks": {
+  "folds_scored": true,
+  "recovery_test": true,
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "105a9ae3ee",
+   "plans_digest": "3f10c38771b9"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 36.05,
+  "peak_gpu_gb": 7.720703125,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.003412003317790801,
+    "median_clip_high": 0.0956058774307465,
+    "median_sd": 0.22702669352293015,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.13474990554901276,
+    "median_clip_high": 0.0628480010848166,
+    "median_sd": 0.25703245401382446,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.19752129512888023,
+    "median_clip_high": 0.05504980112903686,
+    "median_sd": 0.27023810148239136,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.22677433564018484,
+    "median_clip_high": 0.005110835052758434,
+    "median_sd": 0.2536027729511261,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.27813239450721444,
+    "median_clip_high": 0.08250739774836631,
+    "median_sd": 0.3041515499353409,
+    "patients_over_98pct_clipped": 0
+   },
+   "cta": {
+    "median_clip_low": 0.012860822305912633,
+    "median_clip_high": 0.10171525602075243,
+    "median_sd": 0.24413950741291046,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately"
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-09-26T04:40:57.914705"
+}

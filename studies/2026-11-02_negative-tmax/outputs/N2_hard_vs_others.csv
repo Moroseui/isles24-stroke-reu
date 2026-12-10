@@ -1,0 +1,11 @@
+measure,hard_n,hard_median,others_n,others_median,median_difference,ci95
+tmax_negative_share,17,0.289,81,0.267,0.022,"[-0.012, 0.055]"
+infarct_share_negative_tmax,17,0.014,81,0.049,-0.035,"[-0.066, 0.066]"
+inbrain_infarct_share_in_negative_tmax,17,0.014,81,0.049,-0.035,"[-0.067, 0.069]"
+infarct_negative_enrichment,17,0.043,81,0.231,-0.189,"[-0.259, 0.228]"
+infarct_share_tmax_0_to_6,17,0.536,81,0.325,0.21,"[0.054, 0.504]"
+infarct_share_tmax_over_6,17,0.213,81,0.56,-0.347,"[-0.521, -0.114]"
+inmask_infarct_share_outside_both_regions,16,0.716,81,0.346,0.37,"[0.124, 0.552]"
+inmask_infarct_share_outside_both_and_native_negative,16,0.007,81,0.023,-0.015,"[-0.025, 0.007]"
+inmask_infarct_share_outside_both_and_not_negative,16,0.629,81,0.269,0.36,"[0.17, 0.552]"
+infarct_outside_eligible_mask_and_negative_share_2mm,17,0.0,81,0.02,-0.02,"[-0.027, 0.063]"

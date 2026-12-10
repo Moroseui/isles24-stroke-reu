@@ -1,0 +1,7 @@
+ensemble,voxels,n_voxels,ensemble error (per 1000 voxels),average member error,best member error,best member,spread (= average member error - ensemble error),spread as share of average member error
+"E_3 = mean(A1, A1_repeat, A1_bigspec)",non-infarct,5717459,4.148,5.026,4.505,A1_bigspec,0.879,0.175
+"E_3 = mean(A1, A1_repeat, A1_bigspec)",true infarct,135943,635.029,656.676,652.994,A1_bigspec,21.647,0.033
+"E_plain = mean(A1, A1_repeat)",non-infarct,5717459,4.735,5.287,5.181,A1,0.551,0.104
+"E_plain = mean(A1, A1_repeat)",true infarct,135943,649.123,658.516,655.897,A1_repeat,9.393,0.014
+"E_spec = mean(A1, A1_bigspec)",non-infarct,5717459,4.125,4.843,4.505,A1_bigspec,0.719,0.148
+"E_spec = mean(A1, A1_bigspec)",true infarct,135943,637.058,657.065,652.994,A1_bigspec,20.007,0.03

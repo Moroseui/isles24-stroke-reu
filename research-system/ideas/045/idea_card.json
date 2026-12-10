@@ -1,0 +1,117 @@
+{
+  "id": "isles24-scout-006-c01",
+  "track": "wide",
+  "search_mode": "C",
+  "design_template": "conditional-observational",
+  "title": "Did tissue composition create idea-023's sign reversal?",
+  "parent_ids": [
+    "idea-023"
+  ],
+  "kernel_provenance": "Operator-authored successor grounded in idea-023's ratified interpretation and cross-family-approved confer q0002. Critique and debate narrowed it to the already-imported attenuation-audit attribution analysis.",
+  "deliverable_original": "Within viable-attenuation tissue at matched relative CBF, the joint CBV/MTT coordinate shows a directionally stable, precision-bounded final-infarct association across all three within-patient flow bands -- establishing, or decisively refusing, the Stage-0 prerequisite that idea-023's untissued operationalization could not test cleanly.",
+  "question": "Does per-patient Q1-minus-Q4 NCCT median-attenuation imbalance account for idea-023's opposite-signed mean final-infarct contrasts in flow bands 2 and 3?",
+  "deliverable_sentence": "Idea-023's opposite-signed band-2 and band-3 final-infarct contrasts are associated with Q1-versus-Q4 NCCT median-attenuation imbalance, consistent with tissue composition contributing to the reversal.",
+  "scientific_uncertainty": "The parent census found a negative mean contrast in band 2 and a positive mean contrast in band 3. Its label-blind audit documented Q1-versus-Q4 attenuation differences in some patients, but no governed cohort analysis tested whether those differences track the per-patient outcome contrast in the reversal bands.",
+  "mechanism": "Q1 and Q4 cells may contain different mixtures of normal-appearing brain, early ischemic hypodensity, and partial-volume CSF. This mixture changes NCCT attenuation and may change final-infarct membership independently of the joint CBV/MTT coordinate. Median-HU imbalance is an image-computable composition proxy, not a certified viability measurement.",
+  "keystone_prerequisite": "The imported take-13 bundle contains joinable, unique patient-by-band Q1 and Q4 median-HU measurements and corresponding per-patient final-infarct contrast d values for bands 2 and 3.",
+  "keystone_status": "INSPECTED_TRUE",
+  "keystone_evidence": "Direct inspection recorded in critique.md and keystone_screen.md: bin_tissue_audit.csv contains 594 rows (99 cases x 3 bands x 2 cells) with case_id, stratum, style_group, and median_hu; per_patient.csv contains corresponding case-band d values. Stage 0 must still verify uniqueness and join cardinality before estimation.",
+  "keystone_residual_assumption": "If I have only verified the nearest checkable thing, what am I still assuming? I am assuming Q1-minus-Q4 median HU is sufficiently sensitive to test this tissue-composition explanation. Therefore a negative is limited to this measured explanation and cannot exclude all tissue-composition effects.",
+  "X_measurement": "For each patient and flow band, X is Q1 median NCCT HU minus Q4 median NCCT HU from bin_tissue_audit.csv. The outcome-side quantity is the frozen per-case d from per_patient.csv. No human annotation, new image processing, thresholded viability label, or model probe is required.",
+  "rung": "Rung 0 attribution study. It tests whether a measurable tissue-composition proxy explains the parent reversal; it does not establish model use. Any Rung-1 model-use intervention requires a separate candidate and approval.",
+  "smallest_decisive_experiment": "Join the frozen audit and per-patient tables by case and band; analyze bands 2 and 3 only. Fit the prespecified equal-patient linear model d = band + HU_imbalance + band-by-HU_imbalance; report band-specific slopes with patient-bootstrap intervals and adjusted band contrasts at pooled zero imbalance. Support requires a directionally compatible association plus loss of the opposite-signed adjusted band pattern. If the adjusted band-2 and band-3 contrasts remain opposite-signed with bootstrap intervals excluding zero, median-HU adjustment decisively fails to explain the reversal. Other outcomes are sensitivity-limited. Band 1 and nonlinear fits are exploratory.",
+  "analysis_sequence": "Removed: the NCCT window, Phase-S recalibration, planted-effect simulation, post-gate floors, restaging, and tissue-gated census. The sole pre-analysis gate requires exactly 99 cases in each primary band, one Q1 and Q4 row and one d row per case-band, and finite derived values. Failure is a data-integrity stop, not a negative.",
+  "anticipated_negative": {
+    "classification": "Decisive for the measured explanation",
+    "meaning": "If the adjusted band-2 and band-3 contrasts remain opposite-signed with patient-bootstrap intervals excluding zero, median-HU adjustment decisively fails to explain the parent reversal in these 99 cases. A merely nonsignificant slope or imprecise adjusted contrast is sensitivity-limited. No result rejects unmeasured tissue composition, CBV/MTT biology, or effects elsewhere, and no new census is authorized."
+  },
+  "standing_confounds_addressed": "Patient positioning, habitus, referral, site, scanner, vendor, protocol, and reconstruction are held constant within each case-level comparison but limit transportability. Report-label leakage does not apply because d derives from final-infarct masks. Remaining alternatives are partial-volume CSF versus ischemic hypodensity, nonlinear effects missed by median HU, and common dependence of HU imbalance and d on stroke severity.",
+  "claim_identifiability": {
+    "positive": "Identifies an association between the independently computed attenuation imbalance and parent contrast, and whether adjustment removes the cross-band reversal; it does not prove causation.",
+    "negative": "Rules out the specific median-HU imbalance explanation at achieved precision, not other tissue-composition measurements.",
+    "alternatives": [
+      "Stroke severity could jointly cause attenuation imbalance and d; not ruled out.",
+      "CSF partial volume and early ischemic hypodensity can produce similar HU shifts; not separated.",
+      "Single-cohort acquisition and referral factors limit transportability, although they cannot directly explain within-case Q1-versus-Q4 differences."
+    ]
+  },
+  "confirmatory_separation": "This is exploratory successor-design evidence because the 99-case outcomes were opened in the parent study. Model form, primary bands, and interpretation rule are frozen before the new aggregate. The 49 reserved cases remain untouched. Any later census or model-use study needs a new contract.",
+  "prohibited_conclusions": [
+    "Do not call median NCCT attenuation a validated viability label.",
+    "Do not claim attenuation imbalance causes the reversal.",
+    "Do not claim model use; no model is probed.",
+    "Do not generalize beyond the 99 analyzed cases and released pipeline.",
+    "Do not interpret a negative as absence of all tissue-composition effects.",
+    "Do not authorize the removed tissue-gated census."
+  ],
+  "dies_like_prior": "No annotation-provenance failure applies because X is computed from released NCCT audit values and d from frozen masks without reader judgment. The real keystone is joinable row-level measurements, avoiding the wrong-keystone error. The card avoids idea-009/016's broad identifiability failure by limiting conclusions to measured attenuation imbalance and retaining severity and tissue-type alternatives. It is not circular: admission NCCT supplies X and later final infarct supplies d, though association is not causation.",
+  "closest_prior_work": "Idea-023's completed census and label-blind NCCT audit produced both input tables but did not analyze their relationship. Alzahrani et al. 2023 (PMCID PMC9855746) supports caution that early NCCT attenuation does not cleanly distinguish reversible from irreversible injury; it does not validate this proxy. No novelty claim is made.",
+  "existing_legwork": "The imported take-13 bundle already contains bin_tissue_audit.csv, per_patient.csv, the frozen census split, and exclusions. Ninety-nine cases were analyzed; 49 reserved cases remain untouched. No new data, threshold, simulation, or GPU is needed.",
+  "verified_facts": [
+    "bin_tissue_audit.csv has 594 rows: 99 cases x 3 bands x 2 cells.",
+    "per_patient.csv contains per-case, per-band d values.",
+    "Parent mean contrasts were negative in band 2 and positive in band 3, with both bootstrap intervals excluding zero.",
+    "Audit and outcome tables cover the same frozen analyzed cohort."
+  ],
+  "unverified_claims": [
+    "Aggregate association between Q1-minus-Q4 median HU and d in bands 2 and 3.",
+    "Whether adjustment removes the opposite-signed band pattern.",
+    "Whether median HU captures the relevant composition difference."
+  ],
+  "data_and_compute": "Public ISLES'24 release and already-imported idea-023 tables only. CPU tabular analysis; no DUA, new labels, image download, or GPU.",
+  "scores": {
+    "clarity": {
+      "value": 5,
+      "why": "One frozen two-band attribution question with named inputs and outputs."
+    },
+    "identifiability": {
+      "value": 3,
+      "why": "Tests whether measured HU imbalance accounts for the reversal but cannot establish causation or separate hypodensity from CSF."
+    },
+    "medical_relevance": {
+      "value": 3,
+      "why": "Determines whether the parent hemodynamic result was plausibly distorted by visible tissue composition."
+    },
+    "interest": {
+      "value": 4,
+      "why": "May explain a puzzling opposite-sign result using a prospectively collected audit."
+    },
+    "prior_legwork": {
+      "value": 5,
+      "why": "Both frozen tables and parent interpretation are imported and reviewed."
+    },
+    "feasibility": {
+      "value": 5,
+      "why": "Keystone inputs were inspected; analysis is a small local CPU join."
+    },
+    "data_readiness": {
+      "value": 5,
+      "why": "All required rows are local in the imported bundle."
+    },
+    "evaluation_readiness": {
+      "value": 4,
+      "why": "Primary bands, model, bootstrap unit, and interpretation rule are specified."
+    },
+    "negative_result_value": {
+      "value": 4,
+      "why": "Rejects the specific explanation and prevents an unjustified rerun while remaining bounded to this proxy."
+    },
+    "novelty_confidence": {
+      "value": 2,
+      "why": "No systematic novelty audit supports a broader claim; value is completion of the parent audit."
+    },
+    "regret": {
+      "value": 4,
+      "why": "Cheap analysis can prevent another expensive operationalization."
+    },
+    "mechanism_clarity": {
+      "value": 4,
+      "why": "Suspected quantity is Q1-versus-Q4 median NCCT attenuation imbalance within matched-flow bands."
+    }
+  },
+  "mode_c_priority_score": 3.7,
+  "related_ideas": [
+    "idea-046 (successor: reversal carriers + clinical join)",
+    "idea-047 (successor: keystone-ten clinical characterization)"
+  ]
+}

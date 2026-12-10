@@ -1,0 +1,19 @@
+ranking,amount rule,mean Dice (95% CI),"mean Dice, patients with infarct","median abs. volume error, ml","median signed volume error, ml",mean |log volume error|,Spearman with true volume,median false-positive ml,empty masks,clipped to the region
+average (primary),tree's amount (PRIMARY comparator),0.247 (0.203 to 0.294),0.25,16.4,8.2,1.068,0.443,15.8,0,0
+average (primary),summed probability,0.249 (0.204 to 0.298),0.252,9.8,1.5,0.891,0.526,9.0,0,0
+average (primary),geometric mean of T and S,0.249 (0.204 to 0.297),0.251,13.2,5.0,0.956,0.493,11.8,0,0
+average (primary),low-relative-CBF volume proxy,0.242 (0.198 to 0.289),0.245,55.3,53.4,1.801,0.263,60.1,0,0
+average (primary),LEARNED: clinical + imaging (primary),0.201 (0.165 to 0.238),0.203,10.0,-0.9,1.097,0.24,8.2,0,0
+average (primary),learned: NIHSS only,0.200 (0.165 to 0.236),0.202,10.9,0.9,1.104,0.296,8.5,0,0
+average (primary),learned: imaging only,0.193 (0.159 to 0.229),0.195,11.6,-0.8,1.151,0.067,9.3,0,0
+average (primary),"true amount (context, outcome-informed)",0.305 (0.254 to 0.362),0.298,0.0,0.0,0.0,1.0,8.1,1,0
+average (primary),"Dice-optimal amount (context, outcome-informed)",0.331 (0.281 to 0.385),0.324,14.3,10.0,1.1,0.479,27.1,2,0
+nnU-Net (descriptive),tree's amount (PRIMARY comparator),0.237 (0.193 to 0.281),0.24,16.4,8.2,1.068,0.443,16.0,0,0
+nnU-Net (descriptive),summed probability,0.241 (0.195 to 0.289),0.244,9.8,1.5,0.891,0.526,9.0,0,0
+nnU-Net (descriptive),geometric mean of T and S,0.239 (0.194 to 0.285),0.242,13.2,5.0,0.956,0.493,12.2,0,0
+nnU-Net (descriptive),low-relative-CBF volume proxy,0.237 (0.195 to 0.281),0.239,55.3,53.4,1.801,0.263,59.3,0,0
+nnU-Net (descriptive),LEARNED: clinical + imaging (primary),0.193 (0.157 to 0.230),0.195,10.0,-0.9,1.097,0.24,8.1,0,0
+nnU-Net (descriptive),learned: NIHSS only,0.191 (0.156 to 0.229),0.193,10.9,0.9,1.104,0.296,8.5,0,0
+nnU-Net (descriptive),learned: imaging only,0.185 (0.151 to 0.222),0.187,11.6,-0.8,1.151,0.067,9.3,0,0
+nnU-Net (descriptive),"true amount (context, outcome-informed)",0.296 (0.244 to 0.352),0.288,0.0,0.0,0.0,1.0,8.5,1,0
+nnU-Net (descriptive),"Dice-optimal amount (context, outcome-informed)",0.322 (0.272 to 0.375),0.315,13.1,13.1,1.191,0.383,29.8,2,0

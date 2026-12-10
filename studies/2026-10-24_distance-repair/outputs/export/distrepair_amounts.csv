@@ -1,0 +1,4 @@
+tree,"median signed volume error, under 5 ml (ml)","median signed volume error, 5 to 50 ml (ml)","median signed volume error, 50 ml or more (ml)",Spearman with true volume,median own amount / S
+S8,10.2,-1.3,-40.0,0.526,1.0
+T0,10.2,-1.3,-40.0,0.526,1.0
+TD,8.3,-0.0,-41.0,0.53,0.994

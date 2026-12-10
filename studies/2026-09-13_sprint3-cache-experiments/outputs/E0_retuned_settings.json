@@ -1,0 +1,6 @@
+{
+  "m1_cutoff_retuned": 0.18,
+  "m1_dev_dice_ge5_at_cutoff": 0.24030787844928367,
+  "m2_offset_retuned_mm": 12,
+  "m2_dev_dice_ge5_at_offset": 0.25827393938590876
+}

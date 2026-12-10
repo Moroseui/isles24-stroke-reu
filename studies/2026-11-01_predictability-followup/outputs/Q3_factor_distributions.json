@@ -1,0 +1,145 @@
+{
+ "age": {
+  "median": 76.0,
+  "non_missing": 98,
+  "p10_p90": [
+   49.997260275,
+   87.0
+  ]
+ },
+ "core_ml": {
+  "median": 77.50800000000001,
+  "non_missing": 98,
+  "p10_p90": [
+   46.1824,
+   140.1104
+  ]
+ },
+ "core_rule_share_in_reference_infarct": {
+  "median": 0.01599612541034018,
+  "non_missing": 98,
+  "p10_p90": [
+   4.650853763869517e-05,
+   0.23400268104803965
+  ]
+ },
+ "inmask_infarct_share_in_core_rule": {
+  "median": 0.09961685823754789,
+  "non_missing": 97,
+  "p10_p90": [
+   0.0021820068755270166,
+   0.4123374974022676
+  ]
+ },
+ "inmask_infarct_share_in_tmax6": {
+  "median": 0.525974025974026,
+  "non_missing": 97,
+  "p10_p90": [
+   0.11514584725005567,
+   0.803906928844978
+  ]
+ },
+ "inmask_infarct_share_outside_both_regions": {
+  "median": 0.3699327986126165,
+  "non_missing": 97,
+  "p10_p90": [
+   0.11048098673832708,
+   0.8373741196257756
+  ]
+ },
+ "largest_piece_share": {
+  "median": 0.8897456731941171,
+  "non_missing": 98,
+  "p10_p90": [
+   0.4053693808634786,
+   0.999545871375174
+  ]
+ },
+ "lesion_pieces": {
+  "median": 7.0,
+  "non_missing": 98,
+  "p10_p90": [
+   2.0,
+   21.599999999999994
+  ]
+ },
+ "mismatch_ml": {
+  "median": 46.047999999999995,
+  "non_missing": 98,
+  "p10_p90": [
+   -25.505599999999998,
+   142.29439999999997
+  ]
+ },
+ "ncct_hu_infarct_minus_rest_of_mask": {
+  "median": -1.2222213745117188,
+  "non_missing": 97,
+  "p10_p90": [
+   -4.192898178100586,
+   1.9372196197509766
+  ]
+ },
+ "nihss": {
+  "median": 10.0,
+  "non_missing": 96,
+  "p10_p90": [
+   3.0,
+   20.0
+  ]
+ },
+ "outside_mask_fraction": {
+  "median": 0.027654516656233648,
+  "non_missing": 98,
+  "p10_p90": [
+   0.0,
+   0.14373141073495913
+  ]
+ },
+ "size_adjustment": {
+  "definition": "residual of difficulty after one linear fit on log true volume (refitted in every bootstrap resample); not a size-independent measure",
+  "full_sample_fit": [
+   0.0873080689827057,
+   0.019671706855798478
+  ]
+ },
+ "surface_share": {
+  "median": 0.8950595764840489,
+  "non_missing": 98,
+  "p10_p90": [
+   0.5509773906968728,
+   1.0
+  ]
+ },
+ "tmax6_ml": {
+  "median": 130.99200000000002,
+  "non_missing": 98,
+  "p10_p90": [
+   45.4872,
+   254.5856
+  ]
+ },
+ "tmax6_share_in_reference_infarct": {
+  "median": 0.0489548688949106,
+  "non_missing": 98,
+  "p10_p90": [
+   0.0025016180542278303,
+   0.34666040419053634
+  ]
+ },
+ "tmax_median_in_inmask_infarct_s": {
+  "median": 6.47850227355957,
+  "non_missing": 97,
+  "p10_p90": [
+   3.1533465385437016,
+   10.9685848236084
+  ]
+ },
+ "true_ml": {
+  "median": 13.524000000000001,
+  "non_missing": 98,
+  "p10_p90": [
+   1.3648,
+   103.95519999999998
+  ]
+ }
+}

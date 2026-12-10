@@ -1,0 +1,4 @@
+2026-09-13: exploratory sprint 3 'sprint3-cache-experiments' on the cached 2 mm features (no download). 69 dev / 30 pseudo-test census cases (seed 20260908); reserved 49 untouched.
+Pre-registered primary metric: mean Dice on lesions >= 5 ml; co-primary: median absolute volume error. 26 ledger rows written to meeting-export/results_ledger.csv.
+E4 read the post-treatment mTICI grade from the private phenotype copies for an EXPLANATORY test only (not a prospective model). Per-patient tables stay in sprint3-cache-experiments-PRIVATE.
+Stages completed ['preflight', 'E0_baselines', 'E1_calibrated', 'E2_hybrid', 'E3_territory', 'E4_treatment_explanatory', 'E5_ablations']; failed {}.

@@ -1,0 +1,120 @@
+{
+ "checks": {
+  "cohort: Sprint 8's development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every file the manifest lists matches its content hash (admission inputs, inventory, member models and predictions, tree, features, masks), recomputed before any truth is read": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every recipe marks exactly min(amount, region size) voxels, all inside the tissue region": {
+   "failed": 0,
+   "passed": 25
+  },
+  "evaluate: the 2 mm grid (spacing 2 mm; voxel 0.008 ml)": {
+   "failed": 0,
+   "passed": 25
+  },
+  "evaluate: the lesion is on the plain-CT grid": {
+   "failed": 0,
+   "passed": 25
+  },
+  "evaluate: the manifest belongs to this freeze, code and roster": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest lists exactly the predicted patients everywhere": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the masks hold every frozen recipe and amount row": {
+   "failed": 0,
+   "passed": 25
+  },
+  "evaluate: the native predictions and the lesion share one grid (shape and affine)": {
+   "failed": 0,
+   "passed": 25
+  },
+  "evaluate: the outcome/location plan's SHA-256 is set (it is frozen before any test infarct is exposed)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the test lesion file exists at its LOCKED path": {
+   "failed": 0,
+   "passed": 25
+  },
+  "freeze: this code, configuration and embedded training pipeline are the frozen ones": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: 25 final-evaluation patients, none a development patient, none a reserve patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: the Sprint 6 seeded rule reproduces the final-evaluation patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: the expected configuration (Sprint 8's D_noslice settings) and features": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: the fold-0 reproduction was exact, on cuda (the device Sprint 8 used)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: the receipt passed and its files match their SHA-256": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: trained on Sprint 8's development patients (count and SHA-256 of the sorted list)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "69f2985ce2655677ed522adf5204a2783b6b75d41dda54c15de7bc55b14af51f",
+ "env": {
+  "nibabel": "5.4.2",
+  "nnunetv2": null,
+  "numpy": "2.1.3",
+  "torch": "2.11.0+cu130",
+  "xgboost": "3.4.1"
+ },
+ "freeze_record_sha256": "ce2c4e997d5f73cb968838211c210a030f457a85bddc229b122300726c9fae88",
+ "manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8",
+ "outcome_location_plan_sha256": "557481b1b04b6f73cb9c6d4fc933a54831e9724a0949cc03fb0db880bee99351",
+ "reference_masks_scored_sha256": {
+  "sub-stroke0003": "37cce40bff714ea2147d8fee02ce93062bba7aed4b87054594c2c8fdc83769f0",
+  "sub-stroke0007": "ed3bae1e1479c4ad4e228fa2de51537e925ad65e1a09feaf6f4811b2c1078f45",
+  "sub-stroke0011": "8b92ca24fa005e1be0c5ab7ac82e07cc034ec9afd42ba6e66647fa93929365e3",
+  "sub-stroke0016": "a49aa87b67b0dd6548b78068f846b2de1c358e6e1dd70d69ef2be9703c692666",
+  "sub-stroke0017": "952b16b7b5776801ae135d7276603e0a923ced5abe0a0b00c91a47083cbbb56e",
+  "sub-stroke0020": "20b7f178b928945cd3bef303eb594028e3919427585dd9fbc008adfd982668bf",
+  "sub-stroke0054": "e18f6eb6b963e978773522396daaac8ae0cb4d4f6a018b8e628ffd8167834997",
+  "sub-stroke0062": "dede89953e8847da730702069f56e61574cb3638d188292fd58eef1b81fe41fe",
+  "sub-stroke0097": "7f780249e685387db4a926116db6077dd9a78d61bdca3c94f1421f22bda9c2da",
+  "sub-stroke0099": "5f36068a1511a449e7b203a1f04b57f1f7a977bac2652dcc4a5eded833ae0353",
+  "sub-stroke0101": "e6c42e8445c50222562e2cdd9d25fd3334d2f540fa6e74cb2d0a6c49d4f2ac9c",
+  "sub-stroke0103": "b2f0ff6b8fbd0a81b9b60d4b66785f4dafb186574f603a6bb97770b31641cdef",
+  "sub-stroke0108": "251e8e2f3a725dce3a7e50fd7423f60cd2a1ca6dd1ded49d43f02daade710e1a",
+  "sub-stroke0110": "98592fcf7e7dc35682cd1833d07459efe0a589b0c77c1b368076a42c5e55a5f8",
+  "sub-stroke0115": "69d9079d6ff532efce70477ec375c14e06e9c95c26b2599cbe721ae3ca5c9422",
+  "sub-stroke0116": "3d720e51378a1cb903c93472e7cc06e4bf9fae2a05b8d0c67840457251f3855b",
+  "sub-stroke0135": "99696504616987bb51d98726a3a47ef73c15fcf5ed91b444cd437670dec514ec",
+  "sub-stroke0144": "813b31155daa4cc0646f0028bcf3820e4ebc0295df4ee1674fc217c52b856c15",
+  "sub-stroke0150": "3f53564467d9f37aa47b411a9dc0d9496105d108c3e5c0d0571c402023ede50c",
+  "sub-stroke0158": "cd6c403a9a7f233237ae6195a740515583857ec5cc7d9ee2a1aede55c65776c9",
+  "sub-stroke0165": "69aa602f6d4a5344ad8d9137f8472f04439a8a51a50a485df0874e953b326a4d",
+  "sub-stroke0168": "d9d698c0e6ad2bdf0de1bb2f088acb55633926e9825f595201e00156080d7fb2",
+  "sub-stroke0171": "3f8d65bf50ad7a18467d09137e2b9f4a337abb04f370f3fd9a120b3de1475dad",
+  "sub-stroke0172": "f37bd75cfc40917ac1750272af44f009f7bffc00b7c6cccb5cf72e83804ebd2e",
+  "sub-stroke0176": "e5b2bf0e7b382cb82f3ccf757626a2dd9c860a4580effc470ba62a618e0b6bdf"
+ },
+ "results_sha256": "d589a26e9d248d38bc9d52bbf09e89aa1d45944e0f7cc36426698f49625e3980",
+ "utc": "2026-10-26T23:18:11.109194+00:00"
+}

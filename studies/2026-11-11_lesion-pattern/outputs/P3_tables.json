@@ -1,0 +1,211 @@
+{
+ "classes": {
+  "patients meeting both the single-lesion-dominant and the scattered criteria": 2,
+  "patients whose class changes with the grid": 2,
+  "patients whose class changes with the order": 2,
+  "primary (as written)": {
+   "mixed": 21,
+   "no infarct": 1,
+   "scattered": 37,
+   "single-lesion-dominant": 40
+  },
+  "sensitivity (2 mm grid, as written)": {
+   "mixed": 21,
+   "no infarct": 1,
+   "scattered": 36,
+   "single-lesion-dominant": 41
+  },
+  "sensitivity (scattered first)": {
+   "mixed": 21,
+   "no infarct": 1,
+   "scattered": 39,
+   "single-lesion-dominant": 38
+  },
+  "under 5 ml and scattered (primary)": 22,
+  "under 5 ml and single-lesion-dominant (primary)": 4,
+  "under 5 ml on the CT-registered mask": 28
+ },
+ "grids": {
+  "ct_grid_voxel_ml_median": 0.00037176665500737727,
+  "ct_minus_2mm_volume_ml_median_abs": 0.07490478515624988,
+  "lesion_at_2mm_but_none_on_ct_grid": 0,
+  "lesion_on_2mm_grid": 98,
+  "lesion_on_ct_grid": 98,
+  "lesion_on_ct_grid_but_none_at_2mm": 0,
+  "patients": 99,
+  "pieces_2mm_median": 7.0,
+  "pieces_ct_median": 7.5
+ },
+ "hard_by_pattern": {
+  "primary (as written)": {
+   "mixed": 3,
+   "no infarct": 0,
+   "scattered": 12,
+   "single-lesion-dominant": 2
+  },
+  "sensitivity (2 mm grid, as written)": {
+   "mixed": 2,
+   "no infarct": 0,
+   "scattered": 12,
+   "single-lesion-dominant": 3
+  },
+  "sensitivity (scattered first)": {
+   "mixed": 3,
+   "no infarct": 0,
+   "scattered": 13,
+   "single-lesion-dominant": 1
+  }
+ },
+ "tables": {
+  "primary (as written)": [
+   {
+    "note": "fewer than 5 patients: count only",
+    "patients": 1,
+    "pattern": "no infarct",
+    "shared_hard": 0
+   },
+   {
+    "lesion_patients_scored": 40,
+    "mean_dice_A1_at_S": 0.3874457616898722,
+    "mean_dice_five_model_mean_at_S_TD": 0.3772878166799606,
+    "median_inmask_infarct_share_outside_both_regions": 0.2665501420144199,
+    "median_largest_share_ct": 0.9924590608533364,
+    "median_pieces_ct": 4.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.4841348528861999,
+    "median_volume_ct_ml": 38.81570400716737,
+    "patients": 40,
+    "pattern": "single-lesion-dominant",
+    "relative_cbf_available": 39,
+    "shared_hard": 2
+   },
+   {
+    "lesion_patients_scored": 37,
+    "mean_dice_A1_at_S": 0.08539523060325377,
+    "mean_dice_five_model_mean_at_S_TD": 0.08195908921857079,
+    "median_inmask_infarct_share_outside_both_regions": 0.5462184873949579,
+    "median_largest_share_ct": 0.47714524062940483,
+    "median_pieces_ct": 13.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.6999448537826538,
+    "median_volume_ct_ml": 3.4957808238686994,
+    "patients": 37,
+    "pattern": "scattered",
+    "relative_cbf_available": 37,
+    "shared_hard": 12
+   },
+   {
+    "lesion_patients_scored": 21,
+    "mean_dice_A1_at_S": 0.24801657839231672,
+    "mean_dice_five_model_mean_at_S_TD": 0.23961816981981712,
+    "median_inmask_infarct_share_outside_both_regions": 0.4172289345677075,
+    "median_largest_share_ct": 0.753194377894905,
+    "median_pieces_ct": 10.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.5806233286857605,
+    "median_volume_ct_ml": 15.74951880320441,
+    "patients": 21,
+    "pattern": "mixed",
+    "relative_cbf_available": 21,
+    "shared_hard": 3
+   }
+  ],
+  "sensitivity (2 mm grid, as written)": [
+   {
+    "note": "fewer than 5 patients: count only",
+    "patients": 1,
+    "pattern": "no infarct",
+    "shared_hard": 0
+   },
+   {
+    "lesion_patients_scored": 41,
+    "mean_dice_A1_at_S": 0.3779958650632899,
+    "mean_dice_five_model_mean_at_S_TD": 0.3680856748097176,
+    "median_inmask_infarct_share_outside_both_regions": 0.26764565092234427,
+    "median_largest_share_ct": 0.9923392166907279,
+    "median_pieces_ct": 4.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.48681327700614924,
+    "median_volume_ct_ml": 37.619528866838664,
+    "patients": 41,
+    "pattern": "single-lesion-dominant",
+    "relative_cbf_available": 40,
+    "shared_hard": 3
+   },
+   {
+    "lesion_patients_scored": 36,
+    "mean_dice_A1_at_S": 0.08037797577709596,
+    "mean_dice_five_model_mean_at_S_TD": 0.07756412838944261,
+    "median_inmask_infarct_share_outside_both_regions": 0.5519402073625659,
+    "median_largest_share_ct": 0.4835032499838593,
+    "median_pieces_ct": 12.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.7047729790210724,
+    "median_volume_ct_ml": 3.4278166538570076,
+    "patients": 36,
+    "pattern": "scattered",
+    "relative_cbf_available": 36,
+    "shared_hard": 12
+   },
+   {
+    "lesion_patients_scored": 21,
+    "mean_dice_A1_at_S": 0.260684026218266,
+    "mean_dice_five_model_mean_at_S_TD": 0.2510552021563497,
+    "median_inmask_infarct_share_outside_both_regions": 0.4172289345677075,
+    "median_largest_share_ct": 0.74851419766674,
+    "median_pieces_ct": 13.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.5806233286857605,
+    "median_volume_ct_ml": 19.415278402797412,
+    "patients": 21,
+    "pattern": "mixed",
+    "relative_cbf_available": 21,
+    "shared_hard": 2
+   }
+  ],
+  "sensitivity (scattered first)": [
+   {
+    "note": "fewer than 5 patients: count only",
+    "patients": 1,
+    "pattern": "no infarct",
+    "shared_hard": 0
+   },
+   {
+    "lesion_patients_scored": 38,
+    "mean_dice_A1_at_S": 0.394915892268857,
+    "mean_dice_five_model_mean_at_S_TD": 0.386065842865804,
+    "median_inmask_infarct_share_outside_both_regions": 0.2406015037593984,
+    "median_largest_share_ct": 0.9929013498454635,
+    "median_pieces_ct": 4.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.4636669754981994,
+    "median_volume_ct_ml": 42.24606257653795,
+    "patients": 38,
+    "pattern": "single-lesion-dominant",
+    "relative_cbf_available": 37,
+    "shared_hard": 1
+   },
+   {
+    "lesion_patients_scored": 39,
+    "mean_dice_A1_at_S": 0.09360641265894125,
+    "mean_dice_five_model_mean_at_S_TD": 0.08855120357397413,
+    "median_inmask_infarct_share_outside_both_regions": 0.5462184873949579,
+    "median_largest_share_ct": 0.48986125933831376,
+    "median_pieces_ct": 11.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.709601104259491,
+    "median_volume_ct_ml": 4.1894684819853865,
+    "patients": 39,
+    "pattern": "scattered",
+    "relative_cbf_available": 39,
+    "shared_hard": 13
+   },
+   {
+    "lesion_patients_scored": 21,
+    "mean_dice_A1_at_S": 0.24801657839231672,
+    "mean_dice_five_model_mean_at_S_TD": 0.23961816981981712,
+    "median_inmask_infarct_share_outside_both_regions": 0.4172289345677075,
+    "median_largest_share_ct": 0.753194377894905,
+    "median_pieces_ct": 10.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.5806233286857605,
+    "median_volume_ct_ml": 15.74951880320441,
+    "patients": 21,
+    "pattern": "mixed",
+    "relative_cbf_available": 21,
+    "shared_hard": 3
+   }
+  ]
+ }
+}

@@ -1,0 +1,499 @@
+{
+    "dataset_name": "Dataset833_ISLES24_A1_multiwin_final",
+    "plans_name": "nnUNetResEncUNetMPlans",
+    "original_median_spacing_after_transp": [
+        2.0,
+        0.41015625,
+        0.41015625
+    ],
+    "original_median_shape_after_transp": [
+        62,
+        408,
+        344
+    ],
+    "image_reader_writer": "SimpleITKIO",
+    "transpose_forward": [
+        0,
+        1,
+        2
+    ],
+    "transpose_backward": [
+        0,
+        1,
+        2
+    ],
+    "configurations": {
+        "2d": {
+            "data_identifier": "nnUNetPlans_2d",
+            "preprocessor_name": "DefaultPreprocessor",
+            "batch_size": 19,
+            "patch_size": [
+                448,
+                384
+            ],
+            "median_image_size_in_voxels": [
+                407.0,
+                341.0
+            ],
+            "spacing": [
+                0.41015625,
+                0.41015625
+            ],
+            "normalization_schemes": [
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization"
+            ],
+            "use_mask_for_norm": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "resampling_fn_data": "resample_data_or_seg_to_shape",
+            "resampling_fn_seg": "resample_data_or_seg_to_shape",
+            "resampling_fn_data_kwargs": {
+                "is_seg": false,
+                "order": 3,
+                "order_z": 0,
+                "force_separate_z": null
+            },
+            "resampling_fn_seg_kwargs": {
+                "is_seg": true,
+                "order": 1,
+                "order_z": 0,
+                "force_separate_z": null
+            },
+            "resampling_fn_probabilities": "resample_data_or_seg_to_shape",
+            "resampling_fn_probabilities_kwargs": {
+                "is_seg": false,
+                "order": 1,
+                "order_z": 0,
+                "force_separate_z": null
+            },
+            "architecture": {
+                "network_class_name": "dynamic_network_architectures.architectures.unet.ResidualEncoderUNet",
+                "arch_kwargs": {
+                    "n_stages": 7,
+                    "features_per_stage": [
+                        32,
+                        64,
+                        128,
+                        256,
+                        512,
+                        512,
+                        512
+                    ],
+                    "conv_op": "torch.nn.modules.conv.Conv2d",
+                    "kernel_sizes": [
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3
+                        ]
+                    ],
+                    "strides": [
+                        [
+                            1,
+                            1
+                        ],
+                        [
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2
+                        ]
+                    ],
+                    "n_blocks_per_stage": [
+                        1,
+                        3,
+                        4,
+                        6,
+                        6,
+                        6,
+                        6
+                    ],
+                    "n_conv_per_stage_decoder": [
+                        1,
+                        1,
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "conv_bias": true,
+                    "norm_op": "torch.nn.modules.instancenorm.InstanceNorm2d",
+                    "norm_op_kwargs": {
+                        "eps": 1e-05,
+                        "affine": true
+                    },
+                    "dropout_op": null,
+                    "dropout_op_kwargs": null,
+                    "nonlin": "torch.nn.LeakyReLU",
+                    "nonlin_kwargs": {
+                        "inplace": true
+                    }
+                },
+                "_kw_requires_import": [
+                    "conv_op",
+                    "norm_op",
+                    "dropout_op",
+                    "nonlin"
+                ]
+            },
+            "batch_dice": true
+        },
+        "3d_fullres": {
+            "data_identifier": "nnUNetPlans_3d_fullres",
+            "preprocessor_name": "DefaultPreprocessor",
+            "batch_size": 2,
+            "patch_size": [
+                32,
+                224,
+                192
+            ],
+            "median_image_size_in_voxels": [
+                64.0,
+                407.0,
+                341.0
+            ],
+            "spacing": [
+                2.0,
+                0.41015625,
+                0.41015625
+            ],
+            "normalization_schemes": [
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization",
+                "NoNormalization"
+            ],
+            "use_mask_for_norm": [
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false,
+                false
+            ],
+            "resampling_fn_data": "resample_data_or_seg_to_shape",
+            "resampling_fn_seg": "resample_data_or_seg_to_shape",
+            "resampling_fn_data_kwargs": {
+                "is_seg": false,
+                "order": 3,
+                "order_z": 0,
+                "force_separate_z": null
+            },
+            "resampling_fn_seg_kwargs": {
+                "is_seg": true,
+                "order": 1,
+                "order_z": 0,
+                "force_separate_z": null
+            },
+            "resampling_fn_probabilities": "resample_data_or_seg_to_shape",
+            "resampling_fn_probabilities_kwargs": {
+                "is_seg": false,
+                "order": 1,
+                "order_z": 0,
+                "force_separate_z": null
+            },
+            "architecture": {
+                "network_class_name": "dynamic_network_architectures.architectures.unet.ResidualEncoderUNet",
+                "arch_kwargs": {
+                    "n_stages": 6,
+                    "features_per_stage": [
+                        32,
+                        64,
+                        128,
+                        256,
+                        320,
+                        320
+                    ],
+                    "conv_op": "torch.nn.modules.conv.Conv3d",
+                    "kernel_sizes": [
+                        [
+                            1,
+                            3,
+                            3
+                        ],
+                        [
+                            1,
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3,
+                            3
+                        ],
+                        [
+                            3,
+                            3,
+                            3
+                        ]
+                    ],
+                    "strides": [
+                        [
+                            1,
+                            1,
+                            1
+                        ],
+                        [
+                            1,
+                            2,
+                            2
+                        ],
+                        [
+                            1,
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2,
+                            2
+                        ],
+                        [
+                            2,
+                            2,
+                            2
+                        ]
+                    ],
+                    "n_blocks_per_stage": [
+                        1,
+                        3,
+                        4,
+                        6,
+                        6,
+                        6
+                    ],
+                    "n_conv_per_stage_decoder": [
+                        1,
+                        1,
+                        1,
+                        1,
+                        1
+                    ],
+                    "conv_bias": true,
+                    "norm_op": "torch.nn.modules.instancenorm.InstanceNorm3d",
+                    "norm_op_kwargs": {
+                        "eps": 1e-05,
+                        "affine": true
+                    },
+                    "dropout_op": null,
+                    "dropout_op_kwargs": null,
+                    "nonlin": "torch.nn.LeakyReLU",
+                    "nonlin_kwargs": {
+                        "inplace": true
+                    }
+                },
+                "_kw_requires_import": [
+                    "conv_op",
+                    "norm_op",
+                    "dropout_op",
+                    "nonlin"
+                ]
+            },
+            "batch_dice": false
+        }
+    },
+    "experiment_planner_used": "nnUNetPlannerResEncM",
+    "label_manager": "LabelManager",
+    "foreground_intensity_properties_per_channel": {
+        "0": {
+            "max": 1.0,
+            "mean": 0.37461022728619003,
+            "median": 0.3499999940395355,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.15071731650478384
+        },
+        "1": {
+            "max": 1.0,
+            "mean": 0.3187738854141729,
+            "median": 0.2680409699678421,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.2430772045242195
+        },
+        "2": {
+            "max": 1.0,
+            "mean": 0.2915803635672919,
+            "median": 0.2490234375,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.23630640480207837
+        },
+        "3": {
+            "max": 1.0,
+            "mean": 0.684630921786923,
+            "median": 0.760546863079071,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.3216644746846552
+        },
+        "4": {
+            "max": 1.0,
+            "mean": 0.6729446522564629,
+            "median": 0.7930253148078918,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.3584530229011197
+        },
+        "5": {
+            "max": 1.0,
+            "mean": 0.46498898082123374,
+            "median": 0.4333333373069763,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.22429143371978666
+        },
+        "6": {
+            "max": 1.0,
+            "mean": 0.33531789810505397,
+            "median": 0.2666666805744171,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.2768752074662795
+        },
+        "7": {
+            "max": 1.0,
+            "mean": 0.12074312675379531,
+            "median": 0.0938234031200409,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 0.9587500095367432,
+            "std": 0.1243558873350308
+        },
+        "8": {
+            "max": 1.0,
+            "mean": 0.5937058700126122,
+            "median": 0.62255859375,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.3422408759464004
+        },
+        "9": {
+            "max": 1.0,
+            "mean": 0.8354954528782996,
+            "median": 1.0,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.3360842023661741
+        },
+        "10": {
+            "max": 1.0,
+            "mean": 0.33860212240192966,
+            "median": 0.27753907442092896,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 1.0,
+            "std": 0.27021160289468094
+        },
+        "11": {
+            "max": 1.0,
+            "mean": 0.14455391057835262,
+            "median": 0.12999999523162842,
+            "min": 0.0,
+            "percentile_00_5": 0.0,
+            "percentile_99_5": 0.6066666841506958,
+            "std": 0.09122318656643143
+        }
+    }
+}

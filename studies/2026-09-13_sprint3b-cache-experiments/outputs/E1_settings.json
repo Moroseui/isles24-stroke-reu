@@ -1,0 +1,6 @@
+{
+  "cutoff_tuned": 0.1,
+  "dev_dice_all_at_cutoff": 0.18762483799120191,
+  "oof_expected_vs_true_median_signed_err_ml": 5.964321304321289,
+  "oof_expected_vs_true_spearman": 0.35534404500129024
+}

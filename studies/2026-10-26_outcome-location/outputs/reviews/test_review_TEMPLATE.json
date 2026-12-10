@@ -1,0 +1,275 @@
+{
+ "all_reviewed": false,
+ "date": "",
+ "instructions": "Open registration_review_PRIVATE.pdf (lesion-blind: CT and atlas outlines only). List in territory_unavailable the pseudonyms whose anatomy is visibly misaligned (the automatic QC flags are applied anyway), with a reason each in territory_unavailable_reasons. Use the development rule: a patient on either reviewer's list is unavailable. Do not change qc_thresholds or any registration_digest. Set all_reviewed true, fill reviewer and date, save as test_review.json in this folder BEFORE F3 is run.",
+ "kind": "test",
+ "patients": [
+  {
+   "atlas_in_brain": 0.983,
+   "brain_csf_baseline": 0.133,
+   "brain_dice": 0.901,
+   "midline_share": 0.964,
+   "pseudonym": "T01",
+   "qc_flags": [],
+   "registration_digest": "3fda30b892130bf41a32",
+   "ventricle_csf": 0.901
+  },
+  {
+   "atlas_in_brain": 0.796,
+   "brain_csf_baseline": 0.178,
+   "brain_dice": 0.901,
+   "midline_share": 0.897,
+   "pseudonym": "T02",
+   "qc_flags": [],
+   "registration_digest": "f2dd417244007e8613de",
+   "ventricle_csf": 0.91
+  },
+  {
+   "atlas_in_brain": 0.945,
+   "brain_csf_baseline": 0.071,
+   "brain_dice": 0.916,
+   "midline_share": 0.963,
+   "pseudonym": "T03",
+   "qc_flags": [],
+   "registration_digest": "1be62a2a8a85e2692795",
+   "ventricle_csf": 0.782
+  },
+  {
+   "atlas_in_brain": 0.801,
+   "brain_csf_baseline": 0.17,
+   "brain_dice": 0.903,
+   "midline_share": 0.961,
+   "pseudonym": "T04",
+   "qc_flags": [],
+   "registration_digest": "b1745ae579e89111792e",
+   "ventricle_csf": 0.745
+  },
+  {
+   "atlas_in_brain": 0.871,
+   "brain_csf_baseline": 0.156,
+   "brain_dice": 0.916,
+   "midline_share": 0.927,
+   "pseudonym": "T05",
+   "qc_flags": [],
+   "registration_digest": "48058c66d678483afc49",
+   "ventricle_csf": 0.948
+  },
+  {
+   "atlas_in_brain": 0.842,
+   "brain_csf_baseline": 0.064,
+   "brain_dice": 0.93,
+   "midline_share": 0.981,
+   "pseudonym": "T06",
+   "qc_flags": [],
+   "registration_digest": "366ec1619557c9dfcaf0",
+   "ventricle_csf": 0.678
+  },
+  {
+   "atlas_in_brain": 0.964,
+   "brain_csf_baseline": 0.094,
+   "brain_dice": 0.915,
+   "midline_share": 0.961,
+   "pseudonym": "T07",
+   "qc_flags": [],
+   "registration_digest": "da74224a6ae75ff0bc62",
+   "ventricle_csf": 0.853
+  },
+  {
+   "atlas_in_brain": 0.793,
+   "brain_csf_baseline": 0.111,
+   "brain_dice": 0.901,
+   "midline_share": 0.835,
+   "pseudonym": "T08",
+   "qc_flags": [
+    "midline"
+   ],
+   "registration_digest": "53c338efd73cba33824e",
+   "ventricle_csf": 0.888
+  },
+  {
+   "atlas_in_brain": 0.843,
+   "brain_csf_baseline": 0.164,
+   "brain_dice": 0.914,
+   "midline_share": 0.942,
+   "pseudonym": "T09",
+   "qc_flags": [],
+   "registration_digest": "a9ed1f79ad3657566ccf",
+   "ventricle_csf": 0.88
+  },
+  {
+   "atlas_in_brain": 0.975,
+   "brain_csf_baseline": 0.205,
+   "brain_dice": 0.91,
+   "midline_share": 0.932,
+   "pseudonym": "T10",
+   "qc_flags": [],
+   "registration_digest": "af64b62fafb1f1c16cf2",
+   "ventricle_csf": 0.947
+  },
+  {
+   "atlas_in_brain": 0.957,
+   "brain_csf_baseline": 0.135,
+   "brain_dice": 0.911,
+   "midline_share": 0.964,
+   "pseudonym": "T11",
+   "qc_flags": [],
+   "registration_digest": "d25ee60c5df296a4a6c5",
+   "ventricle_csf": 0.906
+  },
+  {
+   "atlas_in_brain": 0.884,
+   "brain_csf_baseline": 0.085,
+   "brain_dice": 0.929,
+   "midline_share": 0.867,
+   "pseudonym": "T12",
+   "qc_flags": [],
+   "registration_digest": "8d84c3cb2016bfe8776a",
+   "ventricle_csf": 0.862
+  },
+  {
+   "atlas_in_brain": 0.974,
+   "brain_csf_baseline": 0.221,
+   "brain_dice": 0.912,
+   "midline_share": 0.973,
+   "pseudonym": "T13",
+   "qc_flags": [],
+   "registration_digest": "2acf9ed8ce1d7bc84f02",
+   "ventricle_csf": 0.975
+  },
+  {
+   "atlas_in_brain": 0.81,
+   "brain_csf_baseline": 0.176,
+   "brain_dice": 0.909,
+   "midline_share": 0.813,
+   "pseudonym": "T14",
+   "qc_flags": [
+    "midline"
+   ],
+   "registration_digest": "21e7d6245e83dd9abb93",
+   "ventricle_csf": 0.905
+  },
+  {
+   "atlas_in_brain": 0.835,
+   "brain_csf_baseline": 0.104,
+   "brain_dice": 0.922,
+   "midline_share": 0.978,
+   "pseudonym": "T15",
+   "qc_flags": [],
+   "registration_digest": "66421dee804513fdc1e2",
+   "ventricle_csf": 0.772
+  },
+  {
+   "atlas_in_brain": 0.817,
+   "brain_csf_baseline": 0.118,
+   "brain_dice": 0.917,
+   "midline_share": 0.918,
+   "pseudonym": "T16",
+   "qc_flags": [],
+   "registration_digest": "34ef85f7ca7322df9291",
+   "ventricle_csf": 0.852
+  },
+  {
+   "atlas_in_brain": 0.877,
+   "brain_csf_baseline": 0.016,
+   "brain_dice": 0.952,
+   "midline_share": 0.914,
+   "pseudonym": "T17",
+   "qc_flags": [
+    "ventricles"
+   ],
+   "registration_digest": "3276f892bff0f146e9fa",
+   "ventricle_csf": 0.126
+  },
+  {
+   "atlas_in_brain": 0.882,
+   "brain_csf_baseline": 0.025,
+   "brain_dice": 0.954,
+   "midline_share": 0.984,
+   "pseudonym": "T18",
+   "qc_flags": [],
+   "registration_digest": "2ca209d4e1ca2413b8f0",
+   "ventricle_csf": 0.312
+  },
+  {
+   "atlas_in_brain": 0.842,
+   "brain_csf_baseline": 0.041,
+   "brain_dice": 0.933,
+   "midline_share": 0.953,
+   "pseudonym": "T19",
+   "qc_flags": [],
+   "registration_digest": "c86df05933d14060b173",
+   "ventricle_csf": 0.424
+  },
+  {
+   "atlas_in_brain": 0.834,
+   "brain_csf_baseline": 0.092,
+   "brain_dice": 0.922,
+   "midline_share": 0.875,
+   "pseudonym": "T20",
+   "qc_flags": [],
+   "registration_digest": "6deada061c81a1f8eab2",
+   "ventricle_csf": 0.729
+  },
+  {
+   "atlas_in_brain": 0.851,
+   "brain_csf_baseline": 0.017,
+   "brain_dice": 0.942,
+   "midline_share": 0.962,
+   "pseudonym": "T21",
+   "qc_flags": [
+    "ventricles"
+   ],
+   "registration_digest": "d132fb6b2a01cfd79f3a",
+   "ventricle_csf": 0.13
+  },
+  {
+   "atlas_in_brain": 0.825,
+   "brain_csf_baseline": 0.037,
+   "brain_dice": 0.923,
+   "midline_share": 0.959,
+   "pseudonym": "T22",
+   "qc_flags": [],
+   "registration_digest": "d0bc89cb5491d2901be2",
+   "ventricle_csf": 0.551
+  },
+  {
+   "atlas_in_brain": 0.832,
+   "brain_csf_baseline": 0.062,
+   "brain_dice": 0.925,
+   "midline_share": 0.911,
+   "pseudonym": "T23",
+   "qc_flags": [],
+   "registration_digest": "785f45830c1f7047ea96",
+   "ventricle_csf": 0.608
+  },
+  {
+   "atlas_in_brain": 0.872,
+   "brain_csf_baseline": 0.021,
+   "brain_dice": 0.95,
+   "midline_share": 0.904,
+   "pseudonym": "T24",
+   "qc_flags": [],
+   "registration_digest": "2c14273a5ecbb965471e",
+   "ventricle_csf": 0.264
+  },
+  {
+   "atlas_in_brain": 0.797,
+   "brain_csf_baseline": 0.022,
+   "brain_dice": 0.902,
+   "midline_share": 0.874,
+   "pseudonym": "T25",
+   "qc_flags": [],
+   "registration_digest": "857f4e0c1020751fd810",
+   "ventricle_csf": 0.291
+  }
+ ],
+ "qc_thresholds": {
+  "brain_dice_min": 0.85,
+  "midline_share_min": 0.85,
+  "ventricle_csf_min": 0.2
+ },
+ "registration_params_hash": "af3cc0c5346fa8a5",
+ "reviewer": "",
+ "territory_unavailable": [],
+ "territory_unavailable_reasons": {}
+}

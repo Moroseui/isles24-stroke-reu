@@ -1,0 +1,23 @@
+From https://github.com/Moroseui/concept-research-scout
+ * branch            d6a1184b4378e849213fd887a6f7b103fb1a64d5 -> FETCH_HEAD
+HEAD is now at d6a1184 campaign P001: synthetic verification
+From https://github.com/Moroseui/concept-research-scout
+ * branch            687f826f451501eb3fd4aee34aba95c578eed327 -> FETCH_HEAD
+HEAD is now at 687f826 Record fresh preflight transport approval and exact test evidence
+Collecting numpy==2.3.3
+  Downloading numpy-2.3.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62.1/62.1 kB 3.7 MB/s eta 0:00:00
+Collecting nibabel==5.3.2
+  Downloading nibabel-5.3.2-py3-none-any.whl.metadata (9.1 kB)
+Collecting packaging>=20 (from nibabel==5.3.2)
+  Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Downloading numpy-2.3.3-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 76.5 MB/s eta 0:00:00
+Downloading nibabel-5.3.2-py3-none-any.whl (3.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.3/3.3 MB 83.1 MB/s eta 0:00:00
+Downloading packaging-26.3-py3-none-any.whl (129 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 130.0/130.0 kB 9.0 MB/s eta 0:00:00
+Installing collected packages: packaging, numpy, nibabel
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+numba 0.61.2 requires numpy<2.3,>=1.24, but you have numpy 2.3.3 which is incompatible.
+Successfully installed nibabel-5.3.2 numpy-2.3.3 packaging-26.3

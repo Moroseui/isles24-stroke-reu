@@ -1,0 +1,280 @@
+{
+ "code_sha256": "fd7bf50b51a4682d658e77504dedc2672c2b23a0ad9bb8ac6d41c63fcec15970",
+ "cohort": "reserve",
+ "config": {
+  "amount": "S = round(max(sum over the whole 2 mm grid of 0.5 x A1 + 0.5 x tree (0 outside the tissue region), 0)); unsmoothed probabilities",
+  "amount_rows_development": {
+   "E6 at 0.75 S": "round(0.75 S)",
+   "E6 at 1.25 S": "round(1.25 S)",
+   "E6 at E": "E = round(mean over the six members of each member's whole-grid summed 2 mm probability); identical to the summed probability of E6 itself",
+   "E6 at N": "N = round(mean over the six members of each member's own native segmentation volume (its 0.5 output), in 2 mm voxels)"
+  },
+  "amount_rows_test": {
+   "E6 at E": "E = round(mean over the six members of each member's whole-grid summed 2 mm probability); identical to the summed probability of E6 itself",
+   "E6 at N": "N = round(mean over the six members of each member's own native segmentation volume (its 0.5 output), in 2 mm voxels)"
+  },
+  "combining": "equal-weight mean (float64) of the members' 2 mm probabilities inside the tissue region, cast to float32, mask-normalised Gaussian smoothing once (sigma 4 mm, clipped to [0, 1]), rank by score descending then voxel index ascending, top S",
+  "exclusion_stop_share": 0.1,
+  "group_min_n": 5,
+  "interval": "95% percentile paired patient bootstrap, 2000 resamples, seed 0",
+  "key_secondary": [
+   "E6",
+   "mean(tree, A1)"
+  ],
+  "members": [
+   "A1",
+   "A1b",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "native_rows": [
+   "A1 native 0.5",
+   "E6 native 0.5"
+  ],
+  "notebook": "reserve-check-r1",
+  "primary": [
+   "E6",
+   "A1 alone"
+  ],
+  "reading": "interval above 0: evidence of improvement; below 0: evidence of worse performance; includes 0: inconclusive",
+  "recipes": {
+   "A1 alone": [
+    "A1"
+   ],
+   "A1_L alone": [
+    "A1_L"
+   ],
+   "A1_bigspec alone": [
+    "A1_bigspec"
+   ],
+   "A1_histeq alone": [
+    "A1_histeq"
+   ],
+   "A1_multiwin alone": [
+    "A1_multiwin"
+   ],
+   "A1b alone": [
+    "A1b"
+   ],
+   "E6": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_L",
+    "A1_bigspec"
+   ],
+   "E6 except A1": [
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_L",
+    "A1_bigspec"
+   ],
+   "E6 except A1_L": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_bigspec"
+   ],
+   "E6 except A1_bigspec": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_L"
+   ],
+   "E6 except A1_histeq": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_L",
+    "A1_bigspec"
+   ],
+   "E6 except A1_multiwin": [
+    "A1",
+    "A1b",
+    "A1_histeq",
+    "A1_L",
+    "A1_bigspec"
+   ],
+   "E6 except A1b": [
+    "A1",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_L",
+    "A1_bigspec"
+   ],
+   "growth: A1 + A1b + A1_multiwin": [
+    "A1",
+    "A1b",
+    "A1_multiwin"
+   ],
+   "growth: A1 + A1b + A1_multiwin + A1_histeq": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq"
+   ],
+   "growth: A1 + A1b + A1_multiwin + A1_histeq + A1_L": [
+    "A1",
+    "A1b",
+    "A1_multiwin",
+    "A1_histeq",
+    "A1_L"
+   ],
+   "mean(A1, A1b)": [
+    "A1",
+    "A1b"
+   ],
+   "mean(tree, A1)": [
+    "tree",
+    "A1"
+   ],
+   "tree alone": [
+    "tree"
+   ]
+  },
+  "resample": "nnU-Net foreground probability, reader axis order, checked against the segmentation (Dice >= 0.99), linear resampling to the 2 mm grid, clipped to [0, 1], stored as float16 (linear-order1-clip01-float16-v3)",
+  "secondary": [
+   [
+    "E6",
+    "mean(A1, A1b)"
+   ],
+   [
+    "A1b alone",
+    "A1 alone"
+   ]
+  ],
+  "sigma_mm": 4.0,
+  "size_groups": [
+   [
+    "under 5 ml",
+    0,
+    5
+   ],
+   [
+    "5 to 50 ml",
+    5,
+    50
+   ],
+   [
+    "50 ml or more",
+    50,
+    1000000000.0
+   ]
+  ],
+  "test_set": "the 24 reserve patients (Sprint 6 roster, reserve_never_referenced; never opened before this check)",
+  "tree_expected": {
+   "model_params": {
+    "colsample_bytree": 0.8,
+    "learning_rate": 0.08,
+    "max_depth": 6,
+    "min_child_weight": 20,
+    "subsample": 0.8,
+    "tree_method": "hist"
+   },
+   "n_trees": 400,
+   "nat_rows": 60000,
+   "notebook": "final-tree-r1",
+   "objective": "binary:logistic",
+   "sampling": "Sprint 8 fit(): normative stats seed 1, rows rng default_rng([1, 5]), natural regime, training patients in sorted order",
+   "seed": 1,
+   "xgboost": "3.4.1"
+  },
+  "volume": "volume at S is reported from the voxels actually marked, min(S, tissue region)"
+ },
+ "config_sha256": "43631b1f00f5ae2968718dc58a05aed3ae68f96925417ac528e38da2665b6b9d",
+ "f3_freeze_record_sha256": "ce2c4e997d5f73cb968838211c210a030f457a85bddc229b122300726c9fae88",
+ "f3_per_patient_sha256": "ce465ed9c3f47a43bc6bfd40000499ca70aec9f39935f4bffb564c51c391dbc3",
+ "f3_predict_manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8",
+ "f3_results_sha256": "d589a26e9d248d38bc9d52bbf09e89aa1d45944e0f7cc36426698f49625e3980",
+ "hard_profile_seal_sha256": "605d0ea4fb7644afa810dcd85c62d346620c74f613aab0e123e3c1bcced17c96",
+ "locked_mask_digests_sha256": "410f56ab377d43edf01d52e0d607f6aab75c1c52370813ef2e6de570a87f6c9e",
+ "members": {
+  "A1": {
+   "artifacts": {
+    "checkpoint_sha256": "30d2a478aa21195ab8a655b544161e12e3589e84814458d540279e1015792855",
+    "dataset_sha256": "74ca22b38b31cc8b51e03284b7d32084f06cf37d1fa39a5ea9691bc5d2829642",
+    "plans_sha256": "abf94d3b215fc070a597fc43f68fd77a7776465a7650ddb7b331d7ebd58e3482"
+   },
+   "configuration": "3d_fullres",
+   "dataset": "Dataset839_ISLES24_A1_final",
+   "fingerprint": "75aed6075a",
+   "plans": "nnUNetResEncUNetMPlans",
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final"
+  },
+  "A1_L": {
+   "artifacts": {
+    "checkpoint_sha256": "3ede97fe1d9b15629eb761c6c537cc78e3bfb86de2fa1209f766d335ef4c4bcd",
+    "dataset_sha256": "74ca22b38b31cc8b51e03284b7d32084f06cf37d1fa39a5ea9691bc5d2829642",
+    "plans_sha256": "5145d0906164f1b09ca41fc2cf3c8771f25239b34d774f3b7e5d1ddc7e5ecf73"
+   },
+   "configuration": "3d_fullres",
+   "dataset": "Dataset836_ISLES24_A1_L_final",
+   "fingerprint": "7d04b9e669",
+   "plans": "nnUNetResEncUNetLPlans",
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final"
+  },
+  "A1_bigspec": {
+   "artifacts": {
+    "checkpoint_sha256": "eb0cadc1bf909ace5d531475127122fb793a793b990df5743650874c976ca931",
+    "dataset_sha256": "65bc1acec2d731d01977f077a36a3b44132c0c4c75ea68e76fb1626be3335de7",
+    "plans_sha256": "80661c006fa39bdf5337bbda77b065025c4e7102cab70cce55a0d4cf7bd5748b"
+   },
+   "configuration": "3d_fullres",
+   "dataset": "Dataset837_ISLES24_A1_bigspec_final",
+   "fingerprint": "5c3fbcbefe",
+   "plans": "nnUNetResEncUNetMPlans",
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final"
+  },
+  "A1_histeq": {
+   "artifacts": {
+    "checkpoint_sha256": "a76375544b7b9723cfe31acd50ab8c4a2620031045eb5e6249b9a551f0231645",
+    "dataset_sha256": "862a7421f8eb150e1e900a9d69978e67926703ce48991e68bfe850da2f76b589",
+    "plans_sha256": "871f3ede2d154af64ee267847971a2ef38f589228cd7f7630bc3428cbdf9ab74"
+   },
+   "configuration": "3d_fullres",
+   "dataset": "Dataset832_ISLES24_A1_histeq_final",
+   "fingerprint": "f38a3177fa",
+   "plans": "nnUNetResEncUNetMPlans",
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final"
+  },
+  "A1_multiwin": {
+   "artifacts": {
+    "checkpoint_sha256": "e54d1eca1fee866227503eb11f9612c0b821e240eb0b67d3bd884678894f60a9",
+    "dataset_sha256": "2465442ceff9197b7ce21ba434b7024db9480b5b36ec028f98bc4075ff8b1cbd",
+    "plans_sha256": "3b55cd11f22f722506859d6f3a5395ccaef4cffe25967ec8dfabb67c6af19ebc"
+   },
+   "configuration": "3d_fullres",
+   "dataset": "Dataset833_ISLES24_A1_multiwin_final",
+   "fingerprint": "97a66232f4",
+   "plans": "nnUNetResEncUNetMPlans",
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final"
+  },
+  "A1b": {
+   "artifacts": {
+    "checkpoint_sha256": "1c31840fe59d373e6a266bcbcb9eb3580f5b250554911174f36f66189e694c26",
+    "dataset_sha256": "74ca22b38b31cc8b51e03284b7d32084f06cf37d1fa39a5ea9691bc5d2829642",
+    "plans_sha256": "8c5c86623bb3ef8fa85e48e37f60da4a8a0b65937afb39ee157a1b30fa3b37b5"
+   },
+   "configuration": "3d_fullres",
+   "dataset": "Dataset840_ISLES24_A1b_final",
+   "fingerprint": "704b99b5d9",
+   "plans": "nnUNetResEncUNetMPlans",
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final"
+  }
+ },
+ "n_test": 24,
+ "note": "R1: frozen before any reserve patient's file was opened (the roster lists patient identifiers only). The plan is reserve_check_plan_r1.",
+ "plan_sha256": "6dd6a60504db1aea7d15a222b2fbabe0a8b83ade4eacdbd314b49de36cefa350",
+ "prepare_receipt_sha256": "ee4013b98064cbb54d374debb7907d3cae3b72f0a8238cc4c11c9f251ac0796a",
+ "rehearsal_receipt_sha256": "46657b331c841780dd8f44b489713ace973253333beb669d7fc1e76c2a20b2e4",
+ "test_mode": false,
+ "test_roster_sha256": "70007843519528a221b38c0c84db931e4c36af264d31ef3adfa62b48ab399085",
+ "train_pipe_sha256": "663329887e1793157fd2e683234e8bc43e75064db3c51e6c667c883ca83bb4a4",
+ "utc": "2026-12-03T19:10:42.269130+00:00"
+}

@@ -1,0 +1,4 @@
+,used in folds,mean |contribution| when used (log-odds),range across folds
+cow_asym_affected,10 of 10,0.5898305326700211,0.3759–0.8284
+cow_ml,10 of 10,0.5512365758419037,0.3432–0.6716
+cow_dist_mm,10 of 10,0.26713426411151886,0.2145–0.2964

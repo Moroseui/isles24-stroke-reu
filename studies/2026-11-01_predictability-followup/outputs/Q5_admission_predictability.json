@@ -1,0 +1,23 @@
+{
+ "admission: log core-rule volume, log Tmax>6, NIHSS, age, centre": {
+  "cv_r2": 0.152,
+  "cv_spearman": 0.374,
+  "n": 98,
+  "note": "exploratory cross-validation on saved development scores; not an independent validation for future patients or final models",
+  "status": "fitted"
+ },
+ "retrospective reference: admission + in-mask infarct shares in Tmax>6 and outside both regions": {
+  "cv_r2": 0.299,
+  "cv_spearman": 0.553,
+  "n": 98,
+  "note": "exploratory cross-validation on saved development scores; not an independent validation for future patients or final models",
+  "status": "fitted"
+ },
+ "retrospective reference: log true volume only": {
+  "cv_r2": 0.409,
+  "cv_spearman": 0.707,
+  "n": 98,
+  "note": "exploratory cross-validation on saved development scores; not an independent validation for future patients or final models",
+  "status": "fitted"
+ }
+}

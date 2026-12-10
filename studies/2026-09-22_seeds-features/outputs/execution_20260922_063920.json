@@ -1,0 +1,17 @@
+{
+ "session_utc": "2026-09-22T06:39:20.311755",
+ "execution": {
+  "parts": [
+   "part1",
+   "part2"
+  ],
+  "run_e": true,
+  "e_seeds": [
+   1
+  ],
+  "map_shuffle": 101,
+  "map_seed": 1
+ },
+ "code_version": "sprint8-r4",
+ "continued_from": "875c56c278"
+}

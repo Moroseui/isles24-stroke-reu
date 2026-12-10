@@ -1,0 +1,10 @@
+{
+  "scope": "synthetic trainer only; no patient training",
+  "module_sha256": "a56878499a1541490ba2e0a43d6ef055509e75d1ae6a5277a5b5ef1801d67e30",
+  "plans_sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+  "status": "FAIL",
+  "started_unix": 1791878345.7869492,
+  "scientific_result_acceptance": false,
+  "error": "Traceback (most recent call last):\n  File \"/tmp/ipykernel_624/2515536027.py\", line 138, in run\n    run_child([sys.executable, \"-I\", \"-B\", str(root / \"execution.py\"),\n    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n               \"--synthetic-integration\", str(root / \"plans.json\"),\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n               str(root / \"result\")], root)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_624/2515536027.py\", line 57, in run_child\n    require(returncode == 0, \"CHILD_EXIT_\" + str(returncode))\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/ipykernel_624/2515536027.py\", line 22, in require\n    raise RuntimeError(\"INTEGRATION_PACKAGE_\" + why)\nRuntimeError: INTEGRATION_PACKAGE_CHILD_EXIT_1\n",
+  "finished_unix": 1791878382.1000693
+}

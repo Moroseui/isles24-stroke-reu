@@ -1,0 +1,31 @@
+580.82.07, NVIDIA A100-SXM4-80GB, 81920 MiB
+
+Traceback (most recent call last):
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 801, in <module>
+    elif len(sys.argv)==3 and sys.argv[1]=='--integration-worker':_integration_worker(sys.argv[2])
+                                                                  ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 725, in _integration_worker
+    sys.addaudithook(audit);need(not Path('/content/drive/MyDrive').exists(),'No Drive mount');ev=Path(root)/'evidence';root=Path(root)/'scratch';_load_science();import torch,gc;env=actual_environment();check_trainer_source();torch.set_num_threads(2);torch.manual_seed(SEED);need(file_hash(ev/'plans.json')==BASE_PLANS_SHA256,'Plans mismatch');plans=readjson((ev/'plans.json').read_bytes());plans['dataset_name']='Dataset733_SYNTHETIC';plans.pop(K_FIPPC,None)
+                                                                                                                                                                                      ~~~~~~~~~~~~~~~~~~^^
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 468, in actual_environment
+    import sys,platform,subprocess,importlib.metadata as md,torch;packages={d.metadata['Name']:d.version for d in md.distributions()if d.metadata['Name']};ram=os.sysconf('SC_PAGE_SIZE')*os.sysconf('SC_PHYS_PAGES');capacity=cpu_capacity();need(capacity['effective_logical_capacity']>=2 and ram>=16*1024**3,'insufficient observed CPU/RAM');need(torch.cuda.is_available()and'A100'in torch.cuda.get_device_name(0),'A100 required');gpu=torch.cuda.get_device_properties(0);need(gpu.total_memory>=39*1024**3,'A100 memory');driver=reported_run(['nvidia-smi','--id=0','--query-gpu=driver_version,name,memory.total','--format=csv,noheader'],timeout=10).stdout.strip();return{'schema':'colab-environment-observation/v1','unix':time.time(),'python':sys.version,'platform':platform.platform(),'packages':packages,'torch_cuda':torch.version.cuda,'cudnn':torch.backends.cudnn.version(),'gpu':torch.cuda.get_device_name(0),'gpu_bytes':gpu.total_memory,'driver':driver,'cpu':capacity,'ram_bytes':ram,'augmentation_workers_requested':2,'module_sha256':file_info(__file__)['sha256'],'runtime_provenance':runtime_provenance()}
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             ~~~~~~~~~~~~~~~~~~^^
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 692, in runtime_provenance
+    mod=importlib.import_module(name);d=md.distribution(dist);rows=[x for x in md.distributions()if x.metadata['Name'].lower().replace('_','-')==dist.lower()];need(len(rows)==1,'Ambiguous distribution: '+dist);v=getattr(mod,'__version__',None)
+                                                                                                                                                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 205, in need
+    if not test:raise InputError(message)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+InputError: Ambiguous distribution: numpy
+
+Traceback (most recent call last):
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 800, in <module>
+    if len(sys.argv)==4 and sys.argv[1]=='--synthetic-integration':synthetic_integration(sys.argv[2],sys.argv[3])
+                                                                   ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 720, in synthetic_integration
+    names=('plans.json','console.log','gate.json','evidence.json');put_once(ev,'manifest.json',jsonb({'files':{n:file_info(ev/n)for n in names if(ev/n).is_file()},'missing':[n for n in names if not(ev/n).is_file()]}));print((ev/'console.log').read_text(errors='replace'),flush=True);need(status=='PASS'and(ev/'evidence.json').is_file(),'Integration failed; retain output');return readjson((ev/'evidence.json').read_bytes())
+                                                                                                                                                                                                                                                                                           ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/13B_A1_multiwin_real_trainer_check/execution.py", line 205, in need
+    if not test:raise InputError(message)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+InputError: Integration failed; retain output

@@ -1,0 +1,7 @@
+trees,distance group,patients,mean Dice change at S,better / worse / tied
+alone,empty annotation (unchanged input),4,0.0,0 / 0 / 4
+alone,previously constant (repaired),81,0.0159,42 / 28 / 11
+alone,previously varying (redefined),14,0.0046,7 / 5 / 2
+combination,empty annotation (unchanged input),4,0.0,0 / 0 / 4
+combination,previously constant (repaired),81,0.0058,43 / 28 / 10
+combination,previously varying (redefined),14,0.0129,9 / 4 / 1

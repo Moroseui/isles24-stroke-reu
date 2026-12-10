@@ -1,0 +1,5 @@
+2026-09-09: exploratory manual sprint 'ambitious-sprint-v2' (full) run in Colab, outside the contract path.
+Model 1 (boosted-tree classifier) trained on 69/69 planned dev census cases; pseudo-test 30/30 planned cases (seed 20260908); reserved 49 untouched.
+Dice scored against the complete follow-up lesion at 2 mm; Model 1 pseudo-test mean Dice 0.173, Model 2 0.147.
+Outcome labels (mRS) for the 99 census cases were read in this run (ready); future outcome claims must treat the 99 as non-blind. All per-patient tables live only in ambitious-sprint-v2-PRIVATE; meeting-export holds aggregates only.
+Stages: completed ['preflight', 'acquisition', 'extraction', 'feature_cache', 'cross_validation', 'final_m1', 'final_m2', 'analysis', 'outcome_model']; skipped {}; failed {}.

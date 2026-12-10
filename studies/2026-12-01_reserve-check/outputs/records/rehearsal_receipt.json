@@ -1,0 +1,106 @@
+{
+ "A": {
+  "case_masks_reproduced_bit_for_bit": 81,
+  "integer_rows_reproduced": 720,
+  "passed": true,
+  "patients": 40
+ },
+ "B": {
+  "alert_rule": "absolute per-patient Dice difference at S above 0.005, or a maximum probability difference above 1e-2: investigate before freezing (an alert does not prove the path is wrong)",
+  "alerts": 0,
+  "complete": true,
+  "expected_rows": 60,
+  "max_abs_dice_diff": 0.0005039052658100118,
+  "max_abs_prob_diff": 0.00244140625,
+  "passed": true,
+  "patients_per_model": 10,
+  "rows": 60
+ },
+ "C": {
+  "passed": true,
+  "patients": 10
+ },
+ "checks": {
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 110
+  },
+  "cohort: Sprint 8's development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "embedded training pipeline: the cut point exists exactly once": {
+   "failed": 0,
+   "passed": 6
+  },
+  "inputs: brain mask on the plain-CT grid": {
+   "failed": 0,
+   "passed": 60
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "failed": 0,
+   "passed": 312
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 360
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 360
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 360
+  },
+  "rehearsal (A): Sprint 8's saved fold width equals the frozen smoothing width": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rehearsal (A): every recipe marks min(amount, tissue region) voxels": {
+   "failed": 0,
+   "passed": 40
+  },
+  "rehearsal (A): marked voxels and true positives at S equal the meeting r4b sweep exactly (integers)": {
+   "failed": 0,
+   "passed": 720
+  },
+  "rehearsal (A): the saved case mask is reproduced bit for bit": {
+   "failed": 0,
+   "passed": 81
+  },
+  "rehearsal (B): every development fold model is available (a missing model stops the rehearsal; it is never skipped)": {
+   "failed": 0,
+   "passed": 12
+  },
+  "rehearsal (B): every expected patient-model re-prediction was made and compared (members x patients)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rehearsal (B): the embedded pipeline reproduces the screen arm's run identity (same preparation code)": {
+   "failed": 0,
+   "passed": 5
+  },
+  "rehearsal (C): the lesion-blind feature build equals the scoring cache byte for byte (features, tissue mask, healthy side, grid)": {
+   "failed": 0,
+   "passed": 10
+  },
+  "rehearsal (C): the truth rule (nearest neighbour onto the CBF-built grid) equals the cached truth": {
+   "failed": 0,
+   "passed": 10
+  }
+ },
+ "code_sha256": "fd7bf50b51a4682d658e77504dedc2672c2b23a0ad9bb8ac6d41c63fcec15970",
+ "config_sha256": "43631b1f00f5ae2968718dc58a05aed3ae68f96925417ac528e38da2665b6b9d",
+ "development_only": true,
+ "passed": true,
+ "precision": {
+  "expected_95_half_width_25_patients": 0.038142909460862434,
+  "note": "reported only; decides nothing",
+  "sd_of_per_patient_primary_difference": 0.09730334046138377
+ },
+ "stage": "rehearsal",
+ "test_mode": false,
+ "train_pipe_sha256": "663329887e1793157fd2e683234e8bc43e75064db3c51e6c667c883ca83bb4a4",
+ "utc": "2026-12-01T22:32:28.902427+00:00"
+}

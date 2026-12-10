@@ -1,0 +1,4 @@
+candidate,add-one gain,meets gain,meets lower bound,meets guardrail,qualifies,cost (A1 units per fold)
+A1_multiwin,0.0032505455998524946,False,False,True,False,1.0
+A1_histeq,0.005325361940183848,True,True,True,True,1.0
+A1_L,0.006777733378415807,True,True,True,True,3.0

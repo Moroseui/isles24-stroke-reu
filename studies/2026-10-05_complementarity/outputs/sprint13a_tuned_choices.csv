@@ -1,0 +1,16 @@
+method,held-out fold,nnU-Net weight,rule,parameter,inner mean Dice (other four folds)
+tuned combination (weight and cut-off),0,0.8,selfvol,1.5,0.2471
+tuned combination (weight and cut-off),1,0.7,selfvol,1.5,0.2311
+tuned combination (weight and cut-off),2,0.7,selfvol,1.5,0.2142
+tuned combination (weight and cut-off),3,0.7,selfvol,1.25,0.2485
+tuned combination (weight and cut-off),4,0.8,selfvol,1.25,0.2405
+"nnU-Net + CTA, tuned cut-off only",0,1.0,thresh,0.05,0.2318
+"nnU-Net + CTA, tuned cut-off only",1,1.0,thresh,0.05,0.2164
+"nnU-Net + CTA, tuned cut-off only",2,1.0,selfvol,2.0,0.1987
+"nnU-Net + CTA, tuned cut-off only",3,1.0,thresh,0.05,0.2347
+"nnU-Net + CTA, tuned cut-off only",4,1.0,thresh,0.05,0.2267
+"tree, tuned cut-off only",0,0.0,selfvol,1.5,0.2012
+"tree, tuned cut-off only",1,0.0,selfvol,1.5,0.193
+"tree, tuned cut-off only",2,0.0,selfvol,1.5,0.1794
+"tree, tuned cut-off only",3,0.0,selfvol,1.5,0.2036
+"tree, tuned cut-off only",4,0.0,selfvol,1.5,0.1886

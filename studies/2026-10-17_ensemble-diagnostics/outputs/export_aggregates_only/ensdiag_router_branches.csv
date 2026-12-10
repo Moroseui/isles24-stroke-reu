@@ -1,0 +1,15 @@
+set,cut-off,true size group,patients,to the large (specialist) branch,to the small (plain) branch,share to the large branch
+full (99),25 ml (primary),no infarct,1,0,1,0.0
+full (99),25 ml (primary),under 5 ml,28,1,27,0.036
+full (99),25 ml (primary),5 to 50 ml,50,10,40,0.2
+full (99),25 ml (primary),50 ml or more,20,14,6,0.7
+full (99),10 ml (exploratory),no infarct,1,0,1,0.0
+full (99),10 ml (exploratory),under 5 ml,28,16,12,0.571
+full (99),10 ml (exploratory),5 to 50 ml,50,33,17,0.66
+full (99),10 ml (exploratory),50 ml or more,20,20,0,1.0
+screen (40),25 ml (primary),under 5 ml,10,1,9,0.1
+screen (40),25 ml (primary),5 to 50 ml,24,7,17,0.292
+screen (40),25 ml (primary),50 ml or more,6,4,2,0.667
+screen (40),10 ml (exploratory),under 5 ml,10,4,6,0.4
+screen (40),10 ml (exploratory),5 to 50 ml,24,13,11,0.542
+screen (40),10 ml (exploratory),50 ml or more,6,6,0,1.0

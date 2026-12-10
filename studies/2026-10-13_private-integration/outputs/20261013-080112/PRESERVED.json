@@ -1,0 +1,58 @@
+{
+  "files": {
+    "PACKAGE_RESULT.json": {
+      "sha256": "2064635a04b12b16dc43abb87b0c3801350cf05782639aed388259d6c9594bb0",
+      "bytes": 25734
+    },
+    "execution.py": {
+      "sha256": "59363a58e9bda0a6d4a8b401a9f4d979c7d5c6305c3d7c757d17f0fe7d9cd5a7",
+      "bytes": 77640
+    },
+    "install-report.json": {
+      "sha256": "6e119c4d74d6de05b441c07408df4caf291ccbaed4f5dd3a689565aa85c277e9",
+      "bytes": 341662
+    },
+    "installation-console.log": {
+      "sha256": "987f8c679812d23a0c6b61d1997ea2e03b67dad6d491166c75c819ec70158e45",
+      "bytes": 21523
+    },
+    "launcher-console.log": {
+      "sha256": "6f235e8a575c850cdc81cb64fecd6ccc9586a33bd8823198e5e1ca07aee958c5",
+      "bytes": 2137
+    },
+    "plans.json": {
+      "sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+      "bytes": 12719
+    },
+    "result/evidence-package/console.log": {
+      "sha256": "8eb788db8b0d6d8401b70e8aea750c809d26a5c67207ee86be68cbde2ebeaf53",
+      "bytes": 2136
+    },
+    "result/evidence-package/evidence.json": {
+      "sha256": "e56db186e700437b8ea3911d732f6b1c74c9c03f350123999c74f715d27d3165",
+      "bytes": 17636
+    },
+    "result/evidence-package/execution.py": {
+      "sha256": "59363a58e9bda0a6d4a8b401a9f4d979c7d5c6305c3d7c757d17f0fe7d9cd5a7",
+      "bytes": 77640
+    },
+    "result/evidence-package/gate.json": {
+      "sha256": "55c9fb917372b61af1ae7d325b574d1a0c58967a18c22198a5234864c9d93639",
+      "bytes": 730
+    },
+    "result/evidence-package/manifest.json": {
+      "sha256": "2eda4d572af3e50a21cf933586b902d976df3dcaf47151c199e5b67752fb6f73",
+      "bytes": 707
+    },
+    "result/evidence-package/plans.json": {
+      "sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+      "bytes": 12719
+    },
+    "synthetic-tests-console.log": {
+      "sha256": "ca52002afcc9a1433443205741fb0abdd544d3f5501e6ab7d3e1898f34a8ea4f",
+      "bytes": 658
+    }
+  },
+  "status": "HASH_VERIFIED",
+  "synthetic_only": true
+}

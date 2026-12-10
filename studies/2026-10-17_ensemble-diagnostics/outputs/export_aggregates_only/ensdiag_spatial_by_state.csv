@@ -1,0 +1,7 @@
+ensemble,perfusion state,gained true infarct,lost true infarct,false alarms removed,false alarms added,"net true-positive change, ml","gross turnover, ml (voxels that changed)"
+ensemble A1 + A1_repeat,core-like,5.0,2.4,10.5,12.2,2.6,30.1
+ensemble A1 + A1_repeat,neither rule,13.2,4.5,45.8,37.2,8.7,100.7
+ensemble A1 + A1_repeat,penumbra-like,16.0,8.8,51.3,39.6,7.2,115.8
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,10.5,2.7,16.5,19.4,7.9,49.1
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,16.3,8.5,78.8,42.9,7.8,146.4
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,25.6,11.4,74.4,77.5,14.2,188.8

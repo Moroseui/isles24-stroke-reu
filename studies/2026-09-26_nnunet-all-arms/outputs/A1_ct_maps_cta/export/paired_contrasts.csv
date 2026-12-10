@@ -1,0 +1,3 @@
+comparison,patients,Dice,better / worse / tied,lesion F1,"median per-patient change in abs. volume error, ml"
+"N_ct_maps_cta − reference tree (Sprint 8, seed 1)",99,-0.008 (-0.032 to 0.014),39 / 53 / 7,-0.028 (-0.058 to 0.002),-5.2 (-7.2 to 1.9)
+"N_ct_maps_cta − image-only U-Net (Sprint 9, seed 1)",99,0.006 (-0.026 to 0.037),36 / 49 / 14,-0.007 (-0.031 to 0.016),-9.1 (-15.3 to -3.5)

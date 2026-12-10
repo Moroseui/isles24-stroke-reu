@@ -1,0 +1,260 @@
+{
+ "notebook_version": "ensdiag-r2",
+ "all_checks_passed": true,
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed growth-front r2 run is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed fusion r2 run is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: every required saved file exists": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: result files found": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: every table row matches the run's saved identity": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: one row per development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "folds: each patient's table fold matches the saved partition": {
+   "passed": 1,
+   "failed": 0
+  },
+  "Sprint 14: one saved primary row per patient for each reproduced ranking": {
+   "passed": 3,
+   "failed": 0
+  },
+  "growth r2: one saved row per patient for the average ranking at this amount": {
+   "passed": 2,
+   "failed": 0
+  },
+  "two-fold models: the screen arm scored folds 0 and 1": {
+   "passed": 4,
+   "failed": 0
+  },
+  "two-fold models: known image reader in the arm's plans": {
+   "passed": 4,
+   "failed": 0
+  },
+  "two-fold models: each fold receipt belongs to the arm's run and holds exactly that fold's patients": {
+   "passed": 8,
+   "failed": 0
+  },
+  "two-fold models: every validation probability and segmentation exists": {
+   "passed": 4,
+   "failed": 0
+  },
+  "recipes: the two-network ensemble A1 + A1_repeat exists (the amount rule and every add-one comparison are judged on it)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "reproduction: the fusion r2 run holds the screen-set singles and ensembles to reproduce": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: one finite feature row per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: true infarct volume matches the saved tree table": {
+   "passed": 99,
+   "failed": 0
+  },
+  "identity: tree scores belong to the Sprint 8 run and hold exactly the fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "scores: one finite tree score per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: reused nnU-Net probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 99,
+   "failed": 0
+  },
+  "masks: identity, fold and grid match": {
+   "passed": 99,
+   "failed": 0
+  },
+  "tree: saved mask reproduces the saved Dice and volume": {
+   "passed": 99,
+   "failed": 0
+  },
+  "reproduction: A1 alone at the tree's amount equals Sprint 14 for this patient": {
+   "passed": 99,
+   "failed": 0
+  },
+  "reproduction: A1 alone at S equals fusion r2 for this patient": {
+   "passed": 99,
+   "failed": 0
+  },
+  "reproduction: mean(tree, A1) equals Sprint 14 (tree's amount) and growth r2 (S and true amounts) for this patient": {
+   "passed": 297,
+   "failed": 0
+  },
+  "identity: U-Net scores belong to the Sprint 9 run and hold exactly the fold's patients": {
+   "passed": 2,
+   "failed": 0
+  },
+  "scores: one finite U-Net score per tissue voxel": {
+   "passed": 40,
+   "failed": 0
+  },
+  "cache: reused two-fold probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 240,
+   "failed": 0
+  },
+  "two-fold models: interim files match the SHA-256 in their run summary": {
+   "passed": 80,
+   "failed": 0
+  },
+  "screen: every predefined model is available for this patient": {
+   "passed": 40,
+   "failed": 0
+  },
+  "scores: every model's per-voxel score is finite and lies in [0, 1]": {
+   "passed": 360,
+   "failed": 0
+  },
+  "reproduction: every fusion r2 screen recipe gives the same true positives and amount for this patient": {
+   "passed": 560,
+   "failed": 0
+  },
+  "4a: the spatial counts reconcile with this patient's TP and FP change, and the FP change is minus the TP change": {
+   "passed": 80,
+   "failed": 0
+  },
+  "4b: ensemble error = average member error - spread, to rounding, for every patient and voxel set": {
+   "passed": 472,
+   "failed": 0
+  },
+  "tables: one row per patient for every recipe and amount": {
+   "passed": 121,
+   "failed": 0
+  }
+ },
+ "note": "every check stops the notebook on its first failure, so a saved summary means every listed check passed",
+ "probability_cache": {
+  "A1": {
+   "reused (Sprint 13a cache)": 99,
+   "reused (Sprint 14 cache)": 0,
+   "rebuilt from source": 0
+  },
+  "two-fold models": {
+   "reused": 240,
+   "built": 0
+  }
+ },
+ "two_fold_models_used": {
+  "A1_repeat": {
+   "pipeline": "13B screen",
+   "folds": [
+    0,
+    1
+   ]
+  },
+  "A1_multiwin": {
+   "pipeline": "13B screen",
+   "folds": [
+    0,
+    1
+   ]
+  },
+  "A1_histeq": {
+   "pipeline": "13B screen",
+   "folds": [
+    0,
+    1
+   ]
+  },
+  "A1_L": {
+   "pipeline": "13B screen",
+   "folds": [
+    0,
+    1
+   ]
+  },
+  "A1_pnorm_v2": {
+   "pipeline": "13B interim (earlier pipeline version)",
+   "folds": [
+    0,
+    1
+   ]
+  },
+  "A1_pnormct": {
+   "pipeline": "13B interim (earlier pipeline version)",
+   "folds": [
+    0,
+    1,
+    2
+   ]
+  }
+ },
+ "reproduced_fusion_r2_recipes": [
+  "A1 alone",
+  "A1_repeat alone",
+  "A1_multiwin alone",
+  "A1_histeq alone",
+  "A1_L alone",
+  "A1_pnorm_v2 alone",
+  "A1_pnormct alone",
+  "tree alone",
+  "U-Net alone",
+  "mean(tree, A1)",
+  "ensemble A1 + A1_repeat",
+  "ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",
+  "ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",
+  "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)"
+ ],
+ "warnings_by_category": {}
+}

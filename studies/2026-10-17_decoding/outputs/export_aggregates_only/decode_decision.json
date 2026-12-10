@@ -1,0 +1,22 @@
+{
+ "primary_D1_minus_S": {
+  "mean": 0.0014353713533325717,
+  "ci95": [
+   -0.004356612086174124,
+   0.007374253665588872
+  ]
+ },
+ "group_means": {
+  "under 5 ml": -0.005728989721854879,
+  "5 to 50 ml": -0.0009401083327731136,
+  "50 ml or more": 0.017475944641525843
+ },
+ "criteria": {
+  "mean gain >= +0.01": false,
+  "lower 95% bound > -0.005": true,
+  "no size group (>= 10 patients) worse by more than 0.01": true
+ },
+ "reading": "NOT PROMISING",
+ "share_of_gap_to_conditional_ceiling_closed": 0.01764546902636906,
+ "flat_objective_patients": 0
+}

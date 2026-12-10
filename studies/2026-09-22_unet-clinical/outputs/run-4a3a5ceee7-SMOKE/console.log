@@ -1,0 +1,52 @@
+[+   0.0 min] 99 development patients; torch 2.11.0+cu128 on cuda (NVIDIA A100-SXM4-80GB)
+[+   0.7 min]   loaded 25/99 caches
+[+   1.2 min]   loaded 50/99 caches
+[+   1.8 min]   loaded 75/99 caches
+[+   2.5 min] caches in memory; grid (2.0, 2.0, 2.0) mm; cache content identity 43c34981463c; torch preflight OK: base 348,529 parameters (one step 1.8s, peak GPU 0.459788288 GB), FiLM variant 359,313 parameters; host RAM available 173 GB
+[+   4.8 min] clinical headers available: 33 | excluded as outcome-like: ['mrs at admission', 'mrs premorbid', 'nihss 24h', 'nihss discharge', 'mrs 24h', 'mrs 3 months', 'mrs discharge']
+[+   4.8 min] mapped features (header(s) -> non-missing values per header): {'age': {'age': 99}, 'sex': {'sex': 98}, 'nihss_admission': {'nihss at admission': 97}, 'mtici': {'tici postinterventional': 68}}
+[+   4.8 min] absent or refused: {'onset_to_imaging_min': 'absent', 'ivt': 'absent', 'evt': 'absent'}
+[+   4.8 min] parse counts per field (ok / missing / unparsed / out_of_range): {'age': {'ok': 99}, 'sex': {'ok': 98, 'missing': 1}, 'nihss_admission': {'ok': 97, 'missing': 2}, 'mtici': {'ok': 68, 'missing': 31}}
+[+   4.8 min] headers present but not in the manifest (dictionary check, names only): ['alert to door', 'anticoagulation', 'atrial fibrillation', 'crp', 'center', 'diabetes', 'door to first series', 'door to groin', 'door to imaging', 'door to recanalization', 'glucose', 'hyperlipidemia', 'hypertension', 'inr', 'in-house', 'leucocytes', 'lipid lowering drugs', 'onset to door', 'pais', 'referral', 'time of intervention', 'wake-up']
+[+   4.8 min] reperfusion grade: 68 parsed of 99 (historical census in sprint 4: 68); grade counts {4.0: 12, 5.0: 54, 3.0: 2}
+[+   4.8 min] baseline clinical fields (admission): ['age', 'sex', 'nihss_admission'] (of which demographic: ['age', 'sex']) | extended baseline (optional arm): [] | post-intervention fields: ['mtici', 'mtici_recorded']
+[+   4.8 min] stratification field 'center' (descriptive only): {'1': 67, '2': 31}, missing 1
+[+   4.8 min] run fingerprint 4a3a5ceee7 -> /content/drive/MyDrive/isles-pilot/sprint9-unet-PRIVATE/run-4a3a5ceee7-SMOKE | arms ['U_base', 'U_bc_baseclin', 'U_film_baseclin', 'U_bc_postint'] | skipped {}
+[+   5.3 min]     [U_base_inner_s101_f0_t1] epoch 1: loss 1.175, inner-val Dice 0.181 (best 0.181 @ 1) [25s]
+[+   5.7 min]     [U_base_inner_s101_f0_t1] epoch 2: loss 1.025, inner-val Dice 0.220 (best 0.220 @ 2) [23s]
+[+   6.4 min]     [U_base_final_s101_f0_t1] epoch 1: loss 1.200 [5s]
+[+   6.5 min]     [U_base_final_s101_f0_t1] epoch 2: loss 1.030 [5s]
+[+   6.9 min] TRAINED U_base shuffle 101 fold 1/5 seed 1 in 2.1 min | best epoch 2 (inner Dice 0.220) | smoothing 4.0 mm | host RAM free 173 GB | peak GPU 0.5 GB
+[+   7.2 min] U_base shuffle 101 fold 1/5 seed 1: complete | Dice raw 0.143, smoothed 0.157
+[+   7.9 min]     [U_bc_baseclin_inner_s101_f0_t1] epoch 1: loss 1.251, inner-val Dice 0.153 (best 0.153 @ 1) [30s]
+[+   8.4 min]     [U_bc_baseclin_inner_s101_f0_t1] epoch 2: loss 1.081, inner-val Dice 0.201 (best 0.201 @ 2) [29s]
+[+   9.2 min]     [U_bc_baseclin_final_s101_f0_t1] epoch 1: loss 1.279 [6s]
+[+   9.3 min]     [U_bc_baseclin_final_s101_f0_t1] epoch 2: loss 1.079 [6s]
+[+   9.8 min] TRAINED U_bc_baseclin shuffle 101 fold 1/5 seed 1 in 2.6 min | best epoch 2 (inner Dice 0.201) | smoothing 4.0 mm | host RAM free 172 GB | peak GPU 0.5 GB
+[+  10.1 min] U_bc_baseclin shuffle 101 fold 1/5 seed 1: complete | Dice raw 0.128, smoothed 0.142
+[+  10.7 min]     [U_film_baseclin_inner_s101_f0_t1] epoch 1: loss 1.102, inner-val Dice 0.208 (best 0.208 @ 1) [24s]
+[+  11.1 min]     [U_film_baseclin_inner_s101_f0_t1] epoch 2: loss 0.896, inner-val Dice 0.229 (best 0.229 @ 2) [24s]
+[+  11.7 min]     [U_film_baseclin_final_s101_f0_t1] epoch 1: loss 1.124 [5s]
+[+  11.8 min]     [U_film_baseclin_final_s101_f0_t1] epoch 2: loss 0.874 [5s]
+[+  12.3 min] TRAINED U_film_baseclin shuffle 101 fold 1/5 seed 1 in 2.1 min | best epoch 2 (inner Dice 0.229) | smoothing 3.0 mm | host RAM free 172 GB | peak GPU 0.5 GB
+[+  12.6 min] U_film_baseclin shuffle 101 fold 1/5 seed 1: complete | Dice raw 0.150, smoothed 0.155
+[+  13.2 min]     [U_bc_postint_inner_s101_f0_t1] epoch 1: loss 1.194, inner-val Dice 0.176 (best 0.176 @ 1) [27s]
+[+  13.7 min]     [U_bc_postint_inner_s101_f0_t1] epoch 2: loss 1.039, inner-val Dice 0.220 (best 0.220 @ 2) [27s]
+[+  14.4 min]     [U_bc_postint_final_s101_f0_t1] epoch 1: loss 1.212 [5s]
+[+  14.5 min]     [U_bc_postint_final_s101_f0_t1] epoch 2: loss 1.042 [5s]
+[+  15.0 min] TRAINED U_bc_postint shuffle 101 fold 1/5 seed 1 in 2.5 min | best epoch 2 (inner Dice 0.220) | smoothing 4.0 mm | host RAM free 172 GB | peak GPU 0.5 GB
+[+  15.4 min] U_bc_postint shuffle 101 fold 1/5 seed 1: complete | Dice raw 0.148, smoothed 0.167
+[+  15.4 min] all planned arm/fold/seed combinations complete (SMOKE: one fold, seed 1, 2 epochs)
+[+   0.0 min] 99 development patients; torch 2.11.0+cu128 on cuda (NVIDIA A100-SXM4-80GB)
+[+   0.0 min]   loaded 25/99 caches
+[+   0.1 min]   loaded 50/99 caches
+[+   0.1 min]   loaded 75/99 caches
+[+   0.2 min] caches in memory; grid (2.0, 2.0, 2.0) mm; cache content identity 43c34981463c; torch preflight OK: base 348,529 parameters (one step 0.1s, peak GPU 0.546899456 GB), FiLM variant 359,313 parameters; host RAM available 172 GB
+[+   0.4 min] clinical headers available: 33 | excluded as outcome-like: ['mrs at admission', 'mrs premorbid', 'nihss 24h', 'nihss discharge', 'mrs 24h', 'mrs 3 months', 'mrs discharge']
+[+   0.4 min] mapped features (header(s) -> non-missing values per header): {'age': {'age': 99}, 'sex': {'sex': 98}, 'nihss_admission': {'nihss at admission': 97}, 'mtici': {'tici postinterventional': 68}}
+[+   0.4 min] absent or refused: {'onset_to_imaging_min': 'absent', 'ivt': 'absent', 'evt': 'absent'}
+[+   0.4 min] parse counts per field (ok / missing / unparsed / out_of_range): {'age': {'ok': 99}, 'sex': {'ok': 98, 'missing': 1}, 'nihss_admission': {'ok': 97, 'missing': 2}, 'mtici': {'ok': 68, 'missing': 31}}
+[+   0.4 min] headers present but not in the manifest (dictionary check, names only): ['alert to door', 'anticoagulation', 'atrial fibrillation', 'crp', 'center', 'diabetes', 'door to first series', 'door to groin', 'door to imaging', 'door to recanalization', 'glucose', 'hyperlipidemia', 'hypertension', 'inr', 'in-house', 'leucocytes', 'lipid lowering drugs', 'onset to door', 'pais', 'referral', 'time of intervention', 'wake-up']
+[+   0.4 min] reperfusion grade: 68 parsed of 99 (historical census in sprint 4: 68); grade counts {4.0: 12, 5.0: 54, 3.0: 2}
+[+   0.4 min] baseline clinical fields (admission): ['age', 'sex', 'nihss_admission'] (of which demographic: ['age', 'sex']) | extended baseline (optional arm): [] | post-intervention fields: ['mtici', 'mtici_recorded']
+[+   0.4 min] stratification field 'center' (descriptive only): {'1': 67, '2': 31}, missing 1

@@ -1,0 +1,1780 @@
+case,m1,m2,descriptor,level,only_m1,only_m1_true,only_m2,only_m2_true,group
+sub-stroke0006,A1,A1_repeat,perfusion state,core-like,237,60,324,119,50 ml or more
+sub-stroke0006,A1,A1_repeat,perfusion state,neither rule,169,24,223,147,50 ml or more
+sub-stroke0006,A1,A1_repeat,perfusion state,penumbra-like,638,265,497,297,50 ml or more
+sub-stroke0006,A1,A1_repeat,depth,deeper inside the region,765,262,798,371,50 ml or more
+sub-stroke0006,A1,A1_repeat,depth,within 6 mm of the region surface,279,87,246,192,50 ml or more
+sub-stroke0006,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,161,77,241,100,50 ml or more
+sub-stroke0006,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,76,2,0,0,50 ml or more
+sub-stroke0006,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,807,270,803,463,50 ml or more
+sub-stroke0006,A1,A1_bigspec,perfusion state,core-like,287,48,470,191,50 ml or more
+sub-stroke0006,A1,A1_bigspec,perfusion state,neither rule,190,43,311,167,50 ml or more
+sub-stroke0006,A1,A1_bigspec,perfusion state,penumbra-like,882,469,578,262,50 ml or more
+sub-stroke0006,A1,A1_bigspec,depth,deeper inside the region,886,322,1170,487,50 ml or more
+sub-stroke0006,A1,A1_bigspec,depth,within 6 mm of the region surface,473,238,189,133,50 ml or more
+sub-stroke0006,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,213,76,241,100,50 ml or more
+sub-stroke0006,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,76,2,10,0,50 ml or more
+sub-stroke0006,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,1070,482,1108,520,50 ml or more
+sub-stroke0006,A1,tree,perfusion state,core-like,345,195,1297,286,50 ml or more
+sub-stroke0006,A1,tree,perfusion state,neither rule,563,314,173,26,50 ml or more
+sub-stroke0006,A1,tree,perfusion state,penumbra-like,2367,1532,1805,416,50 ml or more
+sub-stroke0006,A1,tree,depth,deeper inside the region,1633,998,3240,694,50 ml or more
+sub-stroke0006,A1,tree,depth,within 6 mm of the region surface,1642,1043,35,34,50 ml or more
+sub-stroke0006,A1,tree,relation to the consensus mask,inside the strict-majority consensus,2272,1528,241,100,50 ml or more
+sub-stroke0006,A1,tree,relation to the consensus mask,over 8 mm from the consensus,76,2,1143,108,50 ml or more
+sub-stroke0006,A1,tree,relation to the consensus mask,within 8 mm of the consensus,927,511,1891,520,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,perfusion state,core-like,187,47,283,131,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,perfusion state,neither rule,130,103,197,104,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,perfusion state,penumbra-like,699,497,536,258,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,depth,deeper inside the region,600,333,851,389,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,416,314,165,104,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,213,76,161,77,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,0,0,10,0,50 ml or more
+sub-stroke0006,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,803,571,845,416,50 ml or more
+sub-stroke0006,A1_repeat,tree,perfusion state,core-like,490,234,1355,266,50 ml or more
+sub-stroke0006,A1_repeat,tree,perfusion state,neither rule,613,428,169,17,50 ml or more
+sub-stroke0006,A1_repeat,tree,perfusion state,penumbra-like,2258,1538,1837,390,50 ml or more
+sub-stroke0006,A1_repeat,tree,depth,deeper inside the region,1750,1051,3324,638,50 ml or more
+sub-stroke0006,A1_repeat,tree,depth,within 6 mm of the region surface,1611,1149,37,35,50 ml or more
+sub-stroke0006,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,2272,1528,161,77,50 ml or more
+sub-stroke0006,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,1143,108,50 ml or more
+sub-stroke0006,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,1089,672,2057,488,50 ml or more
+sub-stroke0006,A1_bigspec,tree,perfusion state,core-like,567,278,1336,226,50 ml or more
+sub-stroke0006,A1_bigspec,tree,perfusion state,neither rule,653,426,142,14,50 ml or more
+sub-stroke0006,A1_bigspec,tree,perfusion state,penumbra-like,2018,1316,1760,407,50 ml or more
+sub-stroke0006,A1_bigspec,tree,depth,deeper inside the region,1886,1090,3209,621,50 ml or more
+sub-stroke0006,A1_bigspec,tree,depth,within 6 mm of the region surface,1352,930,29,26,50 ml or more
+sub-stroke0006,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,2272,1528,213,76,50 ml or more
+sub-stroke0006,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,5,0,1138,108,50 ml or more
+sub-stroke0006,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,961,492,1887,463,50 ml or more
+sub-stroke0009,A1,A1_repeat,perfusion state,core-like,105,2,53,0,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,perfusion state,neither rule,260,4,261,15,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,perfusion state,penumbra-like,400,5,451,33,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,depth,deeper inside the region,509,10,243,9,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,depth,within 6 mm of the region surface,256,1,522,39,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,107,0,0,0,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,170,0,682,44,5 to 50 ml
+sub-stroke0009,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,488,11,83,4,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,perfusion state,core-like,223,99,464,0,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,perfusion state,neither rule,541,36,75,5,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,perfusion state,penumbra-like,586,103,811,14,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,depth,deeper inside the region,898,200,762,3,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,depth,within 6 mm of the region surface,452,38,588,16,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,168,104,0,0,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,362,8,632,19,5 to 50 ml
+sub-stroke0009,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,820,126,718,0,5 to 50 ml
+sub-stroke0009,A1,tree,perfusion state,core-like,178,85,884,3,5 to 50 ml
+sub-stroke0009,A1,tree,perfusion state,neither rule,669,59,3,0,5 to 50 ml
+sub-stroke0009,A1,tree,perfusion state,penumbra-like,925,221,885,21,5 to 50 ml
+sub-stroke0009,A1,tree,depth,deeper inside the region,883,221,1740,24,5 to 50 ml
+sub-stroke0009,A1,tree,depth,within 6 mm of the region surface,889,144,32,0,5 to 50 ml
+sub-stroke0009,A1,tree,relation to the consensus mask,inside the strict-majority consensus,515,236,0,0,5 to 50 ml
+sub-stroke0009,A1,tree,relation to the consensus mask,over 8 mm from the consensus,413,8,441,3,5 to 50 ml
+sub-stroke0009,A1,tree,relation to the consensus mask,within 8 mm of the consensus,844,121,1331,21,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,perfusion state,core-like,233,97,526,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,perfusion state,neither rule,545,42,78,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,perfusion state,penumbra-like,725,117,899,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,depth,deeper inside the region,741,196,871,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,762,60,632,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,168,104,107,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,792,33,550,0,5 to 50 ml
+sub-stroke0009,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,543,119,846,0,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,perfusion state,core-like,208,85,966,5,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,perfusion state,neither rule,679,70,12,0,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,perfusion state,penumbra-like,1092,248,1001,20,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,depth,deeper inside the region,824,221,1947,25,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,depth,within 6 mm of the region surface,1155,182,32,0,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,515,236,107,0,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,925,52,441,3,5 to 50 ml
+sub-stroke0009,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,539,115,1431,22,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,perfusion state,core-like,64,27,529,44,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,perfusion state,neither rule,215,31,15,3,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,perfusion state,penumbra-like,1177,197,912,86,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,depth,deeper inside the region,463,133,1456,133,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,depth,within 6 mm of the region surface,993,122,0,0,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,515,236,168,104,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,647,19,405,3,5 to 50 ml
+sub-stroke0009,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,294,0,883,26,5 to 50 ml
+sub-stroke0015,A1,A1_repeat,perfusion state,core-like,82,0,97,4,under 5 ml
+sub-stroke0015,A1,A1_repeat,perfusion state,neither rule,863,0,1474,6,under 5 ml
+sub-stroke0015,A1,A1_repeat,perfusion state,penumbra-like,1927,0,1301,179,under 5 ml
+sub-stroke0015,A1,A1_repeat,depth,deeper inside the region,2198,0,2273,189,under 5 ml
+sub-stroke0015,A1,A1_repeat,depth,within 6 mm of the region surface,674,0,599,0,under 5 ml
+sub-stroke0015,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,0,0,624,137,under 5 ml
+sub-stroke0015,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,2717,0,1549,0,under 5 ml
+sub-stroke0015,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,155,0,699,52,under 5 ml
+sub-stroke0015,A1,A1_bigspec,perfusion state,core-like,104,0,152,5,under 5 ml
+sub-stroke0015,A1,A1_bigspec,perfusion state,neither rule,1031,0,326,10,under 5 ml
+sub-stroke0015,A1,A1_bigspec,perfusion state,penumbra-like,1456,0,2113,255,under 5 ml
+sub-stroke0015,A1,A1_bigspec,depth,deeper inside the region,1771,0,1770,222,under 5 ml
+sub-stroke0015,A1,A1_bigspec,depth,within 6 mm of the region surface,820,0,821,48,under 5 ml
+sub-stroke0015,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,2,0,624,137,under 5 ml
+sub-stroke0015,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,2424,0,1127,6,under 5 ml
+sub-stroke0015,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,165,0,840,127,under 5 ml
+sub-stroke0015,A1,tree,perfusion state,core-like,104,0,797,5,under 5 ml
+sub-stroke0015,A1,tree,perfusion state,neither rule,1149,0,351,6,under 5 ml
+sub-stroke0015,A1,tree,perfusion state,penumbra-like,2155,0,2260,182,under 5 ml
+sub-stroke0015,A1,tree,depth,deeper inside the region,2416,0,2591,184,under 5 ml
+sub-stroke0015,A1,tree,depth,within 6 mm of the region surface,992,0,817,9,under 5 ml
+sub-stroke0015,A1,tree,relation to the consensus mask,inside the strict-majority consensus,4,0,624,137,under 5 ml
+sub-stroke0015,A1,tree,relation to the consensus mask,over 8 mm from the consensus,3255,0,2255,0,under 5 ml
+sub-stroke0015,A1,tree,relation to the consensus mask,within 8 mm of the consensus,149,0,529,56,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,perfusion state,core-like,53,0,86,1,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,perfusion state,neither rule,1739,0,423,4,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,perfusion state,penumbra-like,540,11,1823,87,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,depth,deeper inside the region,1415,11,1339,44,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,917,0,993,48,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,2,0,0,0,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,2086,0,1957,6,under 5 ml
+sub-stroke0015,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,244,11,375,86,under 5 ml
+sub-stroke0015,A1_repeat,tree,perfusion state,core-like,61,2,739,3,under 5 ml
+sub-stroke0015,A1_repeat,tree,perfusion state,neither rule,1755,1,346,1,under 5 ml
+sub-stroke0015,A1_repeat,tree,perfusion state,penumbra-like,955,47,1686,50,under 5 ml
+sub-stroke0015,A1_repeat,tree,depth,deeper inside the region,1855,50,1955,45,under 5 ml
+sub-stroke0015,A1_repeat,tree,depth,within 6 mm of the region surface,916,0,816,9,under 5 ml
+sub-stroke0015,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,4,0,0,0,under 5 ml
+sub-stroke0015,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,2102,0,2270,0,under 5 ml
+sub-stroke0015,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,665,50,501,54,under 5 ml
+sub-stroke0015,A1_bigspec,tree,perfusion state,core-like,79,2,724,2,under 5 ml
+sub-stroke0015,A1_bigspec,tree,perfusion state,neither rule,408,5,315,1,under 5 ml
+sub-stroke0015,A1_bigspec,tree,perfusion state,penumbra-like,2149,101,1597,28,under 5 ml
+sub-stroke0015,A1_bigspec,tree,depth,deeper inside the region,1742,61,1918,23,under 5 ml
+sub-stroke0015,A1_bigspec,tree,depth,within 6 mm of the region surface,894,47,718,8,under 5 ml
+sub-stroke0015,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,4,0,2,0,under 5 ml
+sub-stroke0015,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,1861,6,2158,0,under 5 ml
+sub-stroke0015,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,771,102,476,31,under 5 ml
+sub-stroke0021,A1,A1_repeat,perfusion state,core-like,60,3,88,2,5 to 50 ml
+sub-stroke0021,A1,A1_repeat,perfusion state,neither rule,72,2,64,9,5 to 50 ml
+sub-stroke0021,A1,A1_repeat,perfusion state,penumbra-like,29,5,9,0,5 to 50 ml
+sub-stroke0021,A1,A1_repeat,depth,deeper inside the region,161,10,161,11,5 to 50 ml
+sub-stroke0021,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,79,7,1,0,5 to 50 ml
+sub-stroke0021,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,11,0,0,0,5 to 50 ml
+sub-stroke0021,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,71,3,160,11,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,perfusion state,core-like,17,0,54,3,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,perfusion state,neither rule,169,0,110,3,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,perfusion state,penumbra-like,0,0,22,1,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,depth,deeper inside the region,186,0,121,7,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,depth,within 6 mm of the region surface,0,0,65,0,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,1,0,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,20,0,67,0,5 to 50 ml
+sub-stroke0021,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,166,0,118,7,5 to 50 ml
+sub-stroke0021,A1,tree,perfusion state,core-like,130,9,154,8,5 to 50 ml
+sub-stroke0021,A1,tree,perfusion state,neither rule,325,17,43,1,5 to 50 ml
+sub-stroke0021,A1,tree,perfusion state,penumbra-like,39,3,297,18,5 to 50 ml
+sub-stroke0021,A1,tree,depth,deeper inside the region,494,29,494,27,5 to 50 ml
+sub-stroke0021,A1,tree,relation to the consensus mask,inside the strict-majority consensus,272,26,1,0,5 to 50 ml
+sub-stroke0021,A1,tree,relation to the consensus mask,over 8 mm from the consensus,20,0,121,7,5 to 50 ml
+sub-stroke0021,A1,tree,relation to the consensus mask,within 8 mm of the consensus,202,3,372,20,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,perfusion state,core-like,102,1,111,5,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,perfusion state,neither rule,182,9,131,5,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,perfusion state,penumbra-like,7,0,49,6,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,depth,deeper inside the region,291,10,226,16,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,0,0,65,0,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,79,7,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,9,0,67,0,5 to 50 ml
+sub-stroke0021,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,282,10,145,9,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,perfusion state,core-like,211,11,207,11,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,perfusion state,neither rule,317,24,43,1,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,perfusion state,penumbra-like,41,2,319,22,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,depth,deeper inside the region,569,37,569,34,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,272,26,79,7,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,9,0,121,7,5 to 50 ml
+sub-stroke0021,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,288,11,369,20,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,perfusion state,core-like,138,10,125,6,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,perfusion state,neither rule,265,20,42,1,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,perfusion state,penumbra-like,48,3,284,17,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,depth,deeper inside the region,386,33,451,24,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,depth,within 6 mm of the region surface,65,0,0,0,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,272,26,0,0,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,67,0,121,7,5 to 50 ml
+sub-stroke0021,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,112,7,330,17,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,perfusion state,core-like,1,0,11,0,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,perfusion state,neither rule,153,41,170,78,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,perfusion state,penumbra-like,86,11,59,34,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,depth,deeper inside the region,240,52,240,112,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,16,8,1,1,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,10,9,68,32,5 to 50 ml
+sub-stroke0028,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,214,35,171,79,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,perfusion state,core-like,7,2,1,0,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,perfusion state,neither rule,275,95,322,117,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,perfusion state,penumbra-like,148,30,107,40,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,depth,deeper inside the region,430,127,411,157,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,depth,within 6 mm of the region surface,0,0,19,0,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,70,17,1,1,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,23,12,296,102,5 to 50 ml
+sub-stroke0028,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,337,98,133,54,5 to 50 ml
+sub-stroke0028,A1,tree,perfusion state,core-like,10,3,0,0,5 to 50 ml
+sub-stroke0028,A1,tree,perfusion state,neither rule,692,364,88,7,5 to 50 ml
+sub-stroke0028,A1,tree,perfusion state,penumbra-like,161,87,775,49,5 to 50 ml
+sub-stroke0028,A1,tree,depth,deeper inside the region,863,454,863,56,5 to 50 ml
+sub-stroke0028,A1,tree,relation to the consensus mask,inside the strict-majority consensus,461,319,1,1,5 to 50 ml
+sub-stroke0028,A1,tree,relation to the consensus mask,over 8 mm from the consensus,23,12,432,15,5 to 50 ml
+sub-stroke0028,A1,tree,relation to the consensus mask,within 8 mm of the consensus,379,123,430,40,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,perfusion state,core-like,17,2,1,0,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,perfusion state,neither rule,375,158,405,143,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,perfusion state,penumbra-like,127,46,113,33,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,depth,deeper inside the region,519,206,500,176,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,0,0,19,0,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,70,17,16,8,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,68,22,283,89,5 to 50 ml
+sub-stroke0028,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,381,167,220,79,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,perfusion state,core-like,20,3,0,0,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,perfusion state,neither rule,716,405,95,11,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,perfusion state,penumbra-like,172,108,813,47,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,depth,deeper inside the region,908,516,908,58,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,461,319,16,8,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,81,35,432,15,5 to 50 ml
+sub-stroke0028,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,366,162,460,35,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,perfusion state,core-like,4,1,0,0,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,perfusion state,neither rule,762,391,111,12,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,perfusion state,penumbra-like,209,104,864,56,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,depth,deeper inside the region,956,496,975,68,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,depth,within 6 mm of the region surface,19,0,0,0,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,461,319,70,17,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,296,102,432,15,5 to 50 ml
+sub-stroke0028,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,218,75,473,36,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,perfusion state,core-like,35,6,45,1,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,perfusion state,neither rule,113,16,34,6,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,perfusion state,penumbra-like,95,19,164,2,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,depth,deeper inside the region,165,26,223,8,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,depth,within 6 mm of the region surface,78,15,20,1,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,29,4,103,1,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,10,0,0,0,5 to 50 ml
+sub-stroke0030,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,204,37,140,8,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,perfusion state,core-like,39,10,36,5,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,perfusion state,neither rule,110,45,37,5,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,perfusion state,penumbra-like,85,42,161,3,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,depth,deeper inside the region,134,52,204,12,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,depth,within 6 mm of the region surface,100,45,30,1,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,103,1,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,10,0,0,0,5 to 50 ml
+sub-stroke0030,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,224,97,131,12,5 to 50 ml
+sub-stroke0030,A1,tree,perfusion state,core-like,225,85,267,3,5 to 50 ml
+sub-stroke0030,A1,tree,perfusion state,neither rule,661,313,141,1,5 to 50 ml
+sub-stroke0030,A1,tree,perfusion state,penumbra-like,288,135,766,13,5 to 50 ml
+sub-stroke0030,A1,tree,depth,deeper inside the region,833,381,782,13,5 to 50 ml
+sub-stroke0030,A1,tree,depth,within 6 mm of the region surface,341,152,392,4,5 to 50 ml
+sub-stroke0030,A1,tree,relation to the consensus mask,inside the strict-majority consensus,843,421,103,1,5 to 50 ml
+sub-stroke0030,A1,tree,relation to the consensus mask,over 8 mm from the consensus,10,0,686,10,5 to 50 ml
+sub-stroke0030,A1,tree,relation to the consensus mask,within 8 mm of the consensus,321,112,385,6,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,perfusion state,core-like,47,7,34,7,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,perfusion state,neither rule,80,39,86,9,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,perfusion state,penumbra-like,87,33,94,11,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,depth,deeper inside the region,149,47,161,25,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,65,32,53,2,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,29,4,5 to 50 ml
+sub-stroke0030,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,214,79,185,23,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,perfusion state,core-like,247,82,279,5,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,perfusion state,neither rule,581,302,140,0,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,perfusion state,penumbra-like,248,118,657,13,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,depth,deeper inside the region,788,364,679,14,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,depth,within 6 mm of the region surface,288,138,397,4,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,843,421,29,4,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,686,10,5 to 50 ml
+sub-stroke0030,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,233,81,361,4,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,perfusion state,core-like,214,78,259,1,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,perfusion state,neither rule,587,273,140,1,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,perfusion state,penumbra-like,236,95,638,12,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,depth,deeper inside the region,764,338,643,10,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,depth,within 6 mm of the region surface,273,108,394,4,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,843,421,0,0,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,686,10,5 to 50 ml
+sub-stroke0030,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,194,25,351,4,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,perfusion state,core-like,80,7,0,0,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,perfusion state,neither rule,358,1,473,6,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,perfusion state,penumbra-like,516,17,481,0,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,depth,deeper inside the region,579,9,949,6,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,depth,within 6 mm of the region surface,375,16,5,0,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,391,4,566,0,5 to 50 ml
+sub-stroke0036,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,563,21,388,6,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,perfusion state,core-like,107,4,20,0,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,perfusion state,neither rule,687,35,566,55,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,perfusion state,penumbra-like,540,7,748,30,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,depth,deeper inside the region,1122,37,790,65,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,depth,within 6 mm of the region surface,212,9,544,20,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,807,39,992,65,5 to 50 ml
+sub-stroke0036,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,527,7,342,20,5 to 50 ml
+sub-stroke0036,A1,tree,perfusion state,core-like,117,7,334,3,5 to 50 ml
+sub-stroke0036,A1,tree,perfusion state,neither rule,763,36,40,0,5 to 50 ml
+sub-stroke0036,A1,tree,perfusion state,penumbra-like,776,17,1282,32,5 to 50 ml
+sub-stroke0036,A1,tree,depth,deeper inside the region,1191,44,1656,35,5 to 50 ml
+sub-stroke0036,A1,tree,depth,within 6 mm of the region surface,465,16,0,0,5 to 50 ml
+sub-stroke0036,A1,tree,relation to the consensus mask,inside the strict-majority consensus,119,0,0,0,5 to 50 ml
+sub-stroke0036,A1,tree,relation to the consensus mask,over 8 mm from the consensus,771,39,1625,35,5 to 50 ml
+sub-stroke0036,A1,tree,relation to the consensus mask,within 8 mm of the consensus,766,21,31,0,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,perfusion state,core-like,38,0,31,3,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,perfusion state,neither rule,782,35,546,50,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,perfusion state,penumbra-like,511,0,754,40,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,depth,deeper inside the region,1326,35,624,66,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,5,0,707,27,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,889,35,899,65,5 to 50 ml
+sub-stroke0036,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,442,0,432,28,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,perfusion state,core-like,39,0,336,3,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,perfusion state,neither rule,878,41,40,0,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,perfusion state,penumbra-like,789,0,1330,32,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,depth,deeper inside the region,1611,41,1706,35,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,depth,within 6 mm of the region surface,95,0,0,0,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,119,0,0,0,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,982,35,1661,35,5 to 50 ml
+sub-stroke0036,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,605,6,45,0,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,perfusion state,core-like,32,3,336,3,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,perfusion state,neither rule,642,56,40,0,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,perfusion state,penumbra-like,1032,40,1330,32,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,depth,deeper inside the region,909,72,1706,35,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,depth,within 6 mm of the region surface,797,27,0,0,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,119,0,0,0,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,992,65,1661,35,5 to 50 ml
+sub-stroke0036,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,595,34,45,0,5 to 50 ml
+sub-stroke0038,A1,A1_repeat,perfusion state,neither rule,260,7,223,0,under 5 ml
+sub-stroke0038,A1,A1_repeat,perfusion state,penumbra-like,16,0,53,0,under 5 ml
+sub-stroke0038,A1,A1_repeat,depth,deeper inside the region,185,7,276,0,under 5 ml
+sub-stroke0038,A1,A1_repeat,depth,within 6 mm of the region surface,91,0,0,0,under 5 ml
+sub-stroke0038,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,276,7,276,0,under 5 ml
+sub-stroke0038,A1,A1_bigspec,perfusion state,neither rule,445,60,354,0,under 5 ml
+sub-stroke0038,A1,A1_bigspec,perfusion state,penumbra-like,0,0,91,0,under 5 ml
+sub-stroke0038,A1,A1_bigspec,depth,deeper inside the region,443,60,235,0,under 5 ml
+sub-stroke0038,A1,A1_bigspec,depth,within 6 mm of the region surface,2,0,210,0,under 5 ml
+sub-stroke0038,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,445,60,445,0,under 5 ml
+sub-stroke0038,A1,tree,perfusion state,neither rule,534,60,231,0,under 5 ml
+sub-stroke0038,A1,tree,perfusion state,penumbra-like,16,0,319,0,under 5 ml
+sub-stroke0038,A1,tree,depth,deeper inside the region,459,60,550,0,under 5 ml
+sub-stroke0038,A1,tree,depth,within 6 mm of the region surface,91,0,0,0,under 5 ml
+sub-stroke0038,A1,tree,relation to the consensus mask,over 8 mm from the consensus,550,60,550,0,under 5 ml
+sub-stroke0038,A1_repeat,A1_bigspec,perfusion state,neither rule,483,53,429,0,under 5 ml
+sub-stroke0038,A1_repeat,A1_bigspec,perfusion state,penumbra-like,31,0,85,0,under 5 ml
+sub-stroke0038,A1_repeat,A1_bigspec,depth,deeper inside the region,514,53,215,0,under 5 ml
+sub-stroke0038,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,0,0,299,0,under 5 ml
+sub-stroke0038,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,514,53,514,0,under 5 ml
+sub-stroke0038,A1_repeat,tree,perfusion state,neither rule,497,53,231,0,under 5 ml
+sub-stroke0038,A1_repeat,tree,perfusion state,penumbra-like,53,0,319,0,under 5 ml
+sub-stroke0038,A1_repeat,tree,depth,deeper inside the region,550,53,550,0,under 5 ml
+sub-stroke0038,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,550,53,550,0,under 5 ml
+sub-stroke0038,A1_bigspec,tree,perfusion state,neither rule,437,0,225,0,under 5 ml
+sub-stroke0038,A1_bigspec,tree,perfusion state,penumbra-like,106,0,318,0,under 5 ml
+sub-stroke0038,A1_bigspec,tree,depth,deeper inside the region,244,0,543,0,under 5 ml
+sub-stroke0038,A1_bigspec,tree,depth,within 6 mm of the region surface,299,0,0,0,under 5 ml
+sub-stroke0038,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,543,0,543,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,perfusion state,core-like,12,0,168,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,perfusion state,neither rule,74,0,46,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,perfusion state,penumbra-like,524,1,396,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,depth,deeper inside the region,441,0,422,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,depth,within 6 mm of the region surface,169,1,188,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,48,0,60,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,72,1,53,0,under 5 ml
+sub-stroke0048,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,490,0,497,0,under 5 ml
+sub-stroke0048,A1,A1_bigspec,perfusion state,core-like,14,0,155,0,under 5 ml
+sub-stroke0048,A1,A1_bigspec,perfusion state,neither rule,86,0,151,5,under 5 ml
+sub-stroke0048,A1,A1_bigspec,perfusion state,penumbra-like,807,1,601,15,under 5 ml
+sub-stroke0048,A1,A1_bigspec,depth,deeper inside the region,485,0,669,2,under 5 ml
+sub-stroke0048,A1,A1_bigspec,depth,within 6 mm of the region surface,422,1,238,18,under 5 ml
+sub-stroke0048,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,23,0,60,0,under 5 ml
+sub-stroke0048,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,134,1,103,9,under 5 ml
+sub-stroke0048,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,750,0,744,11,under 5 ml
+sub-stroke0048,A1,tree,perfusion state,core-like,2,0,752,0,under 5 ml
+sub-stroke0048,A1,tree,perfusion state,neither rule,169,0,195,2,under 5 ml
+sub-stroke0048,A1,tree,perfusion state,penumbra-like,1362,1,586,0,under 5 ml
+sub-stroke0048,A1,tree,depth,deeper inside the region,893,0,1530,2,under 5 ml
+sub-stroke0048,A1,tree,depth,within 6 mm of the region surface,640,1,3,0,under 5 ml
+sub-stroke0048,A1,tree,relation to the consensus mask,inside the strict-majority consensus,333,0,60,0,under 5 ml
+sub-stroke0048,A1,tree,relation to the consensus mask,over 8 mm from the consensus,134,1,716,0,under 5 ml
+sub-stroke0048,A1,tree,relation to the consensus mask,within 8 mm of the consensus,1066,0,757,2,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,perfusion state,core-like,130,0,115,0,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,perfusion state,neither rule,74,0,167,5,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,perfusion state,penumbra-like,908,0,830,15,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,depth,deeper inside the region,687,0,890,2,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,425,0,222,18,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,23,0,48,0,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,116,0,104,9,under 5 ml
+sub-stroke0048,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,973,0,960,11,under 5 ml
+sub-stroke0048,A1_repeat,tree,perfusion state,core-like,63,0,657,0,under 5 ml
+sub-stroke0048,A1_repeat,tree,perfusion state,neither rule,139,0,193,2,under 5 ml
+sub-stroke0048,A1_repeat,tree,perfusion state,penumbra-like,1244,0,596,0,under 5 ml
+sub-stroke0048,A1_repeat,tree,depth,deeper inside the region,790,0,1446,2,under 5 ml
+sub-stroke0048,A1_repeat,tree,depth,within 6 mm of the region surface,656,0,0,0,under 5 ml
+sub-stroke0048,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,333,0,48,0,under 5 ml
+sub-stroke0048,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,116,0,717,0,under 5 ml
+sub-stroke0048,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,997,0,681,2,under 5 ml
+sub-stroke0048,A1_bigspec,tree,perfusion state,core-like,13,0,622,0,under 5 ml
+sub-stroke0048,A1_bigspec,tree,perfusion state,neither rule,203,4,164,1,under 5 ml
+sub-stroke0048,A1_bigspec,tree,perfusion state,penumbra-like,999,15,429,0,under 5 ml
+sub-stroke0048,A1_bigspec,tree,depth,deeper inside the region,755,1,1208,1,under 5 ml
+sub-stroke0048,A1_bigspec,tree,depth,within 6 mm of the region surface,460,18,7,0,under 5 ml
+sub-stroke0048,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,333,0,23,0,under 5 ml
+sub-stroke0048,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,80,9,693,0,under 5 ml
+sub-stroke0048,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,802,10,499,1,under 5 ml
+sub-stroke0074,A1,A1_repeat,perfusion state,core-like,72,0,31,1,under 5 ml
+sub-stroke0074,A1,A1_repeat,perfusion state,neither rule,582,0,625,9,under 5 ml
+sub-stroke0074,A1,A1_repeat,perfusion state,penumbra-like,2,0,0,0,under 5 ml
+sub-stroke0074,A1,A1_repeat,depth,deeper inside the region,179,0,540,8,under 5 ml
+sub-stroke0074,A1,A1_repeat,depth,within 6 mm of the region surface,477,0,116,2,under 5 ml
+sub-stroke0074,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,656,0,656,10,under 5 ml
+sub-stroke0074,A1,A1_bigspec,perfusion state,core-like,97,0,0,0,under 5 ml
+sub-stroke0074,A1,A1_bigspec,perfusion state,neither rule,609,0,708,0,under 5 ml
+sub-stroke0074,A1,A1_bigspec,perfusion state,penumbra-like,2,0,0,0,under 5 ml
+sub-stroke0074,A1,A1_bigspec,depth,deeper inside the region,179,0,642,0,under 5 ml
+sub-stroke0074,A1,A1_bigspec,depth,within 6 mm of the region surface,529,0,66,0,under 5 ml
+sub-stroke0074,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,708,0,708,0,under 5 ml
+sub-stroke0074,A1,tree,perfusion state,core-like,97,0,31,0,under 5 ml
+sub-stroke0074,A1,tree,perfusion state,neither rule,609,0,271,1,under 5 ml
+sub-stroke0074,A1,tree,perfusion state,penumbra-like,2,0,406,0,under 5 ml
+sub-stroke0074,A1,tree,depth,deeper inside the region,179,0,632,1,under 5 ml
+sub-stroke0074,A1,tree,depth,within 6 mm of the region surface,529,0,76,0,under 5 ml
+sub-stroke0074,A1,tree,relation to the consensus mask,over 8 mm from the consensus,708,0,708,1,under 5 ml
+sub-stroke0074,A1_repeat,A1_bigspec,perfusion state,core-like,56,1,0,0,under 5 ml
+sub-stroke0074,A1_repeat,A1_bigspec,perfusion state,neither rule,652,9,708,0,under 5 ml
+sub-stroke0074,A1_repeat,A1_bigspec,depth,deeper inside the region,540,8,642,0,under 5 ml
+sub-stroke0074,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,168,2,66,0,under 5 ml
+sub-stroke0074,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,708,10,708,0,under 5 ml
+sub-stroke0074,A1_repeat,tree,perfusion state,core-like,56,1,31,0,under 5 ml
+sub-stroke0074,A1_repeat,tree,perfusion state,neither rule,652,9,271,1,under 5 ml
+sub-stroke0074,A1_repeat,tree,perfusion state,penumbra-like,0,0,406,0,under 5 ml
+sub-stroke0074,A1_repeat,tree,depth,deeper inside the region,540,8,632,1,under 5 ml
+sub-stroke0074,A1_repeat,tree,depth,within 6 mm of the region surface,168,2,76,0,under 5 ml
+sub-stroke0074,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,708,10,708,1,under 5 ml
+sub-stroke0074,A1_bigspec,tree,perfusion state,core-like,0,0,31,0,under 5 ml
+sub-stroke0074,A1_bigspec,tree,perfusion state,neither rule,708,0,271,1,under 5 ml
+sub-stroke0074,A1_bigspec,tree,perfusion state,penumbra-like,0,0,406,0,under 5 ml
+sub-stroke0074,A1_bigspec,tree,depth,deeper inside the region,642,0,632,1,under 5 ml
+sub-stroke0074,A1_bigspec,tree,depth,within 6 mm of the region surface,66,0,76,0,under 5 ml
+sub-stroke0074,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,708,0,708,1,under 5 ml
+sub-stroke0075,A1,A1_repeat,perfusion state,core-like,309,25,381,0,under 5 ml
+sub-stroke0075,A1,A1_repeat,perfusion state,neither rule,222,39,114,0,under 5 ml
+sub-stroke0075,A1,A1_repeat,perfusion state,penumbra-like,498,38,534,11,under 5 ml
+sub-stroke0075,A1,A1_repeat,depth,deeper inside the region,588,102,832,9,under 5 ml
+sub-stroke0075,A1,A1_repeat,depth,within 6 mm of the region surface,441,0,197,2,under 5 ml
+sub-stroke0075,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,657,0,329,4,under 5 ml
+sub-stroke0075,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,372,102,700,7,under 5 ml
+sub-stroke0075,A1,A1_bigspec,perfusion state,core-like,351,0,500,0,under 5 ml
+sub-stroke0075,A1,A1_bigspec,perfusion state,neither rule,153,1,242,5,under 5 ml
+sub-stroke0075,A1,A1_bigspec,perfusion state,penumbra-like,463,5,225,2,under 5 ml
+sub-stroke0075,A1,A1_bigspec,depth,deeper inside the region,429,6,914,7,under 5 ml
+sub-stroke0075,A1,A1_bigspec,depth,within 6 mm of the region surface,538,0,53,0,under 5 ml
+sub-stroke0075,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,769,0,139,0,under 5 ml
+sub-stroke0075,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,198,6,828,7,under 5 ml
+sub-stroke0075,A1,tree,perfusion state,core-like,715,30,553,0,under 5 ml
+sub-stroke0075,A1,tree,perfusion state,neither rule,288,49,1029,0,under 5 ml
+sub-stroke0075,A1,tree,perfusion state,penumbra-like,907,69,328,1,under 5 ml
+sub-stroke0075,A1,tree,depth,deeper inside the region,1333,148,1293,1,under 5 ml
+sub-stroke0075,A1,tree,depth,within 6 mm of the region surface,577,0,617,0,under 5 ml
+sub-stroke0075,A1,tree,relation to the consensus mask,inside the strict-majority consensus,629,45,0,0,under 5 ml
+sub-stroke0075,A1,tree,relation to the consensus mask,over 8 mm from the consensus,769,0,1910,1,under 5 ml
+sub-stroke0075,A1,tree,relation to the consensus mask,within 8 mm of the consensus,512,103,0,0,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,perfusion state,core-like,336,0,413,25,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,perfusion state,neither rule,126,0,323,43,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,perfusion state,penumbra-like,584,10,310,34,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,depth,deeper inside the region,745,8,986,102,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,301,2,60,0,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,441,4,139,0,under 5 ml
+sub-stroke0075,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,605,6,907,102,under 5 ml
+sub-stroke0075,A1_repeat,tree,perfusion state,core-like,787,5,553,0,under 5 ml
+sub-stroke0075,A1_repeat,tree,perfusion state,neither rule,180,10,1029,0,under 5 ml
+sub-stroke0075,A1_repeat,tree,perfusion state,penumbra-like,943,42,328,1,under 5 ml
+sub-stroke0075,A1_repeat,tree,depth,deeper inside the region,1577,55,1293,1,under 5 ml
+sub-stroke0075,A1_repeat,tree,depth,within 6 mm of the region surface,333,2,617,0,under 5 ml
+sub-stroke0075,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,629,45,0,0,under 5 ml
+sub-stroke0075,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,441,4,1910,1,under 5 ml
+sub-stroke0075,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,840,8,0,0,under 5 ml
+sub-stroke0075,A1_bigspec,tree,perfusion state,core-like,864,30,553,0,under 5 ml
+sub-stroke0075,A1_bigspec,tree,perfusion state,neither rule,377,53,1029,0,under 5 ml
+sub-stroke0075,A1_bigspec,tree,perfusion state,penumbra-like,669,66,328,1,under 5 ml
+sub-stroke0075,A1_bigspec,tree,depth,deeper inside the region,1818,149,1293,1,under 5 ml
+sub-stroke0075,A1_bigspec,tree,depth,within 6 mm of the region surface,92,0,617,0,under 5 ml
+sub-stroke0075,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,629,45,0,0,under 5 ml
+sub-stroke0075,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,139,0,1910,1,under 5 ml
+sub-stroke0075,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,1142,104,0,0,under 5 ml
+sub-stroke0077,A1,A1_repeat,perfusion state,core-like,7,0,4,0,5 to 50 ml
+sub-stroke0077,A1,A1_repeat,perfusion state,neither rule,106,0,128,5,5 to 50 ml
+sub-stroke0077,A1,A1_repeat,perfusion state,penumbra-like,405,13,386,43,5 to 50 ml
+sub-stroke0077,A1,A1_repeat,depth,deeper inside the region,372,13,311,48,5 to 50 ml
+sub-stroke0077,A1,A1_repeat,depth,within 6 mm of the region surface,146,0,207,0,5 to 50 ml
+sub-stroke0077,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,358,12,509,48,5 to 50 ml
+sub-stroke0077,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,160,1,9,0,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,perfusion state,core-like,27,0,64,0,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,perfusion state,neither rule,448,0,327,0,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,perfusion state,penumbra-like,642,13,726,41,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,depth,deeper inside the region,533,13,937,41,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,depth,within 6 mm of the region surface,584,0,180,0,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,724,12,1117,41,5 to 50 ml
+sub-stroke0077,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,393,1,0,0,5 to 50 ml
+sub-stroke0077,A1,tree,perfusion state,core-like,27,0,264,0,5 to 50 ml
+sub-stroke0077,A1,tree,perfusion state,neither rule,452,0,365,0,5 to 50 ml
+sub-stroke0077,A1,tree,perfusion state,penumbra-like,656,13,506,32,5 to 50 ml
+sub-stroke0077,A1,tree,depth,deeper inside the region,547,13,738,29,5 to 50 ml
+sub-stroke0077,A1,tree,depth,within 6 mm of the region surface,588,0,397,3,5 to 50 ml
+sub-stroke0077,A1,tree,relation to the consensus mask,inside the strict-majority consensus,7,0,0,0,5 to 50 ml
+sub-stroke0077,A1,tree,relation to the consensus mask,over 8 mm from the consensus,724,12,1135,32,5 to 50 ml
+sub-stroke0077,A1,tree,relation to the consensus mask,within 8 mm of the consensus,404,1,0,0,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,perfusion state,core-like,24,0,64,0,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,perfusion state,neither rule,470,5,327,0,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,perfusion state,penumbra-like,610,43,713,41,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,depth,deeper inside the region,481,48,946,41,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,623,0,158,0,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,851,48,1093,41,5 to 50 ml
+sub-stroke0077,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,253,0,11,0,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,perfusion state,core-like,24,0,264,0,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,perfusion state,neither rule,474,5,365,0,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,perfusion state,penumbra-like,637,43,506,32,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,depth,deeper inside the region,486,48,738,29,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,depth,within 6 mm of the region surface,649,0,397,3,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,7,0,0,0,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,875,48,1135,32,5 to 50 ml
+sub-stroke0077,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,253,0,0,0,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,perfusion state,core-like,62,0,262,0,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,perfusion state,neither rule,321,0,355,0,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,perfusion state,penumbra-like,738,41,504,32,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,depth,deeper inside the region,951,41,738,29,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,depth,within 6 mm of the region surface,170,0,383,3,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,7,0,0,0,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,1103,41,1121,32,5 to 50 ml
+sub-stroke0077,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,11,0,0,0,5 to 50 ml
+sub-stroke0080,A1,A1_repeat,perfusion state,core-like,377,80,479,92,50 ml or more
+sub-stroke0080,A1,A1_repeat,perfusion state,neither rule,256,68,290,37,50 ml or more
+sub-stroke0080,A1,A1_repeat,perfusion state,penumbra-like,342,107,206,82,50 ml or more
+sub-stroke0080,A1,A1_repeat,depth,deeper inside the region,573,102,767,148,50 ml or more
+sub-stroke0080,A1,A1_repeat,depth,within 6 mm of the region surface,402,153,208,63,50 ml or more
+sub-stroke0080,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,214,30,430,69,50 ml or more
+sub-stroke0080,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,761,225,545,142,50 ml or more
+sub-stroke0080,A1,A1_bigspec,perfusion state,core-like,538,173,549,136,50 ml or more
+sub-stroke0080,A1,A1_bigspec,perfusion state,neither rule,350,129,300,40,50 ml or more
+sub-stroke0080,A1,A1_bigspec,perfusion state,penumbra-like,432,232,471,137,50 ml or more
+sub-stroke0080,A1,A1_bigspec,depth,deeper inside the region,665,183,1094,244,50 ml or more
+sub-stroke0080,A1,A1_bigspec,depth,within 6 mm of the region surface,655,351,226,69,50 ml or more
+sub-stroke0080,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,387,199,430,69,50 ml or more
+sub-stroke0080,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,933,335,890,244,50 ml or more
+sub-stroke0080,A1,tree,perfusion state,core-like,964,385,1209,255,50 ml or more
+sub-stroke0080,A1,tree,perfusion state,neither rule,868,244,724,97,50 ml or more
+sub-stroke0080,A1,tree,perfusion state,penumbra-like,833,425,732,186,50 ml or more
+sub-stroke0080,A1,tree,depth,deeper inside the region,1338,513,1973,256,50 ml or more
+sub-stroke0080,A1,tree,depth,within 6 mm of the region surface,1327,541,692,282,50 ml or more
+sub-stroke0080,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1598,668,430,69,50 ml or more
+sub-stroke0080,A1,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,277,56,50 ml or more
+sub-stroke0080,A1,tree,relation to the consensus mask,within 8 mm of the consensus,1067,386,1958,413,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,perfusion state,core-like,555,169,464,120,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,perfusion state,neither rule,272,102,188,44,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,perfusion state,penumbra-like,356,215,531,145,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,depth,deeper inside the region,652,188,887,203,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,531,298,296,106,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,387,199,214,30,50 ml or more
+sub-stroke0080,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,796,287,969,279,50 ml or more
+sub-stroke0080,A1_repeat,tree,perfusion state,core-like,825,355,968,213,50 ml or more
+sub-stroke0080,A1_repeat,tree,perfusion state,neither rule,788,194,610,78,50 ml or more
+sub-stroke0080,A1_repeat,tree,perfusion state,penumbra-like,652,379,687,165,50 ml or more
+sub-stroke0080,A1_repeat,tree,depth,deeper inside the region,1079,477,1520,174,50 ml or more
+sub-stroke0080,A1_repeat,tree,depth,within 6 mm of the region surface,1186,451,745,282,50 ml or more
+sub-stroke0080,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1598,668,214,30,50 ml or more
+sub-stroke0080,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,277,56,50 ml or more
+sub-stroke0080,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,667,260,1774,370,50 ml or more
+sub-stroke0080,A1_bigspec,tree,perfusion state,core-like,815,357,1049,264,50 ml or more
+sub-stroke0080,A1_bigspec,tree,perfusion state,neither rule,779,180,685,122,50 ml or more
+sub-stroke0080,A1_bigspec,tree,perfusion state,penumbra-like,827,401,687,257,50 ml or more
+sub-stroke0080,A1_bigspec,tree,depth,deeper inside the region,1381,543,1587,225,50 ml or more
+sub-stroke0080,A1_bigspec,tree,depth,within 6 mm of the region surface,1040,395,834,418,50 ml or more
+sub-stroke0080,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1598,668,387,199,50 ml or more
+sub-stroke0080,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,277,56,50 ml or more
+sub-stroke0080,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,823,270,1757,388,50 ml or more
+sub-stroke0095,A1,A1_repeat,perfusion state,core-like,63,54,91,86,50 ml or more
+sub-stroke0095,A1,A1_repeat,perfusion state,neither rule,216,124,151,104,50 ml or more
+sub-stroke0095,A1,A1_repeat,perfusion state,penumbra-like,222,199,259,217,50 ml or more
+sub-stroke0095,A1,A1_repeat,depth,deeper inside the region,372,299,238,208,50 ml or more
+sub-stroke0095,A1,A1_repeat,depth,within 6 mm of the region surface,129,78,263,199,50 ml or more
+sub-stroke0095,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,115,110,23,23,50 ml or more
+sub-stroke0095,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,386,267,478,384,50 ml or more
+sub-stroke0095,A1,A1_bigspec,perfusion state,core-like,407,346,112,82,50 ml or more
+sub-stroke0095,A1,A1_bigspec,perfusion state,neither rule,109,68,445,201,50 ml or more
+sub-stroke0095,A1,A1_bigspec,perfusion state,penumbra-like,323,273,282,278,50 ml or more
+sub-stroke0095,A1,A1_bigspec,depth,deeper inside the region,396,347,768,520,50 ml or more
+sub-stroke0095,A1,A1_bigspec,depth,within 6 mm of the region surface,443,340,71,41,50 ml or more
+sub-stroke0095,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,543,484,23,23,50 ml or more
+sub-stroke0095,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,296,203,816,538,50 ml or more
+sub-stroke0095,A1,tree,perfusion state,core-like,318,268,1033,993,50 ml or more
+sub-stroke0095,A1,tree,perfusion state,neither rule,907,610,189,148,50 ml or more
+sub-stroke0095,A1,tree,perfusion state,penumbra-like,803,729,806,714,50 ml or more
+sub-stroke0095,A1,tree,depth,deeper inside the region,1694,1398,1482,1458,50 ml or more
+sub-stroke0095,A1,tree,depth,within 6 mm of the region surface,334,209,546,397,50 ml or more
+sub-stroke0095,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1523,1270,23,23,50 ml or more
+sub-stroke0095,A1,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,836,801,50 ml or more
+sub-stroke0095,A1,tree,relation to the consensus mask,within 8 mm of the consensus,505,337,1169,1031,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,perfusion state,core-like,458,396,135,100,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,perfusion state,neither rule,78,48,479,201,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,perfusion state,penumbra-like,469,392,391,379,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,depth,deeper inside the region,397,357,903,621,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,608,479,102,59,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,543,484,115,110,50 ml or more
+sub-stroke0095,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,462,352,890,570,50 ml or more
+sub-stroke0095,A1_repeat,tree,perfusion state,core-like,324,276,1011,969,50 ml or more
+sub-stroke0095,A1_repeat,tree,perfusion state,neither rule,805,559,152,117,50 ml or more
+sub-stroke0095,A1_repeat,tree,perfusion state,penumbra-like,804,716,770,683,50 ml or more
+sub-stroke0095,A1_repeat,tree,depth,deeper inside the region,1582,1329,1504,1480,50 ml or more
+sub-stroke0095,A1_repeat,tree,depth,within 6 mm of the region surface,351,222,429,289,50 ml or more
+sub-stroke0095,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1523,1270,115,110,50 ml or more
+sub-stroke0095,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,836,801,50 ml or more
+sub-stroke0095,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,410,281,982,858,50 ml or more
+sub-stroke0095,A1_bigspec,tree,perfusion state,core-like,335,287,1345,1276,50 ml or more
+sub-stroke0095,A1_bigspec,tree,perfusion state,neither rule,1221,720,167,125,50 ml or more
+sub-stroke0095,A1_bigspec,tree,perfusion state,penumbra-like,818,763,862,743,50 ml or more
+sub-stroke0095,A1_bigspec,tree,depth,deeper inside the region,2121,1608,1537,1495,50 ml or more
+sub-stroke0095,A1_bigspec,tree,depth,within 6 mm of the region surface,253,162,837,649,50 ml or more
+sub-stroke0095,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1523,1270,543,484,50 ml or more
+sub-stroke0095,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,836,801,50 ml or more
+sub-stroke0095,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,851,500,995,859,50 ml or more
+sub-stroke0098,A1,A1_repeat,perfusion state,core-like,57,57,61,38,50 ml or more
+sub-stroke0098,A1,A1_repeat,perfusion state,neither rule,338,250,267,256,50 ml or more
+sub-stroke0098,A1,A1_repeat,perfusion state,penumbra-like,70,53,137,122,50 ml or more
+sub-stroke0098,A1,A1_repeat,depth,deeper inside the region,268,237,465,416,50 ml or more
+sub-stroke0098,A1,A1_repeat,depth,within 6 mm of the region surface,197,123,0,0,50 ml or more
+sub-stroke0098,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,106,106,31,31,50 ml or more
+sub-stroke0098,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,311,207,0,0,50 ml or more
+sub-stroke0098,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,48,47,434,385,50 ml or more
+sub-stroke0098,A1,A1_bigspec,perfusion state,core-like,49,42,1,1,50 ml or more
+sub-stroke0098,A1,A1_bigspec,perfusion state,neither rule,395,302,235,222,50 ml or more
+sub-stroke0098,A1,A1_bigspec,perfusion state,penumbra-like,24,7,232,232,50 ml or more
+sub-stroke0098,A1,A1_bigspec,depth,deeper inside the region,271,228,468,455,50 ml or more
+sub-stroke0098,A1,A1_bigspec,depth,within 6 mm of the region surface,197,123,0,0,50 ml or more
+sub-stroke0098,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,2,2,31,31,50 ml or more
+sub-stroke0098,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,311,207,8,8,50 ml or more
+sub-stroke0098,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,155,142,429,416,50 ml or more
+sub-stroke0098,A1,tree,perfusion state,core-like,175,148,74,57,50 ml or more
+sub-stroke0098,A1,tree,perfusion state,neither rule,715,583,40,22,50 ml or more
+sub-stroke0098,A1,tree,perfusion state,penumbra-like,122,101,898,692,50 ml or more
+sub-stroke0098,A1,tree,depth,deeper inside the region,815,709,985,771,50 ml or more
+sub-stroke0098,A1,tree,depth,within 6 mm of the region surface,197,123,27,0,50 ml or more
+sub-stroke0098,A1,tree,relation to the consensus mask,inside the strict-majority consensus,553,491,31,31,50 ml or more
+sub-stroke0098,A1,tree,relation to the consensus mask,over 8 mm from the consensus,311,207,458,243,50 ml or more
+sub-stroke0098,A1,tree,relation to the consensus mask,within 8 mm of the consensus,148,134,523,497,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,perfusion state,core-like,97,67,45,45,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,perfusion state,neither rule,298,286,209,200,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,perfusion state,penumbra-like,51,36,192,192,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,depth,deeper inside the region,446,389,446,437,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,2,2,106,106,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,0,0,8,8,50 ml or more
+sub-stroke0098,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,444,387,332,323,50 ml or more
+sub-stroke0098,A1_repeat,tree,perfusion state,core-like,233,183,128,111,50 ml or more
+sub-stroke0098,A1_repeat,tree,perfusion state,neither rule,661,606,57,39,50 ml or more
+sub-stroke0098,A1_repeat,tree,perfusion state,penumbra-like,205,187,914,709,50 ml or more
+sub-stroke0098,A1_repeat,tree,depth,deeper inside the region,1099,976,1072,859,50 ml or more
+sub-stroke0098,A1_repeat,tree,depth,within 6 mm of the region surface,0,0,27,0,50 ml or more
+sub-stroke0098,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,553,491,106,106,50 ml or more
+sub-stroke0098,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,458,243,50 ml or more
+sub-stroke0098,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,546,485,535,510,50 ml or more
+sub-stroke0098,A1_bigspec,tree,perfusion state,core-like,139,119,86,69,50 ml or more
+sub-stroke0098,A1_bigspec,tree,perfusion state,neither rule,541,489,26,8,50 ml or more
+sub-stroke0098,A1_bigspec,tree,perfusion state,penumbra-like,217,213,785,579,50 ml or more
+sub-stroke0098,A1_bigspec,tree,depth,deeper inside the region,897,821,870,656,50 ml or more
+sub-stroke0098,A1_bigspec,tree,depth,within 6 mm of the region surface,0,0,27,0,50 ml or more
+sub-stroke0098,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,553,491,2,2,50 ml or more
+sub-stroke0098,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,7,7,457,242,50 ml or more
+sub-stroke0098,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,337,323,438,412,50 ml or more
+sub-stroke0102,A1,A1_repeat,perfusion state,neither rule,148,3,94,17,under 5 ml
+sub-stroke0102,A1,A1_repeat,perfusion state,penumbra-like,2,0,56,35,under 5 ml
+sub-stroke0102,A1,A1_repeat,depth,deeper inside the region,141,3,140,47,under 5 ml
+sub-stroke0102,A1,A1_repeat,depth,within 6 mm of the region surface,9,0,10,5,under 5 ml
+sub-stroke0102,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,121,0,0,0,under 5 ml
+sub-stroke0102,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,29,3,150,52,under 5 ml
+sub-stroke0102,A1,A1_bigspec,perfusion state,neither rule,164,5,115,8,under 5 ml
+sub-stroke0102,A1,A1_bigspec,perfusion state,penumbra-like,12,7,61,33,under 5 ml
+sub-stroke0102,A1,A1_bigspec,depth,deeper inside the region,166,11,161,36,under 5 ml
+sub-stroke0102,A1,A1_bigspec,depth,within 6 mm of the region surface,10,1,15,5,under 5 ml
+sub-stroke0102,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,121,0,0,0,under 5 ml
+sub-stroke0102,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,55,12,176,41,under 5 ml
+sub-stroke0102,A1,tree,perfusion state,core-like,2,0,4,0,under 5 ml
+sub-stroke0102,A1,tree,perfusion state,neither rule,601,118,107,0,under 5 ml
+sub-stroke0102,A1,tree,perfusion state,penumbra-like,200,171,692,23,under 5 ml
+sub-stroke0102,A1,tree,depth,deeper inside the region,743,260,543,23,under 5 ml
+sub-stroke0102,A1,tree,depth,within 6 mm of the region surface,60,29,260,0,under 5 ml
+sub-stroke0102,A1,tree,relation to the consensus mask,inside the strict-majority consensus,621,277,0,0,under 5 ml
+sub-stroke0102,A1,tree,relation to the consensus mask,over 8 mm from the consensus,121,0,774,6,under 5 ml
+sub-stroke0102,A1,tree,relation to the consensus mask,within 8 mm of the consensus,61,12,29,17,under 5 ml
+sub-stroke0102,A1_repeat,A1_bigspec,perfusion state,neither rule,49,12,54,1,under 5 ml
+sub-stroke0102,A1_repeat,A1_bigspec,perfusion state,penumbra-like,16,11,11,2,under 5 ml
+sub-stroke0102,A1_repeat,A1_bigspec,depth,deeper inside the region,63,22,59,3,under 5 ml
+sub-stroke0102,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,2,1,6,0,under 5 ml
+sub-stroke0102,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,65,23,65,3,under 5 ml
+sub-stroke0102,A1_repeat,tree,perfusion state,core-like,2,0,4,0,under 5 ml
+sub-stroke0102,A1_repeat,tree,perfusion state,neither rule,547,132,107,0,under 5 ml
+sub-stroke0102,A1_repeat,tree,perfusion state,penumbra-like,254,206,692,23,under 5 ml
+sub-stroke0102,A1_repeat,tree,depth,deeper inside the region,742,304,543,23,under 5 ml
+sub-stroke0102,A1_repeat,tree,depth,within 6 mm of the region surface,61,34,260,0,under 5 ml
+sub-stroke0102,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,621,277,0,0,under 5 ml
+sub-stroke0102,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,774,6,under 5 ml
+sub-stroke0102,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,182,61,29,17,under 5 ml
+sub-stroke0102,A1_bigspec,tree,perfusion state,core-like,2,0,4,0,under 5 ml
+sub-stroke0102,A1_bigspec,tree,perfusion state,neither rule,552,121,107,0,under 5 ml
+sub-stroke0102,A1_bigspec,tree,perfusion state,penumbra-like,249,197,692,23,under 5 ml
+sub-stroke0102,A1_bigspec,tree,depth,deeper inside the region,738,285,543,23,under 5 ml
+sub-stroke0102,A1_bigspec,tree,depth,within 6 mm of the region surface,65,33,260,0,under 5 ml
+sub-stroke0102,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,621,277,0,0,under 5 ml
+sub-stroke0102,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,774,6,under 5 ml
+sub-stroke0102,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,182,41,29,17,under 5 ml
+sub-stroke0104,A1,A1_repeat,perfusion state,core-like,40,0,92,13,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,perfusion state,neither rule,141,0,113,35,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,perfusion state,penumbra-like,465,1,441,29,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,depth,deeper inside the region,324,0,374,17,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,depth,within 6 mm of the region surface,322,1,272,60,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,73,0,28,4,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,102,0,0,0,5 to 50 ml
+sub-stroke0104,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,471,1,618,73,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,perfusion state,core-like,96,11,51,9,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,perfusion state,neither rule,181,19,243,9,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,perfusion state,penumbra-like,685,40,668,4,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,depth,deeper inside the region,434,12,522,7,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,depth,within 6 mm of the region surface,528,58,440,15,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,325,16,28,4,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,102,0,260,0,5 to 50 ml
+sub-stroke0104,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,535,54,674,18,5 to 50 ml
+sub-stroke0104,A1,tree,perfusion state,core-like,71,29,369,118,5 to 50 ml
+sub-stroke0104,A1,tree,perfusion state,neither rule,472,106,78,9,5 to 50 ml
+sub-stroke0104,A1,tree,perfusion state,penumbra-like,1159,73,1255,226,5 to 50 ml
+sub-stroke0104,A1,tree,depth,deeper inside the region,835,51,1344,333,5 to 50 ml
+sub-stroke0104,A1,tree,depth,within 6 mm of the region surface,867,157,358,20,5 to 50 ml
+sub-stroke0104,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1059,154,28,4,5 to 50 ml
+sub-stroke0104,A1,tree,relation to the consensus mask,over 8 mm from the consensus,3,0,958,315,5 to 50 ml
+sub-stroke0104,A1,tree,relation to the consensus mask,within 8 mm of the consensus,640,54,716,34,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,perfusion state,core-like,114,16,17,1,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,perfusion state,neither rule,155,46,245,1,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,perfusion state,penumbra-like,713,64,720,0,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,depth,deeper inside the region,525,24,563,2,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,457,102,419,0,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,325,16,73,0,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,0,0,260,0,5 to 50 ml
+sub-stroke0104,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,657,110,649,2,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,perfusion state,core-like,126,39,372,115,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,perfusion state,neither rule,472,141,106,9,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,perfusion state,penumbra-like,1198,87,1318,212,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,depth,deeper inside the region,902,55,1361,320,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,depth,within 6 mm of the region surface,894,212,435,16,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1059,154,73,0,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,1057,315,5 to 50 ml
+sub-stroke0104,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,737,113,666,21,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,perfusion state,core-like,104,31,447,122,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,perfusion state,neither rule,556,95,100,8,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,perfusion state,penumbra-like,1509,44,1622,233,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,depth,deeper inside the region,1185,51,1606,338,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,depth,within 6 mm of the region surface,984,119,563,25,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1059,154,325,16,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,260,0,1057,315,5 to 50 ml
+sub-stroke0104,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,850,16,787,32,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,perfusion state,core-like,29,0,0,0,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,perfusion state,neither rule,328,0,129,29,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,perfusion state,penumbra-like,660,0,888,448,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,depth,deeper inside the region,469,0,965,429,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,depth,within 6 mm of the region surface,548,0,52,48,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,0,0,2,2,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,934,0,765,369,5 to 50 ml
+sub-stroke0105,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,83,0,250,106,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,perfusion state,core-like,29,0,2,0,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,perfusion state,neither rule,328,0,319,4,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,perfusion state,penumbra-like,663,0,699,227,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,depth,deeper inside the region,472,0,665,187,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,depth,within 6 mm of the region surface,548,0,355,44,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,1,0,2,2,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,934,0,714,98,5 to 50 ml
+sub-stroke0105,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,85,0,304,131,5 to 50 ml
+sub-stroke0105,A1,tree,perfusion state,core-like,27,0,54,0,5 to 50 ml
+sub-stroke0105,A1,tree,perfusion state,neither rule,320,0,174,0,5 to 50 ml
+sub-stroke0105,A1,tree,perfusion state,penumbra-like,597,0,716,4,5 to 50 ml
+sub-stroke0105,A1,tree,depth,deeper inside the region,449,0,761,4,5 to 50 ml
+sub-stroke0105,A1,tree,depth,within 6 mm of the region surface,495,0,183,0,5 to 50 ml
+sub-stroke0105,A1,tree,relation to the consensus mask,inside the strict-majority consensus,0,0,2,2,5 to 50 ml
+sub-stroke0105,A1,tree,relation to the consensus mask,over 8 mm from the consensus,878,0,857,0,5 to 50 ml
+sub-stroke0105,A1,tree,relation to the consensus mask,within 8 mm of the consensus,66,0,85,2,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,perfusion state,core-like,0,0,2,0,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,perfusion state,neither rule,101,27,291,2,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,perfusion state,penumbra-like,607,264,415,43,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,depth,deeper inside the region,688,275,385,33,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,20,16,323,12,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,1,0,0,0,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,593,291,542,20,5 to 50 ml
+sub-stroke0105,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,114,0,166,25,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,perfusion state,core-like,0,0,56,0,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,perfusion state,neither rule,128,29,181,0,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,perfusion state,penumbra-like,817,446,708,2,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,depth,deeper inside the region,893,427,709,2,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,depth,within 6 mm of the region surface,52,48,236,0,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,739,369,887,0,5 to 50 ml
+sub-stroke0105,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,206,106,58,2,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,perfusion state,core-like,2,0,56,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,perfusion state,neither rule,319,4,182,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,perfusion state,penumbra-like,693,223,776,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,depth,deeper inside the region,659,183,778,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,depth,within 6 mm of the region surface,355,44,236,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,0,0,1,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,714,98,913,0,5 to 50 ml
+sub-stroke0105,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,300,129,100,0,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,perfusion state,core-like,166,1,161,1,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,perfusion state,neither rule,139,1,173,60,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,perfusion state,penumbra-like,699,14,670,1,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,depth,deeper inside the region,523,16,615,61,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,depth,within 6 mm of the region surface,481,0,389,1,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,131,8,244,1,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,176,0,14,0,5 to 50 ml
+sub-stroke0111,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,697,8,746,61,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,perfusion state,core-like,405,20,194,3,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,perfusion state,neither rule,203,35,407,139,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,perfusion state,penumbra-like,917,15,924,7,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,depth,deeper inside the region,1026,66,904,148,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,depth,within 6 mm of the region surface,499,4,621,1,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,492,24,244,1,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,43,0,435,0,5 to 50 ml
+sub-stroke0111,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,990,46,846,148,5 to 50 ml
+sub-stroke0111,A1,tree,perfusion state,core-like,359,49,626,0,5 to 50 ml
+sub-stroke0111,A1,tree,perfusion state,neither rule,537,171,23,0,5 to 50 ml
+sub-stroke0111,A1,tree,perfusion state,penumbra-like,1064,8,1311,1,5 to 50 ml
+sub-stroke0111,A1,tree,depth,deeper inside the region,1090,222,1667,0,5 to 50 ml
+sub-stroke0111,A1,tree,depth,within 6 mm of the region surface,870,6,293,1,5 to 50 ml
+sub-stroke0111,A1,tree,relation to the consensus mask,inside the strict-majority consensus,591,181,244,1,5 to 50 ml
+sub-stroke0111,A1,tree,relation to the consensus mask,over 8 mm from the consensus,193,0,1099,0,5 to 50 ml
+sub-stroke0111,A1,tree,relation to the consensus mask,within 8 mm of the consensus,1176,47,617,0,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,perfusion state,core-like,391,19,185,2,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,perfusion state,neither rule,230,57,400,102,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,perfusion state,penumbra-like,990,10,1026,15,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,depth,deeper inside the region,1155,82,941,119,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,456,4,670,0,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,492,24,131,8,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,31,0,585,0,5 to 50 ml
+sub-stroke0111,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,1088,62,895,111,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,perfusion state,core-like,364,50,636,1,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,perfusion state,neither rule,573,230,25,0,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,perfusion state,penumbra-like,880,2,1156,8,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,depth,deeper inside the region,1161,276,1646,9,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,depth,within 6 mm of the region surface,656,6,171,0,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,591,181,131,8,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,31,0,1099,0,5 to 50 ml
+sub-stroke0111,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,1195,101,587,1,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,perfusion state,core-like,344,47,822,15,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,perfusion state,neither rule,737,275,19,0,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,perfusion state,penumbra-like,1169,9,1409,10,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,depth,deeper inside the region,1339,329,2038,25,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,depth,within 6 mm of the region surface,911,2,212,0,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,591,181,492,24,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,584,0,1098,0,5 to 50 ml
+sub-stroke0111,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,1075,150,660,1,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,perfusion state,core-like,123,2,179,13,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,perfusion state,neither rule,201,6,379,85,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,perfusion state,penumbra-like,1234,117,1000,109,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,depth,deeper inside the region,1306,123,1144,179,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,depth,within 6 mm of the region surface,252,2,414,28,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,293,58,259,18,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,213,0,25,0,5 to 50 ml
+sub-stroke0113,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,1052,67,1274,189,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,perfusion state,core-like,229,17,663,20,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,perfusion state,neither rule,207,59,955,67,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,perfusion state,penumbra-like,2444,509,1262,75,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,depth,deeper inside the region,2182,540,2457,158,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,depth,within 6 mm of the region surface,698,45,423,4,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,787,267,259,18,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,227,0,402,0,5 to 50 ml
+sub-stroke0113,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,1866,318,2219,144,5 to 50 ml
+sub-stroke0113,A1,tree,perfusion state,core-like,119,16,433,2,5 to 50 ml
+sub-stroke0113,A1,tree,perfusion state,neither rule,802,159,283,18,5 to 50 ml
+sub-stroke0113,A1,tree,perfusion state,penumbra-like,2511,615,2716,95,5 to 50 ml
+sub-stroke0113,A1,tree,depth,deeper inside the region,1942,622,2839,114,5 to 50 ml
+sub-stroke0113,A1,tree,depth,within 6 mm of the region surface,1490,168,593,1,5 to 50 ml
+sub-stroke0113,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1615,490,259,18,5 to 50 ml
+sub-stroke0113,A1,tree,relation to the consensus mask,over 8 mm from the consensus,106,0,1490,4,5 to 50 ml
+sub-stroke0113,A1,tree,relation to the consensus mask,within 8 mm of the consensus,1711,300,1683,93,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,perfusion state,core-like,216,17,594,9,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,perfusion state,neither rule,321,82,891,11,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,perfusion state,penumbra-like,2189,533,1241,107,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,depth,deeper inside the region,1896,565,2333,127,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,830,67,393,0,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,787,267,293,58,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,39,0,402,0,5 to 50 ml
+sub-stroke0113,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,1900,365,2031,69,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,perfusion state,core-like,195,29,453,4,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,perfusion state,neither rule,940,224,243,4,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,perfusion state,penumbra-like,2421,638,2860,126,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,depth,deeper inside the region,1978,698,3037,134,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,depth,within 6 mm of the region surface,1578,193,519,0,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1615,490,293,58,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,30,0,1602,4,5 to 50 ml
+sub-stroke0113,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,1911,401,1661,72,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,perfusion state,core-like,595,33,475,16,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,perfusion state,neither rule,1539,193,272,44,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,perfusion state,penumbra-like,1885,394,3272,308,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,depth,deeper inside the region,2682,492,3304,366,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,depth,within 6 mm of the region surface,1337,128,715,2,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1615,490,787,267,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,395,0,1604,4,5 to 50 ml
+sub-stroke0113,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,2009,130,1628,97,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,perfusion state,core-like,173,30,96,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,perfusion state,neither rule,601,15,733,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,perfusion state,penumbra-like,314,27,259,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,depth,deeper inside the region,882,72,464,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,depth,within 6 mm of the region surface,206,0,624,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,65,6,0,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,549,16,1088,0,5 to 50 ml
+sub-stroke0117,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,474,50,0,0,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,perfusion state,core-like,174,26,87,13,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,perfusion state,neither rule,627,15,621,0,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,perfusion state,penumbra-like,145,25,238,2,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,depth,deeper inside the region,679,66,875,15,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,depth,within 6 mm of the region surface,267,0,71,0,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,619,16,716,0,5 to 50 ml
+sub-stroke0117,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,327,50,230,15,5 to 50 ml
+sub-stroke0117,A1,tree,perfusion state,core-like,123,3,137,83,5 to 50 ml
+sub-stroke0117,A1,tree,perfusion state,neither rule,641,10,354,20,5 to 50 ml
+sub-stroke0117,A1,tree,perfusion state,penumbra-like,235,4,508,121,5 to 50 ml
+sub-stroke0117,A1,tree,depth,deeper inside the region,732,17,684,224,5 to 50 ml
+sub-stroke0117,A1,tree,depth,within 6 mm of the region surface,267,0,315,0,5 to 50 ml
+sub-stroke0117,A1,tree,relation to the consensus mask,over 8 mm from the consensus,608,8,879,138,5 to 50 ml
+sub-stroke0117,A1,tree,relation to the consensus mask,within 8 mm of the consensus,391,9,120,86,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,perfusion state,core-like,113,0,103,17,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,perfusion state,neither rule,780,0,642,0,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,perfusion state,penumbra-like,265,0,413,4,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,depth,deeper inside the region,473,0,1087,21,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,685,0,71,0,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,65,6,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,1158,0,716,0,5 to 50 ml
+sub-stroke0117,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,0,0,377,15,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,perfusion state,core-like,98,0,189,110,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,perfusion state,neither rule,626,0,207,25,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,perfusion state,penumbra-like,240,0,568,144,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,depth,deeper inside the region,449,0,819,279,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,depth,within 6 mm of the region surface,515,0,145,0,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,0,0,65,6,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,964,0,696,146,5 to 50 ml
+sub-stroke0117,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,0,0,203,127,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,perfusion state,core-like,68,5,169,98,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,perfusion state,neither rule,642,0,361,25,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,perfusion state,penumbra-like,359,1,539,141,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,depth,deeper inside the region,998,6,754,264,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,depth,within 6 mm of the region surface,71,0,315,0,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,714,0,888,146,5 to 50 ml
+sub-stroke0117,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,355,6,181,118,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,perfusion state,core-like,6,0,5,1,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,perfusion state,neither rule,144,33,182,108,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,perfusion state,penumbra-like,42,3,5,0,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,depth,deeper inside the region,188,36,190,108,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,depth,within 6 mm of the region surface,4,0,2,1,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,1,0,3,3,5 to 50 ml
+sub-stroke0133,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,191,36,189,106,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,perfusion state,core-like,2,0,0,0,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,perfusion state,neither rule,102,60,79,5,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,perfusion state,penumbra-like,1,1,26,1,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,depth,deeper inside the region,105,61,93,5,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,depth,within 6 mm of the region surface,0,0,12,1,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,1,0,0,0,5 to 50 ml
+sub-stroke0133,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,104,61,105,6,5 to 50 ml
+sub-stroke0133,A1,tree,perfusion state,core-like,6,0,63,0,5 to 50 ml
+sub-stroke0133,A1,tree,perfusion state,neither rule,616,219,511,62,5 to 50 ml
+sub-stroke0133,A1,tree,perfusion state,penumbra-like,93,6,141,14,5 to 50 ml
+sub-stroke0133,A1,tree,depth,deeper inside the region,710,225,708,76,5 to 50 ml
+sub-stroke0133,A1,tree,depth,within 6 mm of the region surface,5,0,7,0,5 to 50 ml
+sub-stroke0133,A1,tree,relation to the consensus mask,inside the strict-majority consensus,490,161,0,0,5 to 50 ml
+sub-stroke0133,A1,tree,relation to the consensus mask,over 8 mm from the consensus,1,0,715,76,5 to 50 ml
+sub-stroke0133,A1,tree,relation to the consensus mask,within 8 mm of the consensus,224,64,0,0,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,perfusion state,core-like,5,1,4,0,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,perfusion state,neither rule,181,131,120,1,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,perfusion state,penumbra-like,2,0,64,3,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,depth,deeper inside the region,188,132,174,4,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,0,0,14,0,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,3,3,0,0,5 to 50 ml
+sub-stroke0133,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,185,129,188,4,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,perfusion state,core-like,5,1,63,0,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,perfusion state,neither rule,654,294,511,62,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,perfusion state,penumbra-like,56,3,141,14,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,depth,deeper inside the region,712,297,708,76,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,depth,within 6 mm of the region surface,3,1,7,0,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,490,161,0,0,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,3,3,715,76,5 to 50 ml
+sub-stroke0133,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,222,134,0,0,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,perfusion state,core-like,4,0,63,0,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,perfusion state,neither rule,593,164,511,62,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,perfusion state,penumbra-like,118,6,141,14,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,depth,deeper inside the region,698,169,708,76,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,depth,within 6 mm of the region surface,17,1,7,0,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,490,161,0,0,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,715,76,5 to 50 ml
+sub-stroke0133,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,225,9,0,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,perfusion state,core-like,4,0,20,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,perfusion state,neither rule,488,0,584,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,perfusion state,penumbra-like,171,0,59,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,depth,deeper inside the region,630,0,520,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,depth,within 6 mm of the region surface,33,0,143,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,22,0,64,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,621,0,546,0,5 to 50 ml
+sub-stroke0134,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,20,0,53,0,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,perfusion state,core-like,13,0,38,2,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,perfusion state,neither rule,689,0,386,7,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,perfusion state,penumbra-like,178,0,456,74,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,depth,deeper inside the region,666,0,746,83,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,depth,within 6 mm of the region surface,214,0,134,0,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,64,0,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,880,0,2,0,5 to 50 ml
+sub-stroke0134,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,0,0,814,83,5 to 50 ml
+sub-stroke0134,A1,tree,perfusion state,core-like,13,0,329,5,5 to 50 ml
+sub-stroke0134,A1,tree,perfusion state,neither rule,764,0,140,0,5 to 50 ml
+sub-stroke0134,A1,tree,perfusion state,penumbra-like,178,0,486,102,5 to 50 ml
+sub-stroke0134,A1,tree,depth,deeper inside the region,741,0,602,107,5 to 50 ml
+sub-stroke0134,A1,tree,depth,within 6 mm of the region surface,214,0,353,0,5 to 50 ml
+sub-stroke0134,A1,tree,relation to the consensus mask,inside the strict-majority consensus,55,0,64,0,5 to 50 ml
+sub-stroke0134,A1,tree,relation to the consensus mask,over 8 mm from the consensus,880,0,490,31,5 to 50 ml
+sub-stroke0134,A1,tree,relation to the consensus mask,within 8 mm of the consensus,20,0,401,76,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,perfusion state,core-like,33,0,42,2,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,perfusion state,neither rule,758,0,359,7,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,perfusion state,penumbra-like,14,0,404,74,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,depth,deeper inside the region,492,0,682,83,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,313,0,123,0,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,22,0,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,805,0,2,0,5 to 50 ml
+sub-stroke0134,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,0,0,781,83,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,perfusion state,core-like,33,0,333,5,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,perfusion state,neither rule,863,0,143,0,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,perfusion state,penumbra-like,17,0,437,102,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,depth,deeper inside the region,600,0,571,107,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,depth,within 6 mm of the region surface,313,0,342,0,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,55,0,22,0,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,805,0,490,31,5 to 50 ml
+sub-stroke0134,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,53,0,401,76,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,perfusion state,core-like,0,0,291,3,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,perfusion state,neither rule,412,7,91,0,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,perfusion state,penumbra-like,170,19,200,47,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,depth,deeper inside the region,525,26,306,50,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,depth,within 6 mm of the region surface,57,0,276,0,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,55,0,0,0,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,2,0,490,31,5 to 50 ml
+sub-stroke0134,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,525,26,92,19,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,perfusion state,core-like,274,23,141,24,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,perfusion state,neither rule,98,8,674,20,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,perfusion state,penumbra-like,1056,65,613,8,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,depth,deeper inside the region,1252,69,833,51,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,depth,within 6 mm of the region surface,176,27,595,1,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,442,93,59,20,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,166,0,404,0,5 to 50 ml
+sub-stroke0139,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,820,3,965,32,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,perfusion state,core-like,109,0,192,51,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,perfusion state,neither rule,39,0,353,26,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,perfusion state,penumbra-like,694,0,297,70,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,depth,deeper inside the region,706,0,765,137,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,depth,within 6 mm of the region surface,136,0,77,10,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,59,20,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,166,0,0,0,5 to 50 ml
+sub-stroke0139,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,676,0,783,127,5 to 50 ml
+sub-stroke0139,A1,tree,perfusion state,core-like,294,103,404,37,5 to 50 ml
+sub-stroke0139,A1,tree,perfusion state,neither rule,935,301,145,6,5 to 50 ml
+sub-stroke0139,A1,tree,perfusion state,penumbra-like,1202,28,1882,77,5 to 50 ml
+sub-stroke0139,A1,tree,depth,deeper inside the region,2206,377,2054,111,5 to 50 ml
+sub-stroke0139,A1,tree,depth,within 6 mm of the region surface,225,55,377,9,5 to 50 ml
+sub-stroke0139,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1587,429,59,20,5 to 50 ml
+sub-stroke0139,A1,tree,relation to the consensus mask,over 8 mm from the consensus,88,0,1165,0,5 to 50 ml
+sub-stroke0139,A1,tree,relation to the consensus mask,within 8 mm of the consensus,756,3,1207,100,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,perfusion state,core-like,47,0,263,50,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,perfusion state,neither rule,468,0,206,14,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,perfusion state,penumbra-like,599,0,645,127,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,depth,deeper inside the region,567,0,1045,155,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,547,0,69,36,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,0,0,442,93,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,404,0,0,0,5 to 50 ml
+sub-stroke0139,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,710,0,672,98,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,perfusion state,core-like,349,117,592,50,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,perfusion state,neither rule,1537,316,171,9,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,perfusion state,penumbra-like,1140,28,2263,134,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,depth,deeper inside the region,2239,405,2506,157,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,depth,within 6 mm of the region surface,787,56,520,36,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1587,429,442,93,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,404,0,1243,0,5 to 50 ml
+sub-stroke0139,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,1035,32,1341,100,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,perfusion state,core-like,388,118,415,1,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,perfusion state,neither rule,1240,321,136,0,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,perfusion state,penumbra-like,744,28,1821,7,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,depth,deeper inside the region,2116,411,1905,8,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,depth,within 6 mm of the region surface,256,56,467,0,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1587,429,0,0,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,1243,0,5 to 50 ml
+sub-stroke0139,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,785,38,1129,8,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,perfusion state,core-like,310,85,222,188,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,perfusion state,neither rule,253,25,140,101,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,perfusion state,penumbra-like,308,52,509,113,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,depth,deeper inside the region,687,126,426,126,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,depth,within 6 mm of the region surface,184,36,445,276,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,199,37,225,112,5 to 50 ml
+sub-stroke0140,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,672,125,646,290,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,perfusion state,core-like,181,70,198,110,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,perfusion state,neither rule,399,113,137,89,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,perfusion state,penumbra-like,379,106,624,71,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,depth,deeper inside the region,631,154,714,167,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,depth,within 6 mm of the region surface,328,135,245,103,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,128,55,225,112,5 to 50 ml
+sub-stroke0140,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,831,234,734,158,5 to 50 ml
+sub-stroke0140,A1,tree,perfusion state,core-like,160,10,489,246,5 to 50 ml
+sub-stroke0140,A1,tree,perfusion state,neither rule,875,471,84,15,5 to 50 ml
+sub-stroke0140,A1,tree,perfusion state,penumbra-like,586,205,1048,80,5 to 50 ml
+sub-stroke0140,A1,tree,depth,deeper inside the region,1037,469,1295,105,5 to 50 ml
+sub-stroke0140,A1,tree,depth,within 6 mm of the region surface,584,217,326,236,5 to 50 ml
+sub-stroke0140,A1,tree,relation to the consensus mask,inside the strict-majority consensus,889,502,225,112,5 to 50 ml
+sub-stroke0140,A1,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,338,0,5 to 50 ml
+sub-stroke0140,A1,tree,relation to the consensus mask,within 8 mm of the consensus,732,184,1058,229,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,perfusion state,core-like,136,107,241,44,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,perfusion state,neither rule,236,136,87,36,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,perfusion state,penumbra-like,326,126,370,30,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,depth,deeper inside the region,233,81,577,94,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,465,288,121,16,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,128,55,199,37,5 to 50 ml
+sub-stroke0140,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,570,314,499,73,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,perfusion state,core-like,126,4,543,137,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,perfusion state,neither rule,733,534,55,2,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,perfusion state,penumbra-like,782,241,1043,55,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,depth,deeper inside the region,1053,535,1572,171,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,depth,within 6 mm of the region surface,588,244,69,23,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,889,502,199,37,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,338,0,5 to 50 ml
+sub-stroke0140,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,752,277,1104,157,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,perfusion state,core-like,147,6,459,202,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,perfusion state,neither rule,611,454,82,22,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,perfusion state,penumbra-like,769,191,986,101,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,depth,deeper inside the region,1103,507,1278,130,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,depth,within 6 mm of the region surface,424,144,249,195,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,889,502,128,55,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,338,0,5 to 50 ml
+sub-stroke0140,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,638,149,1061,270,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,perfusion state,core-like,385,175,555,201,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,perfusion state,neither rule,862,180,851,348,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,perfusion state,penumbra-like,843,45,684,33,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,depth,deeper inside the region,1579,364,2059,574,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,depth,within 6 mm of the region surface,511,36,31,8,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,44,44,0,0,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,1388,62,1311,277,5 to 50 ml
+sub-stroke0148,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,658,294,779,305,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,perfusion state,core-like,178,50,161,28,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,perfusion state,neither rule,505,107,492,37,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,perfusion state,penumbra-like,643,57,673,5,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,depth,deeper inside the region,914,207,1179,47,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,depth,within 6 mm of the region surface,412,7,147,23,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,107,73,0,0,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,763,0,1143,0,5 to 50 ml
+sub-stroke0148,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,456,141,183,70,5 to 50 ml
+sub-stroke0148,A1,tree,perfusion state,core-like,384,134,553,181,5 to 50 ml
+sub-stroke0148,A1,tree,perfusion state,neither rule,997,231,208,132,5 to 50 ml
+sub-stroke0148,A1,tree,perfusion state,penumbra-like,880,54,1500,33,5 to 50 ml
+sub-stroke0148,A1,tree,depth,deeper inside the region,1717,357,2261,346,5 to 50 ml
+sub-stroke0148,A1,tree,depth,within 6 mm of the region surface,544,62,0,0,5 to 50 ml
+sub-stroke0148,A1,tree,relation to the consensus mask,inside the strict-majority consensus,33,26,0,0,5 to 50 ml
+sub-stroke0148,A1,tree,relation to the consensus mask,over 8 mm from the consensus,1409,62,1635,110,5 to 50 ml
+sub-stroke0148,A1,tree,relation to the consensus mask,within 8 mm of the consensus,819,331,626,236,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,perfusion state,core-like,609,219,422,171,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,perfusion state,neither rule,1015,427,1013,189,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,perfusion state,penumbra-like,779,77,968,37,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,depth,deeper inside the region,2387,723,2172,353,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,16,0,231,44,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,107,73,44,44,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,1332,277,1789,62,5 to 50 ml
+sub-stroke0148,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,964,373,570,291,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,perfusion state,core-like,225,56,224,77,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,perfusion state,neither rule,830,281,52,14,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,perfusion state,penumbra-like,280,28,1059,19,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,depth,deeper inside the region,1271,331,1335,110,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,depth,within 6 mm of the region surface,64,34,0,0,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,33,26,44,44,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,760,167,1063,0,5 to 50 ml
+sub-stroke0148,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,542,172,228,66,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,perfusion state,core-like,361,147,547,216,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,perfusion state,neither rule,1028,194,252,165,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,perfusion state,penumbra-like,913,42,1503,73,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,depth,deeper inside the region,2023,305,2302,454,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,depth,within 6 mm of the region surface,279,78,0,0,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,33,26,107,73,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,1688,62,1534,110,5 to 50 ml
+sub-stroke0148,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,581,295,661,271,5 to 50 ml
+sub-stroke0151,A1,A1_repeat,perfusion state,core-like,19,0,148,26,under 5 ml
+sub-stroke0151,A1,A1_repeat,perfusion state,neither rule,10,0,44,5,under 5 ml
+sub-stroke0151,A1,A1_repeat,perfusion state,penumbra-like,597,0,434,41,under 5 ml
+sub-stroke0151,A1,A1_repeat,depth,deeper inside the region,588,0,311,12,under 5 ml
+sub-stroke0151,A1,A1_repeat,depth,within 6 mm of the region surface,38,0,315,60,under 5 ml
+sub-stroke0151,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,64,0,397,60,under 5 ml
+sub-stroke0151,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,96,0,17,0,under 5 ml
+sub-stroke0151,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,466,0,212,12,under 5 ml
+sub-stroke0151,A1,A1_bigspec,perfusion state,core-like,212,0,160,26,under 5 ml
+sub-stroke0151,A1,A1_bigspec,perfusion state,neither rule,49,0,60,8,under 5 ml
+sub-stroke0151,A1,A1_bigspec,perfusion state,penumbra-like,1061,0,1102,79,under 5 ml
+sub-stroke0151,A1,A1_bigspec,depth,deeper inside the region,1028,0,817,14,under 5 ml
+sub-stroke0151,A1,A1_bigspec,depth,within 6 mm of the region surface,294,0,505,99,under 5 ml
+sub-stroke0151,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,279,0,397,60,under 5 ml
+sub-stroke0151,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,211,0,8,0,under 5 ml
+sub-stroke0151,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,832,0,917,53,under 5 ml
+sub-stroke0151,A1,tree,perfusion state,core-like,209,0,150,26,under 5 ml
+sub-stroke0151,A1,tree,perfusion state,neither rule,49,0,16,2,under 5 ml
+sub-stroke0151,A1,tree,perfusion state,penumbra-like,772,0,864,32,under 5 ml
+sub-stroke0151,A1,tree,depth,deeper inside the region,698,0,853,12,under 5 ml
+sub-stroke0151,A1,tree,depth,within 6 mm of the region surface,332,0,177,48,under 5 ml
+sub-stroke0151,A1,tree,relation to the consensus mask,inside the strict-majority consensus,96,0,397,60,under 5 ml
+sub-stroke0151,A1,tree,relation to the consensus mask,over 8 mm from the consensus,211,0,279,0,under 5 ml
+sub-stroke0151,A1,tree,relation to the consensus mask,within 8 mm of the consensus,723,0,354,0,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,perfusion state,core-like,210,0,29,0,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,perfusion state,neither rule,52,0,29,3,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,perfusion state,penumbra-like,585,0,789,38,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,depth,deeper inside the region,565,0,631,2,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,282,0,216,39,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,279,0,64,0,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,132,0,8,0,under 5 ml
+sub-stroke0151,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,436,0,775,41,under 5 ml
+sub-stroke0151,A1_repeat,tree,perfusion state,core-like,210,0,22,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,perfusion state,neither rule,68,3,1,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,perfusion state,penumbra-like,574,9,829,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,depth,deeper inside the region,417,0,849,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,depth,within 6 mm of the region surface,435,12,3,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,96,0,64,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,132,0,279,0,under 5 ml
+sub-stroke0151,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,624,12,509,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,perfusion state,core-like,33,0,26,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,perfusion state,neither rule,45,6,1,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,perfusion state,penumbra-like,905,47,956,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,depth,deeper inside the region,614,2,980,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,depth,within 6 mm of the region surface,369,51,3,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,96,0,279,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,8,0,279,0,under 5 ml
+sub-stroke0151,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,879,53,425,0,under 5 ml
+sub-stroke0153,A1,A1_repeat,perfusion state,core-like,84,0,4,2,50 ml or more
+sub-stroke0153,A1,A1_repeat,perfusion state,neither rule,906,77,851,652,50 ml or more
+sub-stroke0153,A1,A1_repeat,perfusion state,penumbra-like,524,470,659,638,50 ml or more
+sub-stroke0153,A1,A1_repeat,depth,deeper inside the region,784,291,1017,891,50 ml or more
+sub-stroke0153,A1,A1_repeat,depth,within 6 mm of the region surface,730,256,497,401,50 ml or more
+sub-stroke0153,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,355,342,152,148,50 ml or more
+sub-stroke0153,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,903,0,241,163,50 ml or more
+sub-stroke0153,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,256,205,1121,981,50 ml or more
+sub-stroke0153,A1,A1_bigspec,perfusion state,core-like,89,1,0,0,50 ml or more
+sub-stroke0153,A1,A1_bigspec,perfusion state,neither rule,1059,157,861,805,50 ml or more
+sub-stroke0153,A1,A1_bigspec,perfusion state,penumbra-like,467,421,754,718,50 ml or more
+sub-stroke0153,A1,A1_bigspec,depth,deeper inside the region,775,268,1236,1207,50 ml or more
+sub-stroke0153,A1,A1_bigspec,depth,within 6 mm of the region surface,840,311,379,316,50 ml or more
+sub-stroke0153,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,207,207,152,148,50 ml or more
+sub-stroke0153,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,949,0,338,303,50 ml or more
+sub-stroke0153,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,459,372,1125,1072,50 ml or more
+sub-stroke0153,A1,tree,perfusion state,core-like,89,1,0,0,50 ml or more
+sub-stroke0153,A1,tree,perfusion state,neither rule,1084,192,203,176,50 ml or more
+sub-stroke0153,A1,tree,perfusion state,penumbra-like,159,132,1129,1097,50 ml or more
+sub-stroke0153,A1,tree,depth,deeper inside the region,684,177,752,752,50 ml or more
+sub-stroke0153,A1,tree,depth,within 6 mm of the region surface,648,148,580,521,50 ml or more
+sub-stroke0153,A1,tree,relation to the consensus mask,inside the strict-majority consensus,63,63,152,148,50 ml or more
+sub-stroke0153,A1,tree,relation to the consensus mask,over 8 mm from the consensus,949,0,371,363,50 ml or more
+sub-stroke0153,A1,tree,relation to the consensus mask,within 8 mm of the consensus,320,262,809,762,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,perfusion state,core-like,9,3,0,0,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,perfusion state,neither rule,803,546,660,619,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,perfusion state,penumbra-like,741,718,893,847,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,depth,deeper inside the region,863,737,1091,1076,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,690,530,462,390,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,207,207,355,342,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,276,152,327,292,50 ml or more
+sub-stroke0153,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,1070,908,871,832,50 ml or more
+sub-stroke0153,A1_repeat,tree,perfusion state,core-like,9,3,0,0,50 ml or more
+sub-stroke0153,A1_repeat,tree,perfusion state,neither rule,998,735,172,144,50 ml or more
+sub-stroke0153,A1_repeat,tree,perfusion state,penumbra-like,441,419,1276,1216,50 ml or more
+sub-stroke0153,A1_repeat,tree,depth,deeper inside the region,962,822,797,797,50 ml or more
+sub-stroke0153,A1_repeat,tree,depth,within 6 mm of the region surface,486,335,651,563,50 ml or more
+sub-stroke0153,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,63,63,355,342,50 ml or more
+sub-stroke0153,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,256,134,340,334,50 ml or more
+sub-stroke0153,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,1129,960,753,684,50 ml or more
+sub-stroke0153,A1_bigspec,tree,perfusion state,neither rule,810,759,127,95,50 ml or more
+sub-stroke0153,A1_bigspec,tree,perfusion state,penumbra-like,329,315,1012,983,50 ml or more
+sub-stroke0153,A1_bigspec,tree,depth,deeper inside the region,919,890,526,526,50 ml or more
+sub-stroke0153,A1_bigspec,tree,depth,within 6 mm of the region surface,220,184,613,552,50 ml or more
+sub-stroke0153,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,63,63,207,207,50 ml or more
+sub-stroke0153,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,331,299,364,359,50 ml or more
+sub-stroke0153,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,745,712,568,512,50 ml or more
+sub-stroke0154,A1,A1_repeat,perfusion state,core-like,0,0,3,0,5 to 50 ml
+sub-stroke0154,A1,A1_repeat,perfusion state,neither rule,283,5,194,1,5 to 50 ml
+sub-stroke0154,A1,A1_repeat,perfusion state,penumbra-like,11,7,97,1,5 to 50 ml
+sub-stroke0154,A1,A1_repeat,depth,deeper inside the region,144,12,236,2,5 to 50 ml
+sub-stroke0154,A1,A1_repeat,depth,within 6 mm of the region surface,150,0,58,0,5 to 50 ml
+sub-stroke0154,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,294,12,294,2,5 to 50 ml
+sub-stroke0154,A1,A1_bigspec,perfusion state,neither rule,933,21,21,1,5 to 50 ml
+sub-stroke0154,A1,A1_bigspec,perfusion state,penumbra-like,35,0,947,437,5 to 50 ml
+sub-stroke0154,A1,A1_bigspec,depth,deeper inside the region,557,16,878,371,5 to 50 ml
+sub-stroke0154,A1,A1_bigspec,depth,within 6 mm of the region surface,411,5,90,67,5 to 50 ml
+sub-stroke0154,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,968,21,968,438,5 to 50 ml
+sub-stroke0154,A1,tree,perfusion state,core-like,0,0,8,0,5 to 50 ml
+sub-stroke0154,A1,tree,perfusion state,neither rule,933,21,40,0,5 to 50 ml
+sub-stroke0154,A1,tree,perfusion state,penumbra-like,42,7,927,184,5 to 50 ml
+sub-stroke0154,A1,tree,depth,deeper inside the region,564,23,959,184,5 to 50 ml
+sub-stroke0154,A1,tree,depth,within 6 mm of the region surface,411,5,16,0,5 to 50 ml
+sub-stroke0154,A1,tree,relation to the consensus mask,over 8 mm from the consensus,975,28,975,184,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,perfusion state,core-like,3,0,0,0,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,perfusion state,neither rule,844,17,21,1,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,perfusion state,penumbra-like,128,1,954,444,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,depth,deeper inside the region,656,13,885,378,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,319,5,90,67,5 to 50 ml
+sub-stroke0154,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,975,18,975,445,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,perfusion state,core-like,3,0,8,0,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,perfusion state,neither rule,844,17,40,0,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,perfusion state,penumbra-like,128,1,927,184,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,depth,deeper inside the region,656,13,959,184,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,depth,within 6 mm of the region surface,319,5,16,0,5 to 50 ml
+sub-stroke0154,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,975,18,975,184,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,perfusion state,core-like,0,0,8,0,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,perfusion state,neither rule,21,1,40,0,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,perfusion state,penumbra-like,679,342,652,82,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,depth,deeper inside the region,610,276,684,82,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,depth,within 6 mm of the region surface,90,67,16,0,5 to 50 ml
+sub-stroke0154,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,700,343,700,82,5 to 50 ml
+sub-stroke0155,A1,A1_repeat,perfusion state,core-like,257,82,349,33,50 ml or more
+sub-stroke0155,A1,A1_repeat,perfusion state,neither rule,380,48,503,9,50 ml or more
+sub-stroke0155,A1,A1_repeat,perfusion state,penumbra-like,851,418,636,139,50 ml or more
+sub-stroke0155,A1,A1_repeat,depth,deeper inside the region,1123,370,1111,122,50 ml or more
+sub-stroke0155,A1,A1_repeat,depth,within 6 mm of the region surface,365,178,377,59,50 ml or more
+sub-stroke0155,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,54,5,93,15,50 ml or more
+sub-stroke0155,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,471,184,461,1,50 ml or more
+sub-stroke0155,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,963,359,934,165,50 ml or more
+sub-stroke0155,A1,A1_bigspec,perfusion state,core-like,326,212,641,180,50 ml or more
+sub-stroke0155,A1,A1_bigspec,perfusion state,neither rule,279,51,293,31,50 ml or more
+sub-stroke0155,A1,A1_bigspec,perfusion state,penumbra-like,1002,558,673,116,50 ml or more
+sub-stroke0155,A1,A1_bigspec,depth,deeper inside the region,1084,491,1421,300,50 ml or more
+sub-stroke0155,A1,A1_bigspec,depth,within 6 mm of the region surface,523,330,186,27,50 ml or more
+sub-stroke0155,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,310,252,93,15,50 ml or more
+sub-stroke0155,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,338,179,493,184,50 ml or more
+sub-stroke0155,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,959,390,1021,128,50 ml or more
+sub-stroke0155,A1,tree,perfusion state,core-like,364,152,2301,846,50 ml or more
+sub-stroke0155,A1,tree,perfusion state,neither rule,984,218,80,0,50 ml or more
+sub-stroke0155,A1,tree,perfusion state,penumbra-like,2219,1222,1186,622,50 ml or more
+sub-stroke0155,A1,tree,depth,deeper inside the region,2603,1086,3114,1342,50 ml or more
+sub-stroke0155,A1,tree,depth,within 6 mm of the region surface,964,506,453,126,50 ml or more
+sub-stroke0155,A1,tree,relation to the consensus mask,inside the strict-majority consensus,2128,1115,93,15,50 ml or more
+sub-stroke0155,A1,tree,relation to the consensus mask,over 8 mm from the consensus,468,184,3168,1405,50 ml or more
+sub-stroke0155,A1,tree,relation to the consensus mask,within 8 mm of the consensus,971,293,306,48,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,perfusion state,core-like,275,135,498,152,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,perfusion state,neither rule,488,14,379,33,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,perfusion state,penumbra-like,575,216,461,53,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,depth,deeper inside the region,772,158,1121,215,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,566,207,217,23,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,310,252,54,5,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,452,1,617,189,50 ml or more
+sub-stroke0155,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,576,112,667,44,50 ml or more
+sub-stroke0155,A1_repeat,tree,perfusion state,core-like,514,137,2359,880,50 ml or more
+sub-stroke0155,A1_repeat,tree,perfusion state,neither rule,1113,180,86,1,50 ml or more
+sub-stroke0155,A1_repeat,tree,perfusion state,penumbra-like,2116,1012,1298,691,50 ml or more
+sub-stroke0155,A1_repeat,tree,depth,deeper inside the region,2657,870,3180,1374,50 ml or more
+sub-stroke0155,A1_repeat,tree,depth,within 6 mm of the region surface,1086,459,563,198,50 ml or more
+sub-stroke0155,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,2128,1115,54,5,50 ml or more
+sub-stroke0155,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,461,1,3171,1405,50 ml or more
+sub-stroke0155,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,1154,213,518,162,50 ml or more
+sub-stroke0155,A1_bigspec,tree,perfusion state,core-like,706,205,2328,931,50 ml or more
+sub-stroke0155,A1_bigspec,tree,perfusion state,neither rule,1011,204,93,6,50 ml or more
+sub-stroke0155,A1_bigspec,tree,perfusion state,penumbra-like,2148,964,1444,806,50 ml or more
+sub-stroke0155,A1_bigspec,tree,depth,deeper inside the region,2954,948,3128,1395,50 ml or more
+sub-stroke0155,A1_bigspec,tree,depth,within 6 mm of the region surface,911,425,737,348,50 ml or more
+sub-stroke0155,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,2128,1115,310,252,50 ml or more
+sub-stroke0155,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,483,105,3028,1321,50 ml or more
+sub-stroke0155,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,1254,153,527,170,50 ml or more
+sub-stroke0157,A1,A1_repeat,perfusion state,core-like,17,11,18,13,5 to 50 ml
+sub-stroke0157,A1,A1_repeat,perfusion state,neither rule,129,109,144,54,5 to 50 ml
+sub-stroke0157,A1,A1_repeat,perfusion state,penumbra-like,20,20,4,4,5 to 50 ml
+sub-stroke0157,A1,A1_repeat,depth,deeper inside the region,136,116,88,58,5 to 50 ml
+sub-stroke0157,A1,A1_repeat,depth,within 6 mm of the region surface,30,24,78,13,5 to 50 ml
+sub-stroke0157,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,3,3,13,13,5 to 50 ml
+sub-stroke0157,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,163,137,153,58,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,perfusion state,core-like,11,5,41,39,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,perfusion state,neither rule,174,115,185,96,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,perfusion state,penumbra-like,46,38,5,5,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,depth,deeper inside the region,203,151,105,87,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,depth,within 6 mm of the region surface,28,7,126,53,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,26,22,13,13,5 to 50 ml
+sub-stroke0157,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,205,136,218,127,5 to 50 ml
+sub-stroke0157,A1,tree,perfusion state,core-like,243,186,267,93,5 to 50 ml
+sub-stroke0157,A1,tree,perfusion state,neither rule,1257,887,395,218,5 to 50 ml
+sub-stroke0157,A1,tree,perfusion state,penumbra-like,44,30,882,62,5 to 50 ml
+sub-stroke0157,A1,tree,depth,deeper inside the region,667,536,1519,372,5 to 50 ml
+sub-stroke0157,A1,tree,depth,within 6 mm of the region surface,877,567,25,1,5 to 50 ml
+sub-stroke0157,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1303,940,13,13,5 to 50 ml
+sub-stroke0157,A1,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,1235,68,5 to 50 ml
+sub-stroke0157,A1,tree,relation to the consensus mask,within 8 mm of the consensus,241,163,296,292,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,perfusion state,core-like,17,7,46,39,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,perfusion state,neither rule,151,67,147,103,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,perfusion state,penumbra-like,31,23,6,6,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,depth,deeper inside the region,145,86,95,80,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,54,11,104,68,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,26,22,3,3,5 to 50 ml
+sub-stroke0157,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,173,75,196,145,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,perfusion state,core-like,236,180,259,85,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,perfusion state,neither rule,1261,820,384,206,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,perfusion state,penumbra-like,41,27,895,75,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,depth,deeper inside the region,613,471,1513,365,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,depth,within 6 mm of the region surface,925,556,25,1,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1303,940,3,3,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,1235,68,5 to 50 ml
+sub-stroke0157,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,235,87,300,295,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,perfusion state,core-like,240,187,234,60,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,perfusion state,neither rule,1260,857,387,207,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,perfusion state,penumbra-like,35,27,914,92,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,depth,deeper inside the region,561,459,1511,359,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,depth,within 6 mm of the region surface,974,612,24,0,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1303,940,26,22,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,1235,68,5 to 50 ml
+sub-stroke0157,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,232,131,274,269,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,perfusion state,core-like,141,131,77,51,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,perfusion state,neither rule,59,9,179,58,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,perfusion state,penumbra-like,79,24,23,10,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,depth,deeper inside the region,202,162,248,107,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,depth,within 6 mm of the region surface,77,2,31,12,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,78,76,2,1,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,82,0,0,0,5 to 50 ml
+sub-stroke0161,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,119,88,277,118,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,perfusion state,core-like,149,136,102,99,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,perfusion state,neither rule,96,45,103,13,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,perfusion state,penumbra-like,86,32,126,85,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,depth,deeper inside the region,247,207,291,171,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,depth,within 6 mm of the region surface,84,6,40,26,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,37,37,2,1,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,82,0,0,0,5 to 50 ml
+sub-stroke0161,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,212,176,329,196,5 to 50 ml
+sub-stroke0161,A1,tree,perfusion state,core-like,411,300,1308,642,5 to 50 ml
+sub-stroke0161,A1,tree,perfusion state,neither rule,892,411,50,11,5 to 50 ml
+sub-stroke0161,A1,tree,perfusion state,penumbra-like,224,116,169,103,5 to 50 ml
+sub-stroke0161,A1,tree,depth,deeper inside the region,1430,813,1352,751,5 to 50 ml
+sub-stroke0161,A1,tree,depth,within 6 mm of the region surface,97,14,175,5,5 to 50 ml
+sub-stroke0161,A1,tree,relation to the consensus mask,inside the strict-majority consensus,1231,671,2,1,5 to 50 ml
+sub-stroke0161,A1,tree,relation to the consensus mask,over 8 mm from the consensus,82,0,707,62,5 to 50 ml
+sub-stroke0161,A1,tree,relation to the consensus mask,within 8 mm of the consensus,214,156,818,693,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,perfusion state,core-like,162,129,179,172,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,perfusion state,neither rule,197,90,84,9,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,perfusion state,penumbra-like,46,35,142,102,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,depth,deeper inside the region,364,236,362,255,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,41,18,43,28,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,37,37,78,76,5 to 50 ml
+sub-stroke0161,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,368,217,327,207,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,perfusion state,core-like,425,302,1386,724,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,perfusion state,neither rule,1010,458,48,9,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,perfusion state,penumbra-like,183,115,184,116,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,depth,deeper inside the region,1567,851,1443,844,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,depth,within 6 mm of the region surface,51,24,175,5,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,1231,671,78,76,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,707,62,5 to 50 ml
+sub-stroke0161,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,387,204,833,711,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,perfusion state,core-like,355,255,1299,634,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,perfusion state,neither rule,898,378,49,10,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,perfusion state,penumbra-like,212,120,117,54,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,depth,deeper inside the region,1416,723,1294,697,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,depth,within 6 mm of the region surface,49,30,171,1,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,1231,671,37,37,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,707,62,5 to 50 ml
+sub-stroke0161,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,234,82,721,599,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,perfusion state,core-like,0,0,12,0,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,perfusion state,neither rule,434,0,427,0,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,perfusion state,penumbra-like,5,0,0,0,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,depth,deeper inside the region,115,0,431,0,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,depth,within 6 mm of the region surface,324,0,8,0,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,336,0,339,0,5 to 50 ml
+sub-stroke0163,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,103,0,100,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,perfusion state,core-like,0,0,5,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,perfusion state,neither rule,443,0,395,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,perfusion state,penumbra-like,5,0,48,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,depth,deeper inside the region,124,0,339,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,depth,within 6 mm of the region surface,324,0,109,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,336,0,375,0,5 to 50 ml
+sub-stroke0163,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,112,0,73,0,5 to 50 ml
+sub-stroke0163,A1,tree,perfusion state,core-like,0,0,218,0,5 to 50 ml
+sub-stroke0163,A1,tree,perfusion state,neither rule,446,0,94,0,5 to 50 ml
+sub-stroke0163,A1,tree,perfusion state,penumbra-like,5,0,139,0,5 to 50 ml
+sub-stroke0163,A1,tree,depth,deeper inside the region,127,0,427,0,5 to 50 ml
+sub-stroke0163,A1,tree,depth,within 6 mm of the region surface,324,0,24,0,5 to 50 ml
+sub-stroke0163,A1,tree,relation to the consensus mask,inside the strict-majority consensus,2,0,0,0,5 to 50 ml
+sub-stroke0163,A1,tree,relation to the consensus mask,over 8 mm from the consensus,336,0,451,0,5 to 50 ml
+sub-stroke0163,A1,tree,relation to the consensus mask,within 8 mm of the consensus,113,0,0,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,perfusion state,core-like,12,0,5,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,perfusion state,neither rule,370,0,329,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,perfusion state,penumbra-like,0,0,48,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,depth,deeper inside the region,374,0,273,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,8,0,109,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,315,0,351,0,5 to 50 ml
+sub-stroke0163,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,67,0,31,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,perfusion state,core-like,12,0,218,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,perfusion state,neither rule,439,0,94,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,perfusion state,penumbra-like,0,0,139,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,depth,deeper inside the region,443,0,427,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,depth,within 6 mm of the region surface,8,0,24,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,2,0,0,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,339,0,451,0,5 to 50 ml
+sub-stroke0163,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,110,0,0,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,perfusion state,core-like,1,0,214,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,perfusion state,neither rule,387,0,83,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,perfusion state,penumbra-like,15,0,106,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,depth,deeper inside the region,294,0,379,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,depth,within 6 mm of the region surface,109,0,24,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,2,0,0,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,327,0,403,0,5 to 50 ml
+sub-stroke0163,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,74,0,0,0,5 to 50 ml
+sub-stroke0166,A1,A1_repeat,perfusion state,neither rule,467,57,430,12,5 to 50 ml
+sub-stroke0166,A1,A1_repeat,perfusion state,penumbra-like,71,57,108,0,5 to 50 ml
+sub-stroke0166,A1,A1_repeat,depth,deeper inside the region,366,106,477,12,5 to 50 ml
+sub-stroke0166,A1,A1_repeat,depth,within 6 mm of the region surface,172,8,61,0,5 to 50 ml
+sub-stroke0166,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,538,114,538,12,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,perfusion state,core-like,0,0,2,0,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,perfusion state,neither rule,319,17,282,42,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,perfusion state,penumbra-like,20,6,55,37,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,depth,deeper inside the region,185,23,113,47,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,depth,within 6 mm of the region surface,154,0,226,32,5 to 50 ml
+sub-stroke0166,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,339,23,339,79,5 to 50 ml
+sub-stroke0166,A1,tree,perfusion state,core-like,0,0,14,0,5 to 50 ml
+sub-stroke0166,A1,tree,perfusion state,neither rule,467,57,524,0,5 to 50 ml
+sub-stroke0166,A1,tree,perfusion state,penumbra-like,71,57,0,0,5 to 50 ml
+sub-stroke0166,A1,tree,depth,deeper inside the region,366,106,410,0,5 to 50 ml
+sub-stroke0166,A1,tree,depth,within 6 mm of the region surface,172,8,128,0,5 to 50 ml
+sub-stroke0166,A1,tree,relation to the consensus mask,over 8 mm from the consensus,538,114,538,0,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,perfusion state,core-like,0,0,2,0,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,perfusion state,neither rule,430,12,430,82,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,perfusion state,penumbra-like,108,0,106,88,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,depth,deeper inside the region,477,12,294,130,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,61,0,244,40,5 to 50 ml
+sub-stroke0166,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,538,12,538,170,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,perfusion state,core-like,0,0,14,0,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,perfusion state,neither rule,430,12,524,0,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,perfusion state,penumbra-like,108,0,0,0,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,depth,deeper inside the region,477,12,410,0,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,depth,within 6 mm of the region surface,61,0,128,0,5 to 50 ml
+sub-stroke0166,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,538,12,538,0,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,perfusion state,core-like,2,0,14,0,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,perfusion state,neither rule,430,82,524,0,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,perfusion state,penumbra-like,106,88,0,0,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,depth,deeper inside the region,294,130,410,0,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,depth,within 6 mm of the region surface,244,40,128,0,5 to 50 ml
+sub-stroke0166,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,538,170,538,0,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,perfusion state,core-like,10,0,0,0,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,perfusion state,neither rule,460,0,484,45,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,perfusion state,penumbra-like,25,0,11,6,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,depth,deeper inside the region,248,0,433,51,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,depth,within 6 mm of the region surface,247,0,62,0,5 to 50 ml
+sub-stroke0175,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,495,0,495,51,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,perfusion state,core-like,10,0,0,0,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,perfusion state,neither rule,492,0,337,0,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,perfusion state,penumbra-like,25,0,190,0,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,depth,deeper inside the region,280,0,394,0,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,depth,within 6 mm of the region surface,247,0,133,0,5 to 50 ml
+sub-stroke0175,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,527,0,527,0,5 to 50 ml
+sub-stroke0175,A1,tree,perfusion state,core-like,10,0,192,0,5 to 50 ml
+sub-stroke0175,A1,tree,perfusion state,neither rule,492,0,142,0,5 to 50 ml
+sub-stroke0175,A1,tree,perfusion state,penumbra-like,25,0,193,5,5 to 50 ml
+sub-stroke0175,A1,tree,depth,deeper inside the region,280,0,527,5,5 to 50 ml
+sub-stroke0175,A1,tree,depth,within 6 mm of the region surface,247,0,0,0,5 to 50 ml
+sub-stroke0175,A1,tree,relation to the consensus mask,over 8 mm from the consensus,527,0,527,5,5 to 50 ml
+sub-stroke0175,A1_repeat,A1_bigspec,perfusion state,neither rule,516,45,337,0,5 to 50 ml
+sub-stroke0175,A1_repeat,A1_bigspec,perfusion state,penumbra-like,11,6,190,0,5 to 50 ml
+sub-stroke0175,A1_repeat,A1_bigspec,depth,deeper inside the region,465,51,394,0,5 to 50 ml
+sub-stroke0175,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,62,0,133,0,5 to 50 ml
+sub-stroke0175,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,527,51,527,0,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,perfusion state,core-like,0,0,192,0,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,perfusion state,neither rule,516,45,142,0,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,perfusion state,penumbra-like,11,6,193,5,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,depth,deeper inside the region,465,51,527,5,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,depth,within 6 mm of the region surface,62,0,0,0,5 to 50 ml
+sub-stroke0175,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,527,51,527,5,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,perfusion state,core-like,0,0,192,0,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,perfusion state,neither rule,337,0,142,0,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,perfusion state,penumbra-like,190,0,193,5,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,depth,deeper inside the region,394,0,527,5,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,depth,within 6 mm of the region surface,133,0,0,0,5 to 50 ml
+sub-stroke0175,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,527,0,527,5,5 to 50 ml
+sub-stroke0179,A1,A1_repeat,perfusion state,neither rule,136,16,142,24,under 5 ml
+sub-stroke0179,A1,A1_repeat,perfusion state,penumbra-like,6,1,0,0,under 5 ml
+sub-stroke0179,A1,A1_repeat,depth,deeper inside the region,142,17,99,24,under 5 ml
+sub-stroke0179,A1,A1_repeat,depth,within 6 mm of the region surface,0,0,43,0,under 5 ml
+sub-stroke0179,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,2,0,0,0,under 5 ml
+sub-stroke0179,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,75,5,142,24,under 5 ml
+sub-stroke0179,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,65,12,0,0,under 5 ml
+sub-stroke0179,A1,A1_bigspec,perfusion state,core-like,0,0,6,0,under 5 ml
+sub-stroke0179,A1,A1_bigspec,perfusion state,neither rule,591,133,360,29,under 5 ml
+sub-stroke0179,A1,A1_bigspec,perfusion state,penumbra-like,3,1,228,27,under 5 ml
+sub-stroke0179,A1,A1_bigspec,depth,deeper inside the region,541,134,593,56,under 5 ml
+sub-stroke0179,A1,A1_bigspec,depth,within 6 mm of the region surface,53,0,1,0,under 5 ml
+sub-stroke0179,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,10,0,0,0,under 5 ml
+sub-stroke0179,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,365,70,479,51,under 5 ml
+sub-stroke0179,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,219,64,115,5,under 5 ml
+sub-stroke0179,A1,tree,perfusion state,core-like,0,0,15,0,under 5 ml
+sub-stroke0179,A1,tree,perfusion state,neither rule,587,134,332,0,under 5 ml
+sub-stroke0179,A1,tree,perfusion state,penumbra-like,5,1,245,0,under 5 ml
+sub-stroke0179,A1,tree,depth,deeper inside the region,539,135,589,0,under 5 ml
+sub-stroke0179,A1,tree,depth,within 6 mm of the region surface,53,0,3,0,under 5 ml
+sub-stroke0179,A1,tree,relation to the consensus mask,over 8 mm from the consensus,365,70,592,0,under 5 ml
+sub-stroke0179,A1,tree,relation to the consensus mask,within 8 mm of the consensus,227,65,0,0,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,perfusion state,core-like,0,0,6,0,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,perfusion state,neither rule,604,142,367,30,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,perfusion state,penumbra-like,1,0,232,27,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,depth,deeper inside the region,509,142,604,57,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,96,0,1,0,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,10,0,2,0,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,432,89,479,51,under 5 ml
+sub-stroke0179,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,163,53,124,6,under 5 ml
+sub-stroke0179,A1_repeat,tree,perfusion state,core-like,0,0,15,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,perfusion state,neither rule,595,142,334,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,perfusion state,penumbra-like,0,0,246,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,depth,deeper inside the region,499,142,592,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,depth,within 6 mm of the region surface,96,0,3,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,0,0,2,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,432,89,592,0,under 5 ml
+sub-stroke0179,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,163,53,1,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,perfusion state,core-like,6,0,15,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,perfusion state,neither rule,366,30,342,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,perfusion state,penumbra-like,231,27,246,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,depth,deeper inside the region,602,57,600,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,depth,within 6 mm of the region surface,1,0,3,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,0,0,10,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,479,51,592,0,under 5 ml
+sub-stroke0179,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,124,6,1,0,under 5 ml
+sub-stroke0180,A1,A1_repeat,perfusion state,core-like,10,0,19,2,under 5 ml
+sub-stroke0180,A1,A1_repeat,perfusion state,neither rule,229,0,375,0,under 5 ml
+sub-stroke0180,A1,A1_repeat,perfusion state,penumbra-like,219,0,64,14,under 5 ml
+sub-stroke0180,A1,A1_repeat,depth,deeper inside the region,253,0,354,15,under 5 ml
+sub-stroke0180,A1,A1_repeat,depth,within 6 mm of the region surface,205,0,104,1,under 5 ml
+sub-stroke0180,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,405,0,245,14,under 5 ml
+sub-stroke0180,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,53,0,213,2,under 5 ml
+sub-stroke0180,A1,A1_bigspec,perfusion state,core-like,0,0,26,2,under 5 ml
+sub-stroke0180,A1,A1_bigspec,perfusion state,neither rule,217,0,269,0,under 5 ml
+sub-stroke0180,A1,A1_bigspec,perfusion state,penumbra-like,206,0,128,0,under 5 ml
+sub-stroke0180,A1,A1_bigspec,depth,deeper inside the region,229,0,284,1,under 5 ml
+sub-stroke0180,A1,A1_bigspec,depth,within 6 mm of the region surface,194,0,139,1,under 5 ml
+sub-stroke0180,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,405,0,34,0,under 5 ml
+sub-stroke0180,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,18,0,389,2,under 5 ml
+sub-stroke0180,A1,tree,perfusion state,core-like,136,41,103,0,under 5 ml
+sub-stroke0180,A1,tree,perfusion state,neither rule,544,9,90,1,under 5 ml
+sub-stroke0180,A1,tree,perfusion state,penumbra-like,295,5,782,37,under 5 ml
+sub-stroke0180,A1,tree,depth,deeper inside the region,612,24,975,38,under 5 ml
+sub-stroke0180,A1,tree,depth,within 6 mm of the region surface,363,31,0,0,under 5 ml
+sub-stroke0180,A1,tree,relation to the consensus mask,inside the strict-majority consensus,517,55,0,0,under 5 ml
+sub-stroke0180,A1,tree,relation to the consensus mask,over 8 mm from the consensus,405,0,975,38,under 5 ml
+sub-stroke0180,A1,tree,relation to the consensus mask,within 8 mm of the consensus,53,0,0,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,perfusion state,core-like,1,0,18,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,perfusion state,neither rule,223,0,129,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,perfusion state,penumbra-like,39,14,116,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,depth,deeper inside the region,244,14,198,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,19,0,65,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,245,14,34,0,under 5 ml
+sub-stroke0180,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,18,0,229,0,under 5 ml
+sub-stroke0180,A1_repeat,tree,perfusion state,core-like,145,43,103,0,under 5 ml
+sub-stroke0180,A1_repeat,tree,perfusion state,neither rule,690,9,90,1,under 5 ml
+sub-stroke0180,A1_repeat,tree,perfusion state,penumbra-like,140,19,782,37,under 5 ml
+sub-stroke0180,A1_repeat,tree,depth,deeper inside the region,713,39,975,38,under 5 ml
+sub-stroke0180,A1_repeat,tree,depth,within 6 mm of the region surface,262,32,0,0,under 5 ml
+sub-stroke0180,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,517,55,0,0,under 5 ml
+sub-stroke0180,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,245,14,975,38,under 5 ml
+sub-stroke0180,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,213,2,0,0,under 5 ml
+sub-stroke0180,A1_bigspec,tree,perfusion state,core-like,162,43,103,0,under 5 ml
+sub-stroke0180,A1_bigspec,tree,perfusion state,neither rule,596,9,90,1,under 5 ml
+sub-stroke0180,A1_bigspec,tree,perfusion state,penumbra-like,204,5,769,37,under 5 ml
+sub-stroke0180,A1_bigspec,tree,depth,deeper inside the region,654,25,962,38,under 5 ml
+sub-stroke0180,A1_bigspec,tree,depth,within 6 mm of the region surface,308,32,0,0,under 5 ml
+sub-stroke0180,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,517,55,0,0,under 5 ml
+sub-stroke0180,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,21,0,962,38,under 5 ml
+sub-stroke0180,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,424,2,0,0,under 5 ml
+sub-stroke0184,A1,A1_repeat,perfusion state,neither rule,333,0,207,1,under 5 ml
+sub-stroke0184,A1,A1_repeat,perfusion state,penumbra-like,8,0,134,0,under 5 ml
+sub-stroke0184,A1,A1_repeat,depth,deeper inside the region,258,0,341,1,under 5 ml
+sub-stroke0184,A1,A1_repeat,depth,within 6 mm of the region surface,83,0,0,0,under 5 ml
+sub-stroke0184,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,341,0,98,0,under 5 ml
+sub-stroke0184,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,0,0,243,1,under 5 ml
+sub-stroke0184,A1,A1_bigspec,perfusion state,neither rule,603,41,512,36,under 5 ml
+sub-stroke0184,A1,A1_bigspec,perfusion state,penumbra-like,362,12,453,7,under 5 ml
+sub-stroke0184,A1,A1_bigspec,depth,deeper inside the region,882,53,965,43,under 5 ml
+sub-stroke0184,A1,A1_bigspec,depth,within 6 mm of the region surface,83,0,0,0,under 5 ml
+sub-stroke0184,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,7,0,0,0,under 5 ml
+sub-stroke0184,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,345,0,965,43,under 5 ml
+sub-stroke0184,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,613,53,0,0,under 5 ml
+sub-stroke0184,A1,tree,perfusion state,core-like,0,0,31,0,under 5 ml
+sub-stroke0184,A1,tree,perfusion state,neither rule,603,41,897,0,under 5 ml
+sub-stroke0184,A1,tree,perfusion state,penumbra-like,420,17,95,0,under 5 ml
+sub-stroke0184,A1,tree,depth,deeper inside the region,940,58,859,0,under 5 ml
+sub-stroke0184,A1,tree,depth,within 6 mm of the region surface,83,0,164,0,under 5 ml
+sub-stroke0184,A1,tree,relation to the consensus mask,inside the strict-majority consensus,65,5,0,0,under 5 ml
+sub-stroke0184,A1,tree,relation to the consensus mask,over 8 mm from the consensus,345,0,956,0,under 5 ml
+sub-stroke0184,A1,tree,relation to the consensus mask,within 8 mm of the consensus,613,53,67,0,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,perfusion state,neither rule,477,42,512,36,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,perfusion state,penumbra-like,486,12,451,7,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,depth,deeper inside the region,963,54,963,43,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,7,0,0,0,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,100,0,963,43,under 5 ml
+sub-stroke0184,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,856,54,0,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,perfusion state,core-like,0,0,31,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,perfusion state,neither rule,477,42,897,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,perfusion state,penumbra-like,529,17,78,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,depth,deeper inside the region,1006,59,842,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,depth,within 6 mm of the region surface,0,0,164,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,65,5,0,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,102,0,956,0,under 5 ml
+sub-stroke0184,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,839,54,50,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,perfusion state,core-like,0,0,31,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,perfusion state,neither rule,512,36,897,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,perfusion state,penumbra-like,518,12,102,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,depth,deeper inside the region,1030,48,866,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,depth,within 6 mm of the region surface,0,0,164,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,65,5,7,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,965,43,956,0,under 5 ml
+sub-stroke0184,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,0,0,67,0,under 5 ml
+sub-stroke0185,A1,A1_repeat,perfusion state,core-like,105,0,12,0,5 to 50 ml
+sub-stroke0185,A1,A1_repeat,perfusion state,neither rule,328,0,427,1,5 to 50 ml
+sub-stroke0185,A1,A1_repeat,perfusion state,penumbra-like,383,0,377,5,5 to 50 ml
+sub-stroke0185,A1,A1_repeat,depth,deeper inside the region,329,0,339,6,5 to 50 ml
+sub-stroke0185,A1,A1_repeat,depth,within 6 mm of the region surface,487,0,477,0,5 to 50 ml
+sub-stroke0185,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,816,0,816,6,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,perfusion state,core-like,105,0,82,70,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,perfusion state,neither rule,389,0,611,293,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,perfusion state,penumbra-like,387,0,188,97,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,depth,deeper inside the region,350,0,806,450,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,depth,within 6 mm of the region surface,531,0,75,10,5 to 50 ml
+sub-stroke0185,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,881,0,881,460,5 to 50 ml
+sub-stroke0185,A1,tree,perfusion state,core-like,53,0,168,0,5 to 50 ml
+sub-stroke0185,A1,tree,perfusion state,neither rule,377,0,395,0,5 to 50 ml
+sub-stroke0185,A1,tree,perfusion state,penumbra-like,295,0,162,0,5 to 50 ml
+sub-stroke0185,A1,tree,depth,deeper inside the region,280,0,629,0,5 to 50 ml
+sub-stroke0185,A1,tree,depth,within 6 mm of the region surface,445,0,96,0,5 to 50 ml
+sub-stroke0185,A1,tree,relation to the consensus mask,over 8 mm from the consensus,725,0,725,0,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,perfusion state,core-like,12,0,82,70,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,perfusion state,neither rule,488,1,611,293,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,perfusion state,penumbra-like,381,5,188,97,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,depth,deeper inside the region,360,6,806,450,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,521,0,75,10,5 to 50 ml
+sub-stroke0185,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,881,6,881,460,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,perfusion state,core-like,12,0,220,0,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,perfusion state,neither rule,488,1,407,0,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,perfusion state,penumbra-like,381,5,254,0,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,depth,deeper inside the region,360,6,699,0,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,depth,within 6 mm of the region surface,521,0,182,0,5 to 50 ml
+sub-stroke0185,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,881,6,881,0,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,perfusion state,core-like,82,70,220,0,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,perfusion state,neither rule,611,293,407,0,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,perfusion state,penumbra-like,188,97,254,0,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,depth,deeper inside the region,806,450,699,0,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,depth,within 6 mm of the region surface,75,10,182,0,5 to 50 ml
+sub-stroke0185,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,881,460,881,0,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,perfusion state,core-like,16,11,27,8,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,perfusion state,neither rule,104,8,51,5,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,perfusion state,penumbra-like,133,24,175,54,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,depth,deeper inside the region,67,10,186,60,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,depth,within 6 mm of the region surface,186,33,67,7,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,6,4,7,6,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,6,0,0,0,5 to 50 ml
+sub-stroke0186,A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,241,39,246,61,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,perfusion state,core-like,62,3,66,24,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,perfusion state,neither rule,116,16,189,24,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,perfusion state,penumbra-like,317,47,240,70,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,depth,deeper inside the region,198,14,237,73,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,depth,within 6 mm of the region surface,297,52,258,45,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,130,33,7,6,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,6,0,98,7,5 to 50 ml
+sub-stroke0186,A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,359,33,390,105,5 to 50 ml
+sub-stroke0186,A1,tree,perfusion state,core-like,158,44,51,0,5 to 50 ml
+sub-stroke0186,A1,tree,perfusion state,neither rule,334,42,40,0,5 to 50 ml
+sub-stroke0186,A1,tree,perfusion state,penumbra-like,395,42,796,58,5 to 50 ml
+sub-stroke0186,A1,tree,depth,deeper inside the region,264,31,885,58,5 to 50 ml
+sub-stroke0186,A1,tree,depth,within 6 mm of the region surface,623,97,2,0,5 to 50 ml
+sub-stroke0186,A1,tree,relation to the consensus mask,inside the strict-majority consensus,435,78,7,6,5 to 50 ml
+sub-stroke0186,A1,tree,relation to the consensus mask,over 8 mm from the consensus,6,0,683,23,5 to 50 ml
+sub-stroke0186,A1,tree,relation to the consensus mask,within 8 mm of the consensus,446,50,197,29,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,perfusion state,core-like,68,3,61,27,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,perfusion state,neither rule,87,10,213,21,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,perfusion state,penumbra-like,356,58,237,51,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,depth,deeper inside the region,298,38,218,47,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,213,33,293,52,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,130,33,6,4,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,0,0,98,7,5 to 50 ml
+sub-stroke0186,A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,381,38,407,88,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,perfusion state,core-like,170,42,52,1,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,perfusion state,neither rule,281,39,40,0,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,perfusion state,penumbra-like,394,48,753,34,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,depth,deeper inside the region,341,58,843,35,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,depth,within 6 mm of the region surface,504,71,2,0,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,435,78,6,4,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,0,0,683,23,5 to 50 ml
+sub-stroke0186,A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,410,51,156,8,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,perfusion state,core-like,183,68,72,3,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,perfusion state,neither rule,417,54,50,4,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,perfusion state,penumbra-like,395,83,873,76,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,depth,deeper inside the region,361,93,943,61,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,depth,within 6 mm of the region surface,634,112,52,22,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,435,78,130,33,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,98,7,683,23,5 to 50 ml
+sub-stroke0186,A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,462,120,182,27,5 to 50 ml

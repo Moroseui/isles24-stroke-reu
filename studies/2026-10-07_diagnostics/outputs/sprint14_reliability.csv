@@ -1,0 +1,81 @@
+model,domain,probability bin,patients,median voxels per patient,mean predicted (patient average),observed infarct fraction (patient average)
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.0-0.1,99,140358.0,0.0069,0.0137
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.1-0.2,99,1824.0,0.1358,0.1517
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.2-0.3,99,504.0,0.2413,0.2156
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.3-0.4,98,200.5,0.3459,0.2599
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.4-0.5,93,148.0,0.4523,0.3172
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.5-0.6,85,188.0,0.5389,0.4157
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.6-0.7,72,126.5,0.6407,0.5092
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.7-0.8,59,74.0,0.7432,0.5879
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.8-0.9,46,228.0,0.8412,0.6683
+average tree + nnU-Net,tissue mask (where the tree and U-Net score),0.9-1.0,33,283.0,0.9317,0.7942
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.0-0.1,99,1313625.0,0.0008,0.0017
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.1-0.2,99,1856.0,0.1361,0.1513
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.2-0.3,99,504.0,0.2416,0.2109
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.3-0.4,99,197.0,0.3463,0.2552
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.4-0.5,97,144.0,0.4524,0.2981
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.5-0.6,86,183.0,0.5384,0.4109
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.6-0.7,72,126.5,0.6407,0.5092
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.7-0.8,59,74.0,0.7432,0.5879
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.8-0.9,46,228.0,0.8412,0.6683
+average tree + nnU-Net,whole 2 mm grid (zero where a model gives no score),0.9-1.0,33,283.0,0.9317,0.7942
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.0-0.1,99,142239.0,0.0005,0.0166
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.1-0.2,98,103.0,0.1438,0.2385
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.2-0.3,98,67.0,0.2471,0.2487
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.3-0.4,98,56.5,0.3491,0.2751
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.4-0.5,96,49.0,0.4492,0.2886
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.5-0.6,97,45.0,0.549,0.2863
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.6-0.7,93,47.0,0.6487,0.3138
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.7-0.8,92,53.5,0.75,0.3359
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.8-0.9,90,70.0,0.8527,0.3477
+nnU-Net + CTA,tissue mask (where the tree and U-Net score),0.9-1.0,88,249.5,0.969,0.4105
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.0-0.1,99,1313861.0,0.0001,0.002
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.1-0.2,99,111.0,0.1436,0.2219
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.2-0.3,98,70.0,0.2474,0.2348
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.3-0.4,98,59.5,0.3491,0.257
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.4-0.5,99,50.0,0.4493,0.2662
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.5-0.6,98,45.0,0.5484,0.2728
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.6-0.7,97,47.0,0.6493,0.292
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.7-0.8,95,52.0,0.7498,0.3167
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.8-0.9,95,64.0,0.8518,0.321
+nnU-Net + CTA,whole 2 mm grid (zero where a model gives no score),0.9-1.0,92,240.5,0.9685,0.389
+small U-Net,tissue mask (where the tree and U-Net score),0.0-0.1,99,134760.0,0.0111,0.013
+small U-Net,tissue mask (where the tree and U-Net score),0.1-0.2,99,3021.0,0.1384,0.0984
+small U-Net,tissue mask (where the tree and U-Net score),0.2-0.3,99,1288.0,0.2431,0.1353
+small U-Net,tissue mask (where the tree and U-Net score),0.3-0.4,96,845.5,0.3444,0.143
+small U-Net,tissue mask (where the tree and U-Net score),0.4-0.5,89,758.0,0.4458,0.1664
+small U-Net,tissue mask (where the tree and U-Net score),0.5-0.6,82,639.0,0.5458,0.2083
+small U-Net,tissue mask (where the tree and U-Net score),0.6-0.7,75,613.0,0.6454,0.2374
+small U-Net,tissue mask (where the tree and U-Net score),0.7-0.8,66,708.5,0.7461,0.2845
+small U-Net,tissue mask (where the tree and U-Net score),0.8-0.9,59,804.0,0.8458,0.3507
+small U-Net,tissue mask (where the tree and U-Net score),0.9-1.0,50,1294.0,0.9444,0.4627
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.0-0.1,99,1308616.0,0.0013,0.0016
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.1-0.2,99,3021.0,0.1384,0.0984
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.2-0.3,99,1288.0,0.2431,0.1353
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.3-0.4,96,845.5,0.3444,0.143
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.4-0.5,89,758.0,0.4458,0.1664
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.5-0.6,82,639.0,0.5458,0.2083
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.6-0.7,75,613.0,0.6454,0.2374
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.7-0.8,66,708.5,0.7461,0.2845
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.8-0.9,59,804.0,0.8458,0.3507
+small U-Net,whole 2 mm grid (zero where a model gives no score),0.9-1.0,50,1294.0,0.9444,0.4627
+tree,tissue mask (where the tree and U-Net score),0.0-0.1,99,136496.0,0.0099,0.014
+tree,tissue mask (where the tree and U-Net score),0.1-0.2,99,3966.0,0.1385,0.1225
+tree,tissue mask (where the tree and U-Net score),0.2-0.3,99,1255.0,0.2413,0.1763
+tree,tissue mask (where the tree and U-Net score),0.3-0.4,99,597.0,0.3435,0.2095
+tree,tissue mask (where the tree and U-Net score),0.4-0.5,98,312.5,0.4433,0.2427
+tree,tissue mask (where the tree and U-Net score),0.5-0.6,94,164.0,0.5439,0.2904
+tree,tissue mask (where the tree and U-Net score),0.6-0.7,85,119.0,0.6443,0.3075
+tree,tissue mask (where the tree and U-Net score),0.7-0.8,78,65.5,0.7422,0.3531
+tree,tissue mask (where the tree and U-Net score),0.8-0.9,63,69.0,0.841,0.433
+tree,tissue mask (where the tree and U-Net score),0.9-1.0,45,61.0,0.9308,0.5489
+tree,whole 2 mm grid (zero where a model gives no score),0.0-0.1,99,1313364.0,0.0011,0.0017
+tree,whole 2 mm grid (zero where a model gives no score),0.1-0.2,99,3966.0,0.1385,0.1225
+tree,whole 2 mm grid (zero where a model gives no score),0.2-0.3,99,1255.0,0.2413,0.1763
+tree,whole 2 mm grid (zero where a model gives no score),0.3-0.4,99,597.0,0.3435,0.2095
+tree,whole 2 mm grid (zero where a model gives no score),0.4-0.5,98,312.5,0.4433,0.2427
+tree,whole 2 mm grid (zero where a model gives no score),0.5-0.6,94,164.0,0.5439,0.2904
+tree,whole 2 mm grid (zero where a model gives no score),0.6-0.7,85,119.0,0.6443,0.3075
+tree,whole 2 mm grid (zero where a model gives no score),0.7-0.8,78,65.5,0.7422,0.3531
+tree,whole 2 mm grid (zero where a model gives no score),0.8-0.9,63,69.0,0.841,0.433
+tree,whole 2 mm grid (zero where a model gives no score),0.9-1.0,45,61.0,0.9308,0.5489

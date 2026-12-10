@@ -1,0 +1,36 @@
+{
+ "ci95": {
+  "core_ml": [
+   -0.05301262208142561,
+   0.02628563268897329
+  ],
+  "intercept": [
+   0.20464589010954856,
+   0.27000752119061056
+  ],
+  "log_true_ml": [
+   0.10645436297160779,
+   0.17451323837503907
+  ],
+  "tmax6_ml": [
+   0.004839570943354357,
+   0.07543076313046997
+  ]
+ },
+ "factors": [
+  "log_true_ml",
+  "core_ml",
+  "tmax6_ml"
+ ],
+ "n": 98,
+ "note": "explanatory only; true volume is follow-up information",
+ "r2": 0.4680089498312211,
+ "standardised_coefficients": {
+  "core_ml": -0.011645598535406754,
+  "intercept": 0.23628551565818065,
+  "log_true_ml": 0.13778520335152245,
+  "tmax6_ml": 0.03950612778688771
+ },
+ "status": "fitted",
+ "target": "patient difficulty (mean Dice over the 99-panel single models at S_TD)"
+}

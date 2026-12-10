@@ -1,0 +1,54 @@
+{
+  "files": {
+    "PACKAGE_RESULT.json": {
+      "sha256": "b9c138a1eaaf21dc2201f13f30bc0263e0ad25aeb4eb89ec4a491da7efffe811",
+      "bytes": 1235
+    },
+    "execution.py": {
+      "sha256": "a56878499a1541490ba2e0a43d6ef055509e75d1ae6a5277a5b5ef1801d67e30",
+      "bytes": 81086
+    },
+    "install-report.json": {
+      "sha256": "a6b1d034ef75b9bb9bf32390cce06a95aa53faf23b93f0fb21df196171d658ef",
+      "bytes": 341660
+    },
+    "installation-console.log": {
+      "sha256": "2d5065fa9541313f7ff3fc8ad14838489e7efa53d84a528f974570513601d030",
+      "bytes": 21518
+    },
+    "launcher-console.log": {
+      "sha256": "c400a5db2f69f2fbcdb3cf5d0e51cbb223dcde6f18cbefbc2af686de0cac7d72",
+      "bytes": 5673
+    },
+    "plans.json": {
+      "sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+      "bytes": 12719
+    },
+    "preinstalled-torch-constraints.txt": {
+      "sha256": "4636b644ff1ef11dc3fcbabbc51f19019f28edc04390714bb53d1922f05354c5",
+      "bytes": 71
+    },
+    "result/evidence/console.log": {
+      "sha256": "b4e6ed0e28b5d6b125f1268b1040c48a0529106a38dfebc6dea51da9576cc439",
+      "bytes": 4206
+    },
+    "result/evidence/gate.json": {
+      "sha256": "f7b492a8fd816ce6aea8277c5e5af668b186530f74531ddbadd317472b427d82",
+      "bytes": 188
+    },
+    "result/evidence/manifest.json": {
+      "sha256": "92a56ee7c731812791f7fb1c88e9f0152c43902845960c32ce382d06bf374d97",
+      "bytes": 352
+    },
+    "result/evidence/plans.json": {
+      "sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+      "bytes": 12719
+    },
+    "synthetic-tests-console.log": {
+      "sha256": "3a79bed3aa48e47d63012e17b7e0ba2a9c9cb8494ce9863cf53b0e507bae2f0f",
+      "bytes": 276
+    }
+  },
+  "status": "HASH_VERIFIED",
+  "synthetic_only": true
+}

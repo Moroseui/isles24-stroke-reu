@@ -1,0 +1,30 @@
+field,role,headers,readable,missing,unparsed,out_of_range,conflicting,distinct,summary,coverage_by_centre,warnings,status
+age,core,['age'],99,0.0,0.0,0.0,0.0,64.0,median 76 (IQR 64–82.1),"{'1': 1.0, '2': 1.0}",,candidate
+sex,core,['sex'],98,1.0,0.0,0.0,0.0,2.0,"1: 50, 0: 48","{'1': 1.0, '2': 0.97}",,candidate
+nihss_admission,core,['nihss at admission'],97,2.0,0.0,0.0,0.0,24.0,median 10 (IQR 5–16),"{'1': 0.97, '2': 1.0}",,candidate
+hypertension,expanded,['hypertension'],99,0.0,0.0,0.0,0.0,2.0,"1: 57, 0: 42","{'1': 1.0, '2': 1.0}",,candidate
+diabetes,expanded,['diabetes'],98,1.0,0.0,0.0,0.0,2.0,"1: 14, 0: 84","{'1': 0.99, '2': 1.0}",,candidate
+atrial_fibrillation,expanded,['atrial fibrillation'],98,1.0,0.0,0.0,0.0,2.0,"1: 29, 0: 69","{'1': 0.99, '2': 1.0}",,candidate
+anticoagulation,expanded,['anticoagulation'],97,2.0,0.0,0.0,0.0,2.0,"1: 16, 0: 81","{'1': 0.97, '2': 1.0}",,candidate
+wake_up,expanded,['wake-up'],98,1.0,0.0,0.0,0.0,2.0,"1: 30, 0: 68","{'1': 0.99, '2': 1.0}",,candidate
+hyperlipidemia,expanded,['hyperlipidemia'],98,1.0,0.0,0.0,0.0,2.0,"1: 30, 0: 68","{'1': 0.99, '2': 1.0}",,candidate
+lipid_lowering_drugs,expanded,['lipid lowering drugs'],95,4.0,0.0,0.0,0.0,2.0,"1: 26, 0: 69","{'1': 0.94, '2': 1.0}",,candidate
+pais,expanded,['pais'],96,3.0,0.0,0.0,0.0,2.0,"1: 27, 0: 69","{'1': 0.96, '2': 1.0}",,candidate
+in_house,expanded,['in-house'],97,2.0,0.0,0.0,0.0,2.0,"1: 5, 0: 92","{'1': 0.97, '2': 1.0}",,candidate
+referral,expanded,['referral'],97,2.0,0.0,0.0,0.0,2.0,"1: 13, 0: 84","{'1': 0.97, '2': 1.0}",,candidate
+glucose,expanded,['glucose'],89,10.0,0.0,0.0,0.0,71.0,median 108 (IQR 91–121),"{'1': 0.94, '2': 0.81}",,candidate
+crp,expanded,['crp'],61,38.0,0.0,0.0,0.0,61.0,median 0.315 (IQR 0.198–1.07),"{'1': 0.9, '2': 0.0}",,candidate
+inr,expanded,['inr'],61,38.0,0.0,0.0,0.0,60.0,median 1.01 (IQR 0.935–1.08),"{'1': 0.9, '2': 0.0}",,candidate
+leucocytes,expanded,['leucocytes'],62,37.0,0.0,0.0,0.0,62.0,median 8.19 (IQR 7.17–10.5),"{'1': 0.91, '2': 0.0}",,candidate
+mrs_premorbid,expanded,['mrs premorbid'],62,37.0,0.0,0.0,0.0,5.0,median 1 (IQR 0–2),"{'1': 0.91, '2': 0.0}",,candidate
+mrs_admission,expanded,['mrs at admission'],68,31.0,0.0,0.0,0.0,4.0,median 4 (IQR 3–5),"{'1': 1.0, '2': 0.0}",,candidate
+onset_to_door_min,expanded,['onset to door'],0,99.0,0.0,0.0,0.0,0.0,,"{'1': 0.0, '2': 0.0}",,absent
+alert_to_door_min,expanded,['alert to door'],0,99.0,0.0,0.0,0.0,0.0,,"{'1': 0.0, '2': 0.0}",,absent
+door_to_imaging_min,expanded,['door to imaging'],0,99.0,0.0,0.0,0.0,0.0,,"{'1': 0.0, '2': 0.0}",,absent
+tici postinterventional,excluded by design,,68,,,,,,,"{'1': 1.0, '2': 0.0}",post-treatment reperfusion grade (see its coverage by centre),never an input
+center,excluded by design,,98,,,,,,,"{'1': 1.0, '2': 1.0}",hospital label; input only in the optional centre control,never an input
+nihss 24h,excluded by design,,58,,,,,,,"{'1': 0.87, '2': 0.0}",follow-up outcome,never an input
+nihss discharge,excluded by design,,63,,,,,,,"{'1': 0.93, '2': 0.0}",follow-up outcome,never an input
+mrs 24h,excluded by design,,61,,,,,,,"{'1': 0.9, '2': 0.0}",follow-up outcome,never an input
+mrs discharge,excluded by design,,65,,,,,,,"{'1': 0.96, '2': 0.0}",follow-up outcome,never an input
+mrs 3 months,excluded by design,,85,,,,,,,"{'1': 0.85, '2': 0.87}",follow-up outcome,never an input

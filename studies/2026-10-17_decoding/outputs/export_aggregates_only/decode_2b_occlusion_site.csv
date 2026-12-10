@@ -1,0 +1,11 @@
+occlusion site (most frequent numeric vessel label under the occlusion mask; names unverified),patients,true infarct ml (pooled),captured ml,missed near ml,missed far ml
+occlusion mask outside labelled vessels,54,1770.1,535.9,421.4,705.8
+vessel label 7,13,286.1,85.3,72.0,99.5
+vessel label 5,13,644.8,297.5,175.0,128.2
+vessel label 6,5,246.7,76.5,43.9,112.1
+empty occlusion mask,4,16.5,0.0,0.0,13.5
+vessel label 3,3,62.0,27.1,12.7,17.3
+vessel label 4,3,227.9,126.7,64.9,27.6
+vessel label 12,2,79.3,36.5,22.3,19.6
+vessel label 1,1,13.7,0.0,1.9,11.6
+vessel label 11,1,11.8,1.7,1.9,7.5

@@ -1,0 +1,45 @@
+{
+  "column_missing_in": 99,
+  "raw_values_seen": {},
+  "unparsed_cases": 0,
+  "grade_counts": {
+    "dev": {
+      "0": 0,
+      "1": 0,
+      "2a": 0,
+      "2b": 0,
+      "2c": 0,
+      "3": 0
+    },
+    "test": {
+      "0": 0,
+      "1": 0,
+      "2a": 0,
+      "2b": 0,
+      "2c": 0,
+      "3": 0
+    }
+  },
+  "success_vs_failure": {
+    "n_dev_success_failure": [
+      0,
+      0
+    ],
+    "n_test_success_failure": [
+      0,
+      0
+    ],
+    "status": "NOT ESTIMABLE: fewer than MIN_GROUP_FOR_E4 patients in one group (cohort selected for successful reperfusion)"
+  },
+  "grade3_vs_2c": {
+    "n_dev_3_2c": [
+      0,
+      0
+    ],
+    "n_test_3_2c": [
+      0,
+      0
+    ],
+    "status": "NOT ESTIMABLE"
+  }
+}

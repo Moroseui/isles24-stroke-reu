@@ -1,0 +1,7 @@
+m1,m2,double fault (share of true infarct missed by both),disagreement on true infarct (share found by exactly one),shared false-alarm rate (both / either)
+A1,A1_bigspec,0.6,0.094,0.377
+A1,A1_repeat,0.609,0.07,0.452
+A1,tree,0.579,0.175,0.209
+A1_bigspec,tree,0.57,0.186,0.22
+A1_repeat,A1_bigspec,0.588,0.104,0.379
+A1_repeat,tree,0.568,0.183,0.217

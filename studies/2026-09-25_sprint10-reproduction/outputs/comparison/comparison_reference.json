@@ -1,0 +1,48 @@
+{
+ "fingerprint": "48109e175649",
+ "run_identity": {
+  "code_version": "sprint10-r2-exclusion-reference-v1",
+  "sprint8_fingerprint": "875c56c278",
+  "sprint9_fingerprint": "0a60362503",
+  "exclusions_sha256": "ee8d4f96b0c16620450c0e7e2e6a56993d2ee68e20913c78a1bb8fe7af0f1ab2",
+  "exclusions_count": 1,
+  "split_manifest_sha256": "da79e94bdae3f59d23db497d5f26f0d57aa4f279847fe57ec9a8d05ebcf18843"
+ },
+ "code_version": "sprint10-r2-exclusion-reference-v1",
+ "sprint8": {
+  "dir": "/content/drive/MyDrive/isles-pilot/sprint8-seeds-features-PRIVATE/run-875c56c278",
+  "fingerprint": "875c56c278"
+ },
+ "sprint9": {
+  "dir": "/content/drive/MyDrive/isles-pilot/sprint9-unet-PRIVATE/run-0a60362503",
+  "fingerprint": "0a60362503"
+ },
+ "hard_checks": {
+  "sprint 8 cache identity matches the current cache": true,
+  "sprint 9 cache identity matches the current cache": true,
+  "same case list (and equal to the current 99)": true,
+  "same grid": true,
+  "same shuffles and fold count": true,
+  "complete partition dictionaries identical": true,
+  "partition keys are exactly the planned shuffle/fold pairs": true,
+  "sprint 9 is a full-protocol run (not SMOKE)": true
+ },
+ "clinical_checks": {
+  "parsed clinical table digest identical": true,
+  "baseline and post-intervention field sets identical": true,
+  "clinical header mapping identical": true
+ },
+ "provisional": false,
+ "states": {
+  "complete": 150
+ },
+ "matched_amount": {
+  "paired": 50
+ },
+ "rows": {
+  "sprint8": 3762,
+  "sprint9": 1980,
+  "matched_amount": 990
+ },
+ "utc": "2026-09-27T04:21:56.643718"
+}

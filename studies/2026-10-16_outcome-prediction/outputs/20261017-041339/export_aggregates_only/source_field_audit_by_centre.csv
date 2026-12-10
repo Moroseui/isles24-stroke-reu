@@ -1,0 +1,34 @@
+centre,field,parsed value,blank value,rejected value,missing header,missing file
+1,age,67,0,0,0,0
+1,nihss,65,2,0,0,0
+1,mrs_pre,61,6,0,0,0
+1,glucose,63,4,0,0,0
+1,crp,60,7,0,0,0
+1,leucocytes,61,6,0,0,0
+1,inr,60,7,0,0,0
+1,nihss_24h,58,9,0,0,0
+1,mrs_discharge,64,3,0,0,0
+1,nihss_discharge,62,5,0,0,0
+1,mrs_3m,57,10,0,0,0
+2,age,31,0,0,0,0
+2,nihss,31,0,0,0,0
+2,mrs_pre,0,31,0,0,0
+2,glucose,25,6,0,0,0
+2,crp,0,31,0,0,0
+2,leucocytes,0,31,0,0,0
+2,inr,0,31,0,0,0
+2,nihss_24h,0,31,0,0,0
+2,mrs_discharge,0,31,0,0,0
+2,nihss_discharge,0,31,0,0,0
+2,mrs_3m,27,4,0,0,0
+not recorded,age,1,0,0,0,0
+not recorded,nihss,1,0,0,0,0
+not recorded,mrs_pre,1,0,0,0,0
+not recorded,glucose,1,0,0,0,0
+not recorded,crp,1,0,0,0,0
+not recorded,leucocytes,1,0,0,0,0
+not recorded,inr,1,0,0,0,0
+not recorded,nihss_24h,0,1,0,0,0
+not recorded,mrs_discharge,1,0,0,0,0
+not recorded,nihss_discharge,1,0,0,0,0
+not recorded,mrs_3m,1,0,0,0,0

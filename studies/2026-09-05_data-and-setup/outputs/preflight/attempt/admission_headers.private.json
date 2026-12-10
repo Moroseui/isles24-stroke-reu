@@ -1,0 +1,19 @@
+{
+  "sub-stroke0002": {
+    "sha256": "db8c36e36dff61b233fe26078ed3df7d34b262809ffcb2999423fb33a1851103",
+    "header": {
+      "shape": [
+        512,
+        605,
+        75
+      ],
+      "dtype": "float32",
+      "proxy_slope": 1.0,
+      "proxy_intercept": 0.0,
+      "xyzt_units": [
+        "mm",
+        "unknown"
+      ]
+    }
+  }
+}

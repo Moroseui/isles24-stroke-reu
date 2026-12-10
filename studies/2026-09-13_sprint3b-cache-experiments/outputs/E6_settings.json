@@ -1,0 +1,7 @@
+{
+  "dropped": [
+    "slice_pos"
+  ],
+  "cutoff_tuned": 0.1,
+  "dev_dice_all_at_cutoff": 0.1871385801278803
+}

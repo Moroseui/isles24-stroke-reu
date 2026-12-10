@@ -1,0 +1,22 @@
+{
+  "n_with_tici": 49,
+  "n_success": 49,
+  "calibrated_M1": {
+    "median_signed_err_reperfused_ml": 11.796,
+    "median_signed_err_not_reperfused_ml": null,
+    "n": [
+      18,
+      0
+    ],
+    "mannwhitney_p": null
+  },
+  "v2_M1": {
+    "median_signed_err_reperfused_ml": 40.80800000000001,
+    "median_signed_err_not_reperfused_ml": null,
+    "n": [
+      18,
+      0
+    ],
+    "mannwhitney_p": null
+  }
+}

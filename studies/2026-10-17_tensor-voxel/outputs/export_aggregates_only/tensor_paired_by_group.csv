@@ -1,0 +1,29 @@
+role,comparison,true group,patients,Dice (95% CI),mean,better / worse / tied
+PRIMARY: low-rank constraint,T1@100% (alone) minus B1@100% (alone),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+PRIMARY: low-rank constraint,T1@100% (alone) minus B1@100% (alone),under 5 ml,28,+0.001 (+0.000 to +0.002),0.001103494417968605,11 / 3 / 14
+PRIMARY: low-rank constraint,T1@100% (alone) minus B1@100% (alone),5 to 50 ml,50,+0.005 (+0.001 to +0.009),0.004959735250953671,25 / 22 / 3
+PRIMARY: low-rank constraint,T1@100% (alone) minus B1@100% (alone),50 ml or more,20,-0.000 (-0.002 to +0.002),-0.0003623923799690468,9 / 10 / 1
+secondary: context gating,T2@100% (alone) minus T1@100% (alone),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+secondary: context gating,T2@100% (alone) minus T1@100% (alone),under 5 ml,28,-0.008 (-0.017 to -0.002),-0.008374052715624875,4 / 13 / 11
+secondary: context gating,T2@100% (alone) minus T1@100% (alone),5 to 50 ml,50,-0.015 (-0.039 to +0.008),-0.01539299718722684,20 / 27 / 3
+secondary: context gating,T2@100% (alone) minus T1@100% (alone),50 ml or more,20,-0.008 (-0.019 to +0.003),-0.007799330058043702,8 / 12 / 0
+secondary: neighbourhood vs centre voxel,B1@100% (alone) minus B0@100% (alone),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+secondary: neighbourhood vs centre voxel,B1@100% (alone) minus B0@100% (alone),under 5 ml,28,+0.000 (-0.007 to +0.007),0.00012487621913864766,10 / 8 / 10
+secondary: neighbourhood vs centre voxel,B1@100% (alone) minus B0@100% (alone),5 to 50 ml,50,+0.003 (-0.007 to +0.013),0.0030448769800309828,26 / 21 / 3
+secondary: neighbourhood vs centre voxel,B1@100% (alone) minus B0@100% (alone),50 ml or more,20,-0.010 (-0.023 to +0.002),-0.009923426222929155,6 / 14 / 0
+context: tensor model vs saved tree,"T1@100% (alone) minus tree (saved, Sprint 8) (alone)",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+context: tensor model vs saved tree,"T1@100% (alone) minus tree (saved, Sprint 8) (alone)",under 5 ml,28,-0.000 (-0.008 to +0.008),-0.00019728396608619764,10 / 11 / 7
+context: tensor model vs saved tree,"T1@100% (alone) minus tree (saved, Sprint 8) (alone)",5 to 50 ml,50,-0.014 (-0.051 to +0.020),-0.013698134474061811,25 / 24 / 1
+context: tensor model vs saved tree,"T1@100% (alone) minus tree (saved, Sprint 8) (alone)",50 ml or more,20,-0.022 (-0.054 to +0.003),-0.022219637204590668,9 / 11 / 0
+PRACTICAL: replaces the tree in the 50/50 average,"T1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+PRACTICAL: replaces the tree in the 50/50 average,"T1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",under 5 ml,28,-0.003 (-0.011 to +0.004),-0.003364705433617465,5 / 13 / 10
+PRACTICAL: replaces the tree in the 50/50 average,"T1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",5 to 50 ml,50,+0.012 (-0.010 to +0.036),0.012329570962693827,31 / 18 / 1
+PRACTICAL: replaces the tree in the 50/50 average,"T1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",50 ml or more,20,-0.002 (-0.007 to +0.004),-0.0015030998546006799,9 / 11 / 0
+practical (dense),"B1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+practical (dense),"B1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",under 5 ml,28,-0.005 (-0.013 to +0.003),-0.004541242552526907,5 / 13 / 10
+practical (dense),"B1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",5 to 50 ml,50,+0.008 (-0.014 to +0.031),0.008443994893479457,30 / 19 / 1
+practical (dense),"B1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",50 ml or more,20,-0.001 (-0.006 to +0.004),-0.001182880055534713,9 / 11 / 0
+practical (context-gated),"T2@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1
+practical (context-gated),"T2@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",under 5 ml,28,-0.012 (-0.027 to -0.001),-0.01167430240424286,6 / 13 / 9
+practical (context-gated),"T2@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",5 to 50 ml,50,+0.007 (-0.016 to +0.029),0.006813169545133504,27 / 21 / 2
+practical (context-gated),"T2@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",50 ml or more,20,-0.001 (-0.005 to +0.005),-0.0005344901888547651,9 / 10 / 1

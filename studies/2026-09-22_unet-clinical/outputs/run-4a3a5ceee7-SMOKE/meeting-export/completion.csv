@@ -1,0 +1,5 @@
+arm,shuffle,fold,train_seed,status
+U_base,101,0,1,complete
+U_bc_baseclin,101,0,1,complete
+U_film_baseclin,101,0,1,complete
+U_bc_postint,101,0,1,complete

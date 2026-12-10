@@ -1,0 +1,9 @@
+comparison,patients,Dice,better / worse / tied,lesion F1,"median per-patient change in abs. volume error, ml"
+"N13_cta_occprox − reference tree (Sprint 8, seed 1)",40,0.007 (-0.035 to 0.050),17 / 19 / 4,-0.011 (-0.065 to 0.040),-4.3 (-8.0 to 3.3)
+"N13_cta_occprox − image-only U-Net (Sprint 9, seed 1)",40,0.015 (-0.046 to 0.072),17 / 22 / 1,-0.001 (-0.057 to 0.051),-24.0 (-31.8 to -10.4)
+"N13_cta_occprox − Sprint 12 A1: windows only, M (baseline)",40,0.007 (-0.014 to 0.028),17 / 14 / 9,-0.011 (-0.046 to 0.017),-0.3 (-1.4 to 0.1)
+N13_cta_occprox − N13_cta_window_histeq (this sprint),40,-0.005 (-0.039 to 0.027),18 / 14 / 8,-0.025 (-0.056 to 0.003),-0.2 (-0.8 to 0.4)
+N13_cta_occprox − N13_cta_multiwindow (this sprint),40,-0.006 (-0.028 to 0.013),16 / 16 / 8,-0.040 (-0.076 to -0.012),-0.0 (-0.3 to 0.7)
+N13_cta_occprox − N13_cta_repeat (this sprint),40,0.004 (-0.014 to 0.021),14 / 18 / 8,-0.002 (-0.017 to 0.013),-0.2 (-0.9 to 0.1)
+N13_cta_occprox − N13_cta_resencL (this sprint),40,0.000 (-0.037 to 0.033),17 / 14 / 9,-0.010 (-0.054 to 0.034),-0.1 (-0.4 to 0.2)
+N13_cta_occprox − N13_cta_bigspec (this sprint),40,0.015 (-0.014 to 0.041),19 / 14 / 7,-0.032 (-0.085 to 0.014),-0.2 (-0.8 to 0.2)

@@ -1,0 +1,42 @@
+{
+  "tie_rule_differences_test": {
+    "raw": 0,
+    "smoothed": 0
+  },
+  "dev": {
+    "n": 69,
+    "dice_raw": 0.1719135363853478,
+    "dice_smoothed": 0.18690980420641795,
+    "dice_small_raw": 0.02987076537066969,
+    "dice_small_smoothed": 0.035391259112031365,
+    "asd_raw_mean": 15.062933391162096,
+    "asd_smoothed_mean": 15.498979645204413,
+    "pred_components_raw": 5479,
+    "pred_components_smoothed": 599,
+    "false_positive_components_raw": 5133,
+    "false_positive_components_smoothed": 487,
+    "detected_raw": 134,
+    "detected_smoothed": 122,
+    "truth_components": 641,
+    "best_prefix_raw": 0.2279500876026657,
+    "best_prefix_smoothed": 0.2534666714645361
+  },
+  "test": {
+    "n": 30,
+    "dice_raw": 0.19383731656127376,
+    "dice_smoothed": 0.21492215032943682,
+    "dice_small_raw": 0.010859247677805276,
+    "dice_small_smoothed": 0.00978532162403187,
+    "asd_raw_mean": 16.456252332608514,
+    "asd_smoothed_mean": 16.778238320203634,
+    "pred_components_raw": 2189,
+    "pred_components_smoothed": 245,
+    "false_positive_components_raw": 2060,
+    "false_positive_components_smoothed": 202,
+    "detected_raw": 70,
+    "detected_smoothed": 60,
+    "truth_components": 334,
+    "best_prefix_raw": 0.2322992093472622,
+    "best_prefix_smoothed": 0.25805288602485227
+  }
+}

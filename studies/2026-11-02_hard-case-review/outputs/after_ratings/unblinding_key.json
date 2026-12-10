@@ -1,0 +1,175 @@
+{
+ "cases": {
+  "R01": {
+   "dev_patient": "D070",
+   "group": "shared-hard",
+   "pair": 4
+  },
+  "R02": {
+   "dev_patient": "D094",
+   "group": "comparison",
+   "pair": 9
+  },
+  "R03": {
+   "dev_patient": "D093",
+   "group": "comparison",
+   "pair": 17
+  },
+  "R04": {
+   "dev_patient": "D052",
+   "group": "shared-hard",
+   "pair": 16
+  },
+  "R05": {
+   "dev_patient": "D031",
+   "group": "comparison",
+   "pair": 14
+  },
+  "R06": {
+   "dev_patient": "D072",
+   "group": "shared-hard",
+   "pair": 10
+  },
+  "R07": {
+   "dev_patient": "D039",
+   "group": "shared-hard",
+   "pair": 2
+  },
+  "R08": {
+   "dev_patient": "D025",
+   "group": "comparison",
+   "pair": 1
+  },
+  "R09": {
+   "dev_patient": "D043",
+   "group": "comparison",
+   "pair": 4
+  },
+  "R10": {
+   "dev_patient": "D092",
+   "group": "comparison",
+   "pair": 6
+  },
+  "R11": {
+   "dev_patient": "D049",
+   "group": "shared-hard",
+   "pair": 5
+  },
+  "R12": {
+   "dev_patient": "D071",
+   "group": "shared-hard",
+   "pair": 7
+  },
+  "R13": {
+   "dev_patient": "D007",
+   "group": "shared-hard",
+   "pair": 6
+  },
+  "R14": {
+   "dev_patient": "D022",
+   "group": "comparison",
+   "pair": 13
+  },
+  "R15": {
+   "dev_patient": "D061",
+   "group": "shared-hard",
+   "pair": 3
+  },
+  "R16": {
+   "dev_patient": "D086",
+   "group": "shared-hard",
+   "pair": 15
+  },
+  "R17": {
+   "dev_patient": "D088",
+   "group": "shared-hard",
+   "pair": 13
+  },
+  "R18": {
+   "dev_patient": "D096",
+   "group": "comparison",
+   "pair": 15
+  },
+  "R19": {
+   "dev_patient": "D030",
+   "group": "comparison",
+   "pair": 7
+  },
+  "R20": {
+   "dev_patient": "D009",
+   "group": "comparison",
+   "pair": 11
+  },
+  "R21": {
+   "dev_patient": "D076",
+   "group": "comparison",
+   "pair": 16
+  },
+  "R22": {
+   "dev_patient": "D033",
+   "group": "shared-hard",
+   "pair": 12
+  },
+  "R23": {
+   "dev_patient": "D089",
+   "group": "comparison",
+   "pair": 10
+  },
+  "R24": {
+   "dev_patient": "D014",
+   "group": "shared-hard",
+   "pair": 17
+  },
+  "R25": {
+   "dev_patient": "D023",
+   "group": "shared-hard",
+   "pair": 9
+  },
+  "R26": {
+   "dev_patient": "D045",
+   "group": "shared-hard",
+   "pair": 1
+  },
+  "R27": {
+   "dev_patient": "D010",
+   "group": "comparison",
+   "pair": 12
+  },
+  "R28": {
+   "dev_patient": "D029",
+   "group": "shared-hard",
+   "pair": 11
+  },
+  "R29": {
+   "dev_patient": "D017",
+   "group": "shared-hard",
+   "pair": 14
+  },
+  "R30": {
+   "dev_patient": "D024",
+   "group": "comparison",
+   "pair": 8
+  },
+  "R31": {
+   "dev_patient": "D020",
+   "group": "comparison",
+   "pair": 5
+  },
+  "R32": {
+   "dev_patient": "D038",
+   "group": "comparison",
+   "pair": 2
+  },
+  "R33": {
+   "dev_patient": "D055",
+   "group": "shared-hard",
+   "pair": 8
+  },
+  "R34": {
+   "dev_patient": "D074",
+   "group": "comparison",
+   "pair": 3
+  }
+ },
+ "private_shuffle_seed": 5288863655546264142
+}

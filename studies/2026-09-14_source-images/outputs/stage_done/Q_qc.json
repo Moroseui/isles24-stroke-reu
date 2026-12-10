@@ -1,0 +1,287 @@
+{
+  "stage": "Q_qc",
+  "fingerprint": "2bc6d4a90f06",
+  "utc": "2026-09-14T17:26:04.037530",
+  "session": "20260914T160907Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/geometry_report.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/brain_mask_provenance.json",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/brain_mask_lesion_coverage_dev.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/dwi_label_quality_dev.csv"
+  ],
+  "output_hashes": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/geometry_report.csv": "b34d5d347caf8da3",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/brain_mask_provenance.json": "89605165a6fd6fc6",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/brain_mask_lesion_coverage_dev.csv": "a763d98e448a5c3f",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/dwi_label_quality_dev.csv": "d555c16d044d3de4"
+  },
+  "inputs": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/extracted_paths.json": "06aeb9785c2c3187",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/roster.json": "8676c0e2e7f44c7f"
+  },
+  "expected_cases": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/qc/brain_mask_lesion_coverage_dev.csv": {
+      "cases": [
+        "sub-stroke0002",
+        "sub-stroke0005",
+        "sub-stroke0006",
+        "sub-stroke0014",
+        "sub-stroke0015",
+        "sub-stroke0021",
+        "sub-stroke0022",
+        "sub-stroke0028",
+        "sub-stroke0033",
+        "sub-stroke0037",
+        "sub-stroke0045",
+        "sub-stroke0047",
+        "sub-stroke0048",
+        "sub-stroke0057",
+        "sub-stroke0068",
+        "sub-stroke0070",
+        "sub-stroke0074",
+        "sub-stroke0075",
+        "sub-stroke0077",
+        "sub-stroke0078",
+        "sub-stroke0079",
+        "sub-stroke0080",
+        "sub-stroke0081",
+        "sub-stroke0083",
+        "sub-stroke0084",
+        "sub-stroke0086",
+        "sub-stroke0089",
+        "sub-stroke0092",
+        "sub-stroke0093",
+        "sub-stroke0094",
+        "sub-stroke0096",
+        "sub-stroke0098",
+        "sub-stroke0102",
+        "sub-stroke0104",
+        "sub-stroke0105",
+        "sub-stroke0106",
+        "sub-stroke0107",
+        "sub-stroke0111",
+        "sub-stroke0112",
+        "sub-stroke0113",
+        "sub-stroke0117",
+        "sub-stroke0119",
+        "sub-stroke0133",
+        "sub-stroke0134",
+        "sub-stroke0136",
+        "sub-stroke0137",
+        "sub-stroke0138",
+        "sub-stroke0139",
+        "sub-stroke0140",
+        "sub-stroke0141",
+        "sub-stroke0145",
+        "sub-stroke0148",
+        "sub-stroke0151",
+        "sub-stroke0155",
+        "sub-stroke0156",
+        "sub-stroke0161",
+        "sub-stroke0163",
+        "sub-stroke0164",
+        "sub-stroke0166",
+        "sub-stroke0167",
+        "sub-stroke0170",
+        "sub-stroke0175",
+        "sub-stroke0179",
+        "sub-stroke0180",
+        "sub-stroke0181",
+        "sub-stroke0182",
+        "sub-stroke0184",
+        "sub-stroke0185",
+        "sub-stroke0186",
+        "sub-stroke0008",
+        "sub-stroke0009",
+        "sub-stroke0012",
+        "sub-stroke0013",
+        "sub-stroke0019",
+        "sub-stroke0025",
+        "sub-stroke0026",
+        "sub-stroke0030",
+        "sub-stroke0036",
+        "sub-stroke0038",
+        "sub-stroke0055",
+        "sub-stroke0071",
+        "sub-stroke0082",
+        "sub-stroke0088",
+        "sub-stroke0090",
+        "sub-stroke0095",
+        "sub-stroke0100",
+        "sub-stroke0109",
+        "sub-stroke0114",
+        "sub-stroke0142",
+        "sub-stroke0147",
+        "sub-stroke0153",
+        "sub-stroke0154",
+        "sub-stroke0157",
+        "sub-stroke0169",
+        "sub-stroke0174",
+        "sub-stroke0183",
+        "sub-stroke0187",
+        "sub-stroke0188",
+        "sub-stroke0189"
+      ],
+      "columns": [
+        "coverage_by_brain_mask",
+        "lesion_ml"
+      ]
+    }
+  },
+  "ledger_rows": [],
+  "gates": {},
+  "not_run": {},
+  "records": {
+    "Q_qc.brain_mask_methods": {
+      "synthstrip": 124
+    },
+    "Q_qc.window_check": {
+      "cbf": {
+        "window": [
+          0,
+          35
+        ],
+        "observed_p1_p50_p99": [
+          0.0,
+          13.9609375,
+          120.71875
+        ]
+      },
+      "cbv": {
+        "window": [
+          0,
+          10
+        ],
+        "observed_p1_p50_p99": [
+          -8.333984375,
+          2.7431640625,
+          28.8671875
+        ]
+      },
+      "mtt": {
+        "window": [
+          0,
+          20
+        ],
+        "observed_p1_p50_p99": [
+          -64.203125,
+          11.44140625,
+          24.9140625
+        ]
+      },
+      "tmax": {
+        "window": [
+          0,
+          7
+        ],
+        "observed_p1_p50_p99": [
+          -30.0,
+          2.0654296875,
+          16.5078125
+        ]
+      },
+      "cta": {
+        "window": [
+          0,
+          90
+        ],
+        "observed_p1_p50_p99": [
+          0.0,
+          45.5,
+          651.0
+        ]
+      }
+    },
+    "Q_qc.smoke": {
+      "ran": true,
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "nnunet_version": "2.8.1",
+      "cases": [
+        "sub-stroke0002",
+        "sub-stroke0005",
+        "sub-stroke0006",
+        "sub-stroke0014"
+      ],
+      "shapes": {
+        "sub-stroke0002": [
+          512,
+          605,
+          75
+        ],
+        "sub-stroke0005": [
+          512,
+          536,
+          69
+        ],
+        "sub-stroke0006": [
+          512,
+          544,
+          64
+        ],
+        "sub-stroke0014": [
+          512,
+          586,
+          74
+        ]
+      },
+      "reader": "SimpleITKIO",
+      "checkpoint_epochs": {
+        "checkpoint_final.pth": 5,
+        "checkpoint_best.pth": 5
+      },
+      "production_trainer_contract": {
+        "ok": true,
+        "epoch": 1,
+        "loss": 0.5717359781265259,
+        "save_every": 10
+      },
+      "plan_preprocess_min": 1.0,
+      "epochs_timed": 5,
+      "median_epoch_s": 33.15,
+      "projection_250_epochs_h": 2.3,
+      "predict_min": 4.1,
+      "probability_layout": [
+        "transpose_210",
+        "transpose_210",
+        "transpose_210",
+        "transpose_210"
+      ],
+      "scores": [
+        {
+          "case": "sub-stroke0002",
+          "layout": "transpose_210",
+          "agreement": 1.0,
+          "raw_dice": 0.8737083716848963,
+          "smoothed_dice": 0.8754093159560168
+        },
+        {
+          "case": "sub-stroke0005",
+          "layout": "transpose_210",
+          "agreement": 1.0,
+          "raw_dice": 0.6772671375868676,
+          "smoothed_dice": 0.667067679058607
+        },
+        {
+          "case": "sub-stroke0006",
+          "layout": "transpose_210",
+          "agreement": 1.0,
+          "raw_dice": 0.6995278052693441,
+          "smoothed_dice": 0.6915378107046011
+        },
+        {
+          "case": "sub-stroke0014",
+          "layout": "transpose_210",
+          "agreement": 1.0,
+          "raw_dice": 0.6265477253389277,
+          "smoothed_dice": 0.6184855413251049
+        }
+      ],
+      "patch_size": [
+        28,
+        256,
+        192
+      ],
+      "utc": "2026-09-14T17:26:04.014035"
+    }
+  }
+}

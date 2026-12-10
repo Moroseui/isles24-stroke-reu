@@ -1,0 +1,52 @@
+{
+  "cases": 99,
+  "files_per_case": {
+    "2": 99
+  },
+  "field_names": {
+    "ses-01_demographic_baseline::Center": 99,
+    "ses-01_demographic_baseline::Sex": 99,
+    "ses-01_demographic_baseline::Age": 99,
+    "ses-01_demographic_baseline::Atrial fibrillation": 99,
+    "ses-01_demographic_baseline::Hypertension": 99,
+    "ses-01_demographic_baseline::Diabetes": 99,
+    "ses-01_demographic_baseline::Hyperlipidemia": 99,
+    "ses-01_demographic_baseline::Anticoagulation": 99,
+    "ses-01_demographic_baseline::Lipid lowering drugs": 99,
+    "ses-01_demographic_baseline::PAIs": 99,
+    "ses-01_demographic_baseline::Glucose": 99,
+    "ses-01_demographic_baseline::Leucocytes": 99,
+    "ses-01_demographic_baseline::CRP": 99,
+    "ses-01_demographic_baseline::INR": 99,
+    "ses-01_demographic_baseline::Wake-up": 99,
+    "ses-01_demographic_baseline::In-House": 99,
+    "ses-01_demographic_baseline::Referral": 99,
+    "ses-01_demographic_baseline::Onset to door": 99,
+    "ses-01_demographic_baseline::Alert to door": 99,
+    "ses-01_demographic_baseline::NIHSS at admission": 99,
+    "ses-01_demographic_baseline::mRS at admission": 99,
+    "ses-01_demographic_baseline::mRS premorbid": 99,
+    "ses-01_demographic_baseline::Door to imaging": 99,
+    "ses-01_demographic_baseline::Door to groin": 99,
+    "ses-01_demographic_baseline::Door to first series": 99,
+    "ses-01_demographic_baseline::Time of intervention": 99,
+    "ses-01_demographic_baseline::Door to recanalization": 99,
+    "ses-02_outcome::TICI postinterventional": 99,
+    "ses-02_outcome::NIHSS 24h": 99,
+    "ses-02_outcome::mRS 24h": 99,
+    "ses-02_outcome::NIHSS discharge": 99,
+    "ses-02_outcome::mRS discharge": 99,
+    "ses-02_outcome::mRS 3 months": 99
+  },
+  "tici_candidates": {
+    "ses-02_outcome::TICI postinterventional": 99
+  },
+  "tici_raw_values": {
+    "2c": 12,
+    "3": 54,
+    "2b": 2,
+    "nan": 31
+  },
+  "parse_failures": 0,
+  "cases_with_grade": 68
+}

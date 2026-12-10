@@ -1,0 +1,492 @@
+{
+ "fingerprint": "be2a3b7cb2",
+ "created_utc": "2026-09-23T14:35:06.811921",
+ "config": {
+  "code_version": "sprint11-r2",
+  "repo_commit": "c17281a11dd2ed15e59cc38bbb526fb6c466b145",
+  "cases": [
+   "sub-stroke0002",
+   "sub-stroke0005",
+   "sub-stroke0006",
+   "sub-stroke0008",
+   "sub-stroke0009",
+   "sub-stroke0012",
+   "sub-stroke0013",
+   "sub-stroke0014",
+   "sub-stroke0015",
+   "sub-stroke0019",
+   "sub-stroke0021",
+   "sub-stroke0022",
+   "sub-stroke0025",
+   "sub-stroke0026",
+   "sub-stroke0028",
+   "sub-stroke0030",
+   "sub-stroke0033",
+   "sub-stroke0036",
+   "sub-stroke0037",
+   "sub-stroke0038",
+   "sub-stroke0045",
+   "sub-stroke0047",
+   "sub-stroke0048",
+   "sub-stroke0055",
+   "sub-stroke0057",
+   "sub-stroke0068",
+   "sub-stroke0070",
+   "sub-stroke0071",
+   "sub-stroke0074",
+   "sub-stroke0075",
+   "sub-stroke0077",
+   "sub-stroke0078",
+   "sub-stroke0079",
+   "sub-stroke0080",
+   "sub-stroke0081",
+   "sub-stroke0082",
+   "sub-stroke0083",
+   "sub-stroke0084",
+   "sub-stroke0086",
+   "sub-stroke0088",
+   "sub-stroke0089",
+   "sub-stroke0090",
+   "sub-stroke0092",
+   "sub-stroke0093",
+   "sub-stroke0094",
+   "sub-stroke0095",
+   "sub-stroke0096",
+   "sub-stroke0098",
+   "sub-stroke0100",
+   "sub-stroke0102",
+   "sub-stroke0104",
+   "sub-stroke0105",
+   "sub-stroke0106",
+   "sub-stroke0107",
+   "sub-stroke0109",
+   "sub-stroke0111",
+   "sub-stroke0112",
+   "sub-stroke0113",
+   "sub-stroke0114",
+   "sub-stroke0117",
+   "sub-stroke0119",
+   "sub-stroke0133",
+   "sub-stroke0134",
+   "sub-stroke0136",
+   "sub-stroke0137",
+   "sub-stroke0138",
+   "sub-stroke0139",
+   "sub-stroke0140",
+   "sub-stroke0141",
+   "sub-stroke0142",
+   "sub-stroke0145",
+   "sub-stroke0147",
+   "sub-stroke0148",
+   "sub-stroke0151",
+   "sub-stroke0153",
+   "sub-stroke0154",
+   "sub-stroke0155",
+   "sub-stroke0156",
+   "sub-stroke0157",
+   "sub-stroke0161",
+   "sub-stroke0163",
+   "sub-stroke0164",
+   "sub-stroke0166",
+   "sub-stroke0167",
+   "sub-stroke0169",
+   "sub-stroke0170",
+   "sub-stroke0174",
+   "sub-stroke0175",
+   "sub-stroke0179",
+   "sub-stroke0180",
+   "sub-stroke0181",
+   "sub-stroke0182",
+   "sub-stroke0183",
+   "sub-stroke0184",
+   "sub-stroke0185",
+   "sub-stroke0186",
+   "sub-stroke0187",
+   "sub-stroke0188",
+   "sub-stroke0189"
+  ],
+  "excluded": [
+   "sub-stroke0043"
+  ],
+  "n_folds": 5,
+  "shuffles": [
+   101,
+   202
+  ],
+  "train_seeds": [
+   1
+  ],
+  "n_trees": 400,
+  "model_params": {
+   "max_depth": 6,
+   "learning_rate": 0.08,
+   "subsample": 0.8,
+   "colsample_bytree": 0.8,
+   "min_child_weight": 20,
+   "objective": "binary:logistic",
+   "tree_method": "hist"
+  },
+  "nat_rows": 60000,
+  "minc": 8,
+  "smooth_grid": [
+   1.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "inner_fraction": 0.2,
+  "inner_vol_folds": 3,
+  "feature_cfg": {
+   "target_mm": 2.0,
+   "vessel_pct": 98.0,
+   "core_thr": 0.3,
+   "penumbra_tmax": 6.0,
+   "schema": "isles24-features-2mm-v2"
+  },
+  "voxel_mm": [
+   2.0,
+   2.0,
+   2.0
+  ],
+  "cache_identity": "43c34981463c",
+  "core": {
+   "age": {
+    "headers": [
+     "age"
+    ],
+    "parser": "num_range",
+    "range": [
+     18,
+     110
+    ]
+   },
+   "sex": {
+    "headers": [
+     "sex"
+    ],
+    "parser": "sex"
+   },
+   "nihss_admission": {
+    "headers": [
+     "nihss at admission"
+    ],
+    "parser": "num_range",
+    "range": [
+     0,
+     42
+    ]
+   }
+  },
+  "expanded": {
+   "hypertension": {
+    "headers": [
+     "hypertension"
+    ],
+    "parser": "binary"
+   },
+   "diabetes": {
+    "headers": [
+     "diabetes"
+    ],
+    "parser": "binary"
+   },
+   "atrial_fibrillation": {
+    "headers": [
+     "atrial fibrillation"
+    ],
+    "parser": "binary"
+   },
+   "anticoagulation": {
+    "headers": [
+     "anticoagulation"
+    ],
+    "parser": "binary"
+   },
+   "wake_up": {
+    "headers": [
+     "wake-up"
+    ],
+    "parser": "binary"
+   },
+   "hyperlipidemia": {
+    "headers": [
+     "hyperlipidemia"
+    ],
+    "parser": "binary"
+   },
+   "lipid_lowering_drugs": {
+    "headers": [
+     "lipid lowering drugs"
+    ],
+    "parser": "binary"
+   },
+   "pais": {
+    "headers": [
+     "pais"
+    ],
+    "parser": "binary"
+   },
+   "in_house": {
+    "headers": [
+     "in-house"
+    ],
+    "parser": "binary"
+   },
+   "referral": {
+    "headers": [
+     "referral"
+    ],
+    "parser": "binary"
+   },
+   "glucose": {
+    "headers": [
+     "glucose"
+    ],
+    "parser": "num_range",
+    "range": [
+     1,
+     1000
+    ]
+   },
+   "crp": {
+    "headers": [
+     "crp"
+    ],
+    "parser": "num_range",
+    "range": [
+     0,
+     1000
+    ]
+   },
+   "inr": {
+    "headers": [
+     "inr"
+    ],
+    "parser": "num_range",
+    "range": [
+     0.5,
+     15
+    ]
+   },
+   "leucocytes": {
+    "headers": [
+     "leucocytes"
+    ],
+    "parser": "num_range",
+    "range": [
+     0.1,
+     200
+    ]
+   },
+   "mrs_premorbid": {
+    "headers": [
+     "mrs premorbid"
+    ],
+    "parser": "num_range",
+    "range": [
+     0,
+     5
+    ]
+   },
+   "mrs_admission": {
+    "headers": [
+     "mrs at admission"
+    ],
+    "parser": "num_range",
+    "range": [
+     0,
+     6
+    ]
+   },
+   "onset_to_door_min": {
+    "headers": [
+     "onset to door"
+    ],
+    "parser": "minutes",
+    "range": [
+     0,
+     4320
+    ]
+   },
+   "alert_to_door_min": {
+    "headers": [
+     "alert to door"
+    ],
+    "parser": "minutes",
+    "range": [
+     0,
+     4320
+    ]
+   },
+   "door_to_imaging_min": {
+    "headers": [
+     "door to imaging"
+    ],
+    "parser": "minutes",
+    "range": [
+     0,
+     4320
+    ]
+   }
+  },
+  "excluded_by_design": {
+   "tici postinterventional": "post-treatment reperfusion grade (see its coverage by centre)",
+   "mtici postinterventional": "post-treatment reperfusion grade (see its coverage by centre)",
+   "center": "hospital label; input only in the optional centre control",
+   "door to groin": "happens after the scan",
+   "door to recanalization": "happens after the scan",
+   "time of intervention": "happens after the scan",
+   "door to first series": "which imaging series it refers to, and when it is known, is not confirmed",
+   "nihss 24h": "follow-up outcome",
+   "nihss discharge": "follow-up outcome",
+   "mrs 24h": "follow-up outcome",
+   "mrs discharge": "follow-up outcome",
+   "mrs 3 months": "follow-up outcome"
+  },
+  "rules": {
+   "min_coverage": 0.5,
+   "min_minority": 5,
+   "max_rejected_fraction": 0.1,
+   "centre_coded_gap": 0.8,
+   "unit_ratio_warning_only": 3.0
+  },
+  "arms": [
+   "T_ref",
+   "T_adm",
+   "T_exp"
+  ],
+  "core_fields": [
+   "age",
+   "sex",
+   "nihss_admission"
+  ],
+  "candidates": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "in_house",
+   "referral",
+   "glucose",
+   "crp",
+   "inr",
+   "leucocytes",
+   "mrs_premorbid",
+   "mrs_admission"
+  ],
+  "clinical_table_digest": "c638eeafa305",
+  "contrib_voxels": 1000,
+  "versions": {
+   "xgboost": "3.4.1",
+   "numpy": "2.1.3",
+   "pandas": "2.2.3",
+   "scipy": "1.16.3",
+   "sklearn": "1.6.1"
+  }
+ },
+ "cache_file_hashes": {
+  "sub-stroke0002": "d6590715f98746e29ceef26f6ca4f4696792996afac32ac03be30293df10df36",
+  "sub-stroke0005": "2e90c006103ee07274b8c22d3952785c506a754f791e76705eac9cc24e4dca5a",
+  "sub-stroke0006": "ff75d4a84d41b83e7fc0028076673de82552689807e93d4cf22c4588cc9412c1",
+  "sub-stroke0008": "1f692756508fb82d16ce05e4b2d6214248d550a8ae116800aca7a675a1d7c608",
+  "sub-stroke0009": "c6a305d4b14b0bbed09842742d592faebf2e63b3db4da47d06faefa8ce7d9e9b",
+  "sub-stroke0012": "2dba8cea0365087d979fa476108ad89714be5c06a51980adaf0c1f68a86d8358",
+  "sub-stroke0013": "8561200100e55eb6936d40ad4e8d41248460ce7a036233f0d85c1065c0b3abbb",
+  "sub-stroke0014": "0728582847734bce493c303c2af5b2b6ff833d7bb7fb8fb93e9a44c121cf7c3f",
+  "sub-stroke0015": "06d971784a283aab7eeb44d62608e40fca4c1f07bd5e93c0e5fffb58e19218fd",
+  "sub-stroke0019": "2611aefb845cf8f6be2ebcee8e407a3e02ef6a49190a9392ebea819753210457",
+  "sub-stroke0021": "590f935d7caa7a9e64f8e528d85fa404dcf790559996989f8fedd3bcac4fd7fd",
+  "sub-stroke0022": "70b78ca05433b2a32ea4c117f49f4b8ba65e1b3c6ef266c71403b44d3cdc18a9",
+  "sub-stroke0025": "979199e4069a6d4706a02985a08d3b1138176387de7efb1db3da8f4ac44952ec",
+  "sub-stroke0026": "e7e2ec7ec28a755bb45ac562015064dbf2437e05f5ce11548f6f66711767c942",
+  "sub-stroke0028": "17144c706dd91dd1aedab8941099af9799b2f7f3264fab1beaa3568780abcb09",
+  "sub-stroke0030": "6e3fe00cd4d3e2531062d2301ea638d66655b12a2bb7baf897608720d57619e3",
+  "sub-stroke0033": "a4059d27db8919479c84e66de0a66f70c53d6a559e97a865244bdd101c9fadcd",
+  "sub-stroke0036": "28d59df9c17a870fcf1919eddedb50416fd675d288b8cffb33b225cc69aaf476",
+  "sub-stroke0037": "ed7e26182d933900edf9dc4ae0a96b7fa249b0e5d37a66746cab15b851ee411e",
+  "sub-stroke0038": "6d792e7aa62ee82e9897bf43eded2629ef740af1a18f921e63787e2529534f4f",
+  "sub-stroke0045": "8cc1b39249267a087d8cd877f8c950fda7b786a65f9d1d2e0f64ae9e52d60de2",
+  "sub-stroke0047": "090ba93a25ddaa5badc12dccd7578903d889536389f1a2c114b1f33a14c93d1a",
+  "sub-stroke0048": "92841cdcbd9e10828926f0aaf2c919cf5085bb737acecbfabaf134b3b51ea409",
+  "sub-stroke0055": "9831bfb51f1e85f506a90775ee56a24501e61389ff6f1b429fbda0a2e97f40c5",
+  "sub-stroke0057": "f867da4678bbfb32a5fbd84126ec359010c25f2f49b005108f8f7998e61298c4",
+  "sub-stroke0068": "299fb889c3f63744b264dcd5e94ec98b7e192013433818388aad3c64d0ca41b5",
+  "sub-stroke0070": "4f235a34085917966e54e2579b14c65cf0406d9eaa57e372ae15543c3fff0b71",
+  "sub-stroke0071": "dfd7389ea5a0609101a6ebc9a0cdecbb1c65513c4a7539d65eee9fdcbe9a8de4",
+  "sub-stroke0074": "90700181effeddcf408c6f705f3bdf0ea71054368915aac65ab57f44455c5054",
+  "sub-stroke0075": "ab174aa4037c5163121560d9449b41b7d2ea1c19fb1ddfda5db0f4536b5c0a1d",
+  "sub-stroke0077": "c786e3b78508221fda5a79f376d400a58aa4c9d583ff9734a54b7457685bc12a",
+  "sub-stroke0078": "4bc9e27de2ccbc19dd58029ba838d55a2178dfaa245016711e6dedc65e364019",
+  "sub-stroke0079": "bc20812ced8b659579ceb07ac855f3622bb4721544c1aa5317132e03881bb361",
+  "sub-stroke0080": "c7867eae842227c6796b42776fb5cdc6a56b34da40b2bdacd26f1c988732b669",
+  "sub-stroke0081": "03ff48f5c573f36be8d923afedde89f351c3dc77a64c2fb1913fd4b2e8291401",
+  "sub-stroke0082": "993430ead3b68ee9bb185783951b960205de93da216541cda3962e3261e07473",
+  "sub-stroke0083": "9b70dacb85a471428364d331240886ce3a6b5efeb7ded26f51622a4eaf745f63",
+  "sub-stroke0084": "575e7908bd66c158752d80c454981fdb33ee99c5f3609fee622e7efa6212a43b",
+  "sub-stroke0086": "a93ef0a834763206ca3427bf9bf0f0460e8232dc05bc5f2cb72be88a141a4a70",
+  "sub-stroke0088": "ad1aa01972949a42776648d5c11a6810b41da0ee83fd91400d0ec0a95a95b5dc",
+  "sub-stroke0089": "aa85d494944a53f5dd76f1e65e518655085675d58fd476cd3bc8760934193631",
+  "sub-stroke0090": "37f9747a4be404cf6462dd44921d781ac2df2475a0a7a66884b501267c6b6192",
+  "sub-stroke0092": "667f63e36dee2920733a0633619be844915fb2ed59ccb37d62f6e206d1c5efe1",
+  "sub-stroke0093": "28545f123ba499d79c4d4eff0f7f0cc55b41b674ad662169d088bdc53c777262",
+  "sub-stroke0094": "35a70ea76c941cde088a721eeda3d79a96fe5b0ac53a53bd454d2817fba3c805",
+  "sub-stroke0095": "333692125eadfdbcf11863aba71d5ac85acc46b4349de341c444823fabddd999",
+  "sub-stroke0096": "5efe5f38b0521f75aa30c892ec7782b7fe2d00a631fe05a9b895021ee6c55f54",
+  "sub-stroke0098": "5c424401e57fa75341a4851db93f2894e9bbaae51fe4e8375bbed540dad0c0be",
+  "sub-stroke0100": "e0c99a98c2cd774597fa24ad9ef55eb810206033631200c40e53904091939ce2",
+  "sub-stroke0102": "ab844032d54cfe579de980005e3c87e3fb02a6e4e7a39f460d1d081eb717f7d9",
+  "sub-stroke0104": "647350c2d0a853b2b9f653fbe41ea7845505121f1bd6e06c0f032dc1d73f9c30",
+  "sub-stroke0105": "5c3ec4155e4dee0a8748df4685a70e0ef91e8a171f118f0f40a606a42ec352cb",
+  "sub-stroke0106": "0eb493914a8fa0419cf99307653aa7aa5a704709625d850cacbb01632b640a95",
+  "sub-stroke0107": "2c8a82dfea39dacbe3432c7b9d1a64df473e3a0d52227ab82a5a43abe3ee6a34",
+  "sub-stroke0109": "8b42158da340537d8643ad77795b395a338a7c0e88f2be123a2d6bd099998916",
+  "sub-stroke0111": "e476b79b0c126bd4d097ebc16e286937c94cf76dd05fb168ede231004a4084dc",
+  "sub-stroke0112": "0cbe4984ad42db6f3719de6cd20dfc242ad7eeed012092b713a3f5a8d43fb5c1",
+  "sub-stroke0113": "f38256ad1331aa5a9b56c5956238c3adc3c863569885ca59b528896268234ade",
+  "sub-stroke0114": "09268dbc41192d053042564039794b1ffffb451a17b597c9493a6881cfb5bcfe",
+  "sub-stroke0117": "f58080be1f980c248dd4b6987343b660780983382d9e252060473f7867e1d743",
+  "sub-stroke0119": "0c54a4bdc78fa3b366fdd860327b3e18d14557e3ec9c7b9cc91dce8d39e12d0a",
+  "sub-stroke0133": "680bddc38be89c1bd3b41c3cd92b143109ad3a5c16fae4d4409e1288623e2845",
+  "sub-stroke0134": "1959b166fc949d4b04367de24ec645269fe78d46074985d4f32c42acde4d142c",
+  "sub-stroke0136": "83df19cf18746405d414de6e0e5b0378793f74e5f86340dbdc1ecc53d2274a31",
+  "sub-stroke0137": "18158e0a64d80a754dd3d490265fad1481f9f4d28d0b6be1516752193abc8685",
+  "sub-stroke0138": "a25b979188f1401b06a53640981fbf533d051acb4fb925f395688f125f93355b",
+  "sub-stroke0139": "2718f082dc3def5276eb8d0388e718a8bee54233de378843346cf76664308dd1",
+  "sub-stroke0140": "e8ce91a21b330c0d1d73a4236210cc34a6f92452ce5f30a1ee080257ed554da0",
+  "sub-stroke0141": "e90f1d58795a95d61d16877c06e970c5e585fa51616e690347f527f54afb6538",
+  "sub-stroke0142": "52eb319e271657ece76821de43939755b86c12b23884f3de64fa3301d7ac5251",
+  "sub-stroke0145": "6d770a05af8d0c9b5f69c161a3cf5780bcc42c22f173f71d58904fbe73018e84",
+  "sub-stroke0147": "31745afad3c4bd020189c30afb4d8c5e744a117f616b0db35629102ed7362493",
+  "sub-stroke0148": "690dc24145c5a2f20ea2be4cbe887546457f6da3e52f15e40e1855c9efd7af7a",
+  "sub-stroke0151": "4617acc66a1772c2dd3fe37f0c91c565c93ce14bd27fc88bebdc162fd188842e",
+  "sub-stroke0153": "d84d04acdd70b3f6f4a01887bec5c32ee0c055b248e091a04aee596617dad041",
+  "sub-stroke0154": "8e5a8b13981fa2a02212f797d6238b0a38f8df0975dd76d83725b157c710c3be",
+  "sub-stroke0155": "1ba52727c569184ec82a51c60de98f6918dfc83ca267d4025e3d3c063a3b8934",
+  "sub-stroke0156": "93039bfe95f6011d600bd40abdae927deae552432957ec9d121a697d0f38c506",
+  "sub-stroke0157": "d6875a291f0d33d4180bd0b0a0abceaa043d9ac338b048b8d37efc7c2e55a5b7",
+  "sub-stroke0161": "9ea2c5d6b905b9ca0f4711fefde13f07954213cc2c0f1ac2aef10c61af30c3c0",
+  "sub-stroke0163": "6b51527f96ce75123932f2820750a53f9b38342b9f74ff46a62503929ca86445",
+  "sub-stroke0164": "e1ce08072f88e4162c935a67e8bc0bfb171a36289b8751dc1b76b65892efa956",
+  "sub-stroke0166": "c5cab7b9d052a06df29523ac0408b02476e75c98467a989e95864a63d1dfaf73",
+  "sub-stroke0167": "c320890d6c642b26dbcb54390e3bebb2bd8b6f8a7464ad08c2385216b90699ef",
+  "sub-stroke0169": "7790c6244975b6518d30024920f5152edb1f3bad39a4be635b7af8dc200c0190",
+  "sub-stroke0170": "693208910a522d6c342a95771d4545e9a3fe79fb06cf6bea03ecd052a022187c",
+  "sub-stroke0174": "b62726a002e5739d418a6376893425b9613218e498c382c4ee888ba549b28734",
+  "sub-stroke0175": "8b99f4a1bd30698ba9fa39b37196680e8020f65b095a57522aff30df292cc03e",
+  "sub-stroke0179": "2c92b323c6b713c6a366fa0d4051b0054afaace6de0b175522065ef0ac54dc63",
+  "sub-stroke0180": "9386e69b99362b26c95af758c699d9f70be7a8779e1519b9c14825fdddce445a",
+  "sub-stroke0181": "599c023095cdfaffb974711a71ad96ba25ca3e660830d813ddb2140cbf1f0cab",
+  "sub-stroke0182": "82989598b9e5aaf0a73dd5d38797de2aa67a892e016c3995689f1bf8f7ca8df4",
+  "sub-stroke0183": "5824e060a125640affe8f8154fb603c915454686a440ae84bcd0a2d329f8fd08",
+  "sub-stroke0184": "c3cebe2ab2a6356aff822aab577eab9954db7a5bc5f98d040eeb7664c81369fc",
+  "sub-stroke0185": "f96b6ea7939041ad8d96da380e1404c17bf8d435bbdf364f18c83284f3b8e201",
+  "sub-stroke0186": "4a3484cd316ae726b24a5297bf4480e0293327265bca635ce74ba30f64b3a8a7",
+  "sub-stroke0187": "f26f089bdebfe307dce2e588baa5c51427cc8040fee612574bef98f5a39a1d32",
+  "sub-stroke0188": "5c83113930a213c7e51b9a1020bff8c0c4520dc94a2c4d5d91b9eee47a561e8c",
+  "sub-stroke0189": "0b9796b1644158032fcd1a28704b34d3da422a77357e0ab2114581cdb643a855"
+ }
+}

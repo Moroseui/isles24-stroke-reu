@@ -1,0 +1,10 @@
+role,comparison,pooled Dice change (95% CI),per-patient Dice change (95% CI),lesion-wise F1 change (95% CI),lesion F1 better / worse / tied
+key: the specialist added to the previous 7,All 8 networks minus Previous 7-network ensemble,+0.002 (-0.002 to +0.008),+0.008 (-0.001 to +0.025),-0.001 (-0.013 to +0.010),1 / 2 / 37
+key: the specialist added to the five current-pipeline networks,Six current-pipeline networks minus Five (no specialist),+0.004 (-0.002 to +0.013),+0.013 (-0.001 to +0.035),-0.002 (-0.016 to +0.011),5 / 3 / 32
+the specialist added to A1 + A1_repeat,A1 + A1_repeat + specialist minus A1 + A1_repeat,+0.006 (-0.001 to +0.016),+0.015 (-0.002 to +0.040),+0.008 (-0.003 to +0.021),6 / 2 / 32
+against the current recipe,"All 8 networks minus Current recipe: mean(tree, A1)",+0.016 (+0.004 to +0.034),+0.038 (+0.007 to +0.071),+0.040 (-0.001 to +0.080),12 / 2 / 26
+against the current recipe,"Six current-pipeline networks minus Current recipe: mean(tree, A1)",+0.016 (+0.003 to +0.034),+0.035 (+0.001 to +0.071),+0.034 (-0.006 to +0.073),11 / 2 / 27
+against the current recipe,"A1 + A1_repeat minus Current recipe: mean(tree, A1)",+0.003 (-0.010 to +0.020),+0.012 (-0.012 to +0.038),+0.012 (-0.019 to +0.041),5 / 3 / 32
+against the current recipe,"Six networks + tree minus Current recipe: mean(tree, A1)",+0.017 (+0.007 to +0.031),+0.034 (+0.011 to +0.062),+0.038 (+0.011 to +0.073),9 / 1 / 30
+against the current recipe,"A1 alone minus Current recipe: mean(tree, A1)",-0.014 (-0.030 to -0.001),-0.010 (-0.028 to +0.007),-0.005 (-0.034 to +0.021),2 / 3 / 35
+against the current recipe,"Tree alone minus Current recipe: mean(tree, A1)",-0.050 (-0.078 to -0.029),-0.056 (-0.085 to -0.031),-0.036 (-0.077 to -0.009),0 / 8 / 32

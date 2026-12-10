@@ -1,0 +1,7 @@
+model,patients,Dice (95% CI),Lesion F1 (95% CI),"Abs. volume error, ml (95% CI)"
+N_ct_maps_cta,99,0.200 (0.153 to 0.247),0.081 (0.054 to 0.112),9.0 (5.3 to 13.2)
+N_ct_maps,99,0.195 (0.149 to 0.242),0.077 (0.050 to 0.111),6.9 (5.3 to 10.9)
+N_ct_maps_cta_pnorm,99,0.203 (0.156 to 0.248),0.088 (0.057 to 0.127),8.4 (5.6 to 12.9)
+"N_mri_ceiling  [follow-up MRI benchmark, not a prediction]",99,0.759 (0.719 to 0.797),0.650 (0.606 to 0.692),1.4 (0.8 to 2.9)
+"reference tree (Sprint 8, seed 1)",99,0.208 (0.169 to 0.248),0.109 (0.069 to 0.151),16.4 (12.2 to 20.7)
+"image-only U-Net (Sprint 9, seed 1)",99,0.194 (0.153 to 0.237),0.088 (0.052 to 0.130),27.6 (16.9 to 34.2)

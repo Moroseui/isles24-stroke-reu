@@ -1,0 +1,443 @@
+{
+ "cases": [
+  {
+   "case": 1,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "Acom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.01,
+   "lvo_side": "left",
+   "lvo_touches": [],
+   "slab_slices": [
+    9,
+    30
+   ],
+   "rule_core_ml": 239.5,
+   "rule_tmax6_ml": 206.5,
+   "rule_mismatch_ml": 184.6,
+   "true_ml": 0.9,
+   "rule_core_dice": 0.0,
+   "rule_tmax6_dice": 0.004,
+   "healthy_cbf_median": 9.41,
+   "tmax_p99": 19.6,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 2,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "L-Pcom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": false,
+   "lvo_ml": 0.0,
+   "lvo_side": null,
+   "lvo_touches": [],
+   "slab_slices": [
+    13,
+    21
+   ],
+   "rule_core_ml": 168.0,
+   "rule_tmax6_ml": 116.9,
+   "rule_mismatch_ml": 100.1,
+   "true_ml": 2.6,
+   "rule_core_dice": 0.016,
+   "rule_tmax6_dice": 0.003,
+   "healthy_cbf_median": 17.72,
+   "tmax_p99": 25.3,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 3,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "R-Pcom",
+    "Acom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.011,
+   "lvo_side": "left",
+   "lvo_touches": [],
+   "slab_slices": [
+    7,
+    29
+   ],
+   "rule_core_ml": 250.4,
+   "rule_tmax6_ml": 96.6,
+   "rule_mismatch_ml": 88.6,
+   "true_ml": 1.4,
+   "rule_core_dice": 0.001,
+   "rule_tmax6_dice": 0.004,
+   "healthy_cbf_median": 14.95,
+   "tmax_p99": 13.2,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 4,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "Acom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.006,
+   "lvo_side": "left",
+   "lvo_touches": [
+    "R-ACA"
+   ],
+   "slab_slices": [
+    12,
+    30
+   ],
+   "rule_core_ml": 216.8,
+   "rule_tmax6_ml": 154.8,
+   "rule_mismatch_ml": 139.8,
+   "true_ml": 11.7,
+   "rule_core_dice": 0.009,
+   "rule_tmax6_dice": 0.084,
+   "healthy_cbf_median": 15.95,
+   "tmax_p99": 13.8,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 5,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "R-Pcom",
+    "Acom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.007,
+   "lvo_side": "left",
+   "lvo_touches": [
+    "L-MCA"
+   ],
+   "slab_slices": [
+    9,
+    30
+   ],
+   "rule_core_ml": 274.9,
+   "rule_tmax6_ml": 156.9,
+   "rule_mismatch_ml": 151.2,
+   "true_ml": 14.7,
+   "rule_core_dice": 0.012,
+   "rule_tmax6_dice": 0.135,
+   "healthy_cbf_median": 16.94,
+   "tmax_p99": 16.4,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 6,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "Acom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.018,
+   "lvo_side": "left",
+   "lvo_touches": [
+    "L-MCA"
+   ],
+   "slab_slices": [
+    12,
+    32
+   ],
+   "rule_core_ml": 258.5,
+   "rule_tmax6_ml": 49.2,
+   "rule_mismatch_ml": 29.7,
+   "true_ml": 7.2,
+   "rule_core_dice": 0.001,
+   "rule_tmax6_dice": 0.049,
+   "healthy_cbf_median": 15.87,
+   "tmax_p99": 12.8,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 7,
+   "infarct_side": "right",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "R-Pcom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.013,
+   "lvo_side": "right",
+   "lvo_touches": [],
+   "slab_slices": [
+    6,
+    16
+   ],
+   "rule_core_ml": 193.5,
+   "rule_tmax6_ml": 98.7,
+   "rule_mismatch_ml": 76.1,
+   "true_ml": 181.1,
+   "rule_core_dice": 0.076,
+   "rule_tmax6_dice": 0.336,
+   "healthy_cbf_median": 13.59,
+   "tmax_p99": 12.5,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 8,
+   "infarct_side": "right",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.012,
+   "lvo_side": "right",
+   "lvo_touches": [
+    "R-MCA"
+   ],
+   "slab_slices": [
+    5,
+    15
+   ],
+   "rule_core_ml": 233.1,
+   "rule_tmax6_ml": 273.0,
+   "rule_mismatch_ml": 235.9,
+   "true_ml": 67.9,
+   "rule_core_dice": 0.084,
+   "rule_tmax6_dice": 0.368,
+   "healthy_cbf_median": 11.29,
+   "tmax_p99": 16.6,
+   "valid_brain_fraction": 1.0
+  },
+  {
+   "case": 9,
+   "infarct_side": "right",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   "cow_names": [
+    "BA",
+    "R-PCA",
+    "L-PCA",
+    "R-ICA",
+    "R-MCA",
+    "L-ICA",
+    "L-MCA",
+    "L-Pcom",
+    "R-ACA",
+    "L-ACA"
+   ],
+   "cow_names_checked": true,
+   "lvo_present": true,
+   "lvo_ml": 0.008,
+   "lvo_side": "right",
+   "lvo_touches": [
+    "R-MCA"
+   ],
+   "slab_slices": [
+    20,
+    41
+   ],
+   "rule_core_ml": 273.3,
+   "rule_tmax6_ml": 195.9,
+   "rule_mismatch_ml": 181.0,
+   "true_ml": 98.1,
+   "rule_core_dice": 0.072,
+   "rule_tmax6_dice": 0.464,
+   "healthy_cbf_median": 8.35,
+   "tmax_p99": 17.0,
+   "valid_brain_fraction": 0.996
+  }
+ ],
+ "warnings": [
+  "Case 1: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 2: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 3: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 4: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 5: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 6: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 7: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 8: registered CT perfusion series not on Drive; time panels skipped",
+  "Case 9: registered CT perfusion series not on Drive; time panels skipped"
+ ],
+ "review_run": "20261013-214026",
+ "version": "extra-scans-r2"
+}

@@ -1,0 +1,1486 @@
+case,recipe,label,family,dice,true_ml,pred_ml
+sub-stroke0002,B_natural_scoresum,"B  tree, natural sampling",tree,0.12874744150579925,184.352,14.984
+sub-stroke0002,C_noslice_scoresum,"C  tree, no slice position",tree,0.12103190548902998,184.352,14.736
+sub-stroke0002,D_noslice_smoothed,D  tree reference (smoothed),tree,0.13903399501727878,184.352,14.736
+sub-stroke0002,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.14079407860332274,184.352,14.52
+sub-stroke0002,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.04105920856887831,184.352,3.864
+sub-stroke0002,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.16796131896005073,184.352,17.504
+sub-stroke0002,H_both_broadcast,H  tree + both,tree-clin,0.06303580433686334,184.352,6.016
+sub-stroke0002,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.08858715900153165,184.352,8.904
+sub-stroke0002,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.06245540398740818,184.352,6.248
+sub-stroke0002,J_D_amount_both,"J  D, amount + both",tree-amount,0.09039781655777024,184.352,9.104000000000001
+sub-stroke0002,U_base_raw,U-Net (raw),unet,0.1986842617462727,184.352,21.16
+sub-stroke0002,U_base_smoothed,U-Net (smoothed),unet,0.19533652536104948,184.352,21.16
+sub-stroke0002,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.25255877318615294,184.352,44.664
+sub-stroke0002,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.07699663243670228,184.352,8.072000000000001
+sub-stroke0002,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.154609375,184.352,20.448
+sub-stroke0005,B_natural_scoresum,"B  tree, natural sampling",tree,0.215890522875817,55.936,22.400000000000002
+sub-stroke0005,C_noslice_scoresum,"C  tree, no slice position",tree,0.24153757888697647,55.936,27.728
+sub-stroke0005,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2927902084528591,55.936,27.728
+sub-stroke0005,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.28554946639746176,55.936,27.272000000000002
+sub-stroke0005,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3716943279226701,55.936,31.792
+sub-stroke0005,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.25679957750198046,55.936,65.248
+sub-stroke0005,H_both_broadcast,H  tree + both,tree-clin,0.3619665045921124,55.936,32.912
+sub-stroke0005,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.22728272827282728,55.936,16.784
+sub-stroke0005,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.29442591710338256,55.936,28.024
+sub-stroke0005,J_D_amount_both,"J  D, amount + both",tree-amount,0.31324867153021707,55.936,32.888
+sub-stroke0005,U_base_raw,U-Net (raw),unet,0.16071016831911458,55.936,13.456
+sub-stroke0005,U_base_smoothed,U-Net (smoothed),unet,0.1630159096149412,55.936,13.456
+sub-stroke0005,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.24056327009583414,55.936,25.872
+sub-stroke0005,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.3213464696223317,55.936,41.504
+sub-stroke0005,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.3489432242022379,55.936,79.19200000000001
+sub-stroke0006,B_natural_scoresum,"B  tree, natural sampling",tree,0.29365304846866297,88.44,52.352000000000004
+sub-stroke0006,C_noslice_scoresum,"C  tree, no slice position",tree,0.30088397175738035,88.44,55.456
+sub-stroke0006,D_noslice_smoothed,D  tree reference (smoothed),tree,0.31722910991271475,88.44,55.456
+sub-stroke0006,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.31131231835457185,88.44,54.696
+sub-stroke0006,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.31087678187853934,88.44,34.464
+sub-stroke0006,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.2825761357963055,88.44,71.8
+sub-stroke0006,H_both_broadcast,H  tree + both,tree-clin,0.4037026953444051,88.44,58.480000000000004
+sub-stroke0006,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.20480254018654495,88.44,32.496
+sub-stroke0006,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.1885872876193055,88.44,29.744
+sub-stroke0006,J_D_amount_both,"J  D, amount + both",tree-amount,0.2601833302980635,88.44,43.344
+sub-stroke0006,U_base_raw,U-Net (raw),unet,0.36973127438588776,88.44,57.136
+sub-stroke0006,U_base_smoothed,U-Net (smoothed),unet,0.3751167774907952,88.44,57.136
+sub-stroke0006,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.5352112676056338,88.44,132.512
+sub-stroke0006,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.46972390093612987,88.44,114.096
+sub-stroke0006,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.38948262755444263,88.44,90.464
+sub-stroke0008,B_natural_scoresum,"B  tree, natural sampling",tree,0.022257551669316374,15.84,24.416
+sub-stroke0008,C_noslice_scoresum,"C  tree, no slice position",tree,0.04770848985725019,15.84,26.752
+sub-stroke0008,D_noslice_smoothed,D  tree reference (smoothed),tree,0.06912096168294515,15.84,26.752
+sub-stroke0008,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.07792207792207792,15.84,27.28
+sub-stroke0008,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.041850643117680934,15.84,109.176
+sub-stroke0008,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.05266870444392194,15.84,18.184
+sub-stroke0008,H_both_broadcast,H  tree + both,tree-clin,0.04877236787349147,15.84,80.28
+sub-stroke0008,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.05852620377760043,15.84,14.232000000000001
+sub-stroke0008,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.053357314148681056,15.84,10.848
+sub-stroke0008,J_D_amount_both,"J  D, amount + both",tree-amount,0.03821196827685652,15.84,6.352
+sub-stroke0008,U_base_raw,U-Net (raw),unet,0.0,15.84,11.856
+sub-stroke0008,U_base_smoothed,U-Net (smoothed),unet,0.0,15.84,11.856
+sub-stroke0008,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.04769791321629679,15.84,80.768
+sub-stroke0008,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.002835873803615739,15.84,29.296
+sub-stroke0008,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.134885588117222,15.84,24.016000000000002
+sub-stroke0009,B_natural_scoresum,"B  tree, natural sampling",tree,0.16606498194945848,11.192,26.48
+sub-stroke0009,C_noslice_scoresum,"C  tree, no slice position",tree,0.19589322381930185,11.192,27.768
+sub-stroke0009,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2053388090349076,11.192,27.768
+sub-stroke0009,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.2026998961578401,11.192,27.328
+sub-stroke0009,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,11.192,0.584
+sub-stroke0009,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.21287716797339035,11.192,22.48
+sub-stroke0009,H_both_broadcast,H  tree + both,tree-clin,0.0,11.192,0.528
+sub-stroke0009,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.23397143725311456,11.192,15.136000000000001
+sub-stroke0009,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.20972923359339146,11.192,23.672
+sub-stroke0009,J_D_amount_both,"J  D, amount + both",tree-amount,0.22652088589851416,11.192,17.344
+sub-stroke0009,U_base_raw,U-Net (raw),unet,0.13459968835794317,11.192,96.624
+sub-stroke0009,U_base_smoothed,U-Net (smoothed),unet,0.1316316687690139,11.192,96.624
+sub-stroke0009,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.15979254136823906,11.192,53.592
+sub-stroke0009,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.19399684044233806,11.192,14.128
+sub-stroke0009,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.188558352402746,11.192,41.248
+sub-stroke0012,B_natural_scoresum,"B  tree, natural sampling",tree,0.24215503653818599,18.368000000000002,37.464
+sub-stroke0012,C_noslice_scoresum,"C  tree, no slice position",tree,0.22650530404900643,18.368000000000002,35.176
+sub-stroke0012,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2919468101001046,18.368000000000002,35.176
+sub-stroke0012,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.27948641385488204,18.368000000000002,35.216
+sub-stroke0012,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2924262356699868,18.368000000000002,24.2
+sub-stroke0012,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.2918379330593071,18.368000000000002,36.128
+sub-stroke0012,H_both_broadcast,H  tree + both,tree-clin,0.2555626191989828,18.368000000000002,19.384
+sub-stroke0012,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.30445404999060327,18.368000000000002,24.2
+sub-stroke0012,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.30492107706592386,18.368000000000002,24.712
+sub-stroke0012,J_D_amount_both,"J  D, amount + both",tree-amount,0.3055555555555556,18.368000000000002,20.224
+sub-stroke0012,U_base_raw,U-Net (raw),unet,0.24416559165005278,18.368000000000002,49.848
+sub-stroke0012,U_base_smoothed,U-Net (smoothed),unet,0.27231148117743637,18.368000000000002,49.848
+sub-stroke0012,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.25625769388592534,18.368000000000002,59.616
+sub-stroke0012,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.4395513086830079,18.368000000000002,20.144000000000002
+sub-stroke0012,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.3837902264600715,18.368000000000002,28.616
+sub-stroke0013,B_natural_scoresum,"B  tree, natural sampling",tree,0.00574839708158302,0.9520000000000001,35.232
+sub-stroke0013,C_noslice_scoresum,"C  tree, no slice position",tree,0.006303845345660853,0.9520000000000001,37.12
+sub-stroke0013,D_noslice_smoothed,D  tree reference (smoothed),tree,0.007144358058415633,0.9520000000000001,37.12
+sub-stroke0013,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0071790540540540545,0.9520000000000001,36.936
+sub-stroke0013,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.005014102162331557,0.9520000000000001,24.576
+sub-stroke0013,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.008280565026790063,0.9520000000000001,31.896
+sub-stroke0013,H_both_broadcast,H  tree + both,tree-clin,0.0,0.9520000000000001,19.696
+sub-stroke0013,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.01088,0.9520000000000001,24.048000000000002
+sub-stroke0013,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.011478730587440918,0.9520000000000001,22.744
+sub-stroke0013,J_D_amount_both,"J  D, amount + both",tree-amount,0.014037985136251032,0.9520000000000001,18.424
+sub-stroke0013,U_base_raw,U-Net (raw),unet,0.0,0.9520000000000001,32.536
+sub-stroke0013,U_base_smoothed,U-Net (smoothed),unet,0.0,0.9520000000000001,32.536
+sub-stroke0013,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,0.9520000000000001,57.528
+sub-stroke0013,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.9520000000000001,42.28
+sub-stroke0013,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.004260859273286779,0.9520000000000001,66.64
+sub-stroke0014,B_natural_scoresum,"B  tree, natural sampling",tree,0.42198671753567896,222.632,60.448
+sub-stroke0014,C_noslice_scoresum,"C  tree, no slice position",tree,0.437547227897344,222.632,63.216
+sub-stroke0014,D_noslice_smoothed,D  tree reference (smoothed),tree,0.4417452632168145,222.632,63.216
+sub-stroke0014,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.43955489531070435,222.632,62.784
+sub-stroke0014,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3115007735946364,222.632,41.072
+sub-stroke0014,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.4339224997892489,222.632,62.064
+sub-stroke0014,H_both_broadcast,H  tree + both,tree-clin,0.2749194148276717,222.632,35.480000000000004
+sub-stroke0014,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.34837829015697797,222.632,46.96
+sub-stroke0014,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.39423049185056974,222.632,54.688
+sub-stroke0014,J_D_amount_both,"J  D, amount + both",tree-amount,0.5036523794177677,222.632,75.256
+sub-stroke0014,U_base_raw,U-Net (raw),unet,0.7147781808350044,222.632,132.43200000000002
+sub-stroke0014,U_base_smoothed,U-Net (smoothed),unet,0.7155893022103057,222.632,132.43200000000002
+sub-stroke0014,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.7666603618939537,222.632,158.032
+sub-stroke0014,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.5609932000824233,222.632,87.96000000000001
+sub-stroke0014,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6999308277611253,222.632,124.328
+sub-stroke0015,B_natural_scoresum,"B  tree, natural sampling",tree,0.04730803177405119,3.64,41.68
+sub-stroke0015,C_noslice_scoresum,"C  tree, no slice position",tree,0.05365453052285792,3.64,54.808
+sub-stroke0015,D_noslice_smoothed,D  tree reference (smoothed),tree,0.07418560087599234,3.64,54.808
+sub-stroke0015,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.06188281764318631,3.64,57.120000000000005
+sub-stroke0015,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.21324245374878287,3.64,12.792
+sub-stroke0015,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.08928235072518365,3.64,38.832
+sub-stroke0015,H_both_broadcast,H  tree + both,tree-clin,0.12741409581138702,3.64,28.256
+sub-stroke0015,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0970873786407767,3.64,33.44
+sub-stroke0015,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.11689237348538846,3.64,18.808
+sub-stroke0015,J_D_amount_both,"J  D, amount + both",tree-amount,0.11764705882352941,3.64,16.76
+sub-stroke0015,U_base_raw,U-Net (raw),unet,0.061980240244509203,3.64,108.912
+sub-stroke0015,U_base_smoothed,U-Net (smoothed),unet,0.06425474447366551,3.64,108.912
+sub-stroke0015,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.10118460019743336,3.64,61.192
+sub-stroke0015,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0646135265700483,3.64,22.856
+sub-stroke0015,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.05596289091725273,3.64,103.288
+sub-stroke0019,B_natural_scoresum,"B  tree, natural sampling",tree,0.038394415357766144,4.448,13.888
+sub-stroke0019,C_noslice_scoresum,"C  tree, no slice position",tree,0.04630012401818934,4.448,14.904
+sub-stroke0019,D_noslice_smoothed,D  tree reference (smoothed),tree,0.05456800330715172,4.448,14.904
+sub-stroke0019,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.054098360655737705,4.448,15.072000000000001
+sub-stroke0019,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.06731813246471227,4.448,2.92
+sub-stroke0019,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.05536912751677853,4.448,14.624
+sub-stroke0019,H_both_broadcast,H  tree + both,tree-clin,0.05207100591715976,4.448,2.312
+sub-stroke0019,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0688836104513064,4.448,9.024000000000001
+sub-stroke0019,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.05357142857142857,4.448,5.408
+sub-stroke0019,J_D_amount_both,"J  D, amount + both",tree-amount,0.045662100456621,4.448,4.312
+sub-stroke0019,U_base_raw,U-Net (raw),unet,0.009667673716012085,4.448,8.792
+sub-stroke0019,U_base_smoothed,U-Net (smoothed),unet,0.01570996978851964,4.448,8.792
+sub-stroke0019,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.024145415084102007,4.448,54.528
+sub-stroke0019,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.00673778775968557,4.448,9.8
+sub-stroke0019,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0014749262536873156,4.448,6.4
+sub-stroke0021,B_natural_scoresum,"B  tree, natural sampling",tree,0.06797020484171322,7.032,10.152000000000001
+sub-stroke0021,C_noslice_scoresum,"C  tree, no slice position",tree,0.08085501858736059,7.032,10.184000000000001
+sub-stroke0021,D_noslice_smoothed,D  tree reference (smoothed),tree,0.09293680297397769,7.032,10.184000000000001
+sub-stroke0021,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.09582542694497154,7.032,9.832
+sub-stroke0021,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.08502289077828647,7.032,5.2
+sub-stroke0021,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.09406734366648851,7.032,7.936
+sub-stroke0021,H_both_broadcast,H  tree + both,tree-clin,0.10308056872037914,7.032,6.472
+sub-stroke0021,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.054242002781641166,7.032,4.472
+sub-stroke0021,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.07678883071553229,7.032,6.72
+sub-stroke0021,J_D_amount_both,"J  D, amount + both",tree-amount,0.07447447447447447,7.032,6.288
+sub-stroke0021,U_base_raw,U-Net (raw),unet,0.062387306166606565,7.032,37.336
+sub-stroke0021,U_base_smoothed,U-Net (smoothed),unet,0.06635412910205554,7.032,37.336
+sub-stroke0021,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.09593326381647549,7.032,15.984
+sub-stroke0021,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.07457627118644068,7.032,9.488
+sub-stroke0021,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.08051827857473393,7.032,10.256
+sub-stroke0022,B_natural_scoresum,"B  tree, natural sampling",tree,0.29742552695029945,28.712,74.144
+sub-stroke0022,C_noslice_scoresum,"C  tree, no slice position",tree,0.3019314150571541,28.712,72.768
+sub-stroke0022,D_noslice_smoothed,D  tree reference (smoothed),tree,0.3165944028379976,28.712,72.768
+sub-stroke0022,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.3140313558654376,28.712,72.83200000000001
+sub-stroke0022,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.32530312699425656,28.712,71.57600000000001
+sub-stroke0022,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.31420122829630753,28.712,76.8
+sub-stroke0022,H_both_broadcast,H  tree + both,tree-clin,0.3202528717909182,28.712,75.056
+sub-stroke0022,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.3264877256662527,28.712,55.04
+sub-stroke0022,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.3210713400016533,28.712,68.06400000000001
+sub-stroke0022,J_D_amount_both,"J  D, amount + both",tree-amount,0.3256277762668842,28.712,59.536
+sub-stroke0022,U_base_raw,U-Net (raw),unet,0.28986159558906266,28.712,113.48
+sub-stroke0022,U_base_smoothed,U-Net (smoothed),unet,0.2934623607516597,28.712,113.48
+sub-stroke0022,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.24555398467147854,28.712,186.312
+sub-stroke0022,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.3971664698937426,28.712,72.928
+sub-stroke0022,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.3640658448364952,28.712,79.664
+sub-stroke0025,B_natural_scoresum,"B  tree, natural sampling",tree,0.47886347886347885,76.47200000000001,38.968
+sub-stroke0025,C_noslice_scoresum,"C  tree, no slice position",tree,0.4635985622665445,76.47200000000001,37.04
+sub-stroke0025,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5067305659313552,76.47200000000001,37.04
+sub-stroke0025,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5013817048111671,76.47200000000001,36.432
+sub-stroke0025,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.5332799786581299,76.47200000000001,43.480000000000004
+sub-stroke0025,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.48915909756812187,76.47200000000001,32.744
+sub-stroke0025,H_both_broadcast,H  tree + both,tree-clin,0.48640023210270544,76.47200000000001,33.824
+sub-stroke0025,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.41175533609429754,76.47200000000001,23.976
+sub-stroke0025,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.48629043957638185,76.47200000000001,33.816
+sub-stroke0025,J_D_amount_both,"J  D, amount + both",tree-amount,0.43358707472425045,76.47200000000001,26.52
+sub-stroke0025,U_base_raw,U-Net (raw),unet,0.553396057963052,76.47200000000001,40.016
+sub-stroke0025,U_base_smoothed,U-Net (smoothed),unet,0.5745484513426276,76.47200000000001,40.016
+sub-stroke0025,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.4940018870467718,76.47200000000001,42.232
+sub-stroke0025,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6454389934330335,76.47200000000001,68.496
+sub-stroke0025,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6405847738139022,76.47200000000001,97.544
+sub-stroke0026,B_natural_scoresum,"B  tree, natural sampling",tree,0.017270624518118737,29.536,22.344
+sub-stroke0026,C_noslice_scoresum,"C  tree, no slice position",tree,0.02204030226700252,29.536,21.28
+sub-stroke0026,D_noslice_smoothed,D  tree reference (smoothed),tree,0.005667506297229219,29.536,21.28
+sub-stroke0026,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0035352723766672025,29.536,20.248
+sub-stroke0026,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.020844862571481278,29.536,57.2
+sub-stroke0026,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.013375095234064167,29.536,64.968
+sub-stroke0026,H_both_broadcast,H  tree + both,tree-clin,0.0,29.536,25.688
+sub-stroke0026,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,29.536,12.592
+sub-stroke0026,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,29.536,9.664
+sub-stroke0026,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,29.536,14.056000000000001
+sub-stroke0026,U_base_raw,U-Net (raw),unet,0.00764525993883792,29.536,12.32
+sub-stroke0026,U_base_smoothed,U-Net (smoothed),unet,0.026376146788990827,29.536,12.32
+sub-stroke0026,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,29.536,86.136
+sub-stroke0026,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,29.536,28.616
+sub-stroke0026,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,29.536,26.608
+sub-stroke0028,B_natural_scoresum,"B  tree, natural sampling",tree,0.22428748451053285,14.608,24.128
+sub-stroke0028,C_noslice_scoresum,"C  tree, no slice position",tree,0.20865497076023393,14.608,19.592
+sub-stroke0028,D_noslice_smoothed,D  tree reference (smoothed),tree,0.28678362573099414,14.608,19.592
+sub-stroke0028,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.28153310104529616,14.608,19.832
+sub-stroke0028,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2904594943716553,14.608,28.744
+sub-stroke0028,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.3364262196947022,14.608,12.120000000000001
+sub-stroke0028,H_both_broadcast,H  tree + both,tree-clin,0.2185121532040265,14.608,17.976
+sub-stroke0028,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.2679087696755541,14.608,10.296
+sub-stroke0028,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.26083916083916087,14.608,8.272
+sub-stroke0028,J_D_amount_both,"J  D, amount + both",tree-amount,0.25469571750563486,14.608,6.688
+sub-stroke0028,U_base_raw,U-Net (raw),unet,0.18973326623049824,14.608,17.184
+sub-stroke0028,U_base_smoothed,U-Net (smoothed),unet,0.25314544539506795,14.608,17.184
+sub-stroke0028,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.20738349808351825,14.608,25.048000000000002
+sub-stroke0028,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.2544394381129075,14.608,15.576
+sub-stroke0028,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,14.608,6.6080000000000005
+sub-stroke0030,B_natural_scoresum,"B  tree, natural sampling",tree,0.31111979675591167,13.976,26.96
+sub-stroke0030,C_noslice_scoresum,"C  tree, no slice position",tree,0.31522812561722297,13.976,26.528000000000002
+sub-stroke0030,D_noslice_smoothed,D  tree reference (smoothed),tree,0.4080584633616433,13.976,26.528000000000002
+sub-stroke0030,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.4010152284263959,13.976,27.0
+sub-stroke0030,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2561477967794283,13.976,50.112
+sub-stroke0030,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.4362068965517241,13.976,23.144000000000002
+sub-stroke0030,H_both_broadcast,H  tree + both,tree-clin,0.17421064252594393,13.976,58.488
+sub-stroke0030,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.4572072072072072,13.976,14.44
+sub-stroke0030,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4592711682743837,13.976,15.88
+sub-stroke0030,J_D_amount_both,"J  D, amount + both",tree-amount,0.4496665608129565,13.976,11.216000000000001
+sub-stroke0030,U_base_raw,U-Net (raw),unet,0.223967684021544,13.976,21.672
+sub-stroke0030,U_base_smoothed,U-Net (smoothed),unet,0.2069120287253142,13.976,21.672
+sub-stroke0030,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.22953100158982512,13.976,66.536
+sub-stroke0030,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.20545454545454545,13.976,82.824
+sub-stroke0030,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.22662266226622663,13.976,15.112
+sub-stroke0033,B_natural_scoresum,"B  tree, natural sampling",tree,0.05146454968519026,5.672,23.552
+sub-stroke0033,C_noslice_scoresum,"C  tree, no slice position",tree,0.04986449864498645,5.672,23.848
+sub-stroke0033,D_noslice_smoothed,D  tree reference (smoothed),tree,0.08997289972899729,5.672,23.848
+sub-stroke0033,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.09209157127991675,5.672,25.080000000000002
+sub-stroke0033,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.054249547920433995,5.672,3.176
+sub-stroke0033,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.015985790408525755,5.672,12.344
+sub-stroke0033,H_both_broadcast,H  tree + both,tree-clin,0.11317829457364341,5.672,4.648
+sub-stroke0033,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0688497061293031,5.672,13.384
+sub-stroke0033,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0865966252785737,5.672,19.456
+sub-stroke0033,J_D_amount_both,"J  D, amount + both",tree-amount,0.0761300555114988,5.672,14.504
+sub-stroke0033,U_base_raw,U-Net (raw),unet,0.008948545861297539,5.672,15.784
+sub-stroke0033,U_base_smoothed,U-Net (smoothed),unet,0.01715137956748695,5.672,15.784
+sub-stroke0033,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.050622475059774096,5.672,91.36
+sub-stroke0033,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.03885066774585188,5.672,14.096
+sub-stroke0033,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0058927519151443725,5.672,21.48
+sub-stroke0036,B_natural_scoresum,"B  tree, natural sampling",tree,0.03690036900369004,6.296,21.888
+sub-stroke0036,C_noslice_scoresum,"C  tree, no slice position",tree,0.04822271936365896,6.296,25.888
+sub-stroke0036,D_noslice_smoothed,D  tree reference (smoothed),tree,0.04325130499627144,6.296,25.888
+sub-stroke0036,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.04216719784260848,6.296,26.336000000000002
+sub-stroke0036,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0345679012345679,6.296,16.384
+sub-stroke0036,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.04072096128170895,6.296,17.672
+sub-stroke0036,H_both_broadcast,H  tree + both,tree-clin,0.026538886841135274,6.296,15.408
+sub-stroke0036,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.029874213836477988,6.296,14.056000000000001
+sub-stroke0036,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.030087094220110848,6.296,13.912
+sub-stroke0036,J_D_amount_both,"J  D, amount + both",tree-amount,0.0031529164477141357,6.296,8.928
+sub-stroke0036,U_base_raw,U-Net (raw),unet,0.028428533824690707,6.296,24.096
+sub-stroke0036,U_base_smoothed,U-Net (smoothed),unet,0.021058173203474598,6.296,24.096
+sub-stroke0036,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.00045248868778280545,6.296,29.064
+sub-stroke0036,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.03922530031870557,6.296,26.336000000000002
+sub-stroke0036,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,6.296,5.792
+sub-stroke0037,B_natural_scoresum,"B  tree, natural sampling",tree,0.17027677496991575,22.04,31.144000000000002
+sub-stroke0037,C_noslice_scoresum,"C  tree, no slice position",tree,0.13570541994207697,22.04,35.968
+sub-stroke0037,D_noslice_smoothed,D  tree reference (smoothed),tree,0.18204385601985934,22.04,35.968
+sub-stroke0037,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.1910439851616322,22.04,38.344
+sub-stroke0037,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.1540112691172525,22.04,7.776
+sub-stroke0037,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.07405177603853101,22.04,31.112000000000002
+sub-stroke0037,H_both_broadcast,H  tree + both,tree-clin,0.13004750593824227,22.04,4.904
+sub-stroke0037,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.17441620169456498,22.04,16.672
+sub-stroke0037,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.17444717444717445,22.04,17.032
+sub-stroke0037,J_D_amount_both,"J  D, amount + both",tree-amount,0.15614923998157532,22.04,12.696
+sub-stroke0037,U_base_raw,U-Net (raw),unet,0.001646542261251372,22.04,7.112
+sub-stroke0037,U_base_smoothed,U-Net (smoothed),unet,0.0,22.04,7.112
+sub-stroke0037,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.5343316289262235,22.04,21.768
+sub-stroke0037,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.24156579963945404,22.04,9.024000000000001
+sub-stroke0037,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.19074960127591706,22.04,3.04
+sub-stroke0038,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,1.488,7.232
+sub-stroke0038,C_noslice_scoresum,"C  tree, no slice position",tree,0.0016142050040355124,1.488,8.424
+sub-stroke0038,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,1.488,8.424
+sub-stroke0038,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,1.488,8.232
+sub-stroke0038,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,1.488,2.056
+sub-stroke0038,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,1.488,5.488
+sub-stroke0038,H_both_broadcast,H  tree + both,tree-clin,0.0,1.488,1.352
+sub-stroke0038,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,1.488,3.504
+sub-stroke0038,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,1.488,2.52
+sub-stroke0038,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,1.488,2.192
+sub-stroke0038,U_base_raw,U-Net (raw),unet,0.0,1.488,29.344
+sub-stroke0038,U_base_smoothed,U-Net (smoothed),unet,0.0,1.488,29.344
+sub-stroke0038,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,1.488,14.288
+sub-stroke0038,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,1.488,4.856
+sub-stroke0038,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,1.488,12.824
+sub-stroke0045,B_natural_scoresum,"B  tree, natural sampling",tree,0.024588148512417016,14.36,18.176000000000002
+sub-stroke0045,C_noslice_scoresum,"C  tree, no slice position",tree,0.026647286821705425,14.36,18.664
+sub-stroke0045,D_noslice_smoothed,D  tree reference (smoothed),tree,0.00872093023255814,14.36,18.664
+sub-stroke0045,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.008190797398217297,14.36,18.848
+sub-stroke0045,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.014281790716836034,14.36,14.768
+sub-stroke0045,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.009316008825692572,14.36,18.272000000000002
+sub-stroke0045,H_both_broadcast,H  tree + both,tree-clin,0.015868172108635947,14.36,11.856
+sub-stroke0045,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.00245398773006135,14.36,11.72
+sub-stroke0045,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.005819028222286878,14.36,13.136000000000001
+sub-stroke0045,J_D_amount_both,"J  D, amount + both",tree-amount,0.002449479485609308,14.36,11.768
+sub-stroke0045,U_base_raw,U-Net (raw),unet,0.03595890410958904,14.36,13.672
+sub-stroke0045,U_base_smoothed,U-Net (smoothed),unet,0.03824200913242009,14.36,13.672
+sub-stroke0045,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.11269472986410341,14.36,33.912
+sub-stroke0045,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.06431273644388398,14.36,11.016
+sub-stroke0045,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.013305613305613306,14.36,4.88
+sub-stroke0047,B_natural_scoresum,"B  tree, natural sampling",tree,0.3126897389192471,5.672,20.68
+sub-stroke0047,C_noslice_scoresum,"C  tree, no slice position",tree,0.3085646075798269,5.672,21.136
+sub-stroke0047,D_noslice_smoothed,D  tree reference (smoothed),tree,0.366457773798866,5.672,21.136
+sub-stroke0047,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.35708104989904815,5.672,22.064
+sub-stroke0047,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3419607843137255,5.672,24.928
+sub-stroke0047,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.348559790514984,5.672,21.824
+sub-stroke0047,H_both_broadcast,H  tree + both,tree-clin,0.3352747531020511,5.672,25.92
+sub-stroke0047,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.4701959149645686,5.672,13.52
+sub-stroke0047,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4090133151246159,5.672,17.76
+sub-stroke0047,J_D_amount_both,"J  D, amount + both",tree-amount,0.3466444814198558,5.672,23.176000000000002
+sub-stroke0047,U_base_raw,U-Net (raw),unet,0.267706836378567,5.672,33.296
+sub-stroke0047,U_base_smoothed,U-Net (smoothed),unet,0.27058098952987064,5.672,33.296
+sub-stroke0047,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.1350103173823327,5.672,75.744
+sub-stroke0047,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.432189804424495,5.672,19.28
+sub-stroke0047,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.3240443896424168,5.672,26.768
+sub-stroke0048,B_natural_scoresum,"B  tree, natural sampling",tree,0.00558659217877095,1.408,21.504
+sub-stroke0048,C_noslice_scoresum,"C  tree, no slice position",tree,0.0068096697310180455,1.408,22.088
+sub-stroke0048,D_noslice_smoothed,D  tree reference (smoothed),tree,0.002723867892407218,1.408,22.088
+sub-stroke0048,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.002058319039451115,1.408,21.912
+sub-stroke0048,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,1.408,6.792
+sub-stroke0048,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0018058690744920992,1.408,16.312
+sub-stroke0048,H_both_broadcast,H  tree + both,tree-clin,0.0,1.408,7.904
+sub-stroke0048,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0012135922330097086,1.408,11.776
+sub-stroke0048,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0021953896816684962,1.408,5.88
+sub-stroke0048,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,1.408,3.568
+sub-stroke0048,U_base_raw,U-Net (raw),unet,0.014224028448056897,1.408,30.088
+sub-stroke0048,U_base_smoothed,U-Net (smoothed),unet,0.014732029464058927,1.408,30.088
+sub-stroke0048,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.012872774082814847,1.408,35.88
+sub-stroke0048,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.020938628158844765,1.408,20.752
+sub-stroke0048,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.004750593824228029,1.408,12.064
+sub-stroke0055,B_natural_scoresum,"B  tree, natural sampling",tree,0.01603053435114504,3.176,17.784
+sub-stroke0055,C_noslice_scoresum,"C  tree, no slice position",tree,0.014745828482731859,3.176,17.44
+sub-stroke0055,D_noslice_smoothed,D  tree reference (smoothed),tree,0.013193636010865347,3.176,17.44
+sub-stroke0055,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.013709063214013708,3.176,17.832
+sub-stroke0055,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.015082956259426848,3.176,28.648
+sub-stroke0055,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.01435670900055218,3.176,11.312
+sub-stroke0055,H_both_broadcast,H  tree + both,tree-clin,0.011166253101736972,3.176,9.72
+sub-stroke0055,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.012141280353200883,3.176,11.32
+sub-stroke0055,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.015562114301046419,3.176,26.64
+sub-stroke0055,J_D_amount_both,"J  D, amount + both",tree-amount,0.012582781456953643,3.176,20.984
+sub-stroke0055,U_base_raw,U-Net (raw),unet,0.013071895424836602,3.176,12.736
+sub-stroke0055,U_base_smoothed,U-Net (smoothed),unet,0.015082956259426848,3.176,12.736
+sub-stroke0055,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.04281960117483382,3.176,100.328
+sub-stroke0055,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.013888888888888888,3.176,12.952
+sub-stroke0055,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.01066447908121411,3.176,16.328
+sub-stroke0057,B_natural_scoresum,"B  tree, natural sampling",tree,0.00975292587776333,0.8240000000000001,23.784
+sub-stroke0057,C_noslice_scoresum,"C  tree, no slice position",tree,0.012004801920768308,0.8240000000000001,25.832
+sub-stroke0057,D_noslice_smoothed,D  tree reference (smoothed),tree,0.009603841536614645,0.8240000000000001,25.832
+sub-stroke0057,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.009572240502542627,0.8240000000000001,25.92
+sub-stroke0057,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.010441767068273093,0.8240000000000001,19.096
+sub-stroke0057,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.010700909577314071,0.8240000000000001,14.128
+sub-stroke0057,H_both_broadcast,H  tree + both,tree-clin,0.0023612750885478157,0.8240000000000001,5.952
+sub-stroke0057,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.015143320713899405,0.8240000000000001,13.968
+sub-stroke0057,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.02220324508966695,0.8240000000000001,8.544
+sub-stroke0057,J_D_amount_both,"J  D, amount + both",tree-amount,0.02727272727272727,0.8240000000000001,6.216
+sub-stroke0057,U_base_raw,U-Net (raw),unet,0.011152416356877323,0.8240000000000001,16.392
+sub-stroke0057,U_base_smoothed,U-Net (smoothed),unet,0.013940520446096654,0.8240000000000001,16.392
+sub-stroke0057,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.006544173168890007,0.8240000000000001,62.744
+sub-stroke0057,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.8240000000000001,2.648
+sub-stroke0057,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.007283321194464676,0.8240000000000001,10.16
+sub-stroke0068,B_natural_scoresum,"B  tree, natural sampling",tree,0.04590017825311943,6.904,29.0
+sub-stroke0068,C_noslice_scoresum,"C  tree, no slice position",tree,0.05554290917368541,6.904,28.240000000000002
+sub-stroke0068,D_noslice_smoothed,D  tree reference (smoothed),tree,0.03960846801730025,6.904,28.240000000000002
+sub-stroke0068,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.03819366434509099,6.904,28.704
+sub-stroke0068,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.04234367306745446,6.904,9.344
+sub-stroke0068,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.03741701870850935,6.904,19.608
+sub-stroke0068,H_both_broadcast,H  tree + both,tree-clin,0.05024576734025123,6.904,7.744
+sub-stroke0068,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.021529324424647365,6.904,14.648
+sub-stroke0068,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.012226184411614875,6.904,8.8
+sub-stroke0068,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,6.904,5.872
+sub-stroke0068,U_base_raw,U-Net (raw),unet,0.014084507042253521,6.904,16.952
+sub-stroke0068,U_base_smoothed,U-Net (smoothed),unet,0.018779342723004695,6.904,16.952
+sub-stroke0068,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.07217114872411719,6.904,86.208
+sub-stroke0068,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0024390243902439024,6.904,6.216
+sub-stroke0068,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.061572292468389224,6.904,22.2
+sub-stroke0070,B_natural_scoresum,"B  tree, natural sampling",tree,0.44708404554277603,211.44,64.696
+sub-stroke0070,C_noslice_scoresum,"C  tree, no slice position",tree,0.4569221456778024,211.44,66.104
+sub-stroke0070,D_noslice_smoothed,D  tree reference (smoothed),tree,0.47312137895252643,211.44,66.104
+sub-stroke0070,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.4663734228498669,211.44,65.008
+sub-stroke0070,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.6440142812037014,211.44,117.944
+sub-stroke0070,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.410815682739973,211.44,54.84
+sub-stroke0070,H_both_broadcast,H  tree + both,tree-clin,0.5480049026283536,211.44,82.28
+sub-stroke0070,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.19669782356553184,211.44,23.072
+sub-stroke0070,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.24908934366514338,211.44,30.144000000000002
+sub-stroke0070,J_D_amount_both,"J  D, amount + both",tree-amount,0.1845593790782334,211.44,21.504
+sub-stroke0070,U_base_raw,U-Net (raw),unet,0.4034873484224576,211.44,70.264
+sub-stroke0070,U_base_smoothed,U-Net (smoothed),unet,0.3977508306591316,211.44,70.264
+sub-stroke0070,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6565969369483242,211.44,168.312
+sub-stroke0070,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.5627219086055838,211.44,101.752
+sub-stroke0070,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6013065197899321,211.44,100.84
+sub-stroke0071,B_natural_scoresum,"B  tree, natural sampling",tree,0.26263075895837973,7.296,28.648
+sub-stroke0071,C_noslice_scoresum,"C  tree, no slice position",tree,0.2691231343283582,7.296,27.008
+sub-stroke0071,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2849813432835821,7.296,27.008
+sub-stroke0071,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.2809457579972184,7.296,27.216
+sub-stroke0071,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2931596091205212,7.296,7.44
+sub-stroke0071,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.24447077409162718,7.296,33.216
+sub-stroke0071,H_both_broadcast,H  tree + both,tree-clin,0.3233119763430261,7.296,8.936
+sub-stroke0071,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.3351317042208823,7.296,17.912
+sub-stroke0071,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.3189728958630528,7.296,20.744
+sub-stroke0071,J_D_amount_both,"J  D, amount + both",tree-amount,0.29169675090252706,7.296,25.944
+sub-stroke0071,U_base_raw,U-Net (raw),unet,0.2827558741537236,7.296,32.88
+sub-stroke0071,U_base_smoothed,U-Net (smoothed),unet,0.28594185583432896,7.296,32.88
+sub-stroke0071,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.2318840579710145,7.296,52.872
+sub-stroke0071,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.3552417164584465,7.296,22.16
+sub-stroke0071,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2595903165735568,7.296,35.664
+sub-stroke0074,B_natural_scoresum,"B  tree, natural sampling",tree,0.022126613398893668,3.024,9.992
+sub-stroke0074,C_noslice_scoresum,"C  tree, no slice position",tree,0.017927170868347338,3.024,11.256
+sub-stroke0074,D_noslice_smoothed,D  tree reference (smoothed),tree,0.010084033613445379,3.024,11.256
+sub-stroke0074,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.015783540022547914,3.024,11.168000000000001
+sub-stroke0074,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,3.024,3.928
+sub-stroke0074,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0248790601243953,3.024,8.552
+sub-stroke0074,H_both_broadcast,H  tree + both,tree-clin,0.0,3.024,3.544
+sub-stroke0074,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,3.024,5.08
+sub-stroke0074,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0076103500761035,3.024,7.488
+sub-stroke0074,J_D_amount_both,"J  D, amount + both",tree-amount,0.004878048780487805,3.024,6.816
+sub-stroke0074,U_base_raw,U-Net (raw),unet,0.012278630460448641,3.024,64.736
+sub-stroke0074,U_base_smoothed,U-Net (smoothed),unet,0.007792207792207792,3.024,64.736
+sub-stroke0074,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,3.024,36.808
+sub-stroke0074,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0016081479496113642,3.024,26.824
+sub-stroke0074,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,3.024,24.608
+sub-stroke0075,B_natural_scoresum,"B  tree, natural sampling",tree,0.0039177277179236044,2.72,13.616
+sub-stroke0075,C_noslice_scoresum,"C  tree, no slice position",tree,0.02185792349726776,2.72,13.384
+sub-stroke0075,D_noslice_smoothed,D  tree reference (smoothed),tree,0.009935419771485345,2.72,13.384
+sub-stroke0075,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,2.72,13.048
+sub-stroke0075,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,2.72,2.616
+sub-stroke0075,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.033288948069241014,2.72,9.296
+sub-stroke0075,H_both_broadcast,H  tree + both,tree-clin,0.0,2.72,2.2880000000000003
+sub-stroke0075,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,2.72,6.304
+sub-stroke0075,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.005988023952095809,2.72,10.64
+sub-stroke0075,J_D_amount_both,"J  D, amount + both",tree-amount,0.00510204081632653,2.72,9.824
+sub-stroke0075,U_base_raw,U-Net (raw),unet,0.025859135760462743,2.72,161.864
+sub-stroke0075,U_base_smoothed,U-Net (smoothed),unet,0.02673406892529043,2.72,161.864
+sub-stroke0075,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.02791361043194784,2.72,154.336
+sub-stroke0075,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.037246581801037244,2.72,65.152
+sub-stroke0075,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.027583138694249807,2.72,141.136
+sub-stroke0077,B_natural_scoresum,"B  tree, natural sampling",tree,0.01613987895090787,5.376,18.416
+sub-stroke0077,C_noslice_scoresum,"C  tree, no slice position",tree,0.05309063329541145,5.376,15.72
+sub-stroke0077,D_noslice_smoothed,D  tree reference (smoothed),tree,0.05536594615092909,5.376,15.72
+sub-stroke0077,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.02717391304347826,5.376,15.232000000000001
+sub-stroke0077,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3119819140919367,5.376,5.24
+sub-stroke0077,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.25958378970427165,5.376,9.232
+sub-stroke0077,H_both_broadcast,H  tree + both,tree-clin,0.2824644549763033,5.376,3.064
+sub-stroke0077,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.031044776119402984,5.376,8.024000000000001
+sub-stroke0077,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.019270474879559532,5.376,6.248
+sub-stroke0077,J_D_amount_both,"J  D, amount + both",tree-amount,0.009181331293037491,5.376,5.08
+sub-stroke0077,U_base_raw,U-Net (raw),unet,0.06503579952267304,5.376,21.44
+sub-stroke0077,U_base_smoothed,U-Net (smoothed),unet,0.08353221957040573,5.376,21.44
+sub-stroke0077,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.076158940397351,5.376,33.28
+sub-stroke0077,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.00517464424320828,5.376,13.176
+sub-stroke0077,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,5.376,20.544
+sub-stroke0078,B_natural_scoresum,"B  tree, natural sampling",tree,0.4044311430741055,110.16,68.936
+sub-stroke0078,C_noslice_scoresum,"C  tree, no slice position",tree,0.4195804195804196,110.16,71.736
+sub-stroke0078,D_noslice_smoothed,D  tree reference (smoothed),tree,0.45212648986233894,110.16,71.736
+sub-stroke0078,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.4607128833820514,110.16,73.208
+sub-stroke0078,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.5884859917557466,110.16,118.848
+sub-stroke0078,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.3234650877473729,110.16,39.816
+sub-stroke0078,H_both_broadcast,H  tree + both,tree-clin,0.6013691416535019,110.16,132.912
+sub-stroke0078,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.22333452508640209,110.16,24.096
+sub-stroke0078,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.30824256218501056,110.16,37.464
+sub-stroke0078,J_D_amount_both,"J  D, amount + both",tree-amount,0.23354564755838642,110.16,25.488
+sub-stroke0078,U_base_raw,U-Net (raw),unet,0.5928070048483971,110.16,110.944
+sub-stroke0078,U_base_smoothed,U-Net (smoothed),unet,0.605687821115855,110.16,110.944
+sub-stroke0078,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6058861164427384,110.16,164.928
+sub-stroke0078,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6135446685878962,110.16,167.44
+sub-stroke0078,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.5973874758941892,110.16,109.70400000000001
+sub-stroke0079,B_natural_scoresum,"B  tree, natural sampling",tree,0.00041126876413736374,4.5680000000000005,34.336
+sub-stroke0079,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,4.5680000000000005,35.24
+sub-stroke0079,D_noslice_smoothed,D  tree reference (smoothed),tree,0.00040192926045016077,4.5680000000000005,35.24
+sub-stroke0079,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0004039587962027873,4.5680000000000005,35.04
+sub-stroke0079,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,4.5680000000000005,26.144000000000002
+sub-stroke0079,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0003808073115003808,4.5680000000000005,37.448
+sub-stroke0079,H_both_broadcast,H  tree + both,tree-clin,0.0,4.5680000000000005,19.664
+sub-stroke0079,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,4.5680000000000005,24.248
+sub-stroke0079,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.00040096230954290296,4.5680000000000005,35.336
+sub-stroke0079,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,4.5680000000000005,29.528000000000002
+sub-stroke0079,U_base_raw,U-Net (raw),unet,0.0,4.5680000000000005,51.72
+sub-stroke0079,U_base_smoothed,U-Net (smoothed),unet,0.0,4.5680000000000005,51.72
+sub-stroke0079,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0007233927118184284,4.5680000000000005,83.904
+sub-stroke0079,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,4.5680000000000005,23.464000000000002
+sub-stroke0079,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,4.5680000000000005,34.480000000000004
+sub-stroke0080,B_natural_scoresum,"B  tree, natural sampling",tree,0.5645554909936084,136.224,139.136
+sub-stroke0080,C_noslice_scoresum,"C  tree, no slice position",tree,0.6132514026182206,136.224,163.216
+sub-stroke0080,D_noslice_smoothed,D  tree reference (smoothed),tree,0.6400748063051028,136.224,163.216
+sub-stroke0080,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.6364641479923415,136.224,160.44
+sub-stroke0080,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.44981314408667095,136.224,75.70400000000001
+sub-stroke0080,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.6513635776140623,136.224,173.256
+sub-stroke0080,H_both_broadcast,H  tree + both,tree-clin,0.4655560890924537,136.224,80.36
+sub-stroke0080,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.5814936293679829,136.224,117.44
+sub-stroke0080,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.6457790641582248,136.224,195.45600000000002
+sub-stroke0080,J_D_amount_both,"J  D, amount + both",tree-amount,0.5991465609642648,136.224,259.35200000000003
+sub-stroke0080,U_base_raw,U-Net (raw),unet,0.6408334944884935,136.224,194.72
+sub-stroke0080,U_base_smoothed,U-Net (smoothed),unet,0.6545155675884742,136.224,194.72
+sub-stroke0080,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6534819609253266,136.224,197.496
+sub-stroke0080,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6386578803487669,136.224,141.784
+sub-stroke0080,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6538053533982978,136.224,188.056
+sub-stroke0081,B_natural_scoresum,"B  tree, natural sampling",tree,0.17218296764596505,25.0,18.024
+sub-stroke0081,C_noslice_scoresum,"C  tree, no slice position",tree,0.16737206617929973,25.0,16.584
+sub-stroke0081,D_noslice_smoothed,D  tree reference (smoothed),tree,0.18276260100038477,25.0,16.584
+sub-stroke0081,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.16507085407889696,25.0,16.776
+sub-stroke0081,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.21325277337559428,25.0,136.536
+sub-stroke0081,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.23452768729641693,25.0,14.296000000000001
+sub-stroke0081,H_both_broadcast,H  tree + both,tree-clin,0.31218741774151093,25.0,66.176
+sub-stroke0081,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.16211414612480568,25.0,11.024000000000001
+sub-stroke0081,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.17147636971978253,25.0,13.256
+sub-stroke0081,J_D_amount_both,"J  D, amount + both",tree-amount,0.15794573643410853,25.0,8.024000000000001
+sub-stroke0081,U_base_raw,U-Net (raw),unet,0.1940797940797941,25.0,37.160000000000004
+sub-stroke0081,U_base_smoothed,U-Net (smoothed),unet,0.19588159588159587,25.0,37.160000000000004
+sub-stroke0081,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.2711541281712861,25.0,84.104
+sub-stroke0081,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.2388230798624379,25.0,16.872
+sub-stroke0081,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.3475609756097561,25.0,22.232
+sub-stroke0082,B_natural_scoresum,"B  tree, natural sampling",tree,0.6427094688568958,118.208,94.616
+sub-stroke0082,C_noslice_scoresum,"C  tree, no slice position",tree,0.6274268578678251,118.208,89.88
+sub-stroke0082,D_noslice_smoothed,D  tree reference (smoothed),tree,0.6800968820883473,118.208,89.88
+sub-stroke0082,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.6811554971189915,118.208,88.664
+sub-stroke0082,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3264400953595387,118.208,26.088
+sub-stroke0082,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.6661279896574014,118.208,79.808
+sub-stroke0082,H_both_broadcast,H  tree + both,tree-clin,0.3707985442089488,118.208,31.264
+sub-stroke0082,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.6280487804878049,118.208,70.72
+sub-stroke0082,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.6394404895716248,118.208,73.96000000000001
+sub-stroke0082,J_D_amount_both,"J  D, amount + both",tree-amount,0.5956223745301791,118.208,62.712
+sub-stroke0082,U_base_raw,U-Net (raw),unet,0.699558214197514,118.208,173.336
+sub-stroke0082,U_base_smoothed,U-Net (smoothed),unet,0.7070768048733639,118.208,173.336
+sub-stroke0082,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6908340537073702,118.208,168.68
+sub-stroke0082,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6486862627474506,118.208,215.192
+sub-stroke0082,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6633833770222681,118.208,183.928
+sub-stroke0083,B_natural_scoresum,"B  tree, natural sampling",tree,0.2740026304252521,10.528,25.968
+sub-stroke0083,C_noslice_scoresum,"C  tree, no slice position",tree,0.23562984101100692,10.528,28.72
+sub-stroke0083,D_noslice_smoothed,D  tree reference (smoothed),tree,0.31553200163065637,10.528,28.72
+sub-stroke0083,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.31047505466110115,10.528,29.72
+sub-stroke0083,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.24473975636766335,10.528,3.92
+sub-stroke0083,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.35117410619843453,10.528,27.288
+sub-stroke0083,H_both_broadcast,H  tree + both,tree-clin,0.27780429594272077,10.528,6.232
+sub-stroke0083,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.391713747645951,10.528,19.208000000000002
+sub-stroke0083,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4165773490532333,10.528,11.864
+sub-stroke0083,J_D_amount_both,"J  D, amount + both",tree-amount,0.41124260355029585,10.528,16.512
+sub-stroke0083,U_base_raw,U-Net (raw),unet,0.19457810116183547,10.528,57.64
+sub-stroke0083,U_base_smoothed,U-Net (smoothed),unet,0.19669052928060088,10.528,57.64
+sub-stroke0083,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.22043506921555703,10.528,50.152
+sub-stroke0083,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.45560087856918735,10.528,14.968
+sub-stroke0083,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.40325865580448067,10.528,20.896
+sub-stroke0084,B_natural_scoresum,"B  tree, natural sampling",tree,0.06916912695065373,1.264,17.704
+sub-stroke0084,C_noslice_scoresum,"C  tree, no slice position",tree,0.07966101694915254,1.264,17.616
+sub-stroke0084,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0940677966101695,1.264,17.616
+sub-stroke0084,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0970873786407767,1.264,17.688
+sub-stroke0084,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.25301204819277107,1.264,2.72
+sub-stroke0084,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.15601882985877605,1.264,10.632
+sub-stroke0084,H_both_broadcast,H  tree + both,tree-clin,0.21809744779582366,1.264,2.184
+sub-stroke0084,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.10499683744465528,1.264,11.384
+sub-stroke0084,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.14376321353065538,1.264,6.304
+sub-stroke0084,J_D_amount_both,"J  D, amount + both",tree-amount,0.14883720930232558,1.264,3.896
+sub-stroke0084,U_base_raw,U-Net (raw),unet,0.06081273088945723,1.264,26.888
+sub-stroke0084,U_base_smoothed,U-Net (smoothed),unet,0.06024438761011651,1.264,26.888
+sub-stroke0084,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.04055944055944056,1.264,55.936
+sub-stroke0084,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.1306122448979592,1.264,12.456
+sub-stroke0084,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.09599395313681028,1.264,19.904
+sub-stroke0086,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,0.32,34.512
+sub-stroke0086,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,0.32,35.12
+sub-stroke0086,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0004514672686230248,0.32,35.12
+sub-stroke0086,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,0.32,35.736000000000004
+sub-stroke0086,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,0.32,8.904
+sub-stroke0086,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.000437636761487965,0.32,36.24
+sub-stroke0086,H_both_broadcast,H  tree + both,tree-clin,0.0,0.32,10.624
+sub-stroke0086,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,0.32,24.152
+sub-stroke0086,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,0.32,22.632
+sub-stroke0086,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,0.32,20.152
+sub-stroke0086,U_base_raw,U-Net (raw),unet,0.00047404598246029864,0.32,67.184
+sub-stroke0086,U_base_smoothed,U-Net (smoothed),unet,0.0,0.32,67.184
+sub-stroke0086,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,0.32,68.008
+sub-stroke0086,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.32,25.256
+sub-stroke0086,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,0.32,24.208000000000002
+sub-stroke0088,B_natural_scoresum,"B  tree, natural sampling",tree,0.052002390914524806,11.816,14.952
+sub-stroke0088,C_noslice_scoresum,"C  tree, no slice position",tree,0.04866310160427807,11.816,18.104
+sub-stroke0088,D_noslice_smoothed,D  tree reference (smoothed),tree,0.040106951871657755,11.816,18.104
+sub-stroke0088,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.03822341857335128,11.816,17.904
+sub-stroke0088,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.20237607537894306,11.816,7.712
+sub-stroke0088,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.06346214263273642,11.816,13.648
+sub-stroke0088,H_both_broadcast,H  tree + both,tree-clin,0.17680744452397995,11.816,10.536
+sub-stroke0088,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.023633677991137372,11.816,9.848
+sub-stroke0088,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.024610930148389432,11.816,10.288
+sub-stroke0088,J_D_amount_both,"J  D, amount + both",tree-amount,0.02342834830144475,11.816,8.672
+sub-stroke0088,U_base_raw,U-Net (raw),unet,0.08110300081103,11.816,7.912
+sub-stroke0088,U_base_smoothed,U-Net (smoothed),unet,0.05677210056772101,11.816,7.912
+sub-stroke0088,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.21028496560759907,11.816,12.608
+sub-stroke0088,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.1746788990825688,11.816,9.984
+sub-stroke0088,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.22209567198177677,11.816,16.28
+sub-stroke0089,B_natural_scoresum,"B  tree, natural sampling",tree,0.155649888821508,19.976,19.6
+sub-stroke0089,C_noslice_scoresum,"C  tree, no slice position",tree,0.17099056603773585,19.976,20.728
+sub-stroke0089,D_noslice_smoothed,D  tree reference (smoothed),tree,0.17885220125786164,19.976,20.728
+sub-stroke0089,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.17552144824872098,19.976,20.68
+sub-stroke0089,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.05731225296442688,19.976,4.312
+sub-stroke0089,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.20036895132680574,19.976,36.4
+sub-stroke0089,H_both_broadcast,H  tree + both,tree-clin,0.32920641363913133,19.976,19.44
+sub-stroke0089,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.13599595551061677,19.976,11.672
+sub-stroke0089,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.11941933716789921,19.976,9.232
+sub-stroke0089,J_D_amount_both,"J  D, amount + both",tree-amount,0.1625222024866785,19.976,16.056
+sub-stroke0089,U_base_raw,U-Net (raw),unet,0.11677218370013064,19.976,59.632
+sub-stroke0089,U_base_smoothed,U-Net (smoothed),unet,0.11516430509496534,19.976,59.632
+sub-stroke0089,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.11059223094884313,19.976,55.4
+sub-stroke0089,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.10406558474150912,19.976,27.84
+sub-stroke0089,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.1460599680274496,19.976,185.20000000000002
+sub-stroke0090,B_natural_scoresum,"B  tree, natural sampling",tree,0.13883191190758934,45.416000000000004,28.688
+sub-stroke0090,C_noslice_scoresum,"C  tree, no slice position",tree,0.14997367035281728,45.416000000000004,30.544
+sub-stroke0090,D_noslice_smoothed,D  tree reference (smoothed),tree,0.1434439178515008,45.416000000000004,30.544
+sub-stroke0090,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.15514658677509094,45.416000000000004,29.352
+sub-stroke0090,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2291639322745767,45.416000000000004,15.536
+sub-stroke0090,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.15646656090840777,45.416000000000004,50.4
+sub-stroke0090,H_both_broadcast,H  tree + both,tree-clin,0.17511520737327188,45.416000000000004,10.136000000000001
+sub-stroke0090,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.10894167392115409,45.416000000000004,18.912
+sub-stroke0090,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.10001292156609382,45.416000000000004,16.496
+sub-stroke0090,J_D_amount_both,"J  D, amount + both",tree-amount,0.12176165803108809,45.416000000000004,22.52
+sub-stroke0090,U_base_raw,U-Net (raw),unet,0.1914019440825734,45.416000000000004,34.416000000000004
+sub-stroke0090,U_base_smoothed,U-Net (smoothed),unet,0.2104419280489027,45.416000000000004,34.416000000000004
+sub-stroke0090,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.1674927715819909,45.416000000000004,32.056
+sub-stroke0090,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.2877483063497531,45.416000000000004,24.256
+sub-stroke0090,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.20891632035802984,45.416000000000004,279.92
+sub-stroke0092,B_natural_scoresum,"B  tree, natural sampling",tree,0.0440251572327044,1.416,8.76
+sub-stroke0092,C_noslice_scoresum,"C  tree, no slice position",tree,0.031650339110776186,1.416,9.200000000000001
+sub-stroke0092,D_noslice_smoothed,D  tree reference (smoothed),tree,0.019593067068575734,1.416,9.200000000000001
+sub-stroke0092,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.023059185242121444,1.416,8.992
+sub-stroke0092,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.012875536480686695,1.416,6.04
+sub-stroke0092,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.012371134020618556,1.416,6.344
+sub-stroke0092,H_both_broadcast,H  tree + both,tree-clin,0.0223463687150838,1.416,5.744
+sub-stroke0092,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.02040816326530612,1.416,4.072
+sub-stroke0092,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.01834862385321101,1.416,4.688
+sub-stroke0092,J_D_amount_both,"J  D, amount + both",tree-amount,0.020086083213773313,1.416,4.16
+sub-stroke0092,U_base_raw,U-Net (raw),unet,0.0,1.416,5.248
+sub-stroke0092,U_base_smoothed,U-Net (smoothed),unet,0.0,1.416,5.248
+sub-stroke0092,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,1.416,6.152
+sub-stroke0092,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,1.416,4.104
+sub-stroke0092,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.008583690987124463,1.416,15.36
+sub-stroke0093,B_natural_scoresum,"B  tree, natural sampling",tree,0.020202020202020204,19.44,20.16
+sub-stroke0093,C_noslice_scoresum,"C  tree, no slice position",tree,0.015335463258785943,19.44,18.12
+sub-stroke0093,D_noslice_smoothed,D  tree reference (smoothed),tree,0.004259850905218318,19.44,18.12
+sub-stroke0093,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.004710920770877944,19.44,17.92
+sub-stroke0093,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.09508106622698544,19.44,9.672
+sub-stroke0093,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.003433897473632573,19.44,13.176
+sub-stroke0093,H_both_broadcast,H  tree + both,tree-clin,0.07164508128961146,19.44,9.592
+sub-stroke0093,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.002184002184002184,19.44,9.864
+sub-stroke0093,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0033589251439539347,19.44,13.904
+sub-stroke0093,J_D_amount_both,"J  D, amount + both",tree-amount,0.002230275996654586,19.44,9.256
+sub-stroke0093,U_base_raw,U-Net (raw),unet,0.0009398496240601503,19.44,14.608
+sub-stroke0093,U_base_smoothed,U-Net (smoothed),unet,0.006109022556390977,19.44,14.608
+sub-stroke0093,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0005300821627352239,19.44,40.928000000000004
+sub-stroke0093,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,19.44,2.6
+sub-stroke0093,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.07935008501794823,19.44,22.904
+sub-stroke0094,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,0.112,26.072
+sub-stroke0094,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,0.112,28.2
+sub-stroke0094,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,0.112,28.2
+sub-stroke0094,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,0.112,28.512
+sub-stroke0094,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,0.112,5.448
+sub-stroke0094,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,0.112,24.872
+sub-stroke0094,H_both_broadcast,H  tree + both,tree-clin,0.0,0.112,5.5200000000000005
+sub-stroke0094,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,0.112,18.816
+sub-stroke0094,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,0.112,10.656
+sub-stroke0094,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,0.112,8.64
+sub-stroke0094,U_base_raw,U-Net (raw),unet,0.0,0.112,34.328
+sub-stroke0094,U_base_smoothed,U-Net (smoothed),unet,0.0,0.112,34.328
+sub-stroke0094,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,0.112,55.336
+sub-stroke0094,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.112,13.992
+sub-stroke0094,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,0.112,16.952
+sub-stroke0095,B_natural_scoresum,"B  tree, natural sampling",tree,0.48838373723212497,117.44800000000001,42.328
+sub-stroke0095,C_noslice_scoresum,"C  tree, no slice position",tree,0.5188284518828452,117.44800000000001,46.984
+sub-stroke0095,D_noslice_smoothed,D  tree reference (smoothed),tree,0.541500437870974,117.44800000000001,46.984
+sub-stroke0095,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.536845191555903,117.44800000000001,46.264
+sub-stroke0095,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.11314945477870429,117.44800000000001,7.272
+sub-stroke0095,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.46371699776959385,117.44800000000001,36.784
+sub-stroke0095,H_both_broadcast,H  tree + both,tree-clin,0.2281614349775785,117.44800000000001,16.352
+sub-stroke0095,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.3649142224681793,117.44800000000001,27.112000000000002
+sub-stroke0095,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.3050457396007134,117.44800000000001,21.6
+sub-stroke0095,J_D_amount_both,"J  D, amount + both",tree-amount,0.2639150943396226,117.44800000000001,18.232
+sub-stroke0095,U_base_raw,U-Net (raw),unet,0.5708134847929645,117.44800000000001,57.208
+sub-stroke0095,U_base_smoothed,U-Net (smoothed),unet,0.5712715280322462,117.44800000000001,57.208
+sub-stroke0095,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6766321913380737,117.44800000000001,80.568
+sub-stroke0095,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6684313961416597,117.44800000000001,82.016
+sub-stroke0095,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6253768844221106,117.44800000000001,73.592
+sub-stroke0096,B_natural_scoresum,"B  tree, natural sampling",tree,0.528115400026713,76.264,43.528
+sub-stroke0096,C_noslice_scoresum,"C  tree, no slice position",tree,0.5594748707068028,76.264,44.392
+sub-stroke0096,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5466118551916191,76.264,44.392
+sub-stroke0096,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5514000132388959,76.264,44.592
+sub-stroke0096,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.6112257531985142,76.264,78.808
+sub-stroke0096,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.5137717035074263,76.264,38.464
+sub-stroke0096,H_both_broadcast,H  tree + both,tree-clin,0.5847755204414347,76.264,51.32
+sub-stroke0096,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.328866413822166,76.264,18.656
+sub-stroke0096,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.364750081672656,76.264,21.688
+sub-stroke0096,J_D_amount_both,"J  D, amount + both",tree-amount,0.3066884176182708,76.264,16.912
+sub-stroke0096,U_base_raw,U-Net (raw),unet,0.6151718267900841,76.264,74.12
+sub-stroke0096,U_base_smoothed,U-Net (smoothed),unet,0.6215554846260241,76.264,74.12
+sub-stroke0096,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6086956521739131,76.264,110.68
+sub-stroke0096,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6231244483671668,76.264,68.76
+sub-stroke0096,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6120187687263271,76.264,65.248
+sub-stroke0098,B_natural_scoresum,"B  tree, natural sampling",tree,0.14390887623281012,101.296,13.888
+sub-stroke0098,C_noslice_scoresum,"C  tree, no slice position",tree,0.13545816733067728,101.296,13.16
+sub-stroke0098,D_noslice_smoothed,D  tree reference (smoothed),tree,0.18103026490529112,101.296,13.16
+sub-stroke0098,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.1807490374518726,101.296,12.984
+sub-stroke0098,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.1647257587642551,101.296,31.288
+sub-stroke0098,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.1613503075382635,101.296,10.56
+sub-stroke0098,H_both_broadcast,H  tree + both,tree-clin,0.16912074042911232,101.296,31.816
+sub-stroke0098,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.1098786570386362,101.296,6.168
+sub-stroke0098,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.19075184342912274,101.296,14.792
+sub-stroke0098,J_D_amount_both,"J  D, amount + both",tree-amount,0.16952515946137492,101.296,11.584
+sub-stroke0098,U_base_raw,U-Net (raw),unet,0.30844785249644596,101.296,84.408
+sub-stroke0098,U_base_smoothed,U-Net (smoothed),unet,0.3175806660061173,101.296,84.408
+sub-stroke0098,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.2839224629418472,101.296,53.056000000000004
+sub-stroke0098,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.15512069704327952,101.296,10.72
+sub-stroke0098,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.23375351854118223,101.296,29.44
+sub-stroke0100,B_natural_scoresum,"B  tree, natural sampling",tree,0.030810448760884127,0.512,11.432
+sub-stroke0100,C_noslice_scoresum,"C  tree, no slice position",tree,0.001440922190201729,0.512,10.592
+sub-stroke0100,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,0.512,10.592
+sub-stroke0100,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,0.512,10.632
+sub-stroke0100,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,0.512,0.6
+sub-stroke0100,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,0.512,10.656
+sub-stroke0100,H_both_broadcast,H  tree + both,tree-clin,0.0,0.512,0.9520000000000001
+sub-stroke0100,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,0.512,6.032
+sub-stroke0100,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,0.512,3.3120000000000003
+sub-stroke0100,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,0.512,2.672
+sub-stroke0100,U_base_raw,U-Net (raw),unet,0.0,0.512,7.88
+sub-stroke0100,U_base_smoothed,U-Net (smoothed),unet,0.0,0.512,7.88
+sub-stroke0100,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,0.512,35.272
+sub-stroke0100,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.512,4.5520000000000005
+sub-stroke0100,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,0.512,3.176
+sub-stroke0102,B_natural_scoresum,"B  tree, natural sampling",tree,0.19242902208201892,4.272,10.944
+sub-stroke0102,C_noslice_scoresum,"C  tree, no slice position",tree,0.13552941176470587,4.272,12.728
+sub-stroke0102,D_noslice_smoothed,D  tree reference (smoothed),tree,0.12705882352941175,4.272,12.728
+sub-stroke0102,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.19206880076445293,4.272,12.472
+sub-stroke0102,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,4.272,0.624
+sub-stroke0102,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.2857142857142857,4.272,7.32
+sub-stroke0102,H_both_broadcast,H  tree + both,tree-clin,0.0,4.272,0.528
+sub-stroke0102,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.09992429977289932,4.272,6.296
+sub-stroke0102,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.05909090909090909,4.272,2.7680000000000002
+sub-stroke0102,J_D_amount_both,"J  D, amount + both",tree-amount,0.04681404421326398,4.272,1.8800000000000001
+sub-stroke0102,U_base_raw,U-Net (raw),unet,0.10589318600368323,4.272,13.104000000000001
+sub-stroke0102,U_base_smoothed,U-Net (smoothed),unet,0.09668508287292818,4.272,13.104000000000001
+sub-stroke0102,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.07805837979665464,4.272,20.12
+sub-stroke0102,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.15584415584415584,4.272,3.12
+sub-stroke0102,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,4.272,3.2880000000000003
+sub-stroke0104,B_natural_scoresum,"B  tree, natural sampling",tree,0.1930475869051637,14.696,32.712
+sub-stroke0104,C_noslice_scoresum,"C  tree, no slice position",tree,0.19424232837709585,14.696,35.88
+sub-stroke0104,D_noslice_smoothed,D  tree reference (smoothed),tree,0.21290730781398293,14.696,35.88
+sub-stroke0104,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.22429906542056074,14.696,36.664
+sub-stroke0104,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.20730938878386893,14.696,10.696
+sub-stroke0104,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.21536278162142983,14.696,30.400000000000002
+sub-stroke0104,H_both_broadcast,H  tree + both,tree-clin,0.12885348112227227,14.696,8.4
+sub-stroke0104,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.2010096374483708,14.696,20.168
+sub-stroke0104,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.16930022573363432,14.696,13.656
+sub-stroke0104,J_D_amount_both,"J  D, amount + both",tree-amount,0.1349862258953168,14.696,8.536
+sub-stroke0104,U_base_raw,U-Net (raw),unet,0.22658563191522518,14.696,36.64
+sub-stroke0104,U_base_smoothed,U-Net (smoothed),unet,0.21661212404550412,14.696,36.64
+sub-stroke0104,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.1690694626474443,14.696,46.344
+sub-stroke0104,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.18595393801535398,14.696,41.576
+sub-stroke0104,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.16928966397277753,14.696,22.92
+sub-stroke0105,B_natural_scoresum,"B  tree, natural sampling",tree,0.007263922518159807,13.68,12.752
+sub-stroke0105,C_noslice_scoresum,"C  tree, no slice position",tree,0.08459051724137931,13.68,16.016000000000002
+sub-stroke0105,D_noslice_smoothed,D  tree reference (smoothed),tree,0.02478448275862069,13.68,16.016000000000002
+sub-stroke0105,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.01926252063841497,13.68,15.392
+sub-stroke0105,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.12444444444444444,13.68,6.12
+sub-stroke0105,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.04021033096195484,13.68,12.184000000000001
+sub-stroke0105,H_both_broadcast,H  tree + both,tree-clin,0.06169078446306169,13.68,7.328
+sub-stroke0105,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0029250457038391227,13.68,8.2
+sub-stroke0105,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,13.68,4.696
+sub-stroke0105,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,13.68,3.192
+sub-stroke0105,U_base_raw,U-Net (raw),unet,0.005883926183471516,13.68,16.232
+sub-stroke0105,U_base_smoothed,U-Net (smoothed),unet,0.0021396095212623694,13.68,16.232
+sub-stroke0105,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,13.68,22.768
+sub-stroke0105,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,13.68,27.448
+sub-stroke0105,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,13.68,4.136
+sub-stroke0106,B_natural_scoresum,"B  tree, natural sampling",tree,0.03944174757281554,3.64,22.728
+sub-stroke0106,C_noslice_scoresum,"C  tree, no slice position",tree,0.030944625407166124,3.64,25.832
+sub-stroke0106,D_noslice_smoothed,D  tree reference (smoothed),tree,0.03257328990228013,3.64,25.832
+sub-stroke0106,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.03333333333333333,3.64,28.04
+sub-stroke0106,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.06111111111111111,3.64,10.76
+sub-stroke0106,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.038041783598378544,3.64,22.016000000000002
+sub-stroke0106,H_both_broadcast,H  tree + both,tree-clin,0.0639269406392694,3.64,8.624
+sub-stroke0106,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.03948896631823461,3.64,17.024
+sub-stroke0106,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.03915547024952015,3.64,17.2
+sub-stroke0106,J_D_amount_both,"J  D, amount + both",tree-amount,0.04308797127468582,3.64,14.184000000000001
+sub-stroke0106,U_base_raw,U-Net (raw),unet,0.029320302087960905,3.64,32.376
+sub-stroke0106,U_base_smoothed,U-Net (smoothed),unet,0.030208796090626388,3.64,32.376
+sub-stroke0106,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.052146008824709184,3.64,76.136
+sub-stroke0106,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.04016337644656229,3.64,19.864
+sub-stroke0106,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.02383419689119171,3.64,58.120000000000005
+sub-stroke0107,B_natural_scoresum,"B  tree, natural sampling",tree,0.18335005015045136,99.976,19.664
+sub-stroke0107,C_noslice_scoresum,"C  tree, no slice position",tree,0.18934753661784287,99.976,20.184
+sub-stroke0107,D_noslice_smoothed,D  tree reference (smoothed),tree,0.23382157123834887,99.976,20.184
+sub-stroke0107,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.23895275433583626,99.976,20.416
+sub-stroke0107,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.10613744946710768,99.976,8.864
+sub-stroke0107,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.18104588816934755,99.976,14.912
+sub-stroke0107,H_both_broadcast,H  tree + both,tree-clin,0.0994810971089696,99.976,7.944
+sub-stroke0107,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.15112517075275,99.976,11.296
+sub-stroke0107,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.18453586645246908,99.976,14.56
+sub-stroke0107,J_D_amount_both,"J  D, amount + both",tree-amount,0.14668302894679852,99.976,10.848
+sub-stroke0107,U_base_raw,U-Net (raw),unet,0.04035237283319125,99.976,12.632
+sub-stroke0107,U_base_smoothed,U-Net (smoothed),unet,0.048735436203466896,99.976,12.632
+sub-stroke0107,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.04398625429553265,99.976,16.424
+sub-stroke0107,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.10898142028346919,99.976,8.96
+sub-stroke0107,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.3460156294563915,99.976,40.272
+sub-stroke0109,B_natural_scoresum,"B  tree, natural sampling",tree,0.020807324178110695,1.24,17.984
+sub-stroke0109,C_noslice_scoresum,"C  tree, no slice position",tree,0.0141287284144427,1.24,19.144000000000002
+sub-stroke0109,D_noslice_smoothed,D  tree reference (smoothed),tree,0.02040816326530612,1.24,19.144000000000002
+sub-stroke0109,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.019833399444664817,1.24,18.928
+sub-stroke0109,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,1.24,9.616
+sub-stroke0109,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.019952494061757718,1.24,15.6
+sub-stroke0109,H_both_broadcast,H  tree + both,tree-clin,0.001336898395721925,1.24,10.728
+sub-stroke0109,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.013550135501355014,1.24,10.568
+sub-stroke0109,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.020390824129141887,1.24,17.592
+sub-stroke0109,J_D_amount_both,"J  D, amount + both",tree-amount,0.014634146341463415,1.24,11.88
+sub-stroke0109,U_base_raw,U-Net (raw),unet,0.0024154589371980675,1.24,31.88
+sub-stroke0109,U_base_smoothed,U-Net (smoothed),unet,0.0,1.24,31.88
+sub-stroke0109,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,1.24,39.0
+sub-stroke0109,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,1.24,10.224
+sub-stroke0109,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.06828995242093479,1.24,27.344
+sub-stroke0111,B_natural_scoresum,"B  tree, natural sampling",tree,0.12715913267181184,20.912,44.392
+sub-stroke0111,C_noslice_scoresum,"C  tree, no slice position",tree,0.11853573503776874,20.912,47.928000000000004
+sub-stroke0111,D_noslice_smoothed,D  tree reference (smoothed),tree,0.12109238814642649,20.912,47.928000000000004
+sub-stroke0111,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.12322830033969778,20.912,47.384
+sub-stroke0111,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.10789632308619651,20.912,5.632
+sub-stroke0111,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.13768513439385627,20.912,37.424
+sub-stroke0111,H_both_broadcast,H  tree + both,tree-clin,0.11165467625899281,20.912,6.888
+sub-stroke0111,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.1508154367834652,20.912,28.632
+sub-stroke0111,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.16198704103671707,20.912,23.536
+sub-stroke0111,J_D_amount_both,"J  D, amount + both",tree-amount,0.17060316220964278,20.912,20.072
+sub-stroke0111,U_base_raw,U-Net (raw),unet,0.0781879031866906,20.912,144.024
+sub-stroke0111,U_base_smoothed,U-Net (smoothed),unet,0.07682980064994907,20.912,144.024
+sub-stroke0111,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.12397894354692322,20.912,67.232
+sub-stroke0111,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.12246479782973776,20.912,41.016
+sub-stroke0111,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.11456216739235607,20.912,61.768
+sub-stroke0112,B_natural_scoresum,"B  tree, natural sampling",tree,0.1305749596990865,4.224,25.552
+sub-stroke0112,C_noslice_scoresum,"C  tree, no slice position",tree,0.15397039030955587,4.224,25.496000000000002
+sub-stroke0112,D_noslice_smoothed,D  tree reference (smoothed),tree,0.18142664872139974,4.224,25.496000000000002
+sub-stroke0112,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.18002136752136752,4.224,25.728
+sub-stroke0112,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2760942760942761,4.224,2.904
+sub-stroke0112,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.09207094418362025,4.224,57.120000000000005
+sub-stroke0112,H_both_broadcast,H  tree + both,tree-clin,0.2937365010799136,4.224,3.184
+sub-stroke0112,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.2519893899204244,4.224,13.872
+sub-stroke0112,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.2523574315222272,4.224,13.592
+sub-stroke0112,J_D_amount_both,"J  D, amount + both",tree-amount,0.21323529411764705,4.224,19.712
+sub-stroke0112,U_base_raw,U-Net (raw),unet,0.2468407750631845,4.224,14.768
+sub-stroke0112,U_base_smoothed,U-Net (smoothed),unet,0.2586352148272957,4.224,14.768
+sub-stroke0112,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.09447840049725474,4.224,73.0
+sub-stroke0112,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.23510466988727857,4.224,25.584
+sub-stroke0112,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.16304347826086957,4.224,35.52
+sub-stroke0113,B_natural_scoresum,"B  tree, natural sampling",tree,0.4144788611488662,33.416000000000004,78.416
+sub-stroke0113,C_noslice_scoresum,"C  tree, no slice position",tree,0.40621642913414024,33.416000000000004,78.288
+sub-stroke0113,D_noslice_smoothed,D  tree reference (smoothed),tree,0.45491656520804985,33.416000000000004,78.288
+sub-stroke0113,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.4708780063749638,33.416000000000004,77.016
+sub-stroke0113,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.48006485371066404,33.416000000000004,75.136
+sub-stroke0113,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.4720259128386337,33.416000000000004,75.256
+sub-stroke0113,H_both_broadcast,H  tree + both,tree-clin,0.3984708294088315,33.416000000000004,110.976
+sub-stroke0113,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.5061504720129685,33.416000000000004,50.480000000000004
+sub-stroke0113,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4992384194964609,33.416000000000004,55.872
+sub-stroke0113,J_D_amount_both,"J  D, amount + both",tree-amount,0.509367681498829,33.416000000000004,48.568
+sub-stroke0113,U_base_raw,U-Net (raw),unet,0.21225247524752475,33.416000000000004,251.0
+sub-stroke0113,U_base_smoothed,U-Net (smoothed),unet,0.21349009900990099,33.416000000000004,251.0
+sub-stroke0113,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.20560491389711527,33.416000000000004,258.32800000000003
+sub-stroke0113,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.31388750170245605,33.416000000000004,142.8
+sub-stroke0113,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2525675161658425,33.416000000000004,197.936
+sub-stroke0114,B_natural_scoresum,"B  tree, natural sampling",tree,0.22817507773259985,45.848,21.048000000000002
+sub-stroke0114,C_noslice_scoresum,"C  tree, no slice position",tree,0.20250030944423814,45.848,18.784
+sub-stroke0114,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2386433964599579,45.848,18.784
+sub-stroke0114,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.16580844490216273,45.848,16.296
+sub-stroke0114,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.014722355576892302,45.848,4.144
+sub-stroke0114,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.2207876049063912,45.848,16.112000000000002
+sub-stroke0114,H_both_broadcast,H  tree + both,tree-clin,0.12114571920488339,45.848,5.264
+sub-stroke0114,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.15734702372693216,45.848,11.808
+sub-stroke0114,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.18381859653830673,45.848,13.776
+sub-stroke0114,J_D_amount_both,"J  D, amount + both",tree-amount,0.16655233914117162,45.848,12.464
+sub-stroke0114,U_base_raw,U-Net (raw),unet,0.22064477965099083,45.848,8.248
+sub-stroke0114,U_base_smoothed,U-Net (smoothed),unet,0.24519372966577935,45.848,8.248
+sub-stroke0114,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.44965128124755116,45.848,56.24
+sub-stroke0114,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.2860366006517924,45.848,17.976
+sub-stroke0114,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.13986013986013987,45.848,5.632
+sub-stroke0117,B_natural_scoresum,"B  tree, natural sampling",tree,0.0758542996620353,6.384,14.92
+sub-stroke0117,C_noslice_scoresum,"C  tree, no slice position",tree,0.1582687338501292,6.384,18.384
+sub-stroke0117,D_noslice_smoothed,D  tree reference (smoothed),tree,0.26356589147286824,6.384,18.384
+sub-stroke0117,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.271869918699187,6.384,18.216
+sub-stroke0117,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.12942989214175654,6.384,9.192
+sub-stroke0117,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.24429416737109044,6.384,12.544
+sub-stroke0117,H_both_broadcast,H  tree + both,tree-clin,0.0019212295869356388,6.384,1.944
+sub-stroke0117,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.2845691382765531,6.384,9.584
+sub-stroke0117,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.2713178294573643,6.384,6.0
+sub-stroke0117,J_D_amount_both,"J  D, amount + both",tree-amount,0.25796886582653816,6.384,4.408
+sub-stroke0117,U_base_raw,U-Net (raw),unet,0.09565667011375388,6.384,24.560000000000002
+sub-stroke0117,U_base_smoothed,U-Net (smoothed),unet,0.11530506721820062,6.384,24.560000000000002
+sub-stroke0117,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.06075044669446099,6.384,33.912
+sub-stroke0117,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.3646179401993355,6.384,12.88
+sub-stroke0117,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,6.384,11.736
+sub-stroke0119,B_natural_scoresum,"B  tree, natural sampling",tree,0.0020849622100599426,0.352,30.344
+sub-stroke0119,C_noslice_scoresum,"C  tree, no slice position",tree,0.001889466225791214,0.352,33.52
+sub-stroke0119,D_noslice_smoothed,D  tree reference (smoothed),tree,0.001889466225791214,0.352,33.52
+sub-stroke0119,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0018832391713747645,0.352,33.632
+sub-stroke0119,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.004562303963501569,0.352,27.704
+sub-stroke0119,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0014181044670290711,0.352,33.496
+sub-stroke0119,H_both_broadcast,H  tree + both,tree-clin,0.003902439024390244,0.352,32.448
+sub-stroke0119,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.002751031636863824,0.352,22.912
+sub-stroke0119,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.001604492579221821,0.352,39.536
+sub-stroke0119,J_D_amount_both,"J  D, amount + both",tree-amount,0.0016053941242575051,0.352,49.480000000000004
+sub-stroke0119,U_base_raw,U-Net (raw),unet,0.0028185554903112156,0.352,67.768
+sub-stroke0119,U_base_smoothed,U-Net (smoothed),unet,0.003288314738696418,0.352,67.768
+sub-stroke0119,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0020047613081067535,0.352,63.496
+sub-stroke0119,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.00176444640494045,0.352,17.784
+sub-stroke0119,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.003630496167809601,0.352,39.312
+sub-stroke0133,B_natural_scoresum,"B  tree, natural sampling",tree,0.0741147405984079,20.088,9.056000000000001
+sub-stroke0133,C_noslice_scoresum,"C  tree, no slice position",tree,0.07709880068532267,20.088,7.928
+sub-stroke0133,D_noslice_smoothed,D  tree reference (smoothed),tree,0.05996573386636208,20.088,7.928
+sub-stroke0133,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.06506849315068493,20.088,7.944
+sub-stroke0133,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.14037854889589904,20.088,10.344
+sub-stroke0133,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.023088023088023088,20.088,7.632000000000001
+sub-stroke0133,H_both_broadcast,H  tree + both,tree-clin,0.11641562420219556,20.088,11.248000000000001
+sub-stroke0133,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0274442538593482,20.088,3.232
+sub-stroke0133,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.036769533814839134,20.088,4.28
+sub-stroke0133,J_D_amount_both,"J  D, amount + both",tree-amount,0.041480536056158264,20.088,4.984
+sub-stroke0133,U_base_raw,U-Net (raw),unet,0.2272189349112426,20.088,67.792
+sub-stroke0133,U_base_smoothed,U-Net (smoothed),unet,0.24105598543468365,20.088,67.792
+sub-stroke0133,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.11754943991149219,20.088,37.76
+sub-stroke0133,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0452049007182087,20.088,17.784
+sub-stroke0133,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.08741842464713917,20.088,32.624
+sub-stroke0134,B_natural_scoresum,"B  tree, natural sampling",tree,0.09851632047477744,8.176,18.784
+sub-stroke0134,C_noslice_scoresum,"C  tree, no slice position",tree,0.09894867037724181,8.176,17.696
+sub-stroke0134,D_noslice_smoothed,D  tree reference (smoothed),tree,0.13852813852813853,8.176,17.696
+sub-stroke0134,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.1526813880126183,8.176,17.184
+sub-stroke0134,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.26549491211840887,8.176,9.120000000000001
+sub-stroke0134,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.12086036189825879,8.176,15.256
+sub-stroke0134,H_both_broadcast,H  tree + both,tree-clin,0.12074502247912652,8.176,4.28
+sub-stroke0134,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0986378581493659,8.176,8.856
+sub-stroke0134,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.06625766871165645,8.176,4.864
+sub-stroke0134,J_D_amount_both,"J  D, amount + both",tree-amount,0.07886089813800658,8.176,6.432
+sub-stroke0134,U_base_raw,U-Net (raw),unet,0.16577143915539916,8.176,78.208
+sub-stroke0134,U_base_smoothed,U-Net (smoothed),unet,0.16873495091683646,8.176,78.208
+sub-stroke0134,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.22669826224328593,8.176,32.336
+sub-stroke0134,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.23863247863247863,8.176,15.224
+sub-stroke0134,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.20278833967046894,8.176,29.696
+sub-stroke0136,B_natural_scoresum,"B  tree, natural sampling",tree,0.37998647734956054,5.04,6.792
+sub-stroke0136,C_noslice_scoresum,"C  tree, no slice position",tree,0.4017725258493353,5.04,5.792
+sub-stroke0136,D_noslice_smoothed,D  tree reference (smoothed),tree,0.4948301329394387,5.04,5.792
+sub-stroke0136,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.48840579710144927,5.04,6.0
+sub-stroke0136,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.24731182795698925,5.04,0.912
+sub-stroke0136,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.49504950495049505,5.04,6.272
+sub-stroke0136,H_both_broadcast,H  tree + both,tree-clin,0.3015463917525773,5.04,1.168
+sub-stroke0136,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.41881298992161253,5.04,2.104
+sub-stroke0136,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4953203743700504,5.04,6.072
+sub-stroke0136,J_D_amount_both,"J  D, amount + both",tree-amount,0.45717884130982367,5.04,7.664000000000001
+sub-stroke0136,U_base_raw,U-Net (raw),unet,0.41625207296849087,5.04,4.6080000000000005
+sub-stroke0136,U_base_smoothed,U-Net (smoothed),unet,0.4593698175787728,5.04,4.6080000000000005
+sub-stroke0136,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,5.04,10.16
+sub-stroke0136,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,5.04,1.512
+sub-stroke0136,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2917620137299771,5.04,22.928
+sub-stroke0137,B_natural_scoresum,"B  tree, natural sampling",tree,0.6256793912654262,151.008,99.21600000000001
+sub-stroke0137,C_noslice_scoresum,"C  tree, no slice position",tree,0.6269626079828489,151.008,102.736
+sub-stroke0137,D_noslice_smoothed,D  tree reference (smoothed),tree,0.644302919477899,151.008,102.736
+sub-stroke0137,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.6418519338414345,151.008,101.96000000000001
+sub-stroke0137,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.44882046385805785,151.008,50.088
+sub-stroke0137,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.644578885686231,151.008,101.56
+sub-stroke0137,H_both_broadcast,H  tree + both,tree-clin,0.44823482744942483,151.008,50.672000000000004
+sub-stroke0137,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.3078767427404316,151.008,29.168
+sub-stroke0137,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.2306902985074627,151.008,20.512
+sub-stroke0137,J_D_amount_both,"J  D, amount + both",tree-amount,0.3076649791278089,151.008,29.136
+sub-stroke0137,U_base_raw,U-Net (raw),unet,0.45930449028222503,151.008,63.856
+sub-stroke0137,U_base_smoothed,U-Net (smoothed),unet,0.46101720157867304,151.008,63.856
+sub-stroke0137,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6296698785288223,151.008,180.264
+sub-stroke0137,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6777533219206,151.008,143.4
+sub-stroke0137,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.6757966953834874,151.008,154.504
+sub-stroke0138,B_natural_scoresum,"B  tree, natural sampling",tree,0.3983156282897885,39.96,43.632
+sub-stroke0138,C_noslice_scoresum,"C  tree, no slice position",tree,0.3868620128315618,39.96,43.584
+sub-stroke0138,D_noslice_smoothed,D  tree reference (smoothed),tree,0.4211433496121804,39.96,43.584
+sub-stroke0138,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.43526994208854847,39.96,45.688
+sub-stroke0138,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.46890878296636823,39.96,59.232
+sub-stroke0138,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.4226646248085758,39.96,43.624
+sub-stroke0138,H_both_broadcast,H  tree + both,tree-clin,0.4583744652846331,39.96,57.288000000000004
+sub-stroke0138,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.27491785323110624,39.96,18.472
+sub-stroke0138,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.17212041884816753,39.96,8.936
+sub-stroke0138,J_D_amount_both,"J  D, amount + both",tree-amount,0.2116271916333436,39.96,12.056000000000001
+sub-stroke0138,U_base_raw,U-Net (raw),unet,0.3660245183887916,39.96,33.128
+sub-stroke0138,U_base_smoothed,U-Net (smoothed),unet,0.3914185639229422,39.96,33.128
+sub-stroke0138,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.35140253284412354,39.96,95.224
+sub-stroke0138,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.487952240523628,39.96,71.264
+sub-stroke0138,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.49602218816144805,39.96,69.648
+sub-stroke0139,B_natural_scoresum,"B  tree, natural sampling",tree,0.29019709543568467,14.456,47.24
+sub-stroke0139,C_noslice_scoresum,"C  tree, no slice position",tree,0.2972438348938415,14.456,46.208
+sub-stroke0139,D_noslice_smoothed,D  tree reference (smoothed),tree,0.3697744955822234,14.456,46.208
+sub-stroke0139,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.36783142171245664,14.456,45.528
+sub-stroke0139,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.45202020202020204,14.456,17.224
+sub-stroke0139,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.43925831202046034,14.456,35.592
+sub-stroke0139,H_both_broadcast,H  tree + both,tree-clin,0.5289634146341463,14.456,17.032
+sub-stroke0139,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.47555988315481984,14.456,26.624000000000002
+sub-stroke0139,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.510569105691057,14.456,19.984
+sub-stroke0139,J_D_amount_both,"J  D, amount + both",tree-amount,0.45738121146173377,14.456,29.656000000000002
+sub-stroke0139,U_base_raw,U-Net (raw),unet,0.21513470681458002,14.456,66.312
+sub-stroke0139,U_base_smoothed,U-Net (smoothed),unet,0.22919968304278923,14.456,66.312
+sub-stroke0139,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.27441631042420256,14.456,82.85600000000001
+sub-stroke0139,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.17940628137100245,14.456,97.11200000000001
+sub-stroke0139,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2808461759356753,14.456,69.12
+sub-stroke0140,B_natural_scoresum,"B  tree, natural sampling",tree,0.44314252785247793,44.392,38.904
+sub-stroke0140,C_noslice_scoresum,"C  tree, no slice position",tree,0.48575608916429985,44.392,48.56
+sub-stroke0140,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5367071176521215,44.392,48.56
+sub-stroke0140,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5310267665031414,44.392,48.56
+sub-stroke0140,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.46233532259880644,44.392,26.656
+sub-stroke0140,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.5431427569273939,44.392,46.84
+sub-stroke0140,H_both_broadcast,H  tree + both,tree-clin,0.4307465618860511,44.392,20.76
+sub-stroke0140,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.5473156920396385,44.392,29.072
+sub-stroke0140,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.48127925117004683,44.392,78.68
+sub-stroke0140,J_D_amount_both,"J  D, amount + both",tree-amount,0.4691647632569912,44.392,85.2
+sub-stroke0140,U_base_raw,U-Net (raw),unet,0.3000500918350309,44.392,147.256
+sub-stroke0140,U_base_smoothed,U-Net (smoothed),unet,0.30439138420437467,44.392,147.256
+sub-stroke0140,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.3120376107000984,44.392,175.12
+sub-stroke0140,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.3982633011994996,44.392,64.32000000000001
+sub-stroke0140,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.4537242912729294,44.392,70.744
+sub-stroke0141,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,0.0,16.808
+sub-stroke0141,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,0.0,15.288
+sub-stroke0141,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,0.0,15.288
+sub-stroke0141,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,0.0,15.232000000000001
+sub-stroke0141,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,0.0,3.7680000000000002
+sub-stroke0141,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,0.0,12.544
+sub-stroke0141,H_both_broadcast,H  tree + both,tree-clin,0.0,0.0,4.056
+sub-stroke0141,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,0.0,9.296
+sub-stroke0141,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,0.0,6.088
+sub-stroke0141,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,0.0,7.088
+sub-stroke0141,U_base_raw,U-Net (raw),unet,0.0,0.0,7.952
+sub-stroke0141,U_base_smoothed,U-Net (smoothed),unet,0.0,0.0,7.952
+sub-stroke0141,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,0.0,56.328
+sub-stroke0141,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.0,10.424
+sub-stroke0141,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,0.0,9.432
+sub-stroke0142,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,0.36,10.256
+sub-stroke0142,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,0.36,8.112
+sub-stroke0142,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,0.36,8.112
+sub-stroke0142,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,0.36,8.424
+sub-stroke0142,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,0.36,1.184
+sub-stroke0142,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,0.36,8.448
+sub-stroke0142,H_both_broadcast,H  tree + both,tree-clin,0.0,0.36,1.264
+sub-stroke0142,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,0.36,3.424
+sub-stroke0142,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,0.36,4.832
+sub-stroke0142,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,0.36,5.704
+sub-stroke0142,U_base_raw,U-Net (raw),unet,0.0,0.36,14.216000000000001
+sub-stroke0142,U_base_smoothed,U-Net (smoothed),unet,0.0,0.36,14.216000000000001
+sub-stroke0142,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,0.36,56.464
+sub-stroke0142,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,0.36,2.7680000000000002
+sub-stroke0142,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,0.36,27.512
+sub-stroke0145,B_natural_scoresum,"B  tree, natural sampling",tree,0.000791765637371338,1.016,39.4
+sub-stroke0145,C_noslice_scoresum,"C  tree, no slice position",tree,0.0009613073780341264,1.016,32.272
+sub-stroke0145,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0004806536890170632,1.016,32.272
+sub-stroke0145,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,1.016,32.592
+sub-stroke0145,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,1.016,54.552
+sub-stroke0145,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0009272137227630969,1.016,33.496
+sub-stroke0145,H_both_broadcast,H  tree + both,tree-clin,0.0,1.016,17.472
+sub-stroke0145,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,1.016,20.240000000000002
+sub-stroke0145,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,1.016,10.712
+sub-stroke0145,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,1.016,14.296000000000001
+sub-stroke0145,U_base_raw,U-Net (raw),unet,0.0,1.016,42.368
+sub-stroke0145,U_base_smoothed,U-Net (smoothed),unet,0.0,1.016,42.368
+sub-stroke0145,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,1.016,23.304000000000002
+sub-stroke0145,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,1.016,15.264000000000001
+sub-stroke0145,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0033089341221297502,1.016,158.552
+sub-stroke0147,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,2.584,12.776
+sub-stroke0147,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,2.584,12.704
+sub-stroke0147,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,2.584,12.704
+sub-stroke0147,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,2.584,12.288
+sub-stroke0147,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,2.584,20.216
+sub-stroke0147,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,2.584,10.728
+sub-stroke0147,H_both_broadcast,H  tree + both,tree-clin,0.0,2.584,17.464
+sub-stroke0147,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,2.584,7.48
+sub-stroke0147,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,2.584,7.896
+sub-stroke0147,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,2.584,9.632
+sub-stroke0147,U_base_raw,U-Net (raw),unet,0.04694167852062589,2.584,8.664
+sub-stroke0147,U_base_smoothed,U-Net (smoothed),unet,0.029871977240398292,2.584,8.664
+sub-stroke0147,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.010569583088667059,2.584,38.288000000000004
+sub-stroke0147,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,2.584,6.44
+sub-stroke0147,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,2.584,10.712
+sub-stroke0148,B_natural_scoresum,"B  tree, natural sampling",tree,0.20695364238410596,11.048,37.272
+sub-stroke0148,C_noslice_scoresum,"C  tree, no slice position",tree,0.20874879382438083,11.048,38.696
+sub-stroke0148,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2489546477967192,11.048,38.696
+sub-stroke0148,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.2513089005235602,11.048,37.848
+sub-stroke0148,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.20047249409382384,11.048,12.656
+sub-stroke0148,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.31746612962284876,11.048,32.648
+sub-stroke0148,H_both_broadcast,H  tree + both,tree-clin,0.26443314388274003,11.048,15.696
+sub-stroke0148,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.26310679611650484,11.048,21.912
+sub-stroke0148,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.2568027210884354,11.048,17.176000000000002
+sub-stroke0148,J_D_amount_both,"J  D, amount + both",tree-amount,0.26925623482674904,11.048,25.2
+sub-stroke0148,U_base_raw,U-Net (raw),unet,0.20930522639391294,11.048,53.088
+sub-stroke0148,U_base_smoothed,U-Net (smoothed),unet,0.23574903330422853,11.048,53.088
+sub-stroke0148,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.24850916187791391,11.048,62.736000000000004
+sub-stroke0148,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.12500854817752854,11.048,105.936
+sub-stroke0148,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.11336815631650222,11.048,154.36
+sub-stroke0151,B_natural_scoresum,"B  tree, natural sampling",tree,0.014686598478888015,1.408,29.096
+sub-stroke0151,C_noslice_scoresum,"C  tree, no slice position",tree,0.021045918367346938,1.408,23.68
+sub-stroke0151,D_noslice_smoothed,D  tree reference (smoothed),tree,0.044642857142857144,1.408,23.68
+sub-stroke0151,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.04568527918781726,1.408,23.808
+sub-stroke0151,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0532724505327245,1.408,9.104000000000001
+sub-stroke0151,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.06158705092775365,1.408,18.856
+sub-stroke0151,H_both_broadcast,H  tree + both,tree-clin,0.04674457429048414,1.408,17.76
+sub-stroke0151,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.05998868138087153,1.408,12.728
+sub-stroke0151,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.061224489795918366,1.408,11.92
+sub-stroke0151,J_D_amount_both,"J  D, amount + both",tree-amount,0.058426966292134834,1.408,16.392
+sub-stroke0151,U_base_raw,U-Net (raw),unet,0.00841874084919473,1.408,42.304
+sub-stroke0151,U_base_smoothed,U-Net (smoothed),unet,0.0076866764275256225,1.408,42.304
+sub-stroke0151,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.018120805369127517,1.408,46.272
+sub-stroke0151,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.006994963626189144,1.408,55.776
+sub-stroke0151,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.025303643724696356,1.408,14.4
+sub-stroke0153,B_natural_scoresum,"B  tree, natural sampling",tree,0.2474297725969807,180.816,28.504
+sub-stroke0153,C_noslice_scoresum,"C  tree, no slice position",tree,0.3000704564838506,180.816,34.92
+sub-stroke0153,D_noslice_smoothed,D  tree reference (smoothed),tree,0.30770942262765605,180.816,34.92
+sub-stroke0153,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.30367698999888465,180.816,34.36
+sub-stroke0153,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.07108197837745807,180.816,7.136
+sub-stroke0153,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.29555397674157724,180.816,33.128
+sub-stroke0153,H_both_broadcast,H  tree + both,tree-clin,0.10639364814040952,180.816,10.624
+sub-stroke0153,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.1879735226094585,180.816,19.808
+sub-stroke0153,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.14210785117193903,180.816,14.416
+sub-stroke0153,J_D_amount_both,"J  D, amount + both",tree-amount,0.16094655375015196,180.816,16.616
+sub-stroke0153,U_base_raw,U-Net (raw),unet,0.5732220984265877,180.816,113.57600000000001
+sub-stroke0153,U_base_smoothed,U-Net (smoothed),unet,0.6340933177531998,180.816,113.57600000000001
+sub-stroke0153,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.5130565410553904,180.816,69.48
+sub-stroke0153,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.11452793834296725,180.816,26.784
+sub-stroke0153,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.4590900085848247,180.816,61.472
+sub-stroke0154,B_natural_scoresum,"B  tree, natural sampling",tree,0.1958762886597938,13.736,15.752
+sub-stroke0154,C_noslice_scoresum,"C  tree, no slice position",tree,0.20542961097117268,13.736,14.848
+sub-stroke0154,D_noslice_smoothed,D  tree reference (smoothed),tree,0.2507696613490064,13.736,14.848
+sub-stroke0154,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.26853932584269663,13.736,14.744
+sub-stroke0154,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.11267605633802817,13.736,6.712
+sub-stroke0154,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.2618483412322275,13.736,13.272
+sub-stroke0154,H_both_broadcast,H  tree + both,tree-clin,0.018084669132757913,13.736,5.728
+sub-stroke0154,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.12633996937212863,13.736,7.16
+sub-stroke0154,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.06417624521072797,13.736,2.968
+sub-stroke0154,J_D_amount_both,"J  D, amount + both",tree-amount,0.07646245969599264,13.736,3.632
+sub-stroke0154,U_base_raw,U-Net (raw),unet,0.1921259842519685,13.736,82.784
+sub-stroke0154,U_base_smoothed,U-Net (smoothed),unet,0.18566100290095316,13.736,82.784
+sub-stroke0154,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.32028898254063815,13.736,26.128
+sub-stroke0154,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.3224155578300921,13.736,17.528
+sub-stroke0154,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2774390243902439,13.736,28.248
+sub-stroke0155,B_natural_scoresum,"B  tree, natural sampling",tree,0.514571846517385,67.824,74.368
+sub-stroke0155,C_noslice_scoresum,"C  tree, no slice position",tree,0.5173348078518109,67.824,76.856
+sub-stroke0155,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5739563173901023,67.824,76.856
+sub-stroke0155,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5710282992434855,67.824,74.936
+sub-stroke0155,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.32611560911316134,67.824,17.152
+sub-stroke0155,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.5063608447703203,67.824,59.832
+sub-stroke0155,H_both_broadcast,H  tree + both,tree-clin,0.4974937343358396,67.824,34.32
+sub-stroke0155,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.4794731679977582,67.824,46.368
+sub-stroke0155,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4384251487868152,67.824,37.024
+sub-stroke0155,J_D_amount_both,"J  D, amount + both",tree-amount,0.5266201521151549,67.824,59.448
+sub-stroke0155,U_base_raw,U-Net (raw),unet,0.608508439545298,67.824,117.968
+sub-stroke0155,U_base_smoothed,U-Net (smoothed),unet,0.615139510850844,67.824,117.968
+sub-stroke0155,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.5727454909819639,67.824,131.776
+sub-stroke0155,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.5331276627001617,67.824,150.0
+sub-stroke0155,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.4319510312120878,67.824,222.32
+sub-stroke0156,B_natural_scoresum,"B  tree, natural sampling",tree,0.5538011695906433,36.68,18.04
+sub-stroke0156,C_noslice_scoresum,"C  tree, no slice position",tree,0.5647705890866985,36.68,18.592
+sub-stroke0156,D_noslice_smoothed,D  tree reference (smoothed),tree,0.6287451150673035,36.68,18.592
+sub-stroke0156,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.6279170894332512,36.68,18.512
+sub-stroke0156,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.5163242554546902,36.68,13.552
+sub-stroke0156,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.57083084279737,36.68,16.856
+sub-stroke0156,H_both_broadcast,H  tree + both,tree-clin,0.5270951480781348,36.68,14.104000000000001
+sub-stroke0156,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.47029621049147774,36.68,11.664
+sub-stroke0156,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.4130921619293712,36.68,9.76
+sub-stroke0156,J_D_amount_both,"J  D, amount + both",tree-amount,0.4524128686327078,36.68,11.064
+sub-stroke0156,U_base_raw,U-Net (raw),unet,0.7458925511541176,36.68,42.688
+sub-stroke0156,U_base_smoothed,U-Net (smoothed),unet,0.7430702550146154,36.68,42.688
+sub-stroke0156,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.7269835329341318,36.68,48.824
+sub-stroke0156,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.5568403664213846,36.68,16.592
+sub-stroke0156,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.7664458337221237,36.68,49.056000000000004
+sub-stroke0157,B_natural_scoresum,"B  tree, natural sampling",tree,0.17550580629713874,44.424,22.400000000000002
+sub-stroke0157,C_noslice_scoresum,"C  tree, no slice position",tree,0.28828635730361163,44.424,30.224
+sub-stroke0157,D_noslice_smoothed,D  tree reference (smoothed),tree,0.46297288607866255,44.424,30.224
+sub-stroke0157,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.45652173913043476,44.424,32.12
+sub-stroke0157,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.29342787019361877,44.424,14.248000000000001
+sub-stroke0157,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.48259953866212013,44.424,35.344
+sub-stroke0157,H_both_broadcast,H  tree + both,tree-clin,0.29819106840022613,44.424,12.184000000000001
+sub-stroke0157,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.40952505560643726,44.424,16.72
+sub-stroke0157,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.3187369675305332,44.424,9.288
+sub-stroke0157,J_D_amount_both,"J  D, amount + both",tree-amount,0.3360093417019413,44.424,10.384
+sub-stroke0157,U_base_raw,U-Net (raw),unet,0.1658362079979558,44.424,80.808
+sub-stroke0157,U_base_smoothed,U-Net (smoothed),unet,0.1756739491503769,44.424,80.808
+sub-stroke0157,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.18132287239838726,44.424,28.992
+sub-stroke0157,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.15944195316392626,44.424,19.8
+sub-stroke0157,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2741145983299741,44.424,66.712
+sub-stroke0161,B_natural_scoresum,"B  tree, natural sampling",tree,0.485082304526749,48.352000000000004,44.96
+sub-stroke0161,C_noslice_scoresum,"C  tree, no slice position",tree,0.449531737773153,48.352000000000004,36.216
+sub-stroke0161,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5361838993472708,48.352000000000004,36.216
+sub-stroke0161,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5234848484848484,48.352000000000004,36.128
+sub-stroke0161,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.41027932960893854,48.352000000000004,130.648
+sub-stroke0161,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.48752143265383885,48.352000000000004,35.632
+sub-stroke0161,H_both_broadcast,H  tree + both,tree-clin,0.39033825116948545,48.352000000000004,129.504
+sub-stroke0161,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.4560586660458619,48.352000000000004,20.376
+sub-stroke0161,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.46153846153846156,48.352000000000004,21.12
+sub-stroke0161,J_D_amount_both,"J  D, amount + both",tree-amount,0.5094300518134715,48.352000000000004,28.848
+sub-stroke0161,U_base_raw,U-Net (raw),unet,0.5481717933836332,48.352000000000004,61.92
+sub-stroke0161,U_base_smoothed,U-Net (smoothed),unet,0.5661636680208938,48.352000000000004,61.92
+sub-stroke0161,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.4874551971326165,48.352000000000004,107.888
+sub-stroke0161,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.48719937936384794,48.352000000000004,106.328
+sub-stroke0161,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.5430946145963794,48.352000000000004,92.176
+sub-stroke0163,B_natural_scoresum,"B  tree, natural sampling",tree,0.0,13.368,6.640000000000001
+sub-stroke0163,C_noslice_scoresum,"C  tree, no slice position",tree,0.0,13.368,7.016
+sub-stroke0163,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,13.368,7.016
+sub-stroke0163,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,13.368,6.848
+sub-stroke0163,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,13.368,9.64
+sub-stroke0163,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,13.368,5.64
+sub-stroke0163,H_both_broadcast,H  tree + both,tree-clin,0.0,13.368,11.056000000000001
+sub-stroke0163,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,13.368,2.736
+sub-stroke0163,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,13.368,2.984
+sub-stroke0163,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,13.368,3.96
+sub-stroke0163,U_base_raw,U-Net (raw),unet,0.06534864448916775,13.368,54.208
+sub-stroke0163,U_base_smoothed,U-Net (smoothed),unet,0.06700603764650172,13.368,54.208
+sub-stroke0163,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.07659151193633952,13.368,34.888
+sub-stroke0163,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.00105736188210415,13.368,16.896
+sub-stroke0163,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.13480209111277072,13.368,29.48
+sub-stroke0164,B_natural_scoresum,"B  tree, natural sampling",tree,0.5128904651480016,63.208,54.088
+sub-stroke0164,C_noslice_scoresum,"C  tree, no slice position",tree,0.50840108401084,63.208,54.872
+sub-stroke0164,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5723577235772358,63.208,54.872
+sub-stroke0164,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5746735582154516,63.208,54.424
+sub-stroke0164,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.5866234730377269,63.208,55.328
+sub-stroke0164,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.5703200775945684,63.208,52.264
+sub-stroke0164,H_both_broadcast,H  tree + both,tree-clin,0.5426297840090943,63.208,42.352000000000004
+sub-stroke0164,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.4027777777777778,63.208,20.888
+sub-stroke0164,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.49205006765899867,63.208,31.384
+sub-stroke0164,J_D_amount_both,"J  D, amount + both",tree-amount,0.5512081992967757,63.208,43.728
+sub-stroke0164,U_base_raw,U-Net (raw),unet,0.4683690280065898,63.208,33.912
+sub-stroke0164,U_base_smoothed,U-Net (smoothed),unet,0.4800658978583196,63.208,33.912
+sub-stroke0164,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.4088364453085716,63.208,175.44
+sub-stroke0164,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.4028658679821471,63.208,141.12800000000001
+sub-stroke0164,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.5550116550116551,63.208,74.072
+sub-stroke0166,B_natural_scoresum,"B  tree, natural sampling",tree,0.03469598076262453,37.472,9.104000000000001
+sub-stroke0166,C_noslice_scoresum,"C  tree, no slice position",tree,0.02151308712800287,37.472,7.152
+sub-stroke0166,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,37.472,7.152
+sub-stroke0166,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.00035267148651031563,37.472,7.896
+sub-stroke0166,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0016869095816464238,37.472,9.952
+sub-stroke0166,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,37.472,7.992
+sub-stroke0166,H_both_broadcast,H  tree + both,tree-clin,0.0,37.472,10.592
+sub-stroke0166,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,37.472,2.816
+sub-stroke0166,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,37.472,5.848
+sub-stroke0166,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,37.472,7.056
+sub-stroke0166,U_base_raw,U-Net (raw),unet,0.1506543868153175,37.472,45.048
+sub-stroke0166,U_base_smoothed,U-Net (smoothed),unet,0.16034900630150267,37.472,45.048
+sub-stroke0166,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.18884552436107263,37.472,26.072
+sub-stroke0166,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.035739313244569026,37.472,8.192
+sub-stroke0166,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.15739660313755996,37.472,24.232
+sub-stroke0167,B_natural_scoresum,"B  tree, natural sampling",tree,0.41609347027230753,54.808,30.096
+sub-stroke0167,C_noslice_scoresum,"C  tree, no slice position",tree,0.4248175182481752,54.808,32.872
+sub-stroke0167,D_noslice_smoothed,D  tree reference (smoothed),tree,0.4447080291970803,54.808,32.872
+sub-stroke0167,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.43944636678200694,54.808,33.048
+sub-stroke0167,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.35961494384597753,54.808,15.0
+sub-stroke0167,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.4360620652755484,54.808,34.904
+sub-stroke0167,H_both_broadcast,H  tree + both,tree-clin,0.3338021565869667,54.808,13.448
+sub-stroke0167,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.384786523996186,54.808,20.704
+sub-stroke0167,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.46636701797892127,54.808,48.424
+sub-stroke0167,J_D_amount_both,"J  D, amount + both",tree-amount,0.4718435908026986,54.808,61.4
+sub-stroke0167,U_base_raw,U-Net (raw),unet,0.48662152389717966,54.808,66.88
+sub-stroke0167,U_base_smoothed,U-Net (smoothed),unet,0.47636578791663925,54.808,66.88
+sub-stroke0167,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.4484149855907781,54.808,42.352000000000004
+sub-stroke0167,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.4835926264871225,54.808,67.57600000000001
+sub-stroke0167,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.5422373681106233,54.808,67.264
+sub-stroke0169,B_natural_scoresum,"B  tree, natural sampling",tree,0.06778857549182271,12.52,21.232
+sub-stroke0169,C_noslice_scoresum,"C  tree, no slice position",tree,0.11189062781075733,12.52,31.952
+sub-stroke0169,D_noslice_smoothed,D  tree reference (smoothed),tree,0.13527612880014392,12.52,31.952
+sub-stroke0169,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.14365199797673242,12.52,34.928
+sub-stroke0169,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.03419516263552961,12.52,6.664
+sub-stroke0169,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.12008390141583639,12.52,48.504
+sub-stroke0169,H_both_broadcast,H  tree + both,tree-clin,0.004554079696394687,12.52,8.56
+sub-stroke0169,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.13560907177928455,12.52,21.696
+sub-stroke0169,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.1337223437879893,12.52,20.384
+sub-stroke0169,J_D_amount_both,"J  D, amount + both",tree-amount,0.1358249772105743,12.52,22.584
+sub-stroke0169,U_base_raw,U-Net (raw),unet,0.04769375588327581,12.52,12.976
+sub-stroke0169,U_base_smoothed,U-Net (smoothed),unet,0.03765296517100722,12.52,12.976
+sub-stroke0169,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.11087703736556159,12.52,59.632
+sub-stroke0169,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.09670920080591,12.52,35.128
+sub-stroke0169,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0442302239863907,12.52,128.56
+sub-stroke0170,B_natural_scoresum,"B  tree, natural sampling",tree,0.04074402125775022,8.464,9.6
+sub-stroke0170,C_noslice_scoresum,"C  tree, no slice position",tree,0.040422599908130456,8.464,8.952
+sub-stroke0170,D_noslice_smoothed,D  tree reference (smoothed),tree,0.048690858980248046,8.464,8.952
+sub-stroke0170,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.08003722661703118,8.464,8.728
+sub-stroke0170,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.006111535523300229,8.464,2.008
+sub-stroke0170,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.17940552016985137,8.464,6.6080000000000005
+sub-stroke0170,H_both_broadcast,H  tree + both,tree-clin,0.1289855072463768,8.464,2.576
+sub-stroke0170,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.014202711426726921,8.464,3.928
+sub-stroke0170,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.002867383512544803,8.464,2.696
+sub-stroke0170,J_D_amount_both,"J  D, amount + both",tree-amount,0.014257939079714841,8.464,3.88
+sub-stroke0170,U_base_raw,U-Net (raw),unet,0.011037527593818985,8.464,6.032
+sub-stroke0170,U_base_smoothed,U-Net (smoothed),unet,0.0,8.464,6.032
+sub-stroke0170,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.0,8.464,7.5200000000000005
+sub-stroke0170,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,8.464,1.232
+sub-stroke0170,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.1601811817994647,8.464,30.392
+sub-stroke0174,B_natural_scoresum,"B  tree, natural sampling",tree,0.4300933841904511,28.36,32.464
+sub-stroke0174,C_noslice_scoresum,"C  tree, no slice position",tree,0.4602793847890504,28.36,28.336000000000002
+sub-stroke0174,D_noslice_smoothed,D  tree reference (smoothed),tree,0.5607450261041343,28.36,28.336000000000002
+sub-stroke0174,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.5602256699576869,28.36,28.36
+sub-stroke0174,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.4641936123784963,28.36,11.968
+sub-stroke0174,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.5697286315483965,28.36,26.768
+sub-stroke0174,H_both_broadcast,H  tree + both,tree-clin,0.3945287454584313,28.36,9.072000000000001
+sub-stroke0174,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.5049265662762595,28.36,14.672
+sub-stroke0174,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.501122754491018,28.36,14.392
+sub-stroke0174,J_D_amount_both,"J  D, amount + both",tree-amount,0.5528535980148883,28.36,20.0
+sub-stroke0174,U_base_raw,U-Net (raw),unet,0.6259632483698874,28.36,25.624
+sub-stroke0174,U_base_smoothed,U-Net (smoothed),unet,0.6478956727919384,28.36,25.624
+sub-stroke0174,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.3125146198830409,28.36,108.44
+sub-stroke0174,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.45329646591203665,28.36,64.224
+sub-stroke0174,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.5007424517406368,28.36,68.616
+sub-stroke0175,B_natural_scoresum,"B  tree, natural sampling",tree,0.01154068090017311,5.64,8.224
+sub-stroke0175,C_noslice_scoresum,"C  tree, no slice position",tree,0.05185621685327048,5.64,7.936
+sub-stroke0175,D_noslice_smoothed,D  tree reference (smoothed),tree,0.038892162639952856,5.64,7.936
+sub-stroke0175,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.03898405197873597,5.64,7.904
+sub-stroke0175,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.06464646464646465,5.64,2.2800000000000002
+sub-stroke0175,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.08613046231792273,5.64,6.992
+sub-stroke0175,H_both_broadcast,H  tree + both,tree-clin,0.04281345565749235,5.64,2.208
+sub-stroke0175,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0018034265103697023,5.64,3.232
+sub-stroke0175,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,5.64,3.04
+sub-stroke0175,J_D_amount_both,"J  D, amount + both",tree-amount,0.008216926869350863,5.64,4.096
+sub-stroke0175,U_base_raw,U-Net (raw),unet,0.07720880870257363,5.64,54.664
+sub-stroke0175,U_base_smoothed,U-Net (smoothed),unet,0.0888829928362961,5.64,54.664
+sub-stroke0175,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.11730726505221062,5.64,30.368000000000002
+sub-stroke0175,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.14324639937718958,5.64,14.912
+sub-stroke0175,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.13793103448275862,5.64,24.984
+sub-stroke0179,B_natural_scoresum,"B  tree, natural sampling",tree,0.04645622394282311,3.352,10.08
+sub-stroke0179,C_noslice_scoresum,"C  tree, no slice position",tree,0.03706070287539936,3.352,9.168000000000001
+sub-stroke0179,D_noslice_smoothed,D  tree reference (smoothed),tree,0.014057507987220448,3.352,9.168000000000001
+sub-stroke0179,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.01390644753476612,3.352,9.304
+sub-stroke0179,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0707482993197279,3.352,2.528
+sub-stroke0179,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.020594965675057208,3.352,10.632
+sub-stroke0179,H_both_broadcast,H  tree + both,tree-clin,0.0,3.352,3.48
+sub-stroke0179,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,3.352,4.28
+sub-stroke0179,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.01654715940430226,3.352,11.152000000000001
+sub-stroke0179,J_D_amount_both,"J  D, amount + both",tree-amount,0.01937984496124031,3.352,13.16
+sub-stroke0179,U_base_raw,U-Net (raw),unet,0.06359134740682826,3.352,27.344
+sub-stroke0179,U_base_smoothed,U-Net (smoothed),unet,0.08287724784988272,3.352,27.344
+sub-stroke0179,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.023686723973256926,3.352,38.528
+sub-stroke0179,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.19211324570273003,3.352,4.5600000000000005
+sub-stroke0179,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,3.352,12.328
+sub-stroke0180,B_natural_scoresum,"B  tree, natural sampling",tree,0.04048582995951417,4.44,15.32
+sub-stroke0180,C_noslice_scoresum,"C  tree, no slice position",tree,0.04492579221821099,4.44,15.504
+sub-stroke0180,D_noslice_smoothed,D  tree reference (smoothed),tree,0.04091456077015644,4.44,15.504
+sub-stroke0180,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.041379310344827586,4.44,15.280000000000001
+sub-stroke0180,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.051188299817184646,4.44,8.688
+sub-stroke0180,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.040958605664488015,4.44,13.92
+sub-stroke0180,H_both_broadcast,H  tree + both,tree-clin,0.05348346235045742,4.44,6.928
+sub-stroke0180,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.050734312416555405,4.44,7.5440000000000005
+sub-stroke0180,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.05475285171102662,4.44,6.08
+sub-stroke0180,J_D_amount_both,"J  D, amount + both",tree-amount,0.049868766404199474,4.44,7.752
+sub-stroke0180,U_base_raw,U-Net (raw),unet,0.05981416957026713,4.44,78.21600000000001
+sub-stroke0180,U_base_smoothed,U-Net (smoothed),unet,0.051490514905149054,4.44,78.21600000000001
+sub-stroke0180,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.03775527715805732,4.44,42.176
+sub-stroke0180,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.04711751662971175,4.44,24.424
+sub-stroke0180,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.04150783566285472,4.44,33.336
+sub-stroke0181,B_natural_scoresum,"B  tree, natural sampling",tree,0.03594771241830065,129.816,12.168000000000001
+sub-stroke0181,C_noslice_scoresum,"C  tree, no slice position",tree,0.18460035813120626,129.816,17.616
+sub-stroke0181,D_noslice_smoothed,D  tree reference (smoothed),tree,0.21411905149492647,129.816,17.616
+sub-stroke0181,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.2164009111617312,129.816,17.688
+sub-stroke0181,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.18488140101972955,129.816,14.536
+sub-stroke0181,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.2544654549264051,129.816,22.912
+sub-stroke0181,H_both_broadcast,H  tree + both,tree-clin,0.13980516151085284,129.816,10.608
+sub-stroke0181,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.1280431786862655,129.816,9.512
+sub-stroke0181,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.12772066846608857,129.816,9.488
+sub-stroke0181,J_D_amount_both,"J  D, amount + both",tree-amount,0.15012463176977114,129.816,11.4
+sub-stroke0181,U_base_raw,U-Net (raw),unet,0.2643372932681109,129.816,41.904
+sub-stroke0181,U_base_smoothed,U-Net (smoothed),unet,0.2936873980899138,129.816,41.904
+sub-stroke0181,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.26568533914860754,129.816,46.272
+sub-stroke0181,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.16458852867830423,129.816,14.544
+sub-stroke0181,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.2733386526843725,129.816,80.736
+sub-stroke0182,B_natural_scoresum,"B  tree, natural sampling",tree,0.016894087069525665,2.464,34.472
+sub-stroke0182,C_noslice_scoresum,"C  tree, no slice position",tree,0.02509255450431921,2.464,36.432
+sub-stroke0182,D_noslice_smoothed,D  tree reference (smoothed),tree,0.01563142739613328,2.464,36.432
+sub-stroke0182,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.012815378454144974,2.464,37.488
+sub-stroke0182,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.02234316814666285,2.464,25.464000000000002
+sub-stroke0182,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.005502063273727648,2.464,38.248
+sub-stroke0182,H_both_broadcast,H  tree + both,tree-clin,0.008272351256761056,2.464,22.68
+sub-stroke0182,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.004987531172069825,2.464,16.784
+sub-stroke0182,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.003770028275212064,2.464,14.512
+sub-stroke0182,J_D_amount_both,"J  D, amount + both",tree-amount,0.007258330583965688,2.464,21.784
+sub-stroke0182,U_base_raw,U-Net (raw),unet,0.0,2.464,12.784
+sub-stroke0182,U_base_smoothed,U-Net (smoothed),unet,0.0,2.464,12.784
+sub-stroke0182,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.019760056457304165,2.464,133.568
+sub-stroke0182,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.013157894736842105,2.464,12.128
+sub-stroke0182,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.004071661237785016,2.464,56.480000000000004
+sub-stroke0183,B_natural_scoresum,"B  tree, natural sampling",tree,0.18656575212866602,28.96,13.32
+sub-stroke0183,C_noslice_scoresum,"C  tree, no slice position",tree,0.25395643269409796,28.96,14.008000000000001
+sub-stroke0183,D_noslice_smoothed,D  tree reference (smoothed),tree,0.3731148761869298,28.96,14.008000000000001
+sub-stroke0183,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.3927503736920777,28.96,13.856
+sub-stroke0183,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.2771599657827203,28.96,8.448
+sub-stroke0183,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.3778315372773257,28.96,7.416
+sub-stroke0183,H_both_broadcast,H  tree + both,tree-clin,0.3904564315352697,28.96,9.6
+sub-stroke0183,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.3463824554211929,28.96,10.072000000000001
+sub-stroke0183,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.32631126397248494,28.96,8.256
+sub-stroke0183,J_D_amount_both,"J  D, amount + both",tree-amount,0.2486997635933806,28.96,4.88
+sub-stroke0183,U_base_raw,U-Net (raw),unet,0.0028273546562996997,28.96,16.312
+sub-stroke0183,U_base_smoothed,U-Net (smoothed),unet,0.0,28.96,16.312
+sub-stroke0183,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.2953796848571174,28.96,60.904
+sub-stroke0183,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.11085089773614364,28.96,1.784
+sub-stroke0183,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.4791827293754819,28.96,12.544
+sub-stroke0184,B_natural_scoresum,"B  tree, natural sampling",tree,0.0026246719160104987,3.336,21.048000000000002
+sub-stroke0184,C_noslice_scoresum,"C  tree, no slice position",tree,0.0008382229673093043,3.336,15.752
+sub-stroke0184,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,3.336,15.752
+sub-stroke0184,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,3.336,16.408
+sub-stroke0184,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,3.336,3.64
+sub-stroke0184,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0054005400540054005,3.336,5.5520000000000005
+sub-stroke0184,H_both_broadcast,H  tree + both,tree-clin,0.0,3.336,2.008
+sub-stroke0184,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,3.336,8.040000000000001
+sub-stroke0184,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,3.336,3.6
+sub-stroke0184,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,3.336,2.344
+sub-stroke0184,U_base_raw,U-Net (raw),unet,0.060656418778562524,3.336,15.92
+sub-stroke0184,U_base_smoothed,U-Net (smoothed),unet,0.08142916493560448,3.336,15.92
+sub-stroke0184,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.05379557680812911,3.336,23.432000000000002
+sub-stroke0184,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,3.336,3.712
+sub-stroke0184,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.004962779156327543,3.336,16.008
+sub-stroke0185,B_natural_scoresum,"B  tree, natural sampling",tree,0.00234009360374415,8.984,11.528
+sub-stroke0185,C_noslice_scoresum,"C  tree, no slice position",tree,0.002110446711220542,8.984,13.76
+sub-stroke0185,D_noslice_smoothed,D  tree reference (smoothed),tree,0.0,8.984,13.76
+sub-stroke0185,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.0,8.984,13.464
+sub-stroke0185,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.0,8.984,10.0
+sub-stroke0185,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.0,8.984,10.4
+sub-stroke0185,H_both_broadcast,H  tree + both,tree-clin,0.0,8.984,8.664
+sub-stroke0185,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.0,8.984,6.888
+sub-stroke0185,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0,8.984,6.832
+sub-stroke0185,J_D_amount_both,"J  D, amount + both",tree-amount,0.0,8.984,5.096
+sub-stroke0185,U_base_raw,U-Net (raw),unet,0.0,8.984,17.904
+sub-stroke0185,U_base_smoothed,U-Net (smoothed),unet,0.0,8.984,17.904
+sub-stroke0185,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.00041554124246831497,8.984,29.52
+sub-stroke0185,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.0,8.984,23.176000000000002
+sub-stroke0185,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.0,8.984,5.288
+sub-stroke0186,B_natural_scoresum,"B  tree, natural sampling",tree,0.28692940175786785,8.584,19.632
+sub-stroke0186,C_noslice_scoresum,"C  tree, no slice position",tree,0.25849056603773585,8.584,16.856
+sub-stroke0186,D_noslice_smoothed,D  tree reference (smoothed),tree,0.3352201257861635,8.584,16.856
+sub-stroke0186,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.3364011424944462,8.584,16.624
+sub-stroke0186,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3075801749271137,8.584,2.392
+sub-stroke0186,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.32824711574246374,8.584,12.912
+sub-stroke0186,H_both_broadcast,H  tree + both,tree-clin,0.3802535023348899,8.584,3.408
+sub-stroke0186,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.37239462714219546,8.584,8.688
+sub-stroke0186,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.3620239958268127,8.584,6.752
+sub-stroke0186,J_D_amount_both,"J  D, amount + both",tree-amount,0.330749354005168,8.584,3.8000000000000003
+sub-stroke0186,U_base_raw,U-Net (raw),unet,0.30640545894783183,8.584,27.76
+sub-stroke0186,U_base_smoothed,U-Net (smoothed),unet,0.3156504512436716,8.584,27.76
+sub-stroke0186,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.17693360711841205,8.584,38.168
+sub-stroke0186,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.42605489553461695,8.584,10.944
+sub-stroke0186,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.4139194139194139,8.584,13.256
+sub-stroke0187,B_natural_scoresum,"B  tree, natural sampling",tree,0.5615001691556716,98.32000000000001,67.208
+sub-stroke0187,C_noslice_scoresum,"C  tree, no slice position",tree,0.551061388410786,98.32000000000001,69.008
+sub-stroke0187,D_noslice_smoothed,D  tree reference (smoothed),tree,0.6045132912602792,98.32000000000001,69.008
+sub-stroke0187,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.6101060511540861,98.32000000000001,68.392
+sub-stroke0187,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.49074708704592185,98.32000000000001,53.416000000000004
+sub-stroke0187,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.6674240511655306,98.32000000000001,91.808
+sub-stroke0187,H_both_broadcast,H  tree + both,tree-clin,0.6490665495277839,98.32000000000001,83.8
+sub-stroke0187,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.5231805785786856,98.32000000000001,51.288000000000004
+sub-stroke0187,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.48729998881056286,98.32000000000001,44.672000000000004
+sub-stroke0187,J_D_amount_both,"J  D, amount + both",tree-amount,0.5007970974657798,98.32000000000001,47.208
+sub-stroke0187,U_base_raw,U-Net (raw),unet,0.5497721938423306,98.32000000000001,133.456
+sub-stroke0187,U_base_smoothed,U-Net (smoothed),unet,0.5814579594090846,98.32000000000001,133.456
+sub-stroke0187,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.6159941186080706,98.32000000000001,97.552
+sub-stroke0187,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.6501747359327757,98.32000000000001,105.416
+sub-stroke0187,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.5631310502758405,98.32000000000001,209.104
+sub-stroke0188,B_natural_scoresum,"B  tree, natural sampling",tree,0.23148579413134607,12.072000000000001,22.28
+sub-stroke0188,C_noslice_scoresum,"C  tree, no slice position",tree,0.27104722792607805,12.072000000000001,22.992
+sub-stroke0188,D_noslice_smoothed,D  tree reference (smoothed),tree,0.35272644307551904,12.072000000000001,22.992
+sub-stroke0188,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.3472409152086137,12.072000000000001,23.592
+sub-stroke0188,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.3951612903225806,12.072000000000001,9.752
+sub-stroke0188,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.03193033381712627,12.072000000000001,15.488
+sub-stroke0188,H_both_broadcast,H  tree + both,tree-clin,0.42152803914188935,12.072000000000001,9.184000000000001
+sub-stroke0188,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.3829787234042553,12.072000000000001,13.120000000000001
+sub-stroke0188,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.2671648762260626,12.072000000000001,5.056
+sub-stroke0188,J_D_amount_both,"J  D, amount + both",tree-amount,0.19167983149025802,12.072000000000001,3.12
+sub-stroke0188,U_base_raw,U-Net (raw),unet,0.07942636514065085,12.072000000000001,16.936
+sub-stroke0188,U_base_smoothed,U-Net (smoothed),unet,0.0943188086045229,12.072000000000001,16.936
+sub-stroke0188,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.11577660008153282,12.072000000000001,66.424
+sub-stroke0188,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.02702702702702703,12.072000000000001,5.688
+sub-stroke0188,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.11022514071294559,12.072000000000001,22.04
+sub-stroke0189,B_natural_scoresum,"B  tree, natural sampling",tree,0.11646321346090399,20.712,27.784
+sub-stroke0189,C_noslice_scoresum,"C  tree, no slice position",tree,0.10499832271049983,20.712,26.984
+sub-stroke0189,D_noslice_smoothed,D  tree reference (smoothed),tree,0.10868835961086884,20.712,26.984
+sub-stroke0189,E_allvoxels_smoothed,"E  tree, every voxel",tree,0.11521367521367522,20.712,26.088
+sub-stroke0189,F_baseclin_broadcast,F  tree + baseline clinical,tree-clin,0.08478425435276306,20.712,10.992
+sub-stroke0189,G_postint_broadcast,G  tree + post-intervention,tree-clin,0.067157712305026,20.712,16.216
+sub-stroke0189,H_both_broadcast,H  tree + both,tree-clin,0.09532710280373832,20.712,4.968
+sub-stroke0189,K_D_amount_volonly,"K  D, amount recalibrated",tree-amount,0.05588044184535412,20.712,16.224
+sub-stroke0189,I_D_amount_baseclin,"I  D, amount + baseline clin.",tree-amount,0.0279388508170796,20.712,9.64
+sub-stroke0189,J_D_amount_both,"J  D, amount + both",tree-amount,0.018830242510699,20.712,7.328
+sub-stroke0189,U_base_raw,U-Net (raw),unet,0.0714857295278741,20.712,9.28
+sub-stroke0189,U_base_smoothed,U-Net (smoothed),unet,0.08642304614563884,20.712,9.28
+sub-stroke0189,U_bc_baseclin_smoothed,U-Net + baseline clin. (broadcast),unet-clin,0.014367816091954023,20.712,7.128
+sub-stroke0189,U_film_baseclin_smoothed,U-Net + baseline clin. (FiLM),unet-clin,0.043170320404721754,20.712,3.008
+sub-stroke0189,U_bc_postint_smoothed,U-Net + post-intervention (broadcast),unet-clin,0.28841423948220063,20.712,41.088

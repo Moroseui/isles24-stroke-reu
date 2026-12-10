@@ -1,0 +1,27 @@
+[15:09:36 +  0.0m] start | config e41eaa3acd9a | feature config 6e63b7e4349d
+[15:11:25 +  1.8m] hardware/versions: {'gpu': 'NVIDIA A100-SXM4-80GB', 'gpu_gb': 85.1, 'host_ram_gb': 179.4, 'local_disk_free_gb': 201.4, 'torch': '2.11.0+cu128', 'nnunet_installed': True, 'nnunet_version': '2.8.1', 'nnunet_error': None, 'surfa': True, 'panoptica': '1.1.19', 'nibabel': '5.4.2', 'xgboost': '3.4.1', 'trainer_variants': {'nnUNetTrainer_250epochs_ckpt10': '/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_250epochs_ckpt10.py', 'nnUNetTrainer_5epochs_ckpt2': '/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_5epochs_ckpt2.py'}, 'apt_tools': True, 'panoptica_installed': True}
+[15:11:26 +  1.8m] official-metric backend: verified-equivalent reimplementation of eval_utils (panoptica unavailable: ModuleNotFoundError("No module named 'ruamel'"))
+[15:11:27 +  1.8m] stage complete: preflight
+[15:15:36 +  6.0m]   roster: {'dev_train': 69, 'dev_val': 30, 'test': 25, 'reserve': 24} | freshness scan: hits 0, folders missing 0, unreadable 0
+[15:15:36 +  6.0m] stage complete: P_roster
+[15:15:36 +  6.0m] ===== ROSTER: 69 dev-train / 30 dev-val / 25 fresh test (labels locked) / 24 reserve | roster hash fc4abbdd0185 =====
+[15:44:33 + 35.0m]   restored 1314 file(s) from the validated mirror
+[15:44:33 + 35.0m]   inventory: 1314 members, 12.96 GB | route mirror {'payload_gb': 12.964189975, 'space_needed_gb': 12.964189975} | free 201 GB
+[15:44:41 + 35.1m] stage complete: D_data
+[15:44:43 + 35.1m]   SynthStrip assets unavailable (<HTTPError 404: 'Not Found'>); HU fallback for every patient
+[15:50:31 + 40.9m] Q_qc FAILED: AssertionError("GEOMETRY GATE: 1 volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. [('sub-stroke0016', 'cow', {'shape_ok': False, 'affine_ok': True, 'finite_ok': True, 'ndim': 3})]")
+Traceback (most recent call last):
+  File "/tmp/ipykernel_3187/102798849.py", line 121, in run_stage
+    fn()
+    ~~^^
+  File "/tmp/ipykernel_3187/1204087664.py", line 87, in Q
+    assert not failures, f"GEOMETRY GATE: {len(failures)} volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. {failures[:3]}"
+           ^^^^^^^^^^^^
+AssertionError: GEOMETRY GATE: 1 volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. [('sub-stroke0016', 'cow', {'shape_ok': False, 'affine_ok': True, 'finite_ok': True, 'ndim': 3})]
+
+[15:50:31 + 40.9m] H_tree: SKIPPED (upstream not completed: ['Q_qc'])
+[15:50:31 + 40.9m] H1_tree_1mm: SKIPPED (upstream not completed: ['Q_qc'])
+[15:50:31 + 40.9m] R0_maps: SKIPPED (upstream not completed: ['Q_qc'])
+[15:50:31 + 40.9m] R1_maps_cta: SKIPPED (upstream not completed: ['Q_qc'])
+[15:50:31 + 40.9m] C_compare: SKIPPED (upstream not completed: ['Q_qc'])
+[15:50:31 + 40.9m] F_final: SKIPPED (upstream not completed: ['C_compare'])

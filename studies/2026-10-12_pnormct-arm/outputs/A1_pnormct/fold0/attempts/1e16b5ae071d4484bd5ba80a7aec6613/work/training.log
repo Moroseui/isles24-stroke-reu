@@ -1,0 +1,1391 @@
+2026-10-13 22:25:18.857213: Using torch.compile... 
+2026-10-13 22:25:26.351496: do_dummy_2d_data_aug: True 
+2026-10-13 22:25:26.403403: Using splits from existing split file: /content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/splits_final.json 
+2026-10-13 22:25:26.407933: The split file contains 5 splits. 
+2026-10-13 22:25:26.409681: Desired fold for training: 0 
+2026-10-13 22:25:26.411871: This split has 79 training and 20 validation cases. 
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'architecture': {'_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin'], 'arch_kwargs': {'conv_bias': True, 'conv_op': 'torch.nn.modules.conv.Conv3d', 'dropout_op': None, 'dropout_op_kwargs': None, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'n_stages': 6, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'affine': True, 'eps': 1e-05}, 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]]}, 'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet'}, 'batch_dice': False, 'batch_size': 2, 'data_identifier': 'nnUNetPlans_3d_fullres', 'median_image_size_in_voxels': [64.0, 407.0, 341.0], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'patch_size': [32, 224, 192], 'preprocessor_name': 'DefaultPreprocessor', 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'force_separate_z': None, 'is_seg': False, 'order': 3, 'order_z': 0}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'force_separate_z': None, 'is_seg': False, 'order': 1, 'order_z': 0}, 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_seg_kwargs': {'force_separate_z': None, 'is_seg': True, 'order': 1, 'order_z': 0}, 'spacing': [2.0, 0.41015625, 0.41015625], 'use_mask_for_norm': [False, False, False, False, False, False]} 
+ 
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset734_ISLES24_A1_pnormct', 'experiment_planner_used': 'nnUNetPlannerResEncM', 'foreground_intensity_properties_per_channel': {'0': {'max': 1.0, 'mean': 0.4735908622406627, 'median': 0.4775169789791107, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.1518397596638851}, '1': {'max': 1.0, 'mean': 0.40702847956919264, 'median': 0.3941325843334198, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.1773049029324921}, '2': {'max': 1.0, 'mean': 0.4398679396490672, 'median': 0.45067089796066284, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.20400151027220215}, '3': {'max': 1.0, 'mean': 0.5829609201593579, 'median': 0.6128629446029663, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.29270122580042934}, '4': {'max': 1.0, 'mean': 0.7047411420082803, 'median': 0.7923740148544312, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.3263832516394321}, '5': {'max': 1.0, 'mean': 0.46498898082123374, 'median': 0.4333333373069763, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.22429143371978666}}, 'image_reader_writer': 'SimpleITKIO', 'label_manager': 'LabelManager', 'original_median_shape_after_transp': [62, 408, 344], 'original_median_spacing_after_transp': [2.0, 0.41015625, 0.41015625], 'plans_name': 'nnUNetResEncUNetMPlans', 'transpose_backward': [0, 1, 2], 'transpose_forward': [0, 1, 2]} 
+ 
+2026-10-13 22:25:34.304293: Unable to plot network architecture: nnUNet_compile is enabled! 
+2026-10-13 22:25:34.379164:  
+2026-10-13 22:25:34.402326: Epoch 85 
+2026-10-13 22:25:34.424067: Current learning rate: 0.00688 
+2026-10-13 22:29:01.629263: train_loss -0.3455 
+2026-10-13 22:29:01.638813: val_loss -0.0262 
+2026-10-13 22:29:01.647479: Pseudo dice [np.float32(0.3888)] 
+2026-10-13 22:29:01.656251: Epoch time: 207.26 s 
+ITEM4_EPOCH {"core_synchronized_seconds":207.26269495899987,"elapsed":209.2521081189998,"epoch":85,"loader_wait":43.20974060299841,"native_seconds":207.26264309883118,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:29:03.630640:  
+2026-10-13 22:29:03.637687: Epoch 86 
+2026-10-13 22:29:03.644484: Current learning rate: 0.00684 
+2026-10-13 22:30:24.515560: train_loss -0.348 
+2026-10-13 22:30:24.527972: val_loss 0.0072 
+2026-10-13 22:30:24.538541: Pseudo dice [np.float32(0.4396)] 
+2026-10-13 22:30:24.548919: Epoch time: 80.89 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.8903815220001,"elapsed":82.84453743999984,"epoch":86,"loader_wait":46.031084182999166,"native_seconds":80.89037823677063,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:30:26.481026:  
+2026-10-13 22:30:26.486696: Epoch 87 
+2026-10-13 22:30:26.493401: Current learning rate: 0.0068 
+2026-10-13 22:31:47.825374: train_loss -0.3613 
+2026-10-13 22:31:47.830523: val_loss 0.0327 
+2026-10-13 22:31:47.836991: Pseudo dice [np.float32(0.3315)] 
+2026-10-13 22:31:47.842901: Epoch time: 81.35 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.34893348900005,"elapsed":83.1295354089998,"epoch":87,"loader_wait":46.175030557000355,"native_seconds":81.34893584251404,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:31:49.620210:  
+2026-10-13 22:31:49.628110: Epoch 88 
+2026-10-13 22:31:49.636243: Current learning rate: 0.00677 
+2026-10-13 22:33:09.883003: train_loss -0.3664 
+2026-10-13 22:33:09.901224: val_loss -0.0187 
+2026-10-13 22:33:09.908193: Pseudo dice [np.float32(0.4329)] 
+2026-10-13 22:33:09.911509: Epoch time: 80.27 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.26912056299989,"elapsed":82.18215917399993,"epoch":88,"loader_wait":45.05726336200223,"native_seconds":80.26912021636963,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:33:11.810468:  
+2026-10-13 22:33:11.818159: Epoch 89 
+2026-10-13 22:33:11.827193: Current learning rate: 0.00673 
+2026-10-13 22:34:34.665179: train_loss -0.3825 
+2026-10-13 22:34:34.673591: val_loss -0.0639 
+2026-10-13 22:34:34.683968: Pseudo dice [np.float32(0.4251)] 
+2026-10-13 22:34:34.692749: Epoch time: 82.86 s 
+ITEM4_EPOCH {"core_synchronized_seconds":82.85947209100004,"elapsed":84.77132294800003,"epoch":89,"loader_wait":47.53825135199895,"native_seconds":82.85947179794312,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:34:49.137553:  
+2026-10-13 22:34:49.140980: Epoch 90 
+2026-10-13 22:34:49.144314: Current learning rate: 0.00669 
+2026-10-13 22:36:10.607756: train_loss -0.3752 
+2026-10-13 22:36:10.613519: val_loss 0.0317 
+2026-10-13 22:36:10.622604: Pseudo dice [np.float32(0.2981)] 
+2026-10-13 22:36:10.630843: Epoch time: 81.47 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.47397956600025,"elapsed":83.41701618100024,"epoch":90,"loader_wait":46.35946208400037,"native_seconds":81.47398018836975,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:36:12.563235:  
+2026-10-13 22:36:12.568252: Epoch 91 
+2026-10-13 22:36:12.572248: Current learning rate: 0.00665 
+2026-10-13 22:37:31.970988: train_loss -0.3707 
+2026-10-13 22:37:31.979656: val_loss -0.0097 
+2026-10-13 22:37:31.987020: Pseudo dice [np.float32(0.4486)] 
+2026-10-13 22:37:31.992038: Epoch time: 79.42 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.4151709040002,"elapsed":81.34900497299986,"epoch":91,"loader_wait":44.38306694199491,"native_seconds":79.41516923904419,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:37:33.918364:  
+2026-10-13 22:37:33.924313: Epoch 92 
+2026-10-13 22:37:33.930627: Current learning rate: 0.00662 
+2026-10-13 22:38:55.573384: train_loss -0.3706 
+2026-10-13 22:38:55.578311: val_loss -0.0024 
+2026-10-13 22:38:55.596042: Pseudo dice [np.float32(0.4349)] 
+2026-10-13 22:38:55.601609: Epoch time: 81.66 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.66136833000019,"elapsed":83.5561063250002,"epoch":92,"loader_wait":46.585064446998786,"native_seconds":81.66136479377747,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:38:57.481525:  
+2026-10-13 22:38:57.486922: Epoch 93 
+2026-10-13 22:38:57.494125: Current learning rate: 0.00658 
+2026-10-13 22:40:19.645817: train_loss -0.3797 
+2026-10-13 22:40:19.650630: val_loss -0.029 
+2026-10-13 22:40:19.657141: Pseudo dice [np.float32(0.4314)] 
+2026-10-13 22:40:19.664028: Epoch time: 82.17 s 
+ITEM4_EPOCH {"core_synchronized_seconds":82.16939945199965,"elapsed":84.07338684599972,"epoch":93,"loader_wait":46.89119815499862,"native_seconds":82.16939973831177,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:40:21.561724:  
+2026-10-13 22:40:21.567739: Epoch 94 
+2026-10-13 22:40:21.573924: Current learning rate: 0.00654 
+2026-10-13 22:41:42.102815: train_loss -0.399 
+2026-10-13 22:41:42.109500: val_loss 0.0245 
+2026-10-13 22:41:42.116375: Pseudo dice [np.float32(0.3797)] 
+2026-10-13 22:41:42.122460: Epoch time: 80.55 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.54700055500007,"elapsed":82.36441294299993,"epoch":94,"loader_wait":45.5501322859991,"native_seconds":80.54699921607971,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:41:56.461200:  
+2026-10-13 22:41:56.464368: Epoch 95 
+2026-10-13 22:41:56.467655: Current learning rate: 0.0065 
+2026-10-13 22:43:16.148783: train_loss -0.383 
+2026-10-13 22:43:16.154147: val_loss -0.0063 
+2026-10-13 22:43:16.161480: Pseudo dice [np.float32(0.4024)] 
+2026-10-13 22:43:16.168054: Epoch time: 79.69 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.69190059199991,"elapsed":81.52110574400012,"epoch":95,"loader_wait":44.458544078996056,"native_seconds":79.69190120697021,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:43:17.987919:  
+2026-10-13 22:43:17.991167: Epoch 96 
+2026-10-13 22:43:17.996303: Current learning rate: 0.00647 
+2026-10-13 22:44:37.910235: train_loss -0.3883 
+2026-10-13 22:44:37.920145: val_loss -0.0085 
+2026-10-13 22:44:37.927997: Pseudo dice [np.float32(0.3531)] 
+2026-10-13 22:44:37.934565: Epoch time: 79.93 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.92767459099969,"elapsed":81.88516316799996,"epoch":96,"loader_wait":44.82584570599511,"native_seconds":79.92767357826233,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:44:39.881732:  
+2026-10-13 22:44:39.887250: Epoch 97 
+2026-10-13 22:44:39.895550: Current learning rate: 0.00643 
+2026-10-13 22:46:01.913586: train_loss -0.3876 
+2026-10-13 22:46:01.920325: val_loss -0.0462 
+2026-10-13 22:46:01.927375: Pseudo dice [np.float32(0.4486)] 
+2026-10-13 22:46:01.934735: Epoch time: 82.04 s 
+ITEM4_EPOCH {"core_synchronized_seconds":82.03764720700065,"elapsed":84.03472324600034,"epoch":97,"loader_wait":46.79742386399539,"native_seconds":82.03764796257019,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:46:03.919741:  
+2026-10-13 22:46:03.922404: Epoch 98 
+2026-10-13 22:46:03.924886: Current learning rate: 0.00639 
+2026-10-13 22:47:25.650211: train_loss -0.4097 
+2026-10-13 22:47:25.660882: val_loss 0.028 
+2026-10-13 22:47:25.670187: Pseudo dice [np.float32(0.3509)] 
+2026-10-13 22:47:25.680073: Epoch time: 81.74 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.73536672299997,"elapsed":83.59863745300026,"epoch":98,"loader_wait":46.62862910500371,"native_seconds":81.73536944389343,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:47:27.525137:  
+2026-10-13 22:47:27.531792: Epoch 99 
+2026-10-13 22:47:27.537687: Current learning rate: 0.00635 
+2026-10-13 22:48:47.534732: train_loss -0.3877 
+2026-10-13 22:48:47.540503: val_loss 0.0427 
+2026-10-13 22:48:47.551590: Pseudo dice [np.float32(0.3745)] 
+2026-10-13 22:48:47.562732: Epoch time: 80.01 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.01486933500018,"elapsed":81.80498188699949,"epoch":99,"loader_wait":45.11789495999619,"native_seconds":80.01486992835999,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:49:01.806114:  
+2026-10-13 22:49:01.808722: Epoch 100 
+2026-10-13 22:49:01.811893: Current learning rate: 0.00631 
+2026-10-13 22:50:23.201469: train_loss -0.3811 
+2026-10-13 22:50:23.207941: val_loss 0.013 
+2026-10-13 22:50:23.216914: Pseudo dice [np.float32(0.3886)] 
+2026-10-13 22:50:23.221859: Epoch time: 81.4 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.39944515099978,"elapsed":83.18265507199976,"epoch":100,"loader_wait":46.48986266599513,"native_seconds":81.39944815635681,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:50:24.992939:  
+2026-10-13 22:50:24.995005: Epoch 101 
+2026-10-13 22:50:24.997837: Current learning rate: 0.00628 
+2026-10-13 22:51:43.830153: train_loss -0.3776 
+2026-10-13 22:51:43.838291: val_loss -0.0683 
+2026-10-13 22:51:43.845969: Pseudo dice [np.float32(0.4829)] 
+2026-10-13 22:51:43.854240: Epoch time: 78.84 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.84166789399933,"elapsed":80.7536668849998,"epoch":101,"loader_wait":43.66739543901258,"native_seconds":78.84166884422302,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:51:45.754232:  
+2026-10-13 22:51:45.759114: Epoch 102 
+2026-10-13 22:51:45.763082: Current learning rate: 0.00624 
+2026-10-13 22:53:07.114872: train_loss -0.3982 
+2026-10-13 22:53:07.124428: val_loss -0.0359 
+2026-10-13 22:53:07.133613: Pseudo dice [np.float32(0.4575)] 
+2026-10-13 22:53:07.141056: Epoch time: 81.37 s 
+2026-10-13 22:53:07.157571: Yayy! New best EMA pseudo Dice: 0.4056999981403351 
+ITEM4_EPOCH {"core_synchronized_seconds":81.36584741000024,"elapsed":96.09044804699988,"epoch":102,"loader_wait":46.306394857997475,"native_seconds":81.36584901809692,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:53:21.847667:  
+2026-10-13 22:53:21.850173: Epoch 103 
+2026-10-13 22:53:21.853374: Current learning rate: 0.0062 
+2026-10-13 22:54:41.905092: train_loss -0.4222 
+2026-10-13 22:54:41.911132: val_loss 0.0087 
+2026-10-13 22:54:41.918614: Pseudo dice [np.float32(0.4657)] 
+2026-10-13 22:54:41.928621: Epoch time: 80.06 s 
+2026-10-13 22:54:41.935926: Yayy! New best EMA pseudo Dice: 0.4117000102996826 
+ITEM4_EPOCH {"core_synchronized_seconds":80.06207702700067,"elapsed":96.90747675400053,"epoch":103,"loader_wait":44.99846114599586,"native_seconds":80.0620768070221,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:54:58.757836:  
+2026-10-13 22:54:58.760284: Epoch 104 
+2026-10-13 22:54:58.763057: Current learning rate: 0.00616 
+2026-10-13 22:56:18.983416: train_loss -0.4028 
+2026-10-13 22:56:18.989375: val_loss 0.0316 
+2026-10-13 22:56:18.995605: Pseudo dice [np.float32(0.3631)] 
+2026-10-13 22:56:19.002156: Epoch time: 80.23 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.22984636799993,"elapsed":82.16162436800005,"epoch":104,"loader_wait":45.22810486499384,"native_seconds":80.22984671592712,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:56:35.369726:  
+2026-10-13 22:56:35.373558: Epoch 105 
+2026-10-13 22:56:35.377158: Current learning rate: 0.00612 
+2026-10-13 22:57:54.836369: train_loss -0.4061 
+2026-10-13 22:57:54.843227: val_loss 0.0173 
+2026-10-13 22:57:54.851868: Pseudo dice [np.float32(0.4019)] 
+2026-10-13 22:57:54.858462: Epoch time: 79.47 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.47135672100012,"elapsed":81.33949215299981,"epoch":105,"loader_wait":44.457791935993555,"native_seconds":79.47136044502258,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:57:56.714134:  
+2026-10-13 22:57:56.718602: Epoch 106 
+2026-10-13 22:57:56.723163: Current learning rate: 0.00609 
+2026-10-13 22:59:16.162045: train_loss -0.3787 
+2026-10-13 22:59:16.169136: val_loss -0.0481 
+2026-10-13 22:59:16.176976: Pseudo dice [np.float32(0.4984)] 
+2026-10-13 22:59:16.184613: Epoch time: 79.45 s 
+2026-10-13 22:59:16.191247: Yayy! New best EMA pseudo Dice: 0.4154999852180481 
+ITEM4_EPOCH {"core_synchronized_seconds":79.45287619800001,"elapsed":96.68754984299994,"epoch":106,"loader_wait":44.36246516899155,"native_seconds":79.45287680625916,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 22:59:33.404861:  
+2026-10-13 22:59:33.407208: Epoch 107 
+2026-10-13 22:59:33.409798: Current learning rate: 0.00605 
+2026-10-13 23:00:54.417742: train_loss -0.3884 
+2026-10-13 23:00:54.424663: val_loss 0.0556 
+2026-10-13 23:00:54.432202: Pseudo dice [np.float32(0.35)] 
+2026-10-13 23:00:54.438643: Epoch time: 81.02 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.0175300359997,"elapsed":82.92586748699978,"epoch":107,"loader_wait":45.8765366089965,"native_seconds":81.01753115653992,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:00:56.341618:  
+2026-10-13 23:00:56.351263: Epoch 108 
+2026-10-13 23:00:56.361640: Current learning rate: 0.00601 
+2026-10-13 23:02:18.291123: train_loss -0.4215 
+2026-10-13 23:02:18.300939: val_loss 0.1408 
+2026-10-13 23:02:18.311361: Pseudo dice [np.float32(0.2894)] 
+2026-10-13 23:02:18.320782: Epoch time: 81.96 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.9554771209996,"elapsed":83.90564560999974,"epoch":108,"loader_wait":46.815486618997056,"native_seconds":81.95547676086426,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:02:20.252855:  
+2026-10-13 23:02:20.271275: Epoch 109 
+2026-10-13 23:02:20.276487: Current learning rate: 0.00597 
+2026-10-13 23:03:40.641901: train_loss -0.4031 
+2026-10-13 23:03:40.649287: val_loss 0.0017 
+2026-10-13 23:03:40.656965: Pseudo dice [np.float32(0.3699)] 
+2026-10-13 23:03:40.663749: Epoch time: 80.4 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.39578688599977,"elapsed":82.37104916399949,"epoch":109,"loader_wait":45.31511905000207,"native_seconds":80.39578628540039,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:03:57.205910:  
+2026-10-13 23:03:57.208998: Epoch 110 
+2026-10-13 23:03:57.211823: Current learning rate: 0.00593 
+2026-10-13 23:05:14.636269: train_loss -0.4271 
+2026-10-13 23:05:14.641751: val_loss 0.0754 
+2026-10-13 23:05:14.649693: Pseudo dice [np.float32(0.3339)] 
+2026-10-13 23:05:14.657545: Epoch time: 77.43 s 
+ITEM4_EPOCH {"core_synchronized_seconds":77.43472510900028,"elapsed":79.35376647799967,"epoch":110,"loader_wait":42.57656282201242,"native_seconds":77.4347243309021,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:05:16.565029:  
+2026-10-13 23:05:16.568743: Epoch 111 
+2026-10-13 23:05:16.574636: Current learning rate: 0.0059 
+2026-10-13 23:06:36.683789: train_loss -0.4273 
+2026-10-13 23:06:36.692715: val_loss 0.0347 
+2026-10-13 23:06:36.699754: Pseudo dice [np.float32(0.3639)] 
+2026-10-13 23:06:36.707072: Epoch time: 80.12 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.12370103499961,"elapsed":81.96812357899944,"epoch":111,"loader_wait":45.21677757300495,"native_seconds":80.12370204925537,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:06:38.538558:  
+2026-10-13 23:06:38.542723: Epoch 112 
+2026-10-13 23:06:38.547975: Current learning rate: 0.00586 
+2026-10-13 23:07:58.864049: train_loss -0.3976 
+2026-10-13 23:07:58.872126: val_loss 0.0117 
+2026-10-13 23:07:58.879149: Pseudo dice [np.float32(0.3949)] 
+2026-10-13 23:07:58.886383: Epoch time: 80.33 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.32983783600048,"elapsed":82.16871281900058,"epoch":112,"loader_wait":45.30708685001537,"native_seconds":80.32983994483948,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:08:00.714774:  
+2026-10-13 23:08:00.718678: Epoch 113 
+2026-10-13 23:08:00.735627: Current learning rate: 0.00582 
+2026-10-13 23:09:21.554126: train_loss -0.4256 
+2026-10-13 23:09:21.560239: val_loss -0.0038 
+2026-10-13 23:09:21.566544: Pseudo dice [np.float32(0.3856)] 
+2026-10-13 23:09:21.572293: Epoch time: 80.84 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.8448577930003,"elapsed":82.58705683600056,"epoch":113,"loader_wait":45.68209172100978,"native_seconds":80.84485816955566,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:09:23.305727:  
+2026-10-13 23:09:23.308775: Epoch 114 
+2026-10-13 23:09:23.313122: Current learning rate: 0.00578 
+2026-10-13 23:10:41.957460: train_loss -0.3913 
+2026-10-13 23:10:41.966332: val_loss -0.0581 
+2026-10-13 23:10:41.976615: Pseudo dice [np.float32(0.4159)] 
+2026-10-13 23:10:41.983930: Epoch time: 78.66 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.65688994799984,"elapsed":82.09749532299975,"epoch":114,"loader_wait":43.660231715999544,"native_seconds":78.65688896179199,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:10:58.646196:  
+2026-10-13 23:10:58.649464: Epoch 115 
+2026-10-13 23:10:58.652440: Current learning rate: 0.00574 
+2026-10-13 23:12:19.805764: train_loss -0.4232 
+2026-10-13 23:12:19.812749: val_loss -0.002 
+2026-10-13 23:12:19.819635: Pseudo dice [np.float32(0.4357)] 
+2026-10-13 23:12:19.826420: Epoch time: 81.16 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.1634918789996,"elapsed":83.17435267899964,"epoch":115,"loader_wait":45.84489989201029,"native_seconds":81.16349291801453,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:12:21.825344:  
+2026-10-13 23:12:21.828337: Epoch 116 
+2026-10-13 23:12:21.832044: Current learning rate: 0.0057 
+2026-10-13 23:13:42.290150: train_loss -0.4157 
+2026-10-13 23:13:42.311900: val_loss -0.0249 
+2026-10-13 23:13:42.319626: Pseudo dice [np.float32(0.4654)] 
+2026-10-13 23:13:42.327034: Epoch time: 80.47 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.46960929899979,"elapsed":82.4388569269995,"epoch":116,"loader_wait":45.253079411002545,"native_seconds":80.46960973739624,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:13:44.272336:  
+2026-10-13 23:13:44.278630: Epoch 117 
+2026-10-13 23:13:44.285196: Current learning rate: 0.00567 
+2026-10-13 23:15:05.003167: train_loss -0.4084 
+2026-10-13 23:15:05.011804: val_loss 0.0361 
+2026-10-13 23:15:05.021415: Pseudo dice [np.float32(0.3049)] 
+2026-10-13 23:15:05.028466: Epoch time: 80.74 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.7369446369994,"elapsed":82.73598722499992,"epoch":117,"loader_wait":45.833647307006686,"native_seconds":80.73694443702698,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:15:07.011377:  
+2026-10-13 23:15:07.014793: Epoch 118 
+2026-10-13 23:15:07.019920: Current learning rate: 0.00563 
+2026-10-13 23:16:27.333806: train_loss -0.4107 
+2026-10-13 23:16:27.341038: val_loss -0.0283 
+2026-10-13 23:16:27.348633: Pseudo dice [np.float32(0.4795)] 
+2026-10-13 23:16:27.357187: Epoch time: 80.33 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.32811993199994,"elapsed":82.29809880199991,"epoch":118,"loader_wait":45.229445092007154,"native_seconds":80.32811999320984,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:16:29.315008:  
+2026-10-13 23:16:29.322634: Epoch 119 
+2026-10-13 23:16:29.327283: Current learning rate: 0.00559 
+2026-10-13 23:17:49.365116: train_loss -0.4313 
+2026-10-13 23:17:49.379984: val_loss 0.0208 
+2026-10-13 23:17:49.388605: Pseudo dice [np.float32(0.3368)] 
+2026-10-13 23:17:49.397099: Epoch time: 80.06 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.05517472500014,"elapsed":81.97580164699957,"epoch":119,"loader_wait":44.77398468699448,"native_seconds":80.05517482757568,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:18:04.687702:  
+2026-10-13 23:18:04.690328: Epoch 120 
+2026-10-13 23:18:04.692965: Current learning rate: 0.00555 
+2026-10-13 23:19:25.029843: train_loss -0.4191 
+2026-10-13 23:19:25.038542: val_loss -0.0147 
+2026-10-13 23:19:25.046990: Pseudo dice [np.float32(0.446)] 
+2026-10-13 23:19:25.054111: Epoch time: 80.35 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.34590814900002,"elapsed":82.26427649900052,"epoch":120,"loader_wait":45.49305492900021,"native_seconds":80.34591054916382,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:19:26.958805:  
+2026-10-13 23:19:26.965676: Epoch 121 
+2026-10-13 23:19:26.975019: Current learning rate: 0.00551 
+2026-10-13 23:20:47.880535: train_loss -0.4301 
+2026-10-13 23:20:47.886122: val_loss -0.0545 
+2026-10-13 23:20:47.896046: Pseudo dice [np.float32(0.4671)] 
+2026-10-13 23:20:47.903232: Epoch time: 80.93 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.92773763800051,"elapsed":82.78912726500039,"epoch":121,"loader_wait":45.94240030800211,"native_seconds":80.92773842811584,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:20:49.758690:  
+2026-10-13 23:20:49.766461: Epoch 122 
+2026-10-13 23:20:49.777107: Current learning rate: 0.00547 
+2026-10-13 23:22:10.121659: train_loss -0.4201 
+2026-10-13 23:22:10.126953: val_loss 0.0016 
+2026-10-13 23:22:10.135098: Pseudo dice [np.float32(0.3723)] 
+2026-10-13 23:22:10.143373: Epoch time: 80.37 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.368807973,"elapsed":82.24802054300017,"epoch":122,"loader_wait":45.204588307008635,"native_seconds":80.36880779266357,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:22:12.011674:  
+2026-10-13 23:22:12.016041: Epoch 123 
+2026-10-13 23:22:12.021341: Current learning rate: 0.00544 
+2026-10-13 23:23:32.409914: train_loss -0.4107 
+2026-10-13 23:23:32.417248: val_loss 0.1038 
+2026-10-13 23:23:32.425457: Pseudo dice [np.float32(0.3224)] 
+2026-10-13 23:23:32.441242: Epoch time: 80.4 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.40450831199996,"elapsed":82.34904729499976,"epoch":123,"loader_wait":44.876233779994436,"native_seconds":80.40450835227966,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:23:34.366385:  
+2026-10-13 23:23:34.371965: Epoch 124 
+2026-10-13 23:23:34.378927: Current learning rate: 0.0054 
+2026-10-13 23:24:54.771192: train_loss -0.4045 
+2026-10-13 23:24:54.780893: val_loss -0.0323 
+2026-10-13 23:24:54.788684: Pseudo dice [np.float32(0.4316)] 
+2026-10-13 23:24:54.797103: Epoch time: 80.41 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.4102282090007,"elapsed":82.30413283400048,"epoch":124,"loader_wait":45.21606692300793,"native_seconds":80.41022896766663,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:25:10.305052:  
+2026-10-13 23:25:10.307783: Epoch 125 
+2026-10-13 23:25:10.310598: Current learning rate: 0.00536 
+2026-10-13 23:26:31.939785: train_loss -0.4212 
+2026-10-13 23:26:31.944322: val_loss -0.0203 
+2026-10-13 23:26:31.950314: Pseudo dice [np.float32(0.4092)] 
+2026-10-13 23:26:31.955488: Epoch time: 81.64 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.6388853819999,"elapsed":83.58167348799998,"epoch":125,"loader_wait":46.619525863997296,"native_seconds":81.63888669013977,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:26:33.895156:  
+2026-10-13 23:26:33.898914: Epoch 126 
+2026-10-13 23:26:33.903834: Current learning rate: 0.00532 
+2026-10-13 23:27:53.334488: train_loss -0.4154 
+2026-10-13 23:27:53.341281: val_loss -0.0611 
+2026-10-13 23:27:53.349712: Pseudo dice [np.float32(0.493)] 
+2026-10-13 23:27:53.360489: Epoch time: 79.44 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.44446656399941,"elapsed":81.2920242909995,"epoch":126,"loader_wait":44.22889480300455,"native_seconds":79.44446849822998,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:27:55.192472:  
+2026-10-13 23:27:55.197411: Epoch 127 
+2026-10-13 23:27:55.202527: Current learning rate: 0.00528 
+2026-10-13 23:29:14.360493: train_loss -0.4427 
+2026-10-13 23:29:14.368460: val_loss -0.0345 
+2026-10-13 23:29:14.376055: Pseudo dice [np.float32(0.4262)] 
+2026-10-13 23:29:14.383541: Epoch time: 79.17 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.17298622700037,"elapsed":81.0050547740002,"epoch":127,"loader_wait":44.01714751800682,"native_seconds":79.17298769950867,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:29:16.214669:  
+2026-10-13 23:29:16.219481: Epoch 128 
+2026-10-13 23:29:16.228088: Current learning rate: 0.00524 
+2026-10-13 23:30:35.369271: train_loss -0.461 
+2026-10-13 23:30:35.374403: val_loss 0.0824 
+2026-10-13 23:30:35.380859: Pseudo dice [np.float32(0.3528)] 
+2026-10-13 23:30:35.387758: Epoch time: 79.16 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.16061510599957,"elapsed":81.07744900799935,"epoch":128,"loader_wait":43.98432947798483,"native_seconds":79.16061544418335,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:30:37.297194:  
+2026-10-13 23:30:37.302406: Epoch 129 
+2026-10-13 23:30:37.307025: Current learning rate: 0.0052 
+2026-10-13 23:31:56.498863: train_loss -0.4151 
+2026-10-13 23:31:56.506485: val_loss -0.0099 
+2026-10-13 23:31:56.513106: Pseudo dice [np.float32(0.3876)] 
+2026-10-13 23:31:56.519421: Epoch time: 79.21 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.20778108400009,"elapsed":81.17524002600021,"epoch":129,"loader_wait":44.06426717800514,"native_seconds":79.20777916908264,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:32:12.890735:  
+2026-10-13 23:32:12.893946: Epoch 130 
+2026-10-13 23:32:12.896978: Current learning rate: 0.00517 
+2026-10-13 23:33:33.465135: train_loss -0.4207 
+2026-10-13 23:33:33.470692: val_loss -0.0517 
+2026-10-13 23:33:33.476800: Pseudo dice [np.float32(0.4671)] 
+2026-10-13 23:33:33.482160: Epoch time: 80.58 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.57916370400017,"elapsed":82.48990617100026,"epoch":130,"loader_wait":45.650058787997295,"native_seconds":80.5791642665863,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:33:35.388251:  
+2026-10-13 23:33:35.395476: Epoch 131 
+2026-10-13 23:33:35.404261: Current learning rate: 0.00513 
+2026-10-13 23:34:56.000632: train_loss -0.4352 
+2026-10-13 23:34:56.009001: val_loss -0.0047 
+2026-10-13 23:34:56.018148: Pseudo dice [np.float32(0.4018)] 
+2026-10-13 23:34:56.026275: Epoch time: 80.62 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.61843466000028,"elapsed":82.55904212600035,"epoch":131,"loader_wait":45.69532087799416,"native_seconds":80.61843705177307,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:34:57.968770:  
+2026-10-13 23:34:57.975640: Epoch 132 
+2026-10-13 23:34:57.982167: Current learning rate: 0.00509 
+2026-10-13 23:36:19.395184: train_loss -0.4457 
+2026-10-13 23:36:19.403862: val_loss 0.0391 
+2026-10-13 23:36:19.413801: Pseudo dice [np.float32(0.3659)] 
+2026-10-13 23:36:19.423367: Epoch time: 81.43 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.43338794600004,"elapsed":83.30104053100058,"epoch":132,"loader_wait":46.498936705012056,"native_seconds":81.43338584899902,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:36:21.275260:  
+2026-10-13 23:36:21.279598: Epoch 133 
+2026-10-13 23:36:21.285071: Current learning rate: 0.00505 
+2026-10-13 23:37:39.624357: train_loss -0.4401 
+2026-10-13 23:37:39.632316: val_loss -0.0166 
+2026-10-13 23:37:39.642159: Pseudo dice [np.float32(0.4392)] 
+2026-10-13 23:37:39.649925: Epoch time: 78.36 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.35506932899989,"elapsed":80.28163492699969,"epoch":133,"loader_wait":43.39806297901305,"native_seconds":78.35506892204285,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:37:41.564533:  
+2026-10-13 23:37:41.571190: Epoch 134 
+2026-10-13 23:37:41.578599: Current learning rate: 0.00501 
+2026-10-13 23:39:00.554337: train_loss -0.4301 
+2026-10-13 23:39:00.568138: val_loss 0.06 
+2026-10-13 23:39:00.578424: Pseudo dice [np.float32(0.3115)] 
+2026-10-13 23:39:00.585528: Epoch time: 79.0 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.99560591099998,"elapsed":80.94991290100006,"epoch":134,"loader_wait":43.7987335120024,"native_seconds":78.99560475349426,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:39:14.612201:  
+2026-10-13 23:39:14.615671: Epoch 135 
+2026-10-13 23:39:14.619437: Current learning rate: 0.00497 
+2026-10-13 23:40:35.576195: train_loss -0.4402 
+2026-10-13 23:40:35.582232: val_loss -0.0089 
+2026-10-13 23:40:35.589208: Pseudo dice [np.float32(0.4112)] 
+2026-10-13 23:40:35.602276: Epoch time: 80.97 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.96816829799991,"elapsed":82.87396858200009,"epoch":135,"loader_wait":45.99867247900329,"native_seconds":80.96816873550415,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:40:37.492937:  
+2026-10-13 23:40:37.496645: Epoch 136 
+2026-10-13 23:40:37.501420: Current learning rate: 0.00493 
+2026-10-13 23:41:57.032554: train_loss -0.4386 
+2026-10-13 23:41:57.036209: val_loss 0.0267 
+2026-10-13 23:41:57.042203: Pseudo dice [np.float32(0.3841)] 
+2026-10-13 23:41:57.046898: Epoch time: 79.54 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.54428292000011,"elapsed":81.49078709700007,"epoch":136,"loader_wait":44.49192971299453,"native_seconds":79.54428505897522,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:41:58.990698:  
+2026-10-13 23:41:58.995939: Epoch 137 
+2026-10-13 23:41:59.001783: Current learning rate: 0.00489 
+2026-10-13 23:43:18.801573: train_loss -0.4466 
+2026-10-13 23:43:18.810503: val_loss 0.0076 
+2026-10-13 23:43:18.819172: Pseudo dice [np.float32(0.3962)] 
+2026-10-13 23:43:18.825780: Epoch time: 79.82 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.81659969500015,"elapsed":81.68608398600009,"epoch":137,"loader_wait":44.833972900992194,"native_seconds":79.81659936904907,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:43:20.684346:  
+2026-10-13 23:43:20.689357: Epoch 138 
+2026-10-13 23:43:20.696501: Current learning rate: 0.00485 
+2026-10-13 23:44:41.039976: train_loss -0.4336 
+2026-10-13 23:44:41.049622: val_loss -0.0325 
+2026-10-13 23:44:41.058357: Pseudo dice [np.float32(0.4075)] 
+2026-10-13 23:44:41.068589: Epoch time: 80.36 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.36107198199988,"elapsed":82.31981099800032,"epoch":138,"loader_wait":45.28334022400486,"native_seconds":80.36107087135315,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:44:43.009686:  
+2026-10-13 23:44:43.013851: Epoch 139 
+2026-10-13 23:44:43.018317: Current learning rate: 0.00482 
+2026-10-13 23:46:02.708197: train_loss -0.4431 
+2026-10-13 23:46:02.713045: val_loss 0.0105 
+2026-10-13 23:46:02.718783: Pseudo dice [np.float32(0.3638)] 
+2026-10-13 23:46:02.726544: Epoch time: 79.7 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.70440249100011,"elapsed":81.6195318150003,"epoch":139,"loader_wait":44.64233362000323,"native_seconds":79.70440196990967,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:46:16.723156:  
+2026-10-13 23:46:16.726293: Epoch 140 
+2026-10-13 23:46:16.729197: Current learning rate: 0.00478 
+2026-10-13 23:47:38.071097: train_loss -0.4595 
+2026-10-13 23:47:38.078285: val_loss 0.0285 
+2026-10-13 23:47:38.085496: Pseudo dice [np.float32(0.3687)] 
+2026-10-13 23:47:38.094989: Epoch time: 81.35 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.35189008399993,"elapsed":83.30074685900036,"epoch":140,"loader_wait":46.07992729599482,"native_seconds":81.35188913345337,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:47:40.030737:  
+2026-10-13 23:47:40.035949: Epoch 141 
+2026-10-13 23:47:40.041746: Current learning rate: 0.00474 
+2026-10-13 23:48:58.777873: train_loss -0.4572 
+2026-10-13 23:48:58.783337: val_loss 0.066 
+2026-10-13 23:48:58.789274: Pseudo dice [np.float32(0.3155)] 
+2026-10-13 23:48:58.796592: Epoch time: 78.75 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.7517454509998,"elapsed":80.74465232700004,"epoch":141,"loader_wait":43.63113549598984,"native_seconds":78.75174689292908,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:49:00.783544:  
+2026-10-13 23:49:00.788476: Epoch 142 
+2026-10-13 23:49:00.794652: Current learning rate: 0.0047 
+2026-10-13 23:50:19.730297: train_loss -0.4802 
+2026-10-13 23:50:19.740987: val_loss -0.025 
+2026-10-13 23:50:19.748850: Pseudo dice [np.float32(0.343)] 
+2026-10-13 23:50:19.756912: Epoch time: 78.95 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.95191828899988,"elapsed":80.83074135100014,"epoch":142,"loader_wait":43.8259428650008,"native_seconds":78.95191550254822,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:50:21.625361:  
+2026-10-13 23:50:21.632736: Epoch 143 
+2026-10-13 23:50:21.640588: Current learning rate: 0.00466 
+2026-10-13 23:51:42.099372: train_loss -0.4826 
+2026-10-13 23:51:42.106740: val_loss -0.0123 
+2026-10-13 23:51:42.113769: Pseudo dice [np.float32(0.4535)] 
+2026-10-13 23:51:42.120141: Epoch time: 80.48 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.47953220799991,"elapsed":82.4319742409998,"epoch":143,"loader_wait":45.4915195829999,"native_seconds":80.47953200340271,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:51:44.061864:  
+2026-10-13 23:51:44.065585: Epoch 144 
+2026-10-13 23:51:44.068567: Current learning rate: 0.00462 
+2026-10-13 23:53:01.839963: train_loss -0.4571 
+2026-10-13 23:53:01.848632: val_loss 0.0687 
+2026-10-13 23:53:01.857849: Pseudo dice [np.float32(0.3083)] 
+2026-10-13 23:53:01.869535: Epoch time: 77.78 s 
+ITEM4_EPOCH {"core_synchronized_seconds":77.78326913299952,"elapsed":80.74954860399976,"epoch":144,"loader_wait":42.675763894996635,"native_seconds":77.78326797485352,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:53:16.634356:  
+2026-10-13 23:53:16.637068: Epoch 145 
+2026-10-13 23:53:16.639514: Current learning rate: 0.00458 
+2026-10-13 23:54:39.118091: train_loss -0.4592 
+2026-10-13 23:54:39.124082: val_loss 0.0324 
+2026-10-13 23:54:39.132693: Pseudo dice [np.float32(0.3532)] 
+2026-10-13 23:54:39.141941: Epoch time: 82.49 s 
+ITEM4_EPOCH {"core_synchronized_seconds":82.48769894299949,"elapsed":84.48921864399927,"epoch":145,"loader_wait":47.46512686599635,"native_seconds":82.48769927024841,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:54:41.133461:  
+2026-10-13 23:54:41.137087: Epoch 146 
+2026-10-13 23:54:41.142298: Current learning rate: 0.00454 
+2026-10-13 23:55:59.696581: train_loss -0.4433 
+2026-10-13 23:55:59.702500: val_loss -0.0258 
+2026-10-13 23:55:59.709224: Pseudo dice [np.float32(0.4761)] 
+2026-10-13 23:55:59.715409: Epoch time: 78.57 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.57059307099917,"elapsed":80.56212419199983,"epoch":146,"loader_wait":43.48164587301653,"native_seconds":78.57059168815613,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:56:01.699121:  
+2026-10-13 23:56:01.703499: Epoch 147 
+2026-10-13 23:56:01.708712: Current learning rate: 0.0045 
+2026-10-13 23:57:20.349747: train_loss -0.47 
+2026-10-13 23:57:20.358494: val_loss 0.0063 
+2026-10-13 23:57:20.366786: Pseudo dice [np.float32(0.4378)] 
+2026-10-13 23:57:20.372328: Epoch time: 78.66 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.65607551200083,"elapsed":80.60061975700046,"epoch":147,"loader_wait":43.4399972290048,"native_seconds":78.65607357025146,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:57:22.306906:  
+2026-10-13 23:57:22.312957: Epoch 148 
+2026-10-13 23:57:22.320541: Current learning rate: 0.00446 
+2026-10-13 23:58:41.217727: train_loss -0.4366 
+2026-10-13 23:58:41.224627: val_loss 0.0601 
+2026-10-13 23:58:41.231292: Pseudo dice [np.float32(0.3753)] 
+2026-10-13 23:58:41.238590: Epoch time: 78.92 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.91752279499997,"elapsed":80.94360316300117,"epoch":148,"loader_wait":43.99285062000126,"native_seconds":78.91752290725708,"training_iterations":250,"validation_iterations":50} 
+2026-10-13 23:58:43.257356:  
+2026-10-13 23:58:43.264772: Epoch 149 
+2026-10-13 23:58:43.272058: Current learning rate: 0.00442 
+2026-10-14 00:00:01.538385: train_loss -0.4691 
+2026-10-14 00:00:01.548566: val_loss 0.0942 
+2026-10-14 00:00:01.556093: Pseudo dice [np.float32(0.3717)] 
+2026-10-14 00:00:01.565763: Epoch time: 78.29 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.28727909500049,"elapsed":80.21388340500016,"epoch":149,"loader_wait":43.12777653500234,"native_seconds":78.28727674484253,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:00:16.595513:  
+2026-10-14 00:00:16.599501: Epoch 150 
+2026-10-14 00:00:16.602687: Current learning rate: 0.00438 
+2026-10-14 00:01:37.665518: train_loss -0.459 
+2026-10-14 00:01:37.675534: val_loss 0.0643 
+2026-10-14 00:01:37.682910: Pseudo dice [np.float32(0.3857)] 
+2026-10-14 00:01:37.690786: Epoch time: 81.08 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.07517432900022,"elapsed":83.02669384799992,"epoch":150,"loader_wait":45.87081595699419,"native_seconds":81.07517313957214,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:01:39.629682:  
+2026-10-14 00:01:39.654139: Epoch 151 
+2026-10-14 00:01:39.660498: Current learning rate: 0.00434 
+2026-10-14 00:02:59.067162: train_loss -0.4772 
+2026-10-14 00:02:59.074514: val_loss 0.0163 
+2026-10-14 00:02:59.083115: Pseudo dice [np.float32(0.4655)] 
+2026-10-14 00:02:59.095279: Epoch time: 79.44 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.44295915200018,"elapsed":81.34133641300105,"epoch":151,"loader_wait":44.04140487600125,"native_seconds":79.44295930862427,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:03:00.976367:  
+2026-10-14 00:03:00.978415: Epoch 152 
+2026-10-14 00:03:00.982214: Current learning rate: 0.0043 
+2026-10-14 00:04:17.151009: train_loss -0.4716 
+2026-10-14 00:04:17.159339: val_loss 0.0179 
+2026-10-14 00:04:17.168583: Pseudo dice [np.float32(0.4227)] 
+2026-10-14 00:04:17.176305: Epoch time: 76.18 s 
+ITEM4_EPOCH {"core_synchronized_seconds":76.18080533800094,"elapsed":78.07742626300023,"epoch":152,"loader_wait":41.29076056300619,"native_seconds":76.18080472946167,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:04:19.060770:  
+2026-10-14 00:04:19.066571: Epoch 153 
+2026-10-14 00:04:19.071406: Current learning rate: 0.00427 
+2026-10-14 00:05:37.251763: train_loss -0.4687 
+2026-10-14 00:05:37.260059: val_loss -0.023 
+2026-10-14 00:05:37.267821: Pseudo dice [np.float32(0.4634)] 
+2026-10-14 00:05:37.275976: Epoch time: 78.2 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.19667157000003,"elapsed":80.28571516099873,"epoch":153,"loader_wait":43.24475274301585,"native_seconds":78.19667029380798,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:05:39.351729:  
+2026-10-14 00:05:39.356563: Epoch 154 
+2026-10-14 00:05:39.361026: Current learning rate: 0.00423 
+2026-10-14 00:06:57.972115: train_loss -0.4745 
+2026-10-14 00:06:57.976079: val_loss 0.0501 
+2026-10-14 00:06:57.984378: Pseudo dice [np.float32(0.2817)] 
+2026-10-14 00:06:57.994192: Epoch time: 78.63 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.62558339899988,"elapsed":80.63337761900038,"epoch":154,"loader_wait":43.47777555398898,"native_seconds":78.62558245658875,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:07:14.692708:  
+2026-10-14 00:07:14.696067: Epoch 155 
+2026-10-14 00:07:14.699101: Current learning rate: 0.00419 
+2026-10-14 00:08:34.547487: train_loss -0.4877 
+2026-10-14 00:08:34.555046: val_loss -0.0165 
+2026-10-14 00:08:34.563847: Pseudo dice [np.float32(0.449)] 
+2026-10-14 00:08:34.574334: Epoch time: 79.86 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.8586802030004,"elapsed":81.8361705719999,"epoch":155,"loader_wait":44.80100426800891,"native_seconds":79.85868072509766,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:08:36.533019:  
+2026-10-14 00:08:36.536456: Epoch 156 
+2026-10-14 00:08:36.540777: Current learning rate: 0.00415 
+2026-10-14 00:09:57.200369: train_loss -0.4815 
+2026-10-14 00:09:57.207992: val_loss 0.0513 
+2026-10-14 00:09:57.217196: Pseudo dice [np.float32(0.3198)] 
+2026-10-14 00:09:57.224147: Epoch time: 80.67 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.67153839100138,"elapsed":82.75807493499997,"epoch":156,"loader_wait":45.33513010698334,"native_seconds":80.6715395450592,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:09:59.300177:  
+2026-10-14 00:09:59.305980: Epoch 157 
+2026-10-14 00:09:59.313060: Current learning rate: 0.00411 
+2026-10-14 00:11:19.718835: train_loss -0.4645 
+2026-10-14 00:11:19.724730: val_loss -0.0201 
+2026-10-14 00:11:19.732063: Pseudo dice [np.float32(0.4585)] 
+2026-10-14 00:11:19.747096: Epoch time: 80.42 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.42408801400052,"elapsed":82.46421040000132,"epoch":157,"loader_wait":44.953305365015694,"native_seconds":80.4240882396698,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:11:21.770332:  
+2026-10-14 00:11:21.775573: Epoch 158 
+2026-10-14 00:11:21.779703: Current learning rate: 0.00407 
+2026-10-14 00:12:42.787763: train_loss -0.4764 
+2026-10-14 00:12:42.794171: val_loss -0.0161 
+2026-10-14 00:12:42.800383: Pseudo dice [np.float32(0.443)] 
+2026-10-14 00:12:42.806968: Epoch time: 81.02 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.02339185600067,"elapsed":83.00257186999988,"epoch":158,"loader_wait":46.033602000976316,"native_seconds":81.0233907699585,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:12:44.780174:  
+2026-10-14 00:12:44.787310: Epoch 159 
+2026-10-14 00:12:44.795545: Current learning rate: 0.00403 
+2026-10-14 00:14:03.889519: train_loss -0.505 
+2026-10-14 00:14:03.896567: val_loss 0.0356 
+2026-10-14 00:14:03.904608: Pseudo dice [np.float32(0.3443)] 
+2026-10-14 00:14:03.913857: Epoch time: 79.12 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.11522525699911,"elapsed":81.15946677600004,"epoch":159,"loader_wait":43.95909017100894,"native_seconds":79.11522507667542,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:14:18.440397:  
+2026-10-14 00:14:18.443296: Epoch 160 
+2026-10-14 00:14:18.445823: Current learning rate: 0.00399 
+2026-10-14 00:15:39.839887: train_loss -0.4968 
+2026-10-14 00:15:39.844829: val_loss -0.0283 
+2026-10-14 00:15:39.852369: Pseudo dice [np.float32(0.4628)] 
+2026-10-14 00:15:39.858974: Epoch time: 81.4 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.4037928960006,"elapsed":83.41947278100088,"epoch":160,"loader_wait":46.4127070839877,"native_seconds":81.4037926197052,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:15:41.867473:  
+2026-10-14 00:15:41.871914: Epoch 161 
+2026-10-14 00:15:41.876805: Current learning rate: 0.00395 
+2026-10-14 00:17:01.014209: train_loss -0.4687 
+2026-10-14 00:17:01.022320: val_loss -0.0065 
+2026-10-14 00:17:01.042149: Pseudo dice [np.float32(0.4215)] 
+2026-10-14 00:17:01.055082: Epoch time: 79.15 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.15330188900043,"elapsed":81.06171638699925,"epoch":161,"loader_wait":43.86402032100341,"native_seconds":79.15330052375793,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:17:02.933555:  
+2026-10-14 00:17:02.939423: Epoch 162 
+2026-10-14 00:17:02.944962: Current learning rate: 0.00391 
+2026-10-14 00:18:24.301553: train_loss -0.4855 
+2026-10-14 00:18:24.309474: val_loss -1e-04 
+2026-10-14 00:18:24.317853: Pseudo dice [np.float32(0.4559)] 
+2026-10-14 00:18:24.326393: Epoch time: 81.37 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.37350773399885,"elapsed":83.23102220299916,"epoch":162,"loader_wait":46.26618771898211,"native_seconds":81.37350749969482,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:18:26.171190:  
+2026-10-14 00:18:26.177361: Epoch 163 
+2026-10-14 00:18:26.184683: Current learning rate: 0.00387 
+2026-10-14 00:19:46.397571: train_loss -0.4873 
+2026-10-14 00:19:46.403461: val_loss 0.0459 
+2026-10-14 00:19:46.411021: Pseudo dice [np.float32(0.4279)] 
+2026-10-14 00:19:46.415432: Epoch time: 80.23 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.23196105399984,"elapsed":82.12986280699988,"epoch":163,"loader_wait":45.09010047497941,"native_seconds":80.23196077346802,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:19:48.310413:  
+2026-10-14 00:19:48.317102: Epoch 164 
+2026-10-14 00:19:48.335025: Current learning rate: 0.00383 
+2026-10-14 00:21:06.768332: train_loss -0.5056 
+2026-10-14 00:21:06.772689: val_loss 0.0292 
+2026-10-14 00:21:06.779690: Pseudo dice [np.float32(0.3621)] 
+2026-10-14 00:21:06.786177: Epoch time: 78.46 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.4634831229996,"elapsed":80.34457169300003,"epoch":164,"loader_wait":43.026428564973685,"native_seconds":78.4634850025177,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:21:20.824006:  
+2026-10-14 00:21:20.829221: Epoch 165 
+2026-10-14 00:21:20.832814: Current learning rate: 0.00379 
+2026-10-14 00:22:42.163676: train_loss -0.4751 
+2026-10-14 00:22:42.171526: val_loss 0.0609 
+2026-10-14 00:22:42.182080: Pseudo dice [np.float32(0.4073)] 
+2026-10-14 00:22:42.196251: Epoch time: 81.34 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.34367556500001,"elapsed":83.3521486869995,"epoch":165,"loader_wait":46.513361034996706,"native_seconds":81.3436770439148,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:22:44.188752:  
+2026-10-14 00:22:44.197773: Epoch 166 
+2026-10-14 00:22:44.206081: Current learning rate: 0.00375 
+2026-10-14 00:24:03.955017: train_loss -0.5069 
+2026-10-14 00:24:03.961824: val_loss 0.0047 
+2026-10-14 00:24:03.968343: Pseudo dice [np.float32(0.4178)] 
+2026-10-14 00:24:03.974692: Epoch time: 79.77 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.77240550500028,"elapsed":81.65140431600048,"epoch":166,"loader_wait":44.7455437020144,"native_seconds":79.77240633964539,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:24:05.844154:  
+2026-10-14 00:24:05.847746: Epoch 167 
+2026-10-14 00:24:05.853067: Current learning rate: 0.00371 
+2026-10-14 00:25:24.291544: train_loss -0.4931 
+2026-10-14 00:25:24.300460: val_loss -0.0197 
+2026-10-14 00:25:24.308886: Pseudo dice [np.float32(0.3892)] 
+2026-10-14 00:25:24.318502: Epoch time: 78.45 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.4522119129997,"elapsed":80.45308321599987,"epoch":167,"loader_wait":43.50379465499282,"native_seconds":78.4522135257721,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:25:26.307645:  
+2026-10-14 00:25:26.312968: Epoch 168 
+2026-10-14 00:25:26.321908: Current learning rate: 0.00367 
+2026-10-14 00:26:47.766376: train_loss -0.4765 
+2026-10-14 00:26:47.773959: val_loss 0.0093 
+2026-10-14 00:26:47.781983: Pseudo dice [np.float32(0.3605)] 
+2026-10-14 00:26:47.788740: Epoch time: 81.47 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.46511900299993,"elapsed":83.48624128099982,"epoch":168,"loader_wait":46.2007717769975,"native_seconds":81.46511769294739,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:26:49.804171:  
+2026-10-14 00:26:49.813062: Epoch 169 
+2026-10-14 00:26:49.819854: Current learning rate: 0.00363 
+2026-10-14 00:28:10.610553: train_loss -0.4974 
+2026-10-14 00:28:10.620190: val_loss 0.0854 
+2026-10-14 00:28:10.626775: Pseudo dice [np.float32(0.3163)] 
+2026-10-14 00:28:10.635720: Epoch time: 80.81 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.81134363199999,"elapsed":82.82786381500046,"epoch":169,"loader_wait":45.775123586994596,"native_seconds":80.8113420009613,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:28:27.425250:  
+2026-10-14 00:28:27.428661: Epoch 170 
+2026-10-14 00:28:27.432318: Current learning rate: 0.00359 
+2026-10-14 00:29:47.746774: train_loss -0.4921 
+2026-10-14 00:29:47.755249: val_loss 0.0486 
+2026-10-14 00:29:47.762089: Pseudo dice [np.float32(0.4327)] 
+2026-10-14 00:29:47.769588: Epoch time: 80.33 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.3256746549996,"elapsed":82.29075849800029,"epoch":170,"loader_wait":45.24541578299613,"native_seconds":80.32567358016968,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:29:49.720997:  
+2026-10-14 00:29:49.724981: Epoch 171 
+2026-10-14 00:29:49.729595: Current learning rate: 0.00355 
+2026-10-14 00:31:10.026488: train_loss -0.4946 
+2026-10-14 00:31:10.032482: val_loss 0.0605 
+2026-10-14 00:31:10.039298: Pseudo dice [np.float32(0.4067)] 
+2026-10-14 00:31:10.047294: Epoch time: 80.31 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.30960250899989,"elapsed":82.32682318699881,"epoch":171,"loader_wait":45.540745026994045,"native_seconds":80.30960202217102,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:31:12.056610:  
+2026-10-14 00:31:12.064958: Epoch 172 
+2026-10-14 00:31:12.074406: Current learning rate: 0.00351 
+2026-10-14 00:32:32.306963: train_loss -0.5014 
+2026-10-14 00:32:32.325723: val_loss 0.0138 
+2026-10-14 00:32:32.332006: Pseudo dice [np.float32(0.3954)] 
+2026-10-14 00:32:32.339257: Epoch time: 80.26 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.2565447399993,"elapsed":82.20239756699993,"epoch":172,"loader_wait":44.98609633401793,"native_seconds":80.25654244422913,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:32:34.265675:  
+2026-10-14 00:32:34.272325: Epoch 173 
+2026-10-14 00:32:34.279642: Current learning rate: 0.00346 
+2026-10-14 00:33:53.066682: train_loss -0.5054 
+2026-10-14 00:33:53.075105: val_loss 0.0354 
+2026-10-14 00:33:53.083072: Pseudo dice [np.float32(0.4221)] 
+2026-10-14 00:33:53.088649: Epoch time: 78.81 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.8063556979996,"elapsed":80.70992969500003,"epoch":173,"loader_wait":43.54487757501738,"native_seconds":78.80635619163513,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:33:54.987490:  
+2026-10-14 00:33:54.995538: Epoch 174 
+2026-10-14 00:33:55.003769: Current learning rate: 0.00342 
+2026-10-14 00:35:15.850114: train_loss -0.5001 
+2026-10-14 00:35:15.856156: val_loss 0.0081 
+2026-10-14 00:35:15.887434: Pseudo dice [np.float32(0.4479)] 
+2026-10-14 00:35:15.898070: Epoch time: 80.87 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.8688978070004,"elapsed":83.79593573999955,"epoch":174,"loader_wait":45.87758990400289,"native_seconds":80.86889863014221,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:35:33.450199:  
+2026-10-14 00:35:33.454099: Epoch 175 
+2026-10-14 00:35:33.457263: Current learning rate: 0.00338 
+2026-10-14 00:36:53.531687: train_loss -0.5017 
+2026-10-14 00:36:53.538203: val_loss 0.019 
+2026-10-14 00:36:53.547186: Pseudo dice [np.float32(0.4197)] 
+2026-10-14 00:36:53.556102: Epoch time: 80.09 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.08546595500047,"elapsed":82.0536365550015,"epoch":175,"loader_wait":44.74913948599897,"native_seconds":80.08546543121338,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:36:55.513785:  
+2026-10-14 00:36:55.519339: Epoch 176 
+2026-10-14 00:36:55.526665: Current learning rate: 0.00334 
+2026-10-14 00:38:15.874501: train_loss -0.4864 
+2026-10-14 00:38:15.880549: val_loss 0.0461 
+2026-10-14 00:38:15.894202: Pseudo dice [np.float32(0.3683)] 
+2026-10-14 00:38:15.901675: Epoch time: 80.37 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.36615116800021,"elapsed":82.46795625100094,"epoch":176,"loader_wait":45.15207500600991,"native_seconds":80.36614966392517,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:38:17.985622:  
+2026-10-14 00:38:17.989507: Epoch 177 
+2026-10-14 00:38:17.992434: Current learning rate: 0.0033 
+2026-10-14 00:39:39.597613: train_loss -0.4975 
+2026-10-14 00:39:39.605319: val_loss 0.0303 
+2026-10-14 00:39:39.613704: Pseudo dice [np.float32(0.377)] 
+2026-10-14 00:39:39.621342: Epoch time: 81.62 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.61687994300155,"elapsed":83.67358411200075,"epoch":177,"loader_wait":46.42128746099297,"native_seconds":81.61688017845154,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:39:41.670204:  
+2026-10-14 00:39:41.682331: Epoch 178 
+2026-10-14 00:39:41.690621: Current learning rate: 0.00326 
+2026-10-14 00:41:00.340659: train_loss -0.4881 
+2026-10-14 00:41:00.350664: val_loss -0.048 
+2026-10-14 00:41:00.360288: Pseudo dice [np.float32(0.4703)] 
+2026-10-14 00:41:00.366551: Epoch time: 78.68 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.67636797699925,"elapsed":80.64690608000092,"epoch":178,"loader_wait":43.54916840601982,"native_seconds":78.67636704444885,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:41:02.325192:  
+2026-10-14 00:41:02.334641: Epoch 179 
+2026-10-14 00:41:02.342968: Current learning rate: 0.00322 
+2026-10-14 00:42:23.204707: train_loss -0.4967 
+2026-10-14 00:42:23.211165: val_loss 0.0159 
+2026-10-14 00:42:23.218224: Pseudo dice [np.float32(0.3849)] 
+2026-10-14 00:42:23.226311: Epoch time: 80.89 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.88602410199928,"elapsed":82.8924299449991,"epoch":179,"loader_wait":45.799099976016805,"native_seconds":80.8860251903534,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:42:40.186562:  
+2026-10-14 00:42:40.190024: Epoch 180 
+2026-10-14 00:42:40.193303: Current learning rate: 0.00318 
+2026-10-14 00:44:00.232999: train_loss -0.4905 
+2026-10-14 00:44:00.240680: val_loss -0.0033 
+2026-10-14 00:44:00.249400: Pseudo dice [np.float32(0.4507)] 
+2026-10-14 00:44:00.258843: Epoch time: 80.05 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.0515470549999,"elapsed":82.08211729300092,"epoch":180,"loader_wait":44.97775890999765,"native_seconds":80.05154776573181,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:44:02.278594:  
+2026-10-14 00:44:02.302722: Epoch 181 
+2026-10-14 00:44:02.309178: Current learning rate: 0.00314 
+2026-10-14 00:45:23.263710: train_loss -0.5161 
+2026-10-14 00:45:23.271034: val_loss 0.0258 
+2026-10-14 00:45:23.277782: Pseudo dice [np.float32(0.4543)] 
+2026-10-14 00:45:23.284428: Epoch time: 80.99 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.99110791199928,"elapsed":82.99811007199969,"epoch":181,"loader_wait":45.80486082298012,"native_seconds":80.9911060333252,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:45:25.279429:  
+2026-10-14 00:45:25.282764: Epoch 182 
+2026-10-14 00:45:25.288109: Current learning rate: 0.0031 
+2026-10-14 00:46:45.475608: train_loss -0.4958 
+2026-10-14 00:46:45.483618: val_loss 0.051 
+2026-10-14 00:46:45.491235: Pseudo dice [np.float32(0.381)] 
+2026-10-14 00:46:45.498259: Epoch time: 80.2 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.20022866100044,"elapsed":82.14325220700084,"epoch":182,"loader_wait":45.2025912329882,"native_seconds":80.2002284526825,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:46:47.428215:  
+2026-10-14 00:46:47.431759: Epoch 183 
+2026-10-14 00:46:47.448873: Current learning rate: 0.00306 
+2026-10-14 00:48:06.320488: train_loss -0.5029 
+2026-10-14 00:48:06.327274: val_loss 0.0129 
+2026-10-14 00:48:06.333338: Pseudo dice [np.float32(0.3816)] 
+2026-10-14 00:48:06.339298: Epoch time: 78.9 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.89809538100053,"elapsed":80.91305410200039,"epoch":183,"loader_wait":43.59367408799153,"native_seconds":78.89809536933899,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:48:08.346797:  
+2026-10-14 00:48:08.352859: Epoch 184 
+2026-10-14 00:48:08.358049: Current learning rate: 0.00302 
+2026-10-14 00:49:28.580521: train_loss -0.4937 
+2026-10-14 00:49:28.587131: val_loss -0.0152 
+2026-10-14 00:49:28.596271: Pseudo dice [np.float32(0.412)] 
+2026-10-14 00:49:28.604727: Epoch time: 80.24 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.2394598310002,"elapsed":82.24520217200006,"epoch":184,"loader_wait":44.769176455994966,"native_seconds":80.23946046829224,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:49:42.881930:  
+2026-10-14 00:49:42.885653: Epoch 185 
+2026-10-14 00:49:42.901504: Current learning rate: 0.00297 
+2026-10-14 00:51:04.567107: train_loss -0.4997 
+2026-10-14 00:51:04.572882: val_loss -0.0156 
+2026-10-14 00:51:04.580975: Pseudo dice [np.float32(0.4838)] 
+2026-10-14 00:51:04.586923: Epoch time: 81.69 s 
+2026-10-14 00:51:04.594323: Yayy! New best EMA pseudo Dice: 0.4156999886035919 
+ITEM4_EPOCH {"core_synchronized_seconds":81.68910979500106,"elapsed":97.19627293000121,"epoch":185,"loader_wait":46.75504700298734,"native_seconds":81.68910908699036,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:51:20.083765:  
+2026-10-14 00:51:20.086392: Epoch 186 
+2026-10-14 00:51:20.089536: Current learning rate: 0.00293 
+2026-10-14 00:52:39.360150: train_loss -0.5124 
+2026-10-14 00:52:39.367201: val_loss 0.0267 
+2026-10-14 00:52:39.375817: Pseudo dice [np.float32(0.4095)] 
+2026-10-14 00:52:39.386303: Epoch time: 79.28 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.28228580900031,"elapsed":81.2831462840004,"epoch":186,"loader_wait":44.01052910000544,"native_seconds":79.28228521347046,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:52:41.373496:  
+2026-10-14 00:52:41.378220: Epoch 187 
+2026-10-14 00:52:41.383480: Current learning rate: 0.00289 
+2026-10-14 00:54:00.427934: train_loss -0.5138 
+2026-10-14 00:54:00.433230: val_loss 0.073 
+2026-10-14 00:54:00.443279: Pseudo dice [np.float32(0.3639)] 
+2026-10-14 00:54:00.449016: Epoch time: 79.06 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.06087254799968,"elapsed":81.07906112199998,"epoch":187,"loader_wait":43.598787827992055,"native_seconds":79.06087231636047,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:54:02.457193:  
+2026-10-14 00:54:02.461897: Epoch 188 
+2026-10-14 00:54:02.468524: Current learning rate: 0.00285 
+2026-10-14 00:55:25.473242: train_loss -0.5143 
+2026-10-14 00:55:25.479685: val_loss -0.0021 
+2026-10-14 00:55:25.486983: Pseudo dice [np.float32(0.4057)] 
+2026-10-14 00:55:25.494637: Epoch time: 83.02 s 
+ITEM4_EPOCH {"core_synchronized_seconds":83.02153986000121,"elapsed":84.95166770499964,"epoch":188,"loader_wait":47.691686491005385,"native_seconds":83.02154016494751,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:55:27.412742:  
+2026-10-14 00:55:27.416148: Epoch 189 
+2026-10-14 00:55:27.419776: Current learning rate: 0.00281 
+2026-10-14 00:56:46.537106: train_loss -0.5081 
+2026-10-14 00:56:46.546988: val_loss 0.0615 
+2026-10-14 00:56:46.555476: Pseudo dice [np.float32(0.3325)] 
+2026-10-14 00:56:46.561270: Epoch time: 79.13 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.12925062400063,"elapsed":81.1783540840006,"epoch":189,"loader_wait":44.084346118985195,"native_seconds":79.12924933433533,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:57:02.734067:  
+2026-10-14 00:57:02.737000: Epoch 190 
+2026-10-14 00:57:02.739654: Current learning rate: 0.00277 
+2026-10-14 00:58:21.922390: train_loss -0.5217 
+2026-10-14 00:58:21.930023: val_loss 0.0173 
+2026-10-14 00:58:21.937236: Pseudo dice [np.float32(0.4672)] 
+2026-10-14 00:58:21.943788: Epoch time: 79.19 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.19262460299979,"elapsed":81.12759597399963,"epoch":190,"loader_wait":44.1133937079976,"native_seconds":79.19262266159058,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:58:23.878628:  
+2026-10-14 00:58:23.882021: Epoch 191 
+2026-10-14 00:58:23.885397: Current learning rate: 0.00273 
+2026-10-14 00:59:43.790657: train_loss -0.5111 
+2026-10-14 00:59:43.800200: val_loss 0.0516 
+2026-10-14 00:59:43.809613: Pseudo dice [np.float32(0.4557)] 
+2026-10-14 00:59:43.817765: Epoch time: 79.92 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.91722539799957,"elapsed":81.84954341299999,"epoch":191,"loader_wait":44.76083243902576,"native_seconds":79.91722583770752,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 00:59:45.732995:  
+2026-10-14 00:59:45.736999: Epoch 192 
+2026-10-14 00:59:45.740993: Current learning rate: 0.00268 
+2026-10-14 01:01:05.066692: train_loss -0.5143 
+2026-10-14 01:01:05.071232: val_loss 0.0804 
+2026-10-14 01:01:05.076676: Pseudo dice [np.float32(0.361)] 
+2026-10-14 01:01:05.082111: Epoch time: 79.34 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.33928174100038,"elapsed":81.40277438400153,"epoch":192,"loader_wait":44.34161337599835,"native_seconds":79.33928179740906,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:01:07.140560:  
+2026-10-14 01:01:07.143703: Epoch 193 
+2026-10-14 01:01:07.147840: Current learning rate: 0.00264 
+2026-10-14 01:02:27.028289: train_loss -0.5309 
+2026-10-14 01:02:27.034703: val_loss 0.0478 
+2026-10-14 01:02:27.039648: Pseudo dice [np.float32(0.4084)] 
+2026-10-14 01:02:27.044965: Epoch time: 79.89 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.89370391399825,"elapsed":81.88622544699865,"epoch":193,"loader_wait":44.9676737609625,"native_seconds":79.89370155334473,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:02:29.030206:  
+2026-10-14 01:02:29.032903: Epoch 194 
+2026-10-14 01:02:29.037479: Current learning rate: 0.0026 
+2026-10-14 01:03:49.816827: train_loss -0.5168 
+2026-10-14 01:03:49.826513: val_loss 0.138 
+2026-10-14 01:03:49.835359: Pseudo dice [np.float32(0.3317)] 
+2026-10-14 01:03:49.844687: Epoch time: 80.79 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.79174663199956,"elapsed":82.76722126099958,"epoch":194,"loader_wait":45.6598392240121,"native_seconds":80.79174852371216,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:04:03.979561:  
+2026-10-14 01:04:03.982917: Epoch 195 
+2026-10-14 01:04:03.986606: Current learning rate: 0.00256 
+2026-10-14 01:05:24.157549: train_loss -0.5247 
+2026-10-14 01:05:24.163771: val_loss 0.0747 
+2026-10-14 01:05:24.173991: Pseudo dice [np.float32(0.3802)] 
+2026-10-14 01:05:24.182109: Epoch time: 80.18 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.18257856399941,"elapsed":82.19942933899983,"epoch":195,"loader_wait":44.91054940801769,"native_seconds":80.1825795173645,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:05:26.186765:  
+2026-10-14 01:05:26.191937: Epoch 196 
+2026-10-14 01:05:26.196884: Current learning rate: 0.00252 
+2026-10-14 01:06:45.792182: train_loss -0.5316 
+2026-10-14 01:06:45.798395: val_loss 0.063 
+2026-10-14 01:06:45.805744: Pseudo dice [np.float32(0.364)] 
+2026-10-14 01:06:45.812878: Epoch time: 79.61 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.61097932099983,"elapsed":81.68981519000044,"epoch":196,"loader_wait":44.23542347297007,"native_seconds":79.61098003387451,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:06:47.886396:  
+2026-10-14 01:06:47.898727: Epoch 197 
+2026-10-14 01:06:47.916331: Current learning rate: 0.00248 
+2026-10-14 01:08:07.727361: train_loss -0.5333 
+2026-10-14 01:08:07.737597: val_loss 0.0391 
+2026-10-14 01:08:07.746672: Pseudo dice [np.float32(0.3909)] 
+2026-10-14 01:08:07.758171: Epoch time: 79.85 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.84664130900092,"elapsed":81.81679551400157,"epoch":197,"loader_wait":44.37611537699922,"native_seconds":79.84664273262024,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:08:09.710346:  
+2026-10-14 01:08:09.716189: Epoch 198 
+2026-10-14 01:08:09.723295: Current learning rate: 0.00243 
+2026-10-14 01:09:30.520856: train_loss -0.5219 
+2026-10-14 01:09:30.529961: val_loss 0.0335 
+2026-10-14 01:09:30.539028: Pseudo dice [np.float32(0.348)] 
+2026-10-14 01:09:30.547749: Epoch time: 80.82 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.81654444500055,"elapsed":82.84475108300103,"epoch":198,"loader_wait":45.641273176008326,"native_seconds":80.8165442943573,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:09:32.563221:  
+2026-10-14 01:09:32.570214: Epoch 199 
+2026-10-14 01:09:32.577722: Current learning rate: 0.00239 
+2026-10-14 01:10:52.989952: train_loss -0.5175 
+2026-10-14 01:10:52.996962: val_loss -0.0 
+2026-10-14 01:10:53.014828: Pseudo dice [np.float32(0.431)] 
+2026-10-14 01:10:53.023691: Epoch time: 80.43 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.43220855300024,"elapsed":82.3828853949999,"epoch":199,"loader_wait":45.32388043799983,"native_seconds":80.432208776474,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:11:09.088601:  
+2026-10-14 01:11:09.092559: Epoch 200 
+2026-10-14 01:11:09.096210: Current learning rate: 0.00235 
+2026-10-14 01:12:27.889115: train_loss -0.5154 
+2026-10-14 01:12:27.899178: val_loss 0.0388 
+2026-10-14 01:12:27.907600: Pseudo dice [np.float32(0.4106)] 
+2026-10-14 01:12:27.914273: Epoch time: 78.81 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.80592877799972,"elapsed":80.88248912400013,"epoch":200,"loader_wait":43.59461414800717,"native_seconds":78.80592751502991,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:12:29.976734:  
+2026-10-14 01:12:29.982962: Epoch 201 
+2026-10-14 01:12:29.988995: Current learning rate: 0.00231 
+2026-10-14 01:13:48.577212: train_loss -0.5252 
+2026-10-14 01:13:48.582556: val_loss 0.0269 
+2026-10-14 01:13:48.590187: Pseudo dice [np.float32(0.4295)] 
+2026-10-14 01:13:48.595519: Epoch time: 78.61 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.6055688409997,"elapsed":80.63156294100008,"epoch":201,"loader_wait":43.74121110101078,"native_seconds":78.60557055473328,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:13:50.614428:  
+2026-10-14 01:13:50.617875: Epoch 202 
+2026-10-14 01:13:50.622096: Current learning rate: 0.00226 
+2026-10-14 01:15:11.415575: train_loss -0.5382 
+2026-10-14 01:15:11.425160: val_loss 0.0322 
+2026-10-14 01:15:11.432550: Pseudo dice [np.float32(0.4398)] 
+2026-10-14 01:15:11.439621: Epoch time: 80.81 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.80716775700057,"elapsed":82.81615398000031,"epoch":202,"loader_wait":45.71829951300606,"native_seconds":80.8071699142456,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:15:13.436025:  
+2026-10-14 01:15:13.439206: Epoch 203 
+2026-10-14 01:15:13.445469: Current learning rate: 0.00222 
+2026-10-14 01:16:33.204723: train_loss -0.5147 
+2026-10-14 01:16:33.215317: val_loss 0.0308 
+2026-10-14 01:16:33.225239: Pseudo dice [np.float32(0.4483)] 
+2026-10-14 01:16:33.233703: Epoch time: 79.77 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.7744611850012,"elapsed":81.84797519600033,"epoch":203,"loader_wait":44.57115717802117,"native_seconds":79.77446055412292,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:16:35.308095:  
+2026-10-14 01:16:35.312757: Epoch 204 
+2026-10-14 01:16:35.319056: Current learning rate: 0.00218 
+2026-10-14 01:17:54.436046: train_loss -0.5308 
+2026-10-14 01:17:54.442843: val_loss -0.0271 
+2026-10-14 01:17:54.452194: Pseudo dice [np.float32(0.4372)] 
+2026-10-14 01:17:54.461323: Epoch time: 79.14 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.13554076999935,"elapsed":82.20863045899932,"epoch":204,"loader_wait":44.01881367500573,"native_seconds":79.13553833961487,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:18:09.700602:  
+2026-10-14 01:18:09.703392: Epoch 205 
+2026-10-14 01:18:09.706366: Current learning rate: 0.00214 
+2026-10-14 01:19:30.882106: train_loss -0.5324 
+2026-10-14 01:19:30.893117: val_loss 0.0834 
+2026-10-14 01:19:30.902380: Pseudo dice [np.float32(0.3111)] 
+2026-10-14 01:19:30.918898: Epoch time: 81.19 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.18612675199984,"elapsed":83.06019501799892,"epoch":205,"loader_wait":46.034709281992036,"native_seconds":81.1861310005188,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:19:32.763559:  
+2026-10-14 01:19:32.766358: Epoch 206 
+2026-10-14 01:19:32.771228: Current learning rate: 0.00209 
+2026-10-14 01:20:53.184929: train_loss -0.533 
+2026-10-14 01:20:53.193939: val_loss 0.0386 
+2026-10-14 01:20:53.202950: Pseudo dice [np.float32(0.3953)] 
+2026-10-14 01:20:53.211526: Epoch time: 80.43 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.425875369001,"elapsed":82.37639493200004,"epoch":206,"loader_wait":45.15019800099981,"native_seconds":80.42587614059448,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:20:55.150084:  
+2026-10-14 01:20:55.157972: Epoch 207 
+2026-10-14 01:20:55.168226: Current learning rate: 0.00205 
+2026-10-14 01:22:15.158513: train_loss -0.541 
+2026-10-14 01:22:15.165271: val_loss -0.0075 
+2026-10-14 01:22:15.172240: Pseudo dice [np.float32(0.3952)] 
+2026-10-14 01:22:15.176584: Epoch time: 80.01 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.01381694400152,"elapsed":81.98189661500146,"epoch":207,"loader_wait":44.78449804501179,"native_seconds":80.01383543014526,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:22:17.140918:  
+2026-10-14 01:22:17.150470: Epoch 208 
+2026-10-14 01:22:17.159431: Current learning rate: 0.00201 
+2026-10-14 01:23:37.445825: train_loss -0.5486 
+2026-10-14 01:23:37.453088: val_loss 0.0314 
+2026-10-14 01:23:37.460558: Pseudo dice [np.float32(0.3957)] 
+2026-10-14 01:23:37.466916: Epoch time: 80.31 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.31085446900033,"elapsed":82.3448654620006,"epoch":208,"loader_wait":45.04966488598802,"native_seconds":80.3108561038971,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:23:39.489628:  
+2026-10-14 01:23:39.492407: Epoch 209 
+2026-10-14 01:23:39.497653: Current learning rate: 0.00196 
+2026-10-14 01:25:00.384312: train_loss -0.5397 
+2026-10-14 01:25:00.392103: val_loss -0.0076 
+2026-10-14 01:25:00.398738: Pseudo dice [np.float32(0.4414)] 
+2026-10-14 01:25:00.406191: Epoch time: 80.9 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.8997889860002,"elapsed":82.86652354199941,"epoch":209,"loader_wait":45.642089408987886,"native_seconds":80.89978837966919,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:25:16.494669:  
+2026-10-14 01:25:16.498423: Epoch 210 
+2026-10-14 01:25:16.501570: Current learning rate: 0.00192 
+2026-10-14 01:26:35.214561: train_loss -0.5379 
+2026-10-14 01:26:35.219364: val_loss 0.0486 
+2026-10-14 01:26:35.226064: Pseudo dice [np.float32(0.4295)] 
+2026-10-14 01:26:35.233133: Epoch time: 78.72 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.72432082800151,"elapsed":80.68559535500026,"epoch":210,"loader_wait":43.74794102498163,"native_seconds":78.72431802749634,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:26:37.189158:  
+2026-10-14 01:26:37.195102: Epoch 211 
+2026-10-14 01:26:37.201849: Current learning rate: 0.00188 
+2026-10-14 01:27:56.514220: train_loss -0.5466 
+2026-10-14 01:27:56.522570: val_loss -0.0348 
+2026-10-14 01:27:56.531994: Pseudo dice [np.float32(0.5053)] 
+2026-10-14 01:27:56.541026: Epoch time: 79.33 s 
+2026-10-14 01:27:56.549466: Yayy! New best EMA pseudo Dice: 0.41600000858306885 
+ITEM4_EPOCH {"core_synchronized_seconds":79.33136496000043,"elapsed":94.325479395,"epoch":211,"loader_wait":44.30279083100322,"native_seconds":79.33136463165283,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:28:11.517334:  
+2026-10-14 01:28:11.520698: Epoch 212 
+2026-10-14 01:28:11.524363: Current learning rate: 0.00184 
+2026-10-14 01:29:32.168667: train_loss -0.5381 
+2026-10-14 01:29:32.174773: val_loss 0.0477 
+2026-10-14 01:29:32.181233: Pseudo dice [np.float32(0.4191)] 
+2026-10-14 01:29:32.189409: Epoch time: 80.66 s 
+2026-10-14 01:29:32.198198: Yayy! New best EMA pseudo Dice: 0.4162999987602234 
+ITEM4_EPOCH {"core_synchronized_seconds":80.65684059900013,"elapsed":96.90219750600045,"epoch":212,"loader_wait":45.55503191000025,"native_seconds":80.65684151649475,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:29:48.421745:  
+2026-10-14 01:29:48.424711: Epoch 213 
+2026-10-14 01:29:48.428292: Current learning rate: 0.00179 
+2026-10-14 01:31:08.457064: train_loss -0.5425 
+2026-10-14 01:31:08.463298: val_loss 0.0602 
+2026-10-14 01:31:08.472118: Pseudo dice [np.float32(0.3689)] 
+2026-10-14 01:31:08.477799: Epoch time: 80.04 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.03998044500077,"elapsed":81.9973998860005,"epoch":213,"loader_wait":45.00606320300358,"native_seconds":80.0399820804596,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:31:10.427071:  
+2026-10-14 01:31:10.434052: Epoch 214 
+2026-10-14 01:31:10.442709: Current learning rate: 0.00175 
+2026-10-14 01:32:32.019180: train_loss -0.5453 
+2026-10-14 01:32:32.028182: val_loss 0.0428 
+2026-10-14 01:32:32.051515: Pseudo dice [np.float32(0.4019)] 
+2026-10-14 01:32:32.059017: Epoch time: 81.6 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.59773866000069,"elapsed":83.51454700800059,"epoch":214,"loader_wait":46.450401885995234,"native_seconds":81.5977394580841,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:32:46.944259:  
+2026-10-14 01:32:46.947856: Epoch 215 
+2026-10-14 01:32:46.951813: Current learning rate: 0.0017 
+2026-10-14 01:34:07.341911: train_loss -0.5623 
+2026-10-14 01:34:07.349589: val_loss 0.05 
+2026-10-14 01:34:07.356839: Pseudo dice [np.float32(0.4365)] 
+2026-10-14 01:34:07.363354: Epoch time: 80.4 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.40259708600024,"elapsed":82.26987444800034,"epoch":215,"loader_wait":45.290570746014055,"native_seconds":80.40259838104248,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:34:09.224848:  
+2026-10-14 01:34:09.229133: Epoch 216 
+2026-10-14 01:34:09.234081: Current learning rate: 0.00166 
+2026-10-14 01:35:27.537563: train_loss -0.5591 
+2026-10-14 01:35:27.545173: val_loss 0.0412 
+2026-10-14 01:35:27.553906: Pseudo dice [np.float32(0.4578)] 
+2026-10-14 01:35:27.561490: Epoch time: 78.32 s 
+2026-10-14 01:35:27.568273: Yayy! New best EMA pseudo Dice: 0.41760000586509705 
+ITEM4_EPOCH {"core_synchronized_seconds":78.31796111100084,"elapsed":93.61732926500008,"epoch":216,"loader_wait":43.29539842701524,"native_seconds":78.31795859336853,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:35:42.846760:  
+2026-10-14 01:35:42.849160: Epoch 217 
+2026-10-14 01:35:42.852782: Current learning rate: 0.00162 
+2026-10-14 01:37:02.998487: train_loss -0.5255 
+2026-10-14 01:37:03.008296: val_loss 0.0042 
+2026-10-14 01:37:03.031035: Pseudo dice [np.float32(0.4568)] 
+2026-10-14 01:37:03.041201: Epoch time: 80.16 s 
+2026-10-14 01:37:03.055117: Yayy! New best EMA pseudo Dice: 0.42149999737739563 
+ITEM4_EPOCH {"core_synchronized_seconds":80.15731241499998,"elapsed":96.70681703300033,"epoch":217,"loader_wait":45.23437798499981,"native_seconds":80.15731406211853,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:37:19.555965:  
+2026-10-14 01:37:19.559859: Epoch 218 
+2026-10-14 01:37:19.563046: Current learning rate: 0.00157 
+2026-10-14 01:38:39.490342: train_loss -0.5562 
+2026-10-14 01:38:39.497375: val_loss -0.0165 
+2026-10-14 01:38:39.505803: Pseudo dice [np.float32(0.4721)] 
+2026-10-14 01:38:39.515764: Epoch time: 79.94 s 
+2026-10-14 01:38:39.526397: Yayy! New best EMA pseudo Dice: 0.42660000920295715 
+ITEM4_EPOCH {"core_synchronized_seconds":79.93967205300032,"elapsed":94.7879480470001,"epoch":218,"loader_wait":44.78737852200538,"native_seconds":79.93967342376709,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:38:54.346342:  
+2026-10-14 01:38:54.349392: Epoch 219 
+2026-10-14 01:38:54.352196: Current learning rate: 0.00153 
+2026-10-14 01:40:13.610232: train_loss -0.5611 
+2026-10-14 01:40:13.615216: val_loss 0.0903 
+2026-10-14 01:40:13.623609: Pseudo dice [np.float32(0.3752)] 
+2026-10-14 01:40:13.630339: Epoch time: 79.27 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.26816170699931,"elapsed":81.16838261599878,"epoch":219,"loader_wait":44.085515402990495,"native_seconds":79.26816177368164,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:40:28.105021:  
+2026-10-14 01:40:28.109246: Epoch 220 
+2026-10-14 01:40:28.112270: Current learning rate: 0.00148 
+2026-10-14 01:41:48.574006: train_loss -0.5394 
+2026-10-14 01:41:48.581795: val_loss 0.0749 
+2026-10-14 01:41:48.591401: Pseudo dice [np.float32(0.3742)] 
+2026-10-14 01:41:48.599033: Epoch time: 80.47 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.47382597000069,"elapsed":82.41527573100029,"epoch":220,"loader_wait":45.49850486199648,"native_seconds":80.47382640838623,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:41:50.527413:  
+2026-10-14 01:41:50.533320: Epoch 221 
+2026-10-14 01:41:50.539282: Current learning rate: 0.00144 
+2026-10-14 01:43:10.486796: train_loss -0.5732 
+2026-10-14 01:43:10.490754: val_loss 0.0642 
+2026-10-14 01:43:10.498000: Pseudo dice [np.float32(0.4396)] 
+2026-10-14 01:43:10.505131: Epoch time: 79.97 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.96611150099852,"elapsed":81.98757416199987,"epoch":221,"loader_wait":44.87686309599667,"native_seconds":79.96610903739929,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:43:12.517073:  
+2026-10-14 01:43:12.526862: Epoch 222 
+2026-10-14 01:43:12.531863: Current learning rate: 0.00139 
+2026-10-14 01:44:32.171766: train_loss -0.5627 
+2026-10-14 01:44:32.177297: val_loss 0.0732 
+2026-10-14 01:44:32.185150: Pseudo dice [np.float32(0.3399)] 
+2026-10-14 01:44:32.190853: Epoch time: 79.66 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.66041624000172,"elapsed":81.6682437620002,"epoch":222,"loader_wait":44.40795590201924,"native_seconds":79.6604163646698,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:44:34.193781:  
+2026-10-14 01:44:34.203826: Epoch 223 
+2026-10-14 01:44:34.211740: Current learning rate: 0.00135 
+2026-10-14 01:45:52.538515: train_loss -0.5727 
+2026-10-14 01:45:52.545717: val_loss 0.1308 
+2026-10-14 01:45:52.554803: Pseudo dice [np.float32(0.3563)] 
+2026-10-14 01:45:52.561660: Epoch time: 78.35 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.34984052599975,"elapsed":80.19285584799945,"epoch":223,"loader_wait":43.133058286008236,"native_seconds":78.34984040260315,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:45:54.393509:  
+2026-10-14 01:45:54.397736: Epoch 224 
+2026-10-14 01:45:54.404036: Current learning rate: 0.0013 
+2026-10-14 01:47:15.628332: train_loss -0.5494 
+2026-10-14 01:47:15.637136: val_loss 0.0689 
+2026-10-14 01:47:15.644058: Pseudo dice [np.float32(0.4125)] 
+2026-10-14 01:47:15.649927: Epoch time: 81.24 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.23963051499959,"elapsed":83.2274084820001,"epoch":224,"loader_wait":45.877744484994764,"native_seconds":81.23962998390198,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:47:29.893939:  
+2026-10-14 01:47:29.900403: Epoch 225 
+2026-10-14 01:47:29.903368: Current learning rate: 0.00126 
+2026-10-14 01:48:52.563694: train_loss -0.5623 
+2026-10-14 01:48:52.572281: val_loss 0.0539 
+2026-10-14 01:48:52.592813: Pseudo dice [np.float32(0.3494)] 
+2026-10-14 01:48:52.603632: Epoch time: 82.67 s 
+ITEM4_EPOCH {"core_synchronized_seconds":82.6747399729993,"elapsed":84.61742411200066,"epoch":225,"loader_wait":47.50815326498923,"native_seconds":82.67473864555359,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:48:54.518212:  
+2026-10-14 01:48:54.522178: Epoch 226 
+2026-10-14 01:48:54.526044: Current learning rate: 0.00121 
+2026-10-14 01:50:13.506316: train_loss -0.561 
+2026-10-14 01:50:13.513255: val_loss -0.005 
+2026-10-14 01:50:13.520216: Pseudo dice [np.float32(0.4731)] 
+2026-10-14 01:50:13.523662: Epoch time: 78.99 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.99473930100066,"elapsed":80.9549800980003,"epoch":226,"loader_wait":43.80278541000189,"native_seconds":78.99473857879639,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:50:15.478750:  
+2026-10-14 01:50:15.485410: Epoch 227 
+2026-10-14 01:50:15.490159: Current learning rate: 0.00117 
+2026-10-14 01:51:34.919653: train_loss -0.5672 
+2026-10-14 01:51:34.925778: val_loss 0.0291 
+2026-10-14 01:51:34.932540: Pseudo dice [np.float32(0.4529)] 
+2026-10-14 01:51:34.938621: Epoch time: 79.45 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.44692082399888,"elapsed":81.36750437499904,"epoch":227,"loader_wait":43.81484015699425,"native_seconds":79.4469223022461,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:51:36.850668:  
+2026-10-14 01:51:36.855869: Epoch 228 
+2026-10-14 01:51:36.862592: Current learning rate: 0.00112 
+2026-10-14 01:52:56.801482: train_loss -0.5671 
+2026-10-14 01:52:56.809573: val_loss 0.076 
+2026-10-14 01:52:56.826954: Pseudo dice [np.float32(0.4469)] 
+2026-10-14 01:52:56.834715: Epoch time: 79.96 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.95584121499996,"elapsed":81.97958563099928,"epoch":228,"loader_wait":44.72290287099531,"native_seconds":79.95584034919739,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:52:58.836654:  
+2026-10-14 01:52:58.841384: Epoch 229 
+2026-10-14 01:52:58.846254: Current learning rate: 0.00108 
+2026-10-14 01:54:19.603931: train_loss -0.557 
+2026-10-14 01:54:19.609835: val_loss 0.0833 
+2026-10-14 01:54:19.616966: Pseudo dice [np.float32(0.4105)] 
+2026-10-14 01:54:19.626077: Epoch time: 80.77 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.77362532599909,"elapsed":82.72787329499988,"epoch":229,"loader_wait":45.67162092999206,"native_seconds":80.7736246585846,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:54:34.399069:  
+2026-10-14 01:54:34.402316: Epoch 230 
+2026-10-14 01:54:34.406078: Current learning rate: 0.00103 
+2026-10-14 01:55:55.317708: train_loss -0.5537 
+2026-10-14 01:55:55.325548: val_loss 0.023 
+2026-10-14 01:55:55.335303: Pseudo dice [np.float32(0.3649)] 
+2026-10-14 01:55:55.342179: Epoch time: 80.92 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.92302822000056,"elapsed":82.8739108890004,"epoch":230,"loader_wait":45.96581220299413,"native_seconds":80.92302632331848,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:55:57.278534:  
+2026-10-14 01:55:57.285148: Epoch 231 
+2026-10-14 01:55:57.289768: Current learning rate: 0.00098 
+2026-10-14 01:57:18.399633: train_loss -0.5525 
+2026-10-14 01:57:18.405854: val_loss 0.0814 
+2026-10-14 01:57:18.413173: Pseudo dice [np.float32(0.3603)] 
+2026-10-14 01:57:18.418832: Epoch time: 81.13 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.12594555899886,"elapsed":83.04893788200025,"epoch":231,"loader_wait":46.223071536989664,"native_seconds":81.12594628334045,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:57:20.335031:  
+2026-10-14 01:57:20.340757: Epoch 232 
+2026-10-14 01:57:20.347590: Current learning rate: 0.00094 
+2026-10-14 01:58:39.786551: train_loss -0.5819 
+2026-10-14 01:58:39.794701: val_loss 0.0243 
+2026-10-14 01:58:39.803478: Pseudo dice [np.float32(0.3866)] 
+2026-10-14 01:58:39.811998: Epoch time: 79.46 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.45770288200038,"elapsed":81.46721425599935,"epoch":232,"loader_wait":44.26708096201219,"native_seconds":79.45770478248596,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 01:58:41.812243:  
+2026-10-14 01:58:41.818304: Epoch 233 
+2026-10-14 01:58:41.825305: Current learning rate: 0.00089 
+2026-10-14 01:59:59.780066: train_loss -0.5793 
+2026-10-14 01:59:59.785007: val_loss 0.0279 
+2026-10-14 01:59:59.793489: Pseudo dice [np.float32(0.4724)] 
+2026-10-14 01:59:59.802311: Epoch time: 77.97 s 
+ITEM4_EPOCH {"core_synchronized_seconds":77.97401250700023,"elapsed":79.89550923700153,"epoch":233,"loader_wait":42.77463838800759,"native_seconds":77.97401142120361,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:00:01.714335:  
+2026-10-14 02:00:01.721042: Epoch 234 
+2026-10-14 02:00:01.729838: Current learning rate: 0.00084 
+2026-10-14 02:01:20.311629: train_loss -0.5666 
+2026-10-14 02:01:20.320261: val_loss 0.0461 
+2026-10-14 02:01:20.328571: Pseudo dice [np.float32(0.4587)] 
+2026-10-14 02:01:20.336792: Epoch time: 78.6 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.60294433200033,"elapsed":80.55978912499995,"epoch":234,"loader_wait":43.593968029983444,"native_seconds":78.60294485092163,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:01:35.967826:  
+2026-10-14 02:01:35.971248: Epoch 235 
+2026-10-14 02:01:35.974238: Current learning rate: 0.00079 
+2026-10-14 02:02:55.473080: train_loss -0.5734 
+2026-10-14 02:02:55.498983: val_loss 0.0685 
+2026-10-14 02:02:55.506726: Pseudo dice [np.float32(0.4302)] 
+2026-10-14 02:02:55.514302: Epoch time: 79.51 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.50959384199996,"elapsed":81.51779007299956,"epoch":235,"loader_wait":44.352429133999976,"native_seconds":79.50959372520447,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:02:57.490005:  
+2026-10-14 02:02:57.492889: Epoch 236 
+2026-10-14 02:02:57.497746: Current learning rate: 0.00075 
+2026-10-14 02:04:18.575089: train_loss -0.5711 
+2026-10-14 02:04:18.580631: val_loss 0.0662 
+2026-10-14 02:04:18.603557: Pseudo dice [np.float32(0.3683)] 
+2026-10-14 02:04:18.606776: Epoch time: 81.09 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.08996350599955,"elapsed":84.14674339500016,"epoch":236,"loader_wait":45.90991175597446,"native_seconds":81.08996176719666,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:04:21.639627:  
+2026-10-14 02:04:21.666825: Epoch 237 
+2026-10-14 02:04:21.670834: Current learning rate: 0.0007 
+2026-10-14 02:05:41.512912: train_loss -0.5877 
+2026-10-14 02:05:41.519988: val_loss 0.0302 
+2026-10-14 02:05:41.527483: Pseudo dice [np.float32(0.3457)] 
+2026-10-14 02:05:41.536301: Epoch time: 79.88 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.87801524099996,"elapsed":81.81682465099948,"epoch":237,"loader_wait":44.321532444990225,"native_seconds":79.87801480293274,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:05:43.463431:  
+2026-10-14 02:05:43.469065: Epoch 238 
+2026-10-14 02:05:43.474929: Current learning rate: 0.00065 
+2026-10-14 02:07:02.050555: train_loss -0.5766 
+2026-10-14 02:07:02.057885: val_loss 0.0225 
+2026-10-14 02:07:02.064595: Pseudo dice [np.float32(0.4698)] 
+2026-10-14 02:07:02.070714: Epoch time: 78.59 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.59256839899899,"elapsed":80.52700846399966,"epoch":238,"loader_wait":43.45734094202271,"native_seconds":78.59256958961487,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:07:04.000135:  
+2026-10-14 02:07:04.006572: Epoch 239 
+2026-10-14 02:07:04.015034: Current learning rate: 0.0006 
+2026-10-14 02:08:23.964975: train_loss -0.5769 
+2026-10-14 02:08:23.972315: val_loss -0.0009 
+2026-10-14 02:08:23.979936: Pseudo dice [np.float32(0.4309)] 
+2026-10-14 02:08:23.987545: Epoch time: 79.97 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.9712333769985,"elapsed":81.97637474199837,"epoch":239,"loader_wait":44.743010386993774,"native_seconds":79.97123193740845,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:08:39.392730:  
+2026-10-14 02:08:39.395969: Epoch 240 
+2026-10-14 02:08:39.398999: Current learning rate: 0.00055 
+2026-10-14 02:10:00.807139: train_loss -0.6053 
+2026-10-14 02:10:00.812831: val_loss 0.0322 
+2026-10-14 02:10:00.818669: Pseudo dice [np.float32(0.4192)] 
+2026-10-14 02:10:00.825750: Epoch time: 81.42 s 
+ITEM4_EPOCH {"core_synchronized_seconds":81.4184871089983,"elapsed":83.35195524199844,"epoch":240,"loader_wait":46.073315009996804,"native_seconds":81.41848707199097,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:10:02.752607:  
+2026-10-14 02:10:02.768224: Epoch 241 
+2026-10-14 02:10:02.776374: Current learning rate: 0.0005 
+2026-10-14 02:11:22.190148: train_loss -0.5926 
+2026-10-14 02:11:22.196745: val_loss 0.0327 
+2026-10-14 02:11:22.204136: Pseudo dice [np.float32(0.4633)] 
+2026-10-14 02:11:22.211412: Epoch time: 79.44 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.44256839400259,"elapsed":81.42875619900224,"epoch":241,"loader_wait":44.00940622399503,"native_seconds":79.44256973266602,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:11:24.191232:  
+2026-10-14 02:11:24.200005: Epoch 242 
+2026-10-14 02:11:24.211157: Current learning rate: 0.00045 
+2026-10-14 02:12:43.690911: train_loss -0.5828 
+2026-10-14 02:12:43.696452: val_loss 0.0217 
+2026-10-14 02:12:43.702704: Pseudo dice [np.float32(0.4451)] 
+2026-10-14 02:12:43.709439: Epoch time: 79.5 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.50428373100294,"elapsed":81.47582260000127,"epoch":242,"loader_wait":44.15326572001868,"native_seconds":79.50428557395935,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:12:45.675226:  
+2026-10-14 02:12:45.679369: Epoch 243 
+2026-10-14 02:12:45.685761: Current learning rate: 0.0004 
+2026-10-14 02:14:04.336093: train_loss -0.5505 
+2026-10-14 02:14:04.353518: val_loss 0.0905 
+2026-10-14 02:14:04.361757: Pseudo dice [np.float32(0.3602)] 
+2026-10-14 02:14:04.368655: Epoch time: 78.67 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.6674676449984,"elapsed":80.6865733779996,"epoch":243,"loader_wait":43.414409302964486,"native_seconds":78.66746664047241,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:14:06.366684:  
+2026-10-14 02:14:06.369874: Epoch 244 
+2026-10-14 02:14:06.374895: Current learning rate: 0.00035 
+2026-10-14 02:15:26.363793: train_loss -0.5772 
+2026-10-14 02:15:26.368405: val_loss 0.0692 
+2026-10-14 02:15:26.373226: Pseudo dice [np.float32(0.4318)] 
+2026-10-14 02:15:26.379098: Epoch time: 80.0 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.00351332300124,"elapsed":81.9580782439989,"epoch":244,"loader_wait":44.791637689981144,"native_seconds":80.00351333618164,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:15:40.647952:  
+2026-10-14 02:15:40.651133: Epoch 245 
+2026-10-14 02:15:40.653556: Current learning rate: 0.0003 
+2026-10-14 02:17:00.829467: train_loss -0.5752 
+2026-10-14 02:17:00.839525: val_loss 0.0788 
+2026-10-14 02:17:00.846775: Pseudo dice [np.float32(0.3669)] 
+2026-10-14 02:17:00.852128: Epoch time: 80.19 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.1853543210018,"elapsed":82.10162051999941,"epoch":245,"loader_wait":45.03922673199122,"native_seconds":80.18535614013672,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:17:02.757775:  
+2026-10-14 02:17:02.763285: Epoch 246 
+2026-10-14 02:17:02.769918: Current learning rate: 0.00024 
+2026-10-14 02:18:21.170553: train_loss -0.5843 
+2026-10-14 02:18:21.174746: val_loss 0.044 
+2026-10-14 02:18:21.180203: Pseudo dice [np.float32(0.4111)] 
+2026-10-14 02:18:21.185462: Epoch time: 78.42 s 
+ITEM4_EPOCH {"core_synchronized_seconds":78.41761681599746,"elapsed":80.28316393499699,"epoch":246,"loader_wait":43.32868320804846,"native_seconds":78.41761684417725,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:18:23.048025:  
+2026-10-14 02:18:23.055205: Epoch 247 
+2026-10-14 02:18:23.060652: Current learning rate: 0.00019 
+2026-10-14 02:19:43.792485: train_loss -0.5717 
+2026-10-14 02:19:43.801534: val_loss 0.1354 
+2026-10-14 02:19:43.810477: Pseudo dice [np.float32(0.3876)] 
+2026-10-14 02:19:43.819808: Epoch time: 80.75 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.75061613599973,"elapsed":82.70961040799739,"epoch":247,"loader_wait":45.47527547999562,"native_seconds":80.75061702728271,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:19:45.762888:  
+2026-10-14 02:19:45.768153: Epoch 248 
+2026-10-14 02:19:45.775537: Current learning rate: 0.00013 
+2026-10-14 02:21:06.276287: train_loss -0.5821 
+2026-10-14 02:21:06.284258: val_loss 0.0445 
+2026-10-14 02:21:06.292027: Pseudo dice [np.float32(0.4365)] 
+2026-10-14 02:21:06.298535: Epoch time: 80.52 s 
+ITEM4_EPOCH {"core_synchronized_seconds":80.51829836099932,"elapsed":82.47359187899929,"epoch":248,"loader_wait":45.17412806301945,"native_seconds":80.51829862594604,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:21:08.239713:  
+2026-10-14 02:21:08.244940: Epoch 249 
+2026-10-14 02:21:08.249982: Current learning rate: 7e-05 
+2026-10-14 02:22:28.180819: train_loss -0.5623 
+2026-10-14 02:22:28.185076: val_loss -0.0039 
+2026-10-14 02:22:28.190468: Pseudo dice [np.float32(0.4788)] 
+2026-10-14 02:22:28.196047: Epoch time: 79.95 s 
+ITEM4_EPOCH {"core_synchronized_seconds":79.94578131299932,"elapsed":81.89428208699974,"epoch":249,"loader_wait":44.74581554098768,"native_seconds":79.94578170776367,"training_iterations":250,"validation_iterations":50} 
+2026-10-14 02:22:57.301252: Training done. 
+2026-10-14 02:23:00.279799: Using splits from existing split file: /content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/splits_final.json 
+2026-10-14 02:23:00.784986: The split file contains 5 splits. 
+2026-10-14 02:23:00.788342: Desired fold for training: 0 
+2026-10-14 02:23:00.791562: This split has 79 training and 20 validation cases. 
+2026-10-14 02:23:00.795638: predicting sub-stroke0009 
+2026-10-14 02:23:01.935148: sub-stroke0009, shape torch.Size([6, 62, 419, 331]), rank 0 
+2026-10-14 02:23:36.834260: predicting sub-stroke0015 
+2026-10-14 02:23:37.565896: sub-stroke0015, shape torch.Size([6, 63, 402, 328]), rank 0 
+2026-10-14 02:23:41.479628: predicting sub-stroke0021 
+2026-10-14 02:23:42.180371: sub-stroke0021, shape torch.Size([6, 61, 378, 321]), rank 0 
+2026-10-14 02:23:46.091259: predicting sub-stroke0038 
+2026-10-14 02:23:46.725613: sub-stroke0038, shape torch.Size([6, 59, 381, 326]), rank 0 
+2026-10-14 02:23:50.649048: predicting sub-stroke0074 
+2026-10-14 02:23:51.428830: sub-stroke0074, shape torch.Size([6, 62, 433, 343]), rank 0 
+2026-10-14 02:23:55.357137: predicting sub-stroke0075 
+2026-10-14 02:23:55.753749: sub-stroke0075, shape torch.Size([6, 63, 392, 341]), rank 0 
+2026-10-14 02:23:59.680118: predicting sub-stroke0080 
+2026-10-14 02:24:00.101518: sub-stroke0080, shape torch.Size([6, 65, 412, 337]), rank 0 
+2026-10-14 02:24:05.322158: predicting sub-stroke0098 
+2026-10-14 02:24:05.742896: sub-stroke0098, shape torch.Size([6, 67, 413, 334]), rank 0 
+2026-10-14 02:24:10.966517: predicting sub-stroke0111 
+2026-10-14 02:24:11.397999: sub-stroke0111, shape torch.Size([6, 63, 410, 344]), rank 0 
+2026-10-14 02:24:15.335398: predicting sub-stroke0113 
+2026-10-14 02:24:15.754840: sub-stroke0113, shape torch.Size([6, 70, 389, 322]), rank 0 
+2026-10-14 02:24:20.976914: predicting sub-stroke0133 
+2026-10-14 02:24:21.477632: sub-stroke0133, shape torch.Size([6, 66, 445, 331]), rank 0 
+2026-10-14 02:24:26.715382: predicting sub-stroke0134 
+2026-10-14 02:24:27.205730: sub-stroke0134, shape torch.Size([6, 66, 424, 337]), rank 0 
+2026-10-14 02:24:32.431142: predicting sub-stroke0140 
+2026-10-14 02:24:32.902264: sub-stroke0140, shape torch.Size([6, 66, 406, 321]), rank 0 
+2026-10-14 02:24:38.122092: predicting sub-stroke0153 
+2026-10-14 02:24:38.696815: sub-stroke0153, shape torch.Size([6, 64, 423, 352]), rank 0 
+2026-10-14 02:24:42.636597: predicting sub-stroke0154 
+2026-10-14 02:24:43.441295: sub-stroke0154, shape torch.Size([6, 68, 416, 344]), rank 0 
+2026-10-14 02:24:48.684015: predicting sub-stroke0157 
+2026-10-14 02:24:49.146772: sub-stroke0157, shape torch.Size([6, 66, 410, 338]), rank 0 
+2026-10-14 02:24:54.384144: predicting sub-stroke0163 
+2026-10-14 02:24:54.884978: sub-stroke0163, shape torch.Size([6, 66, 441, 343]), rank 0 
+2026-10-14 02:25:00.132468: predicting sub-stroke0166 
+2026-10-14 02:25:00.582555: sub-stroke0166, shape torch.Size([6, 64, 409, 329]), rank 0 
+2026-10-14 02:25:04.525916: predicting sub-stroke0175 
+2026-10-14 02:25:04.974839: sub-stroke0175, shape torch.Size([6, 64, 432, 318]), rank 0 
+2026-10-14 02:25:08.918644: predicting sub-stroke0180 
+2026-10-14 02:25:09.314073: sub-stroke0180, shape torch.Size([6, 60, 400, 309]), rank 0 
+2026-10-14 02:25:37.895589: Validation complete 
+2026-10-14 02:25:37.897738: Mean Validation Dice:  0.19890670187882528 

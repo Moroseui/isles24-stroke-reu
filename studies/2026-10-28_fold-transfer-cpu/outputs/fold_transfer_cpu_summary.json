@@ -1,0 +1,6130 @@
+{
+ "checks": {
+  "A4 fields: each test admission file is the extracted one (SHA-256)": {
+   "failed": 0,
+   "passed": 22
+  },
+  "A4 fields: r4b's parser, run here on the development files, reproduces r4b's table exactly (known answer)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "A4 fields: the core fields parsed here equal the test admission table": {
+   "failed": 0,
+   "passed": 1
+  },
+  "F3: results.json is the recorded F3 result (results SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "F3: the receipt belongs to this seal and this result": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 5
+  },
+  "amount rule: the shared S-own rule equals the element-wise rule on every development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "development: no development outcome patient is a test patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "development: the feature table is the outcome cohort the models were trained on": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "historical: S-own integers equal the rehearsal (40 patients, exact)": {
+   "failed": 0,
+   "passed": 9
+  },
+  "historical: native Dice equals the arm's own fold table (per patient, 1e-12)": {
+   "failed": 0,
+   "passed": 27
+  },
+  "inputs: a required development file exists": {
+   "failed": 0,
+   "passed": 6
+  },
+  "models: each model file matches the receipt": {
+   "failed": 0,
+   "passed": 4
+  },
+  "models: the models receipt is the one the outcome stage used": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome fits: all 50 logistic and 50 ordinal fits completed (every development patient has its 10 out-of-fold predictions; every model scored the test patients)": {
+   "failed": 0,
+   "passed": 8
+  },
+  "outcome reconstruction: A3 + centre equals r5b's analysis (c)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome reconstruction: AUC and 0-6 MAE equal the development report": {
+   "failed": 0,
+   "passed": 4
+  },
+  "outcome reconstruction: patient-level match to r4b's saved predictions": {
+   "failed": 0,
+   "passed": 3
+  },
+  "outcome reconstruction: patient-level match to the case review's saved predictions": {
+   "failed": 0,
+   "passed": 3
+  },
+  "outcome reconstruction: r4b's saved per-patient predictions exist for this set": {
+   "failed": 0,
+   "passed": 3
+  },
+  "outcome reconstruction: r5b's saved per-set table exists": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome reconstruction: r5b's table has one A3 row for analysis (c)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome reproduction: the frozen models reproduce the recorded test AUC, Brier and 0-6 MAE": {
+   "failed": 0,
+   "passed": 4
+  },
+  "outcome: results.json is the recorded test_outcome result (results SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: the blinded review is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: the per-patient file lists the predicted patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome: the receipt belongs to this seal and this result": {
+   "failed": 0,
+   "passed": 1
+  },
+  "privacy: the summary has no patient identifier": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 537
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 537
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 537
+  },
+  "pseudonyms: the key covers exactly the predicted patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "saved predictions: the case review's development table has one row per development outcome patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: no test patient is a development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: the F2 manifest is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  },
+  "test admission: the admission table is the hashed one": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "c3faf216044b8ceeee6bad53daeafbebc6c3a114d46db06a264460738303df55",
+ "dependence_note": "fold fits overlap in training data, and many models scoring the same patients are not independent patients: spreads are described, not tested. Between-repeat variation is 'sensitivity to splitting and fitting on this cohort'.",
+ "development_segmentation": {
+  "gates": {
+   "S_own_valid": true,
+   "amount_rule": {
+    "different": 0,
+    "rule": "S_k = round(0.5 x A1 probability summed over the whole 2 mm grid + 0.5 x tree scores summed over the tissue mask), identical on test",
+    "same": 99
+   },
+   "excluded_arm_folds": [],
+   "fold_tables": {
+    "A0_ct_maps fold 0": "reproduced",
+    "A0_ct_maps fold 1": "reproduced",
+    "A0_ct_maps fold 2": "reproduced",
+    "A0_ct_maps fold 3": "reproduced",
+    "A0_ct_maps fold 4": "reproduced",
+    "A1 fold 0": "reproduced",
+    "A1 fold 1": "reproduced",
+    "A1 fold 2": "reproduced",
+    "A1 fold 3": "reproduced",
+    "A1 fold 4": "reproduced",
+    "A1_L fold 0": "reproduced",
+    "A1_L fold 1": "reproduced",
+    "A1_bigspec fold 0": "reproduced",
+    "A1_bigspec fold 1": "reproduced",
+    "A1_histeq fold 0": "reproduced",
+    "A1_histeq fold 1": "reproduced",
+    "A1_multiwin fold 0": "reproduced",
+    "A1_multiwin fold 1": "reproduced",
+    "A1_occdist fold 0": "reproduced",
+    "A1_occdist fold 1": "reproduced",
+    "A1_pnorm_v2 fold 0": "reproduced",
+    "A1_pnorm_v2 fold 1": "reproduced",
+    "A1_pnorm_v2 fold 2": "reproduced",
+    "A1_pnorm_v2 fold 3": "reproduced",
+    "A1_pnorm_v2 fold 4": "reproduced",
+    "A1b fold 0": "reproduced",
+    "A1b fold 1": "reproduced"
+   },
+   "load_failures": {},
+   "rehearsal": {
+    "A1": "reproduced exactly (40 patients)",
+    "A1_L": "reproduced exactly (40 patients)",
+    "A1_bigspec": "reproduced exactly (40 patients)",
+    "A1_histeq": "reproduced exactly (40 patients)",
+    "A1_multiwin": "reproduced exactly (40 patients)",
+    "A1b": "reproduced exactly (40 patients)",
+    "E6": "reproduced exactly (40 patients)",
+    "mean(tree, A1)": "reproduced exactly (40 patients)",
+    "tree": "reproduced exactly (40 patients)"
+   },
+   "td_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "td_source": {
+    "0": {
+     "file_sha256": "6bbcd620e36cd83e348ce42c6f0d6c73cf965d9bf11b8ee23be2de930753f03a",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "1": {
+     "file_sha256": "9de14126b184893c72595a69257da144b4776786392e85a094e1820a7fe40da6",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "2": {
+     "file_sha256": "19f462ef28424356c518943d26e83d9fb83e1e88cf1e3da1fee59cd24eba8e8f",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "3": {
+     "file_sha256": "7135f66816de844f98cc0abb0ec26da92d96a223e443b2f6c2a63d3a8505aaad",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "4": {
+     "file_sha256": "6916b8a6bd7e29d69ee66aaf1113129e38f25d25be16c2ba3f9991a8974b5db3",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    }
+   }
+  },
+  "procedures": {
+   "S-own": "2 mm linear probabilities, mean fusion, 4 mm smoothing, top S_k; S_k = round(0.5 x A1_k probability summed over the whole 2 mm grid + 0.5 x tree_k scores summed), from the saved A1 validation output and Sprint 8's saved tree scores (the rehearsal's procedure; the GPU notebook uses the identical rule on test)",
+   "native-0.5": "the model's own native segmentation (nnU-Net argmax) on the native grid against the native lesion; E6: mean member probability > 0.5"
+  },
+  "receipt": "fold-transfer-PRIVATE/cpu/20261028-051029/dseg/dseg_receipt.json"
+ },
+ "dseg_code_sha256": "a1892d536555f9e8b255d87f0732192983f5b225a5758fa7c7388190e5b3564d",
+ "excluded": [],
+ "inputs_verified": {
+  "f3_results_sha256": "d589a26e9d248d38bc9d52bbf09e89aa1d45944e0f7cc36426698f49625e3980",
+  "manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8"
+ },
+ "inventory": {
+  "arms": {
+   "A0_ct_maps": {
+    "folder": "sprint12-nnunet-r8-PRIVATE/A0_ct_maps",
+    "folds": {
+     "0": "ok",
+     "1": "ok",
+     "2": "ok",
+     "3": "ok",
+     "4": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1": {
+    "folder": "sprint12-nnunet-r8-PRIVATE/A1_ct_maps_cta",
+    "folds": {
+     "0": "ok",
+     "1": "ok",
+     "2": "ok",
+     "3": "ok",
+     "4": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_L": {
+    "folder": "sprint13b-screen-PRIVATE/A1_L",
+    "folds": {
+     "0": "ok",
+     "1": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_bigspec": {
+    "folder": "sprint13b-screen-PRIVATE/A1_bigspec",
+    "folds": {
+     "0": "ok",
+     "1": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_histeq": {
+    "folder": "sprint13b-screen-PRIVATE/A1_histeq",
+    "folds": {
+     "0": "ok",
+     "1": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_multiwin": {
+    "folder": "sprint13b-screen-PRIVATE/A1_multiwin",
+    "folds": {
+     "0": "ok",
+     "1": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_occdist": {
+    "folder": "sprint13b-screen-PRIVATE/A1_occdist",
+    "folds": {
+     "0": "ok",
+     "1": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_pnorm_v2": {
+    "folder": "sprint12-nnunet-r8-PRIVATE/A1_pnorm_v2",
+    "folds": {
+     "0": "ok",
+     "1": "ok",
+     "2": "ok",
+     "3": "ok",
+     "4": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   },
+   "A1_pnormct": {
+    "folder": "sprint13b-screen-PRIVATE/A1_pnormct",
+    "folds": {},
+    "reason": "no model_bundle folder",
+    "status": "not on Drive"
+   },
+   "A1_zscore": {
+    "folder": "sprint13b-screen-PRIVATE/A1_zscore",
+    "folds": {},
+    "reason": "no model_bundle folder",
+    "status": "not on Drive"
+   },
+   "A1b": {
+    "folder": "sprint13b-screen-PRIVATE/A1_repeat",
+    "folds": {
+     "0": "ok",
+     "1": "ok"
+    },
+    "reason": "",
+    "status": "ok"
+   }
+  },
+  "other_folders": [
+   {
+    "folder": "sprint12-nnunet-r8-PRIVATE/C_mri_ceiling",
+    "reason": "needs follow-up MRI inputs (DWI, ADC); the test patients' follow-up MRI is not on Drive (if it ever ran: 'follow-up MRI reference')",
+    "status": "excluded"
+   }
+  ]
+ },
+ "no_promotion": "with many sets and models on already-examined test patients some look good by chance; nothing here is promoted or recommended",
+ "notebook": "fold-transfer-cpu-r2",
+ "outcome": {
+  "A4_test_fields": "parsed and checked",
+  "learning_curve": {
+   "design": "20 repetitions; a fixed outcome-stratified 17-patient development evaluation set per repetition; nested training subsets 40 < 55 < 68 from the remaining 68; tuning and preprocessing inside each training subset; all 85 scored on test only",
+   "reading": "flat: no clear improvement over 40-68 patients under this procedure; rising: larger subsets performed better under this procedure. Neither says what much more data would do or why the test result differed. Test scores select nothing.",
+   "summary": {
+    "A1o": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6357142857142857,
+        0.7642857142857142
+       ],
+       "mean": 0.6896428571428571,
+       "median": 0.675,
+       "n": 20,
+       "range": [
+        0.39285714285714285,
+        0.9571428571428571
+       ],
+       "sd": 0.1416011516334922
+      },
+      "test_auc": {
+       "iqr": [
+        0.4910714285714286,
+        0.5089285714285714
+       ],
+       "mean": 0.5008928571428571,
+       "median": 0.5,
+       "n": 20,
+       "range": [
+        0.4866071428571428,
+        0.5133928571428571
+       ],
+       "sd": 0.009563864702924951
+      },
+      "test_mae": {
+       "iqr": [
+        2.0,
+        2.090909090909091
+       ],
+       "mean": 2.0204545454545455,
+       "median": 2.0454545454545454,
+       "n": 20,
+       "range": [
+        1.8181818181818181,
+        2.1363636363636362
+       ],
+       "sd": 0.09027891631838766
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6357142857142857,
+        0.7625
+       ],
+       "mean": 0.6896428571428571,
+       "median": 0.675,
+       "n": 20,
+       "range": [
+        0.39285714285714285,
+        0.9571428571428571
+       ],
+       "sd": 0.14125939224308262
+      },
+      "test_auc": {
+       "iqr": [
+        0.4988839285714286,
+        0.5089285714285714
+       ],
+       "mean": 0.5033482142857142,
+       "median": 0.5089285714285714,
+       "n": 20,
+       "range": [
+        0.4910714285714286,
+        0.5133928571428571
+       ],
+       "sd": 0.007647114924964656
+      },
+      "test_mae": {
+       "iqr": [
+        1.9886363636363638,
+        2.090909090909091
+       ],
+       "mean": 2.031818181818182,
+       "median": 2.0454545454545454,
+       "n": 20,
+       "range": [
+        1.8636363636363635,
+        2.1363636363636362
+       ],
+       "sd": 0.07087964055337803
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6357142857142857,
+        0.7625
+       ],
+       "mean": 0.6892857142857143,
+       "median": 0.675,
+       "n": 20,
+       "range": [
+        0.39285714285714285,
+        0.9571428571428571
+       ],
+       "sd": 0.14135488321072887
+      },
+      "test_auc": {
+       "iqr": [
+        0.5,
+        0.5089285714285714
+       ],
+       "mean": 0.5062499999999999,
+       "median": 0.5089285714285714,
+       "n": 20,
+       "range": [
+        0.5,
+        0.5133928571428571
+       ],
+       "sd": 0.004440727313882484
+      },
+      "test_mae": {
+       "iqr": [
+        2.034090909090909,
+        2.090909090909091
+       ],
+       "mean": 2.063636363636364,
+       "median": 2.090909090909091,
+       "n": 20,
+       "range": [
+        2.0,
+        2.1363636363636362
+       ],
+       "sd": 0.04521467810498541
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.5089285714285714,
+        0.5089285714285714
+       ],
+       "mean": 0.5089285714285714,
+       "median": 0.5089285714285714,
+       "n": 1,
+       "range": [
+        0.5089285714285714,
+        0.5089285714285714
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        2.090909090909091,
+        2.090909090909091
+       ],
+       "mean": 2.090909090909091,
+       "median": 2.090909090909091,
+       "n": 1,
+       "range": [
+        2.090909090909091,
+        2.090909090909091
+       ],
+       "sd": null
+      }
+     }
+    },
+    "A2o": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6000000000000001,
+        0.7357142857142857
+       ],
+       "mean": 0.6785714285714285,
+       "median": 0.6857142857142857,
+       "n": 20,
+       "range": [
+        0.4857142857142857,
+        0.9285714285714285
+       ],
+       "sd": 0.11920791213585392
+      },
+      "test_auc": {
+       "iqr": [
+        0.5066964285714286,
+        0.5558035714285714
+       ],
+       "mean": 0.5290178571428571,
+       "median": 0.53125,
+       "n": 20,
+       "range": [
+        0.4732142857142857,
+        0.5892857142857142
+       ],
+       "sd": 0.03237113487745778
+      },
+      "test_mae": {
+       "iqr": [
+        1.8181818181818181,
+        1.9204545454545454
+       ],
+       "mean": 1.8818181818181823,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.6818181818181819,
+        2.0454545454545454
+       ],
+       "sd": 0.08394368335242171
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.5714285714285714,
+        0.7464285714285714
+       ],
+       "mean": 0.6899999999999998,
+       "median": 0.7071428571428572,
+       "n": 20,
+       "range": [
+        0.4857142857142857,
+        0.9285714285714285
+       ],
+       "sd": 0.12515082200766567
+      },
+      "test_auc": {
+       "iqr": [
+        0.5133928571428571,
+        0.5446428571428571
+       ],
+       "mean": 0.5294642857142857,
+       "median": 0.53125,
+       "n": 20,
+       "range": [
+        0.4910714285714286,
+        0.5714285714285714
+       ],
+       "sd": 0.02355162645095873
+      },
+      "test_mae": {
+       "iqr": [
+        1.8636363636363635,
+        1.9545454545454546
+       ],
+       "mean": 1.9022727272727273,
+       "median": 1.9090909090909092,
+       "n": 20,
+       "range": [
+        1.7727272727272727,
+        2.0454545454545454
+       ],
+       "sd": 0.06802214157343643
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.5678571428571428,
+        0.7607142857142857
+       ],
+       "mean": 0.695,
+       "median": 0.7,
+       "n": 20,
+       "range": [
+        0.5142857142857142,
+        0.9142857142857143
+       ],
+       "sd": 0.12421828609087926
+      },
+      "test_auc": {
+       "iqr": [
+        0.5267857142857143,
+        0.5446428571428571
+       ],
+       "mean": 0.5339285714285714,
+       "median": 0.5357142857142857,
+       "n": 20,
+       "range": [
+        0.4910714285714286,
+        0.5714285714285714
+       ],
+       "sd": 0.017284036456196195
+      },
+      "test_mae": {
+       "iqr": [
+        1.7727272727272727,
+        1.9545454545454546
+       ],
+       "mean": 1.8727272727272726,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.7727272727272727,
+        2.0
+       ],
+       "sd": 0.08548406290575045
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.5357142857142857,
+        0.5357142857142857
+       ],
+       "mean": 0.5357142857142857,
+       "median": 0.5357142857142857,
+       "n": 1,
+       "range": [
+        0.5357142857142857,
+        0.5357142857142857
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.7727272727272727,
+        1.7727272727272727
+       ],
+       "mean": 1.7727272727272727,
+       "median": 1.7727272727272727,
+       "n": 1,
+       "range": [
+        1.7727272727272727,
+        1.7727272727272727
+       ],
+       "sd": null
+      }
+     }
+    },
+    "A3": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6714285714285714,
+        0.8607142857142858
+       ],
+       "mean": 0.7742857142857142,
+       "median": 0.7571428571428571,
+       "n": 20,
+       "range": [
+        0.5428571428571429,
+        0.9714285714285715
+       ],
+       "sd": 0.12596352599799468
+      },
+      "test_auc": {
+       "iqr": [
+        0.515625,
+        0.6116071428571428
+       ],
+       "mean": 0.5642857142857143,
+       "median": 0.5758928571428572,
+       "n": 20,
+       "range": [
+        0.4821428571428571,
+        0.6339285714285714
+       ],
+       "sd": 0.054779609211750055
+      },
+      "test_mae": {
+       "iqr": [
+        1.8068181818181817,
+        1.9204545454545454
+       ],
+       "mean": 1.8613636363636368,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.6818181818181819,
+        2.0454545454545454
+       ],
+       "sd": 0.09723784197592886
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6821428571428572,
+        0.875
+       ],
+       "mean": 0.7692857142857144,
+       "median": 0.7714285714285714,
+       "n": 20,
+       "range": [
+        0.5428571428571429,
+        0.9714285714285715
+       ],
+       "sd": 0.12124267061240768
+      },
+      "test_auc": {
+       "iqr": [
+        0.5022321428571428,
+        0.5647321428571428
+       ],
+       "mean": 0.5352678571428571,
+       "median": 0.5401785714285714,
+       "n": 20,
+       "range": [
+        0.4375,
+        0.6428571428571428
+       ],
+       "sd": 0.051370434323221296
+      },
+      "test_mae": {
+       "iqr": [
+        1.8636363636363635,
+        1.9659090909090908
+       ],
+       "mean": 1.925,
+       "median": 1.9318181818181819,
+       "n": 20,
+       "range": [
+        1.7727272727272727,
+        2.1363636363636362
+       ],
+       "sd": 0.09359082833908086
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6535714285714286,
+        0.8892857142857142
+       ],
+       "mean": 0.7650000000000001,
+       "median": 0.7642857142857142,
+       "n": 20,
+       "range": [
+        0.5428571428571429,
+        0.9857142857142858
+       ],
+       "sd": 0.13476916653743323
+      },
+      "test_auc": {
+       "iqr": [
+        0.4910714285714286,
+        0.5535714285714286
+       ],
+       "mean": 0.5249999999999999,
+       "median": 0.5133928571428572,
+       "n": 20,
+       "range": [
+        0.45535714285714285,
+        0.5982142857142857
+       ],
+       "sd": 0.046222068234088524
+      },
+      "test_mae": {
+       "iqr": [
+        1.852272727272727,
+        1.9545454545454546
+       ],
+       "mean": 1.8977272727272727,
+       "median": 1.9090909090909092,
+       "n": 20,
+       "range": [
+        1.7727272727272727,
+        2.0454545454545454
+       ],
+       "sd": 0.07501630966638832
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.5535714285714286,
+        0.5535714285714286
+       ],
+       "mean": 0.5535714285714286,
+       "median": 0.5535714285714286,
+       "n": 1,
+       "range": [
+        0.5535714285714286,
+        0.5535714285714286
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.9090909090909092,
+        1.9090909090909092
+       ],
+       "mean": 1.9090909090909092,
+       "median": 1.9090909090909092,
+       "n": 1,
+       "range": [
+        1.9090909090909092,
+        1.9090909090909092
+       ],
+       "sd": null
+      }
+     }
+    },
+    "A3c": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.7,
+        0.8571428571428572
+       ],
+       "mean": 0.7742857142857144,
+       "median": 0.75,
+       "n": 20,
+       "range": [
+        0.6000000000000001,
+        0.9857142857142858
+       ],
+       "sd": 0.11434209135777056
+      },
+      "test_auc": {
+       "iqr": [
+        0.5602678571428572,
+        0.6540178571428572
+       ],
+       "mean": 0.6058035714285716,
+       "median": 0.6071428571428572,
+       "n": 20,
+       "range": [
+        0.48214285714285715,
+        0.7053571428571429
+       ],
+       "sd": 0.060228248610761176
+      },
+      "test_mae": {
+       "iqr": [
+        1.7272727272727273,
+        1.9090909090909092
+       ],
+       "mean": 1.8136363636363633,
+       "median": 1.8181818181818181,
+       "n": 20,
+       "range": [
+        1.6363636363636365,
+        2.0
+       ],
+       "sd": 0.10827043935570553
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.7107142857142856,
+        0.8607142857142858
+       ],
+       "mean": 0.7814285714285715,
+       "median": 0.7785714285714286,
+       "n": 20,
+       "range": [
+        0.5714285714285714,
+        0.9857142857142858
+       ],
+       "sd": 0.11144013820821837
+      },
+      "test_auc": {
+       "iqr": [
+        0.5558035714285714,
+        0.609375
+       ],
+       "mean": 0.5834821428571428,
+       "median": 0.5848214285714286,
+       "n": 20,
+       "range": [
+        0.4821428571428571,
+        0.7142857142857144
+       ],
+       "sd": 0.05860407065390004
+      },
+      "test_mae": {
+       "iqr": [
+        1.7727272727272727,
+        1.9318181818181819
+       ],
+       "mean": 1.8727272727272726,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.7272727272727273,
+        2.0454545454545454
+       ],
+       "sd": 0.1069567969594872
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6928571428571428,
+        0.8892857142857142
+       ],
+       "mean": 0.7835714285714286,
+       "median": 0.7857142857142857,
+       "n": 20,
+       "range": [
+        0.5857142857142857,
+        0.9857142857142858
+       ],
+       "sd": 0.1197271333748763
+      },
+      "test_auc": {
+       "iqr": [
+        0.5491071428571429,
+        0.6026785714285714
+       ],
+       "mean": 0.5758928571428571,
+       "median": 0.5669642857142857,
+       "n": 20,
+       "range": [
+        0.5089285714285714,
+        0.6785714285714286
+       ],
+       "sd": 0.04538850966799689
+      },
+      "test_mae": {
+       "iqr": [
+        1.8068181818181817,
+        1.8636363636363635
+       ],
+       "mean": 1.8568181818181817,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.7272727272727273,
+        2.090909090909091
+       ],
+       "sd": 0.0900376896579353
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.5625,
+        0.5625
+       ],
+       "mean": 0.5625,
+       "median": 0.5625,
+       "n": 1,
+       "range": [
+        0.5625,
+        0.5625
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.8636363636363635,
+        1.8636363636363635
+       ],
+       "mean": 1.8636363636363635,
+       "median": 1.8636363636363635,
+       "n": 1,
+       "range": [
+        1.8636363636363635,
+        1.8636363636363635
+       ],
+       "sd": null
+      }
+     }
+    },
+    "A4o": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6464285714285715,
+        0.7892857142857143
+       ],
+       "mean": 0.7221428571428572,
+       "median": 0.7142857142857142,
+       "n": 20,
+       "range": [
+        0.5142857142857142,
+        0.9571428571428571
+       ],
+       "sd": 0.12046053768168515
+      },
+      "test_auc": {
+       "iqr": [
+        0.6071428571428572,
+        0.7075892857142857
+       ],
+       "mean": 0.6424107142857142,
+       "median": 0.6607142857142857,
+       "n": 20,
+       "range": [
+        0.4464285714285714,
+        0.7946428571428572
+       ],
+       "sd": 0.09622799209938931
+      },
+      "test_mae": {
+       "iqr": [
+        1.6704545454545454,
+        1.7840909090909092
+       ],
+       "mean": 1.706818181818182,
+       "median": 1.7272727272727273,
+       "n": 20,
+       "range": [
+        1.4090909090909092,
+        1.8636363636363635
+       ],
+       "sd": 0.1137320171580446
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.65,
+        0.8464285714285714
+       ],
+       "mean": 0.7385714285714287,
+       "median": 0.7285714285714286,
+       "n": 20,
+       "range": [
+        0.5,
+        0.9285714285714285
+       ],
+       "sd": 0.12540803435409764
+      },
+      "test_auc": {
+       "iqr": [
+        0.5915178571428571,
+        0.6986607142857142
+       ],
+       "mean": 0.6459821428571428,
+       "median": 0.6696428571428572,
+       "n": 20,
+       "range": [
+        0.4017857142857143,
+        0.7678571428571428
+       ],
+       "sd": 0.08575123537861194
+      },
+      "test_mae": {
+       "iqr": [
+        1.6704545454545454,
+        1.7840909090909092
+       ],
+       "mean": 1.7295454545454547,
+       "median": 1.75,
+       "n": 20,
+       "range": [
+        1.5454545454545454,
+        1.9545454545454546
+       ],
+       "sd": 0.11562847163945181
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6000000000000001,
+        0.8642857142857143
+       ],
+       "mean": 0.7414285714285715,
+       "median": 0.7642857142857142,
+       "n": 20,
+       "range": [
+        0.5142857142857143,
+        1.0
+       ],
+       "sd": 0.14838189182544173
+      },
+      "test_auc": {
+       "iqr": [
+        0.640625,
+        0.7142857142857143
+       ],
+       "mean": 0.6741071428571428,
+       "median": 0.6830357142857143,
+       "n": 20,
+       "range": [
+        0.5714285714285714,
+        0.7321428571428572
+       ],
+       "sd": 0.04886088287580151
+      },
+      "test_mae": {
+       "iqr": [
+        1.6704545454545454,
+        1.7727272727272727
+       ],
+       "mean": 1.7136363636363636,
+       "median": 1.7045454545454546,
+       "n": 20,
+       "range": [
+        1.5,
+        1.9090909090909092
+       ],
+       "sd": 0.09568779885614859
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.6964285714285714,
+        0.6964285714285714
+       ],
+       "mean": 0.6964285714285714,
+       "median": 0.6964285714285714,
+       "n": 1,
+       "range": [
+        0.6964285714285714,
+        0.6964285714285714
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.5909090909090908,
+        1.5909090909090908
+       ],
+       "mean": 1.5909090909090908,
+       "median": 1.5909090909090908,
+       "n": 1,
+       "range": [
+        1.5909090909090908,
+        1.5909090909090908
+       ],
+       "sd": null
+      }
+     }
+    },
+    "AL": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6571428571428571,
+        0.8392857142857143
+       ],
+       "mean": 0.7378571428571429,
+       "median": 0.6928571428571428,
+       "n": 20,
+       "range": [
+        0.5,
+        0.942857142857143
+       ],
+       "sd": 0.12308904499092378
+      },
+      "test_auc": {
+       "iqr": [
+        0.49776785714285715,
+        0.5558035714285714
+       ],
+       "mean": 0.5183035714285713,
+       "median": 0.5178571428571428,
+       "n": 20,
+       "range": [
+        0.33035714285714285,
+        0.6160714285714286
+       ],
+       "sd": 0.0628998354460543
+      },
+      "test_mae": {
+       "iqr": [
+        1.7727272727272727,
+        1.9090909090909092
+       ],
+       "mean": 1.836363636363636,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.5909090909090908,
+        2.0454545454545454
+       ],
+       "sd": 0.11366028456361237
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6392857142857143,
+        0.8428571428571427
+       ],
+       "mean": 0.7457142857142858,
+       "median": 0.75,
+       "n": 20,
+       "range": [
+        0.4714285714285714,
+        0.942857142857143
+       ],
+       "sd": 0.13620607373395408
+      },
+      "test_auc": {
+       "iqr": [
+        0.4464285714285714,
+        0.5200892857142857
+       ],
+       "mean": 0.4794642857142857,
+       "median": 0.4732142857142857,
+       "n": 20,
+       "range": [
+        0.39285714285714285,
+        0.6071428571428571
+       ],
+       "sd": 0.05887728458558409
+      },
+      "test_mae": {
+       "iqr": [
+        1.8068181818181817,
+        1.9545454545454546
+       ],
+       "mean": 1.8954545454545453,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.6818181818181819,
+        2.272727272727273
+       ],
+       "sd": 0.13280852202803478
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6214285714285714,
+        0.875
+       ],
+       "mean": 0.7392857142857142,
+       "median": 0.7571428571428571,
+       "n": 20,
+       "range": [
+        0.45714285714285713,
+        0.9714285714285715
+       ],
+       "sd": 0.15131894173151436
+      },
+      "test_auc": {
+       "iqr": [
+        0.4375,
+        0.5200892857142858
+       ],
+       "mean": 0.4794642857142857,
+       "median": 0.4821428571428571,
+       "n": 20,
+       "range": [
+        0.39285714285714285,
+        0.6071428571428572
+       ],
+       "sd": 0.059303319697762966
+      },
+      "test_mae": {
+       "iqr": [
+        1.7727272727272727,
+        1.9545454545454546
+       ],
+       "mean": 1.8613636363636363,
+       "median": 1.8636363636363635,
+       "n": 20,
+       "range": [
+        1.6363636363636365,
+        1.9545454545454546
+       ],
+       "sd": 0.08906624988290217
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.4821428571428571,
+        0.4821428571428571
+       ],
+       "mean": 0.4821428571428571,
+       "median": 0.4821428571428571,
+       "n": 1,
+       "range": [
+        0.4821428571428571,
+        0.4821428571428571
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.9090909090909092,
+        1.9090909090909092
+       ],
+       "mean": 1.9090909090909092,
+       "median": 1.9090909090909092,
+       "n": 1,
+       "range": [
+        1.9090909090909092,
+        1.9090909090909092
+       ],
+       "sd": null
+      }
+     }
+    },
+    "RL": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6392857142857142,
+        0.8107142857142857
+       ],
+       "mean": 0.7321428571428572,
+       "median": 0.75,
+       "n": 20,
+       "range": [
+        0.4714285714285714,
+        0.942857142857143
+       ],
+       "sd": 0.12717495581974897
+      },
+      "test_auc": {
+       "iqr": [
+        0.6473214285714286,
+        0.7678571428571428
+       ],
+       "mean": 0.7080357142857141,
+       "median": 0.7142857142857143,
+       "n": 20,
+       "range": [
+        0.5803571428571428,
+        0.7857142857142857
+       ],
+       "sd": 0.06555375333056854
+      },
+      "test_mae": {
+       "iqr": [
+        1.5340909090909092,
+        1.7386363636363638
+       ],
+       "mean": 1.625,
+       "median": 1.6136363636363638,
+       "n": 20,
+       "range": [
+        1.3181818181818181,
+        1.9090909090909092
+       ],
+       "sd": 0.16871118034957147
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.5964285714285714,
+        0.8571428571428571
+       ],
+       "mean": 0.7385714285714287,
+       "median": 0.7642857142857142,
+       "n": 20,
+       "range": [
+        0.4571428571428571,
+        1.0
+       ],
+       "sd": 0.1462822485491712
+      },
+      "test_auc": {
+       "iqr": [
+        0.6584821428571428,
+        0.7410714285714286
+       ],
+       "mean": 0.7035714285714285,
+       "median": 0.7142857142857143,
+       "n": 20,
+       "range": [
+        0.5892857142857143,
+        0.8303571428571429
+       ],
+       "sd": 0.05926793374097676
+      },
+      "test_mae": {
+       "iqr": [
+        1.5909090909090908,
+        1.7272727272727273
+       ],
+       "mean": 1.6545454545454543,
+       "median": 1.6363636363636365,
+       "n": 20,
+       "range": [
+        1.4545454545454546,
+        1.8181818181818181
+       ],
+       "sd": 0.10045568208237865
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.5964285714285714,
+        0.875
+       ],
+       "mean": 0.7292857142857143,
+       "median": 0.7428571428571429,
+       "n": 20,
+       "range": [
+        0.45714285714285713,
+        1.0
+       ],
+       "sd": 0.1589759792433105
+      },
+      "test_auc": {
+       "iqr": [
+        0.6763392857142857,
+        0.7232142857142857
+       ],
+       "mean": 0.7008928571428571,
+       "median": 0.6875,
+       "n": 20,
+       "range": [
+        0.6517857142857143,
+        0.7946428571428572
+       ],
+       "sd": 0.03977185541750894
+      },
+      "test_mae": {
+       "iqr": [
+        1.5454545454545454,
+        1.7272727272727273
+       ],
+       "mean": 1.6363636363636362,
+       "median": 1.6590909090909092,
+       "n": 20,
+       "range": [
+        1.3181818181818181,
+        1.8636363636363635
+       ],
+       "sd": 0.13024552716570525
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.6964285714285715,
+        0.6964285714285715
+       ],
+       "mean": 0.6964285714285715,
+       "median": 0.6964285714285715,
+       "n": 1,
+       "range": [
+        0.6964285714285715,
+        0.6964285714285715
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.5454545454545454,
+        1.5454545454545454
+       ],
+       "mean": 1.5454545454545454,
+       "median": 1.5454545454545454,
+       "n": 1,
+       "range": [
+        1.5454545454545454,
+        1.5454545454545454
+       ],
+       "sd": null
+      }
+     }
+    },
+    "RV": {
+     "40": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6642857142857143,
+        0.85
+       ],
+       "mean": 0.7664285714285715,
+       "median": 0.7642857142857142,
+       "n": 20,
+       "range": [
+        0.5714285714285714,
+        0.9857142857142858
+       ],
+       "sd": 0.1320966186121536
+      },
+      "test_auc": {
+       "iqr": [
+        0.625,
+        0.6897321428571428
+       ],
+       "mean": 0.6647321428571429,
+       "median": 0.6696428571428572,
+       "n": 20,
+       "range": [
+        0.5089285714285714,
+        0.7678571428571429
+       ],
+       "sd": 0.06408928584522046
+      },
+      "test_mae": {
+       "iqr": [
+        1.5909090909090908,
+        1.7272727272727273
+       ],
+       "mean": 1.684090909090909,
+       "median": 1.6818181818181819,
+       "n": 20,
+       "range": [
+        1.5454545454545454,
+        1.8636363636363635
+       ],
+       "sd": 0.09834980312921114
+      }
+     },
+     "55": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6535714285714286,
+        0.8535714285714285
+       ],
+       "mean": 0.7628571428571429,
+       "median": 0.7642857142857142,
+       "n": 20,
+       "range": [
+        0.5714285714285715,
+        1.0
+       ],
+       "sd": 0.12414260190150007
+      },
+      "test_auc": {
+       "iqr": [
+        0.625,
+        0.7053571428571428
+       ],
+       "mean": 0.6553571428571429,
+       "median": 0.6473214285714286,
+       "n": 20,
+       "range": [
+        0.4642857142857143,
+        0.7857142857142857
+       ],
+       "sd": 0.07633523216164953
+      },
+      "test_mae": {
+       "iqr": [
+        1.6363636363636365,
+        1.7840909090909092
+       ],
+       "mean": 1.706818181818182,
+       "median": 1.6818181818181819,
+       "n": 20,
+       "range": [
+        1.4090909090909092,
+        1.8636363636363635
+       ],
+       "sd": 0.110826504666443
+      }
+     },
+     "68": {
+      "evaluation_auc": {
+       "iqr": [
+        0.6107142857142857,
+        0.8785714285714286
+       ],
+       "mean": 0.7478571428571429,
+       "median": 0.7357142857142857,
+       "n": 20,
+       "range": [
+        0.5571428571428572,
+        1.0
+       ],
+       "sd": 0.1424260412592664
+      },
+      "test_auc": {
+       "iqr": [
+        0.640625,
+        0.7075892857142856
+       ],
+       "mean": 0.6642857142857143,
+       "median": 0.6651785714285714,
+       "n": 20,
+       "range": [
+        0.5357142857142857,
+        0.7410714285714286
+       ],
+       "sd": 0.051608785128798185
+      },
+      "test_mae": {
+       "iqr": [
+        1.625,
+        1.7272727272727273
+       ],
+       "mean": 1.675,
+       "median": 1.6818181818181819,
+       "n": 20,
+       "range": [
+        1.4090909090909092,
+        1.8636363636363635
+       ],
+       "sd": 0.09701392033853665
+      }
+     },
+     "85": {
+      "evaluation_auc": {
+       "n": 0
+      },
+      "test_auc": {
+       "iqr": [
+        0.6696428571428571,
+        0.6696428571428571
+       ],
+       "mean": 0.6696428571428571,
+       "median": 0.6696428571428571,
+       "n": 1,
+       "range": [
+        0.6696428571428571,
+        0.6696428571428571
+       ],
+       "sd": null
+      },
+      "test_mae": {
+       "iqr": [
+        1.7272727272727273,
+        1.7272727272727273
+       ],
+       "mean": 1.7272727272727273,
+       "median": 1.7272727272727273,
+       "n": 1,
+       "range": [
+        1.7272727272727273,
+        1.7272727272727273
+       ],
+       "sd": null
+      }
+     }
+    }
+   }
+  },
+  "reference_subsets": {
+   "draws": 10000,
+   "labels": "development reference distributions: repeat-averaged out-of-fold predictions (for the full-fit test AUC) and per-repeat pooled out-of-fold predictions (for the fold models' median test AUC); they use different fitting and averaging procedures",
+   "meaning": "a descriptive reference within the available development predictions; not a calibrated probability that the test result arose by chance (models and averaging differ, and the subsets overlap)",
+   "seed": [
+    20261015,
+    24
+   ],
+   "sets": {
+    "A1o": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.5089285714285714,
+      "iqr": [
+       0.6339285714285714,
+       0.7767857142857143
+      ],
+      "mean": 0.7045352678571427,
+      "median": 0.7053571428571428,
+      "n": 10000,
+      "range": [
+       0.2767857142857143,
+       1.0
+      ],
+      "sd": 0.10454863921580951,
+      "share_of_subsets_at_or_below": 0.0354
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.5089285714285714,
+      "iqr": [
+       0.6339285714285714,
+       0.7767857142857143
+      ],
+      "mean": 0.7052678571428571,
+      "median": 0.7053571428571428,
+      "n": 10000,
+      "range": [
+       0.2767857142857143,
+       1.0
+      ],
+      "sd": 0.10401424400037221,
+      "share_of_subsets_at_or_below": 0.0366
+     },
+     "status": "computed"
+    },
+    "A2o": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.5357142857142857,
+      "iqr": [
+       0.625,
+       0.7678571428571428
+      ],
+      "mean": 0.69278125,
+      "median": 0.6964285714285714,
+      "n": 10000,
+      "range": [
+       0.24107142857142855,
+       1.0
+      ],
+      "sd": 0.10153703971533927,
+      "share_of_subsets_at_or_below": 0.069
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.5357142857142857,
+      "iqr": [
+       0.6250000000000001,
+       0.7589285714285714
+      ],
+      "mean": 0.6944901785714286,
+      "median": 0.6964285714285714,
+      "n": 10000,
+      "range": [
+       0.2857142857142857,
+       1.0
+      ],
+      "sd": 0.09811750253853056,
+      "share_of_subsets_at_or_below": 0.0617
+     },
+     "status": "computed"
+    },
+    "A3": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.5178571428571429,
+      "iqr": [
+       0.6428571428571428,
+       0.7678571428571428
+      ],
+      "mean": 0.7045446428571429,
+      "median": 0.7053571428571428,
+      "n": 10000,
+      "range": [
+       0.375,
+       0.9821428571428572
+      ],
+      "sd": 0.09171519256436743,
+      "share_of_subsets_at_or_below": 0.0255
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.5535714285714286,
+      "iqr": [
+       0.6607142857142857,
+       0.7857142857142857
+      ],
+      "mean": 0.7221017857142857,
+      "median": 0.7232142857142857,
+      "n": 10000,
+      "range": [
+       0.39285714285714285,
+       0.9821428571428572
+      ],
+      "sd": 0.08681103034673204,
+      "share_of_subsets_at_or_below": 0.0311
+     },
+     "status": "computed"
+    },
+    "A3c": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.5714285714285714,
+      "iqr": [
+       0.6696428571428572,
+       0.7946428571428572
+      ],
+      "mean": 0.7339999999999999,
+      "median": 0.7410714285714285,
+      "n": 10000,
+      "range": [
+       0.3928571428571428,
+       1.0
+      ],
+      "sd": 0.09214423559265154,
+      "share_of_subsets_at_or_below": 0.0465
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.5625,
+      "iqr": [
+       0.6875,
+       0.8035714285714286
+      ],
+      "mean": 0.7465660714285713,
+      "median": 0.75,
+      "n": 10000,
+      "range": [
+       0.4375,
+       1.0
+      ],
+      "sd": 0.08872770192534445,
+      "share_of_subsets_at_or_below": 0.0234
+     },
+     "status": "computed"
+    },
+    "A4o": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.6785714285714286,
+      "iqr": [
+       0.6160714285714286,
+       0.7410714285714286
+      ],
+      "mean": 0.6756285714285715,
+      "median": 0.6785714285714286,
+      "n": 10000,
+      "range": [
+       0.3482142857142857,
+       0.9732142857142857
+      ],
+      "sd": 0.08867299901526478,
+      "share_of_subsets_at_or_below": 0.5267
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.6964285714285714,
+      "iqr": [
+       0.6160714285714286,
+       0.7321428571428572
+      ],
+      "mean": 0.6749455357142857,
+      "median": 0.6785714285714286,
+      "n": 10000,
+      "range": [
+       0.35714285714285715,
+       0.9553571428571428
+      ],
+      "sd": 0.08905708748464188,
+      "share_of_subsets_at_or_below": 0.6062
+     },
+     "status": "computed"
+    },
+    "AL": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.4732142857142857,
+      "iqr": [
+       0.6071428571428572,
+       0.7321428571428572
+      ],
+      "mean": 0.6720285714285714,
+      "median": 0.6785714285714286,
+      "n": 10000,
+      "range": [
+       0.33035714285714285,
+       0.9821428571428572
+      ],
+      "sd": 0.0908314210502683,
+      "share_of_subsets_at_or_below": 0.0176
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.4821428571428571,
+      "iqr": [
+       0.6160714285714286,
+       0.7321428571428572
+      ],
+      "mean": 0.6760517857142857,
+      "median": 0.6785714285714286,
+      "n": 10000,
+      "range": [
+       0.375,
+       0.9464285714285714
+      ],
+      "sd": 0.08275468655582263,
+      "share_of_subsets_at_or_below": 0.01
+     },
+     "status": "computed"
+    },
+    "RL": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.6875,
+      "iqr": [
+       0.6517857142857142,
+       0.7857142857142857
+      ],
+      "mean": 0.7147142857142856,
+      "median": 0.7142857142857143,
+      "n": 10000,
+      "range": [
+       0.35714285714285715,
+       1.0
+      ],
+      "sd": 0.09606000621119935,
+      "share_of_subsets_at_or_below": 0.4006
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.6964285714285715,
+      "iqr": [
+       0.6607142857142857,
+       0.7857142857142857
+      ],
+      "mean": 0.7234133928571428,
+      "median": 0.7232142857142857,
+      "n": 10000,
+      "range": [
+       0.40178571428571425,
+       1.0
+      ],
+      "sd": 0.09063608635599887,
+      "share_of_subsets_at_or_below": 0.4013
+     },
+     "status": "computed"
+    },
+    "RV": {
+     "cells_test_vs_pool": {
+      "missing, good": [
+       7,
+       24
+      ],
+      "missing, poor": [
+       2,
+       8
+      ],
+      "recorded < 3, good": [
+       7,
+       28
+      ],
+      "recorded < 3, poor": [
+       5,
+       15
+      ],
+      "recorded >= 3, good": [
+       0,
+       0
+      ],
+      "recorded >= 3, poor": [
+       1,
+       10
+      ]
+     },
+     "per_repeat_pooled_oof": {
+      "fold_models_median_test_auc": 0.6607142857142858,
+      "iqr": [
+       0.6428571428571428,
+       0.7767857142857143
+      ],
+      "mean": 0.7088526785714286,
+      "median": 0.7142857142857142,
+      "n": 10000,
+      "range": [
+       0.3214285714285714,
+       1.0
+      ],
+      "sd": 0.09712441588026197,
+      "share_of_subsets_at_or_below": 0.3206
+     },
+     "repeat_averaged_oof": {
+      "full_fit_test_auc": 0.6696428571428571,
+      "iqr": [
+       0.6517857142857143,
+       0.7767857142857143
+      ],
+      "mean": 0.7128732142857143,
+      "median": 0.7142857142857143,
+      "n": 10000,
+      "range": [
+       0.3928571428571429,
+       1.0
+      ],
+      "sd": 0.08944441625165685,
+      "share_of_subsets_at_or_below": 0.3103
+     },
+     "status": "computed"
+    }
+   },
+   "test_counts": {
+    "missing, good": 7,
+    "missing, poor": 2,
+    "recorded < 3, good": 7,
+    "recorded < 3, poor": 5,
+    "recorded >= 3, good": 0,
+    "recorded >= 3, poor": 1
+   }
+  },
+  "sets": {
+   "A1o": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": -0.09080267172819445,
+     "test_auc": {
+      "iqr": [
+       0.5,
+       0.5089285714285714
+      ],
+      "mean": 0.5059821428571428,
+      "median": 0.5089285714285714,
+      "n": 50,
+      "range": [
+       0.4910714285714286,
+       0.5133928571428571
+      ],
+      "sd": 0.004824228481907494
+     },
+     "test_mae": {
+      "iqr": [
+       2.0454545454545454,
+       2.090909090909091
+      ],
+      "mean": 2.069090909090909,
+      "median": 2.090909090909091,
+      "n": 50,
+      "range": [
+       1.8181818181818181,
+       2.1363636363636362
+      ],
+      "sd": 0.05752528465025997
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6358766233766233,
+       0.7855519480519482
+      ],
+      "mean": 0.7156839826839826,
+      "median": 0.7205627705627706,
+      "n": 50,
+      "range": [
+       0.33571428571428574,
+       0.9571428571428571
+      ],
+      "sd": 0.12282961374364157
+     },
+     "validation_mae": {
+      "iqr": [
+       1.3529411764705883,
+       1.7647058823529411
+      ],
+      "mean": 1.5858823529411765,
+      "median": 1.588235294117647,
+      "n": 50,
+      "range": [
+       1.1176470588235294,
+       2.1176470588235294
+      ],
+      "sd": 0.2611701977335235
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.5044642857142857,
+       0.5044642857142857
+      ],
+      "mean": 0.5044642857142857,
+      "median": 0.5044642857142857,
+      "n": 10,
+      "range": [
+       0.5044642857142857,
+       0.5044642857142857
+      ],
+      "sd": 0.0
+     },
+     "test_auc_mean_of_50_models": 0.5044642857142857,
+     "test_auc_mean_of_50_models_ci": [
+      0.24107142857142855,
+      0.7544642857142857
+     ]
+    },
+    "features": [
+     "nihss"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.5089285714285714,
+     "test_auc_ci": [
+      0.25,
+      0.7589285714285714
+     ],
+     "test_mae": 2.090909090909091,
+     "what": "a full-development fit refitted here with the recorded procedure (post hoc; not a frozen model)"
+    },
+    "gate": {
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "patient level: repeat-averaged P(good) (1e-12) and rounded expected mRS (exact) against r4b's saved per-patient table",
+     "max_abs_p_diff": 2.220446049250313e-16,
+     "mrs_exact": true,
+     "r4b_aggregate": {
+      "auc": 0.6993006993006992,
+      "mae": 1.5294117647058822,
+      "recorded_auc": 0.6993006993006992,
+      "recorded_mae": 1.5294117647058822
+     }
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.5089285714285714,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.96
+    },
+    "label": "NIHSS only (r4b A1)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.7027972027972028,
+      "pooled_oof_mae": 1.5529411764705883,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5044642857142857,
+        0.5089285714285714
+       ],
+       "mean": 0.50625,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5089285714285714
+       ],
+       "sd": 0.003992978531249611
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181819,
+        0.7196969696969697
+       ],
+       "mean": 0.7131601731601732,
+       "median": 0.7142857142857143,
+       "n": 5,
+       "range": [
+        0.5714285714285714,
+        0.8785714285714286
+       ],
+       "sd": 0.11008524801171496
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6844405594405595,
+      "pooled_oof_mae": 1.6352941176470588,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5,
+        0.5089285714285714
+       ],
+       "mean": 0.5026785714285714,
+       "median": 0.5044642857142857,
+       "n": 5,
+       "range": [
+        0.4910714285714286,
+        0.5089285714285714
+       ],
+       "sd": 0.007470178808339934
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181819,
+        0.8560606060606061
+       ],
+       "mean": 0.7047186147186147,
+       "median": 0.7785714285714286,
+       "n": 5,
+       "range": [
+        0.33571428571428574,
+        0.8714285714285714
+       ],
+       "sd": 0.21956745590736784
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7094988344988346,
+      "pooled_oof_mae": 1.6705882352941177,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5,
+        0.5089285714285714
+       ],
+       "mean": 0.5053571428571428,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.4955357142857143,
+        0.5133928571428571
+       ],
+       "sd": 0.00733556996658702
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7348484848484849,
+        0.7575757575757576
+       ],
+       "mean": 0.7327705627705627,
+       "median": 0.75,
+       "n": 5,
+       "range": [
+        0.5785714285714285,
+        0.8428571428571429
+       ],
+       "sd": 0.09593343663662103
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7080419580419581,
+      "pooled_oof_mae": 1.576470588235294,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5,
+        0.5089285714285714
+       ],
+       "mean": 0.5053571428571428,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5089285714285714
+       ],
+       "sd": 0.00489037997772468
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6499999999999999,
+        0.7928571428571429
+       ],
+       "mean": 0.6996536796536796,
+       "median": 0.6590909090909092,
+       "n": 5,
+       "range": [
+        0.5606060606060606,
+        0.8357142857142856
+       ],
+       "sd": 0.1125215987004148
+      }
+     },
+     {
+      "pooled_oof_auc": 0.710955710955711,
+      "pooled_oof_mae": 1.5411764705882354,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5,
+        0.5089285714285714
+       ],
+       "mean": 0.5053571428571428,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5089285714285714
+       ],
+       "sd": 0.00489037997772468
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6285714285714286,
+        0.7727272727272727
+       ],
+       "mean": 0.7097835497835498,
+       "median": 0.7357142857142857,
+       "n": 5,
+       "range": [
+        0.5785714285714285,
+        0.8333333333333334
+       ],
+       "sd": 0.10453575192712869
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7074592074592075,
+      "pooled_oof_mae": 1.5647058823529412,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5089285714285714,
+        0.5089285714285714
+       ],
+       "mean": 0.5080357142857143,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5044642857142857,
+        0.5089285714285714
+       ],
+       "sd": 0.0019964892656248053
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6357142857142857,
+        0.7727272727272727
+       ],
+       "mean": 0.7213852813852814,
+       "median": 0.7214285714285714,
+       "n": 5,
+       "range": [
+        0.5984848484848485,
+        0.8785714285714284
+       ],
+       "sd": 0.11156558914220327
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6713286713286712,
+      "pooled_oof_mae": 1.611764705882353,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5044642857142857,
+        0.5089285714285714
+       ],
+       "mean": 0.5071428571428571,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5133928571428571
+       ],
+       "sd": 0.005090068862049705
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6142857142857143,
+        0.7071428571428572
+       ],
+       "mean": 0.7148051948051948,
+       "median": 0.7045454545454545,
+       "n": 5,
+       "range": [
+        0.5909090909090909,
+        0.9571428571428571
+       ],
+       "sd": 0.14521185110079016
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7124125874125874,
+      "pooled_oof_mae": 1.5411764705882354,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5089285714285714,
+        0.5089285714285714
+       ],
+       "mean": 0.5071428571428571,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5089285714285714
+       ],
+       "sd": 0.003992978531249611
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6928571428571428,
+        0.7714285714285714
+       ],
+       "mean": 0.7205627705627706,
+       "median": 0.7142857142857143,
+       "n": 5,
+       "range": [
+        0.6363636363636364,
+        0.787878787878788
+       ],
+       "sd": 0.06126841218556599
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6858974358974359,
+      "pooled_oof_mae": 1.611764705882353,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5089285714285714,
+        0.5089285714285714
+       ],
+       "mean": 0.5071428571428571,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5089285714285714
+       ],
+       "sd": 0.003992978531249611
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6214285714285714,
+        0.8181818181818181
+       ],
+       "mean": 0.7121212121212122,
+       "median": 0.7424242424242424,
+       "n": 5,
+       "range": [
+        0.4642857142857143,
+        0.9142857142857143
+       ],
+       "sd": 0.1751322363259288
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6812354312354312,
+      "pooled_oof_mae": 1.5529411764705883,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.5044642857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5,
+        0.5089285714285714
+       ],
+       "mean": 0.5053571428571428,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5089285714285714
+       ],
+       "sd": 0.00489037997772468
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6742424242424242,
+        0.7785714285714285
+       ],
+       "mean": 0.7278787878787878,
+       "median": 0.7651515151515151,
+       "n": 5,
+       "range": [
+        0.5071428571428571,
+        0.9142857142857143
+       ],
+       "sd": 0.15025624184472952
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.5089285714285714,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.6848047785547786,
+       0.7091346153846154
+      ],
+      "mean": 0.6974067599067599,
+      "median": 0.7051282051282052,
+      "n": 10,
+      "range": [
+       0.6713286713286712,
+       0.7124125874125874
+      ],
+      "sd": 0.015056739671768455
+     },
+     "repeat_averaged_oof_auc": 0.6993006993006992,
+     "repeat_averaged_oof_mae": 1.5294117647058822
+    },
+    "status": "reconstructed"
+   },
+   "A2o": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": -0.06106883803283824,
+     "test_auc": {
+      "iqr": [
+       0.5267857142857143,
+       0.5513392857142858
+      ],
+      "mean": 0.5383928571428571,
+      "median": 0.5357142857142857,
+      "n": 50,
+      "range": [
+       0.4910714285714286,
+       0.5714285714285714
+      ],
+      "sd": 0.02173987314931034
+     },
+     "test_mae": {
+      "iqr": [
+       1.8181818181818181,
+       1.9090909090909092
+      ],
+      "mean": 1.8854545454545453,
+      "median": 1.9090909090909092,
+      "n": 50,
+      "range": [
+       1.7727272727272727,
+       2.0454545454545454
+      ],
+      "sd": 0.07127492329357012
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6678571428571429,
+       0.8172077922077923
+      ],
+      "mean": 0.7337142857142855,
+      "median": 0.7497835497835498,
+      "n": 50,
+      "range": [
+       0.38571428571428573,
+       0.9285714285714286
+      ],
+      "sd": 0.12145989089886634
+     },
+     "validation_mae": {
+      "iqr": [
+       1.3529411764705883,
+       1.7647058823529411
+      ],
+      "mean": 1.5682352941176472,
+      "median": 1.5588235294117645,
+      "n": 50,
+      "range": [
+       1.0588235294117647,
+       2.235294117647059
+      ],
+      "sd": 0.27886247898105904
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.5357142857142857,
+       0.5357142857142857
+      ],
+      "mean": 0.5357142857142857,
+      "median": 0.5357142857142857,
+      "n": 10,
+      "range": [
+       0.5357142857142857,
+       0.5357142857142857
+      ],
+      "sd": 0.0
+     },
+     "test_auc_mean_of_50_models": 0.5357142857142857,
+     "test_auc_mean_of_50_models_ci": [
+      0.2767857142857143,
+      0.7857142857142858
+     ]
+    },
+    "features": [
+     "nihss",
+     "age"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.5357142857142857,
+     "test_auc_ci": [
+      0.2767857142857143,
+      0.7857142857142858
+     ],
+     "test_mae": 1.7727272727272727,
+     "what": "a full-development fit refitted here with the recorded procedure (post hoc; not a frozen model)"
+    },
+    "gate": {
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "patient level: repeat-averaged P(good) (1e-12) and rounded expected mRS (exact) against r4b's saved per-patient table",
+     "max_abs_p_diff": 2.220446049250313e-16,
+     "mrs_exact": true,
+     "r4b_aggregate": {
+      "auc": 0.7045454545454546,
+      "mae": 1.5529411764705883,
+      "recorded_auc": 0.7045454545454546,
+      "recorded_mae": 1.5529411764705883
+     }
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.5357142857142857,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.64
+    },
+    "label": "NIHSS + age (r4b A2)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.7115384615384616,
+      "pooled_oof_mae": 1.576470588235294,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5267857142857143,
+        0.5357142857142857
+       ],
+       "mean": 0.5392857142857144,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.5267857142857143,
+        0.5714285714285714
+       ],
+       "sd": 0.018514679779756876
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7424242424242424,
+        0.8142857142857143
+       ],
+       "mean": 0.7694372294372294,
+       "median": 0.7857142857142857,
+       "n": 5,
+       "range": [
+        0.6714285714285715,
+        0.8333333333333334
+       ],
+       "sd": 0.06460348241266646
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6707459207459208,
+      "pooled_oof_mae": 1.6,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5357142857142857,
+        0.5535714285714286
+       ],
+       "mean": 0.5375,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.4910714285714286,
+        0.5714285714285714
+       ],
+       "sd": 0.029880715233359823
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7571428571428571,
+        0.8181818181818182
+       ],
+       "mean": 0.7208658008658009,
+       "median": 0.7575757575757576,
+       "n": 5,
+       "range": [
+        0.38571428571428573,
+        0.8857142857142857
+       ],
+       "sd": 0.19470208911643988
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7214452214452214,
+      "pooled_oof_mae": 1.5647058823529412,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5357142857142857,
+        0.5446428571428572
+       ],
+       "mean": 0.5392857142857143,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.5178571428571428,
+        0.5625
+       ],
+       "sd": 0.01621955546837945
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6363636363636365,
+        0.8142857142857143
+       ],
+       "mean": 0.72987012987013,
+       "median": 0.7272727272727273,
+       "n": 5,
+       "range": [
+        0.5857142857142857,
+        0.8857142857142857
+       ],
+       "sd": 0.12343470949799644
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7214452214452215,
+      "pooled_oof_mae": 1.5647058823529412,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5357142857142857,
+        0.5446428571428571
+       ],
+       "mean": 0.5392857142857143,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.5089285714285714,
+        0.5714285714285714
+       ],
+       "sd": 0.02241053642501988
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6666666666666667,
+        0.8142857142857143
+       ],
+       "mean": 0.725974025974026,
+       "median": 0.7000000000000001,
+       "n": 5,
+       "range": [
+        0.6060606060606061,
+        0.8428571428571429
+       ],
+       "sd": 0.10003981516553409
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7191142191142191,
+      "pooled_oof_mae": 1.576470588235294,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5357142857142857,
+        0.5357142857142857
+       ],
+       "mean": 0.5339285714285713,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.5178571428571428,
+        0.5446428571428571
+       ],
+       "sd": 0.009780759955449405
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5857142857142857,
+        0.8636363636363636
+       ],
+       "mean": 0.7170562770562772,
+       "median": 0.6714285714285715,
+       "n": 5,
+       "range": [
+        0.5857142857142857,
+        0.8787878787878788
+       ],
+       "sd": 0.14510871586564253
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7255244755244755,
+      "pooled_oof_mae": 1.588235294117647,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5357142857142857,
+        0.5446428571428571
+       ],
+       "mean": 0.5392857142857143,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.5178571428571428,
+        0.5625
+       ],
+       "sd": 0.01621955546837944
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181818,
+        0.8333333333333334
+       ],
+       "mean": 0.7487445887445887,
+       "median": 0.6857142857142857,
+       "n": 5,
+       "range": [
+        0.6428571428571428,
+        0.8999999999999999
+       ],
+       "sd": 0.11146475831611653
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6608391608391609,
+      "pooled_oof_mae": 1.576470588235294,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5089285714285714,
+        0.5714285714285714
+       ],
+       "mean": 0.5428571428571429,
+       "median": 0.5714285714285714,
+       "n": 5,
+       "range": [
+        0.4910714285714286,
+        0.5714285714285714
+       ],
+       "sd": 0.03962918039495024
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6142857142857143,
+        0.7878787878787878
+       ],
+       "mean": 0.6882251082251083,
+       "median": 0.6818181818181819,
+       "n": 5,
+       "range": [
+        0.4285714285714286,
+        0.9285714285714286
+       ],
+       "sd": 0.18750021707476672
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7202797202797203,
+      "pooled_oof_mae": 1.5411764705882354,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5357142857142857,
+        0.5357142857142857
+       ],
+       "mean": 0.5410714285714285,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.5357142857142857,
+        0.5625
+       ],
+       "sd": 0.011978935593748881
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7424242424242424,
+        0.7857142857142857
+       ],
+       "mean": 0.752900432900433,
+       "median": 0.7571428571428571,
+       "n": 5,
+       "range": [
+        0.6363636363636364,
+        0.8428571428571427
+       ],
+       "sd": 0.07562660292537551
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6870629370629371,
+      "pooled_oof_mae": 1.5411764705882354,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5178571428571428,
+        0.5714285714285714
+       ],
+       "mean": 0.5375,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.4910714285714286,
+        0.5714285714285714
+       ],
+       "sd": 0.034809979802889135
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7142857142857143,
+        0.7857142857142857
+       ],
+       "mean": 0.7176623376623377,
+       "median": 0.7424242424242424,
+       "n": 5,
+       "range": [
+        0.5428571428571429,
+        0.803030303030303
+       ],
+       "sd": 0.10380289830789703
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6940559440559441,
+      "pooled_oof_mae": 1.5529411764705883,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5267857142857143,
+        0.5446428571428571
+       ],
+       "mean": 0.5339285714285714,
+       "median": 0.5267857142857143,
+       "n": 5,
+       "range": [
+        0.5089285714285714,
+        0.5625
+       ],
+       "sd": 0.020360275448198895
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181819,
+        0.8787878787878788
+       ],
+       "mean": 0.7664069264069264,
+       "median": 0.7714285714285714,
+       "n": 5,
+       "range": [
+        0.5714285714285714,
+        0.9285714285714286
+       ],
+       "sd": 0.14502054661340183
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.5357142857142857,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.6888111888111889,
+       0.7211538461538461
+      ],
+      "mean": 0.7032051282051281,
+      "median": 0.7153263403263403,
+      "n": 10,
+      "range": [
+       0.6608391608391609,
+       0.7255244755244755
+      ],
+      "sd": 0.02350034001004364
+     },
+     "repeat_averaged_oof_auc": 0.7045454545454546,
+     "repeat_averaged_oof_mae": 1.5529411764705883
+    },
+    "status": "reconstructed"
+   },
+   "A3": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": 0.16792540128022565,
+     "test_auc": {
+      "iqr": [
+       0.49107142857142855,
+       0.5714285714285714
+      ],
+      "mean": 0.5285714285714286,
+      "median": 0.5178571428571429,
+      "n": 50,
+      "range": [
+       0.38392857142857145,
+       0.6339285714285714
+      ],
+      "sd": 0.052775920575452044
+     },
+     "test_mae": {
+      "iqr": [
+       1.8636363636363635,
+       1.9545454545454546
+      ],
+      "mean": 1.8972727272727272,
+      "median": 1.9090909090909092,
+      "n": 50,
+      "range": [
+       1.7272727272727273,
+       2.090909090909091
+      ],
+      "sd": 0.06982255900007975
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6714285714285715,
+       0.8678571428571429
+      ],
+      "mean": 0.7605367965367965,
+      "median": 0.7575757575757576,
+      "n": 50,
+      "range": [
+       0.4,
+       1.0
+      ],
+      "sd": 0.12526167935282123
+     },
+     "validation_mae": {
+      "iqr": [
+       1.1323529411764706,
+       1.5735294117647058
+      ],
+      "mean": 1.348235294117647,
+      "median": 1.3823529411764706,
+      "n": 50,
+      "range": [
+       0.8235294117647058,
+       2.176470588235294
+      ],
+      "sd": 0.2878908690128681
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.5200892857142858,
+       0.5334821428571428
+      ],
+      "mean": 0.5258928571428572,
+      "median": 0.5267857142857143,
+      "n": 10,
+      "range": [
+       0.5089285714285714,
+       0.5446428571428572
+      ],
+      "sd": 0.011488249443820701
+     },
+     "test_auc_mean_of_50_models": 0.5267857142857143,
+     "test_auc_mean_of_50_models_ci": [
+      0.26785714285714285,
+      0.7857142857142857
+     ]
+    },
+    "features": [
+     "nihss",
+     "age",
+     "mrs_pre",
+     "glucose"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.5535714285714286,
+     "test_auc_ci": [
+      0.2857142857142857,
+      0.8035714285714286
+     ],
+     "test_mae": 1.9090909090909092,
+     "what": "the frozen full-development model (test_outcome)"
+    },
+    "gate": {
+     "aggregate": {
+      "auc": 0.7505827505827506,
+      "mae": 1.3411764705882352,
+      "recorded_auc": 0.7505827505827506,
+      "recorded_mae": 1.3411764705882352
+     },
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "patient level: repeat-averaged P(good) (1e-12) and expected mRS (1e-12) against the case review's saved predictions",
+     "max_abs_e_diff": 8.881784197001252e-16,
+     "max_abs_p_diff": 8.326672684688674e-17
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.5178571428571429,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.66
+    },
+    "label": "NIHSS, age, pre-stroke mRS, glucose (the frozen clinical model)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.7424242424242424,
+      "pooled_oof_mae": 1.388235294117647,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.5267857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5446428571428572,
+        0.5714285714285714
+       ],
+       "mean": 0.5410714285714285,
+       "median": 0.5535714285714286,
+       "n": 5,
+       "range": [
+        0.45535714285714285,
+        0.5803571428571428
+       ],
+       "sd": 0.049952145466783435
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6714285714285715,
+        0.8285714285714285
+       ],
+       "mean": 0.7772294372294373,
+       "median": 0.7575757575757577,
+       "n": 5,
+       "range": [
+        0.6285714285714286,
+        1.0
+       ],
+       "sd": 0.14657934504764067
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7400932400932401,
+      "pooled_oof_mae": 1.3764705882352941,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.5446428571428572,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5267857142857143,
+        0.5892857142857143
+       ],
+       "mean": 0.5428571428571429,
+       "median": 0.5357142857142857,
+       "n": 5,
+       "range": [
+        0.45535714285714285,
+        0.6071428571428572
+       ],
+       "sd": 0.05969469518016709
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7424242424242424,
+        0.8714285714285714
+       ],
+       "mean": 0.764935064935065,
+       "median": 0.8714285714285714,
+       "n": 5,
+       "range": [
+        0.4,
+        0.9393939393939393
+       ],
+       "sd": 0.21610296821035113
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7441724941724942,
+      "pooled_oof_mae": 1.3058823529411765,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.5178571428571429,
+      "test_auc_of_5": {
+       "iqr": [
+        0.49107142857142855,
+        0.6071428571428571
+       ],
+       "mean": 0.5392857142857143,
+       "median": 0.5,
+       "n": 5,
+       "range": [
+        0.49107142857142855,
+        0.6071428571428572
+       ],
+       "sd": 0.062051965549621634
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6666666666666666,
+        0.8857142857142858
+       ],
+       "mean": 0.7532467532467533,
+       "median": 0.7424242424242424,
+       "n": 5,
+       "range": [
+        0.5714285714285714,
+        0.9
+       ],
+       "sd": 0.14120486178160105
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7243589743589743,
+      "pooled_oof_mae": 1.388235294117647,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4821428571428571,
+        0.5535714285714286
+       ],
+       "mean": 0.5303571428571429,
+       "median": 0.5178571428571429,
+       "n": 5,
+       "range": [
+        0.4642857142857143,
+        0.6339285714285714
+       ],
+       "sd": 0.06729087029077417
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7424242424242424,
+        0.8428571428571427
+       ],
+       "mean": 0.7628571428571428,
+       "median": 0.7575757575757576,
+       "n": 5,
+       "range": [
+        0.6000000000000001,
+        0.8714285714285714
+       ],
+       "sd": 0.10624923591751598
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7651515151515151,
+      "pooled_oof_mae": 1.2941176470588236,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.5357142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5089285714285714,
+        0.5178571428571428
+       ],
+       "mean": 0.5214285714285715,
+       "median": 0.5178571428571428,
+       "n": 5,
+       "range": [
+        0.5,
+        0.5625
+       ],
+       "sd": 0.024123671582332678
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7,
+        0.8787878787878789
+       ],
+       "mean": 0.7871861471861472,
+       "median": 0.7428571428571428,
+       "n": 5,
+       "range": [
+        0.6142857142857143,
+        1.0
+       ],
+       "sd": 0.15259559115930776
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7750582750582751,
+      "pooled_oof_mae": 1.3294117647058823,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.5267857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4732142857142857,
+        0.5267857142857143
+       ],
+       "mean": 0.5214285714285715,
+       "median": 0.5178571428571429,
+       "n": 5,
+       "range": [
+        0.46428571428571425,
+        0.625
+       ],
+       "sd": 0.06395001635524995
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7285714285714285,
+        0.8484848484848485
+       ],
+       "mean": 0.7840692640692641,
+       "median": 0.7575757575757576,
+       "n": 5,
+       "range": [
+        0.6714285714285715,
+        0.9142857142857141
+       ],
+       "sd": 0.09692204688874427
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6905594405594405,
+      "pooled_oof_mae": 1.3176470588235294,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.5267857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.49107142857142855,
+        0.5714285714285714
+       ],
+       "mean": 0.5303571428571427,
+       "median": 0.5625,
+       "n": 5,
+       "range": [
+        0.45535714285714285,
+        0.5714285714285715
+       ],
+       "sd": 0.05379417975497169
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6571428571428571,
+        0.7714285714285715
+       ],
+       "mean": 0.7064069264069264,
+       "median": 0.6666666666666667,
+       "n": 5,
+       "range": [
+        0.5428571428571429,
+        0.893939393939394
+       ],
+       "sd": 0.13243017892836606
+      }
+     },
+     {
+      "pooled_oof_auc": 0.75,
+      "pooled_oof_mae": 1.4470588235294117,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.5267857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4910714285714286,
+        0.5089285714285714
+       ],
+       "mean": 0.5142857142857142,
+       "median": 0.5089285714285714,
+       "n": 5,
+       "range": [
+        0.49107142857142855,
+        0.5714285714285714
+       ],
+       "sd": 0.03316817075179768
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7575757575757577,
+        0.8142857142857143
+       ],
+       "mean": 0.7810389610389611,
+       "median": 0.7857142857142858,
+       "n": 5,
+       "range": [
+        0.7142857142857143,
+        0.8333333333333334
+       ],
+       "sd": 0.04708615641775228
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7173659673659674,
+      "pooled_oof_mae": 1.2941176470588236,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.5089285714285715,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5089285714285714,
+        0.5803571428571428
+       ],
+       "mean": 0.5160714285714285,
+       "median": 0.5267857142857143,
+       "n": 5,
+       "range": [
+        0.38392857142857145,
+        0.5803571428571428
+       ],
+       "sd": 0.0804562880433486
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6363636363636364,
+        0.8428571428571427
+       ],
+       "mean": 0.7241558441558441,
+       "median": 0.7272727272727273,
+       "n": 5,
+       "range": [
+        0.5571428571428572,
+        0.8571428571428572
+       ],
+       "sd": 0.12979413360874362
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7266899766899767,
+      "pooled_oof_mae": 1.3411764705882352,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.5089285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.49107142857142855,
+        0.5803571428571429
+       ],
+       "mean": 0.5285714285714286,
+       "median": 0.5089285714285715,
+       "n": 5,
+       "range": [
+        0.4642857142857143,
+        0.5982142857142858
+       ],
+       "sd": 0.05800136346039902
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142857,
+        0.8714285714285714
+       ],
+       "mean": 0.7642424242424243,
+       "median": 0.696969696969697,
+       "n": 5,
+       "range": [
+        0.6428571428571428,
+        0.9242424242424243
+       ],
+       "sd": 0.12501554409452414
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.5535714285714286,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.7249417249417249,
+       0.7485431235431236
+      ],
+      "mean": 0.7375874125874126,
+      "median": 0.7412587412587412,
+      "n": 10,
+      "range": [
+       0.6905594405594405,
+       0.7750582750582751
+      ],
+      "sd": 0.024279020874458063
+     },
+     "repeat_averaged_oof_auc": 0.7505827505827506,
+     "repeat_averaged_oof_mae": 1.3411764705882352
+    },
+    "status": "reconstructed"
+   },
+   "A3c": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": 0.14647245809200612,
+     "test_auc": {
+      "iqr": [
+       0.5446428571428572,
+       0.6227678571428572
+      ],
+      "mean": 0.5851785714285714,
+      "median": 0.5714285714285714,
+      "n": 50,
+      "range": [
+       0.4464285714285714,
+       0.6696428571428572
+      ],
+      "sd": 0.049571584531055854
+     },
+     "test_mae": {
+      "iqr": [
+       1.8181818181818181,
+       1.9090909090909092
+      ],
+      "mean": 1.8472727272727272,
+      "median": 1.8181818181818181,
+      "n": 50,
+      "range": [
+       1.6818181818181819,
+       2.1363636363636362
+      ],
+      "sd": 0.08303567461374432
+     },
+     "validation_auc": {
+      "iqr": [
+       0.7159090909090909,
+       0.8785714285714287
+      ],
+      "mean": 0.7929177489177489,
+      "median": 0.8015151515151515,
+      "n": 50,
+      "range": [
+       0.4142857142857143,
+       1.0
+      ],
+      "sd": 0.12117844243286005
+     },
+     "validation_mae": {
+      "iqr": [
+       1.0588235294117647,
+       1.411764705882353
+      ],
+      "mean": 1.231764705882353,
+      "median": 1.2352941176470589,
+      "n": 50,
+      "range": [
+       0.8235294117647058,
+       1.9411764705882353
+      ],
+      "sd": 0.251655068070931
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.5714285714285714,
+       0.5870535714285714
+      ],
+      "mean": 0.5803571428571427,
+      "median": 0.5758928571428571,
+      "n": 10,
+      "range": [
+       0.5535714285714286,
+       0.6160714285714286
+      ],
+      "sd": 0.019287918745261506
+     },
+     "test_auc_mean_of_50_models": 0.5803571428571428,
+     "test_auc_mean_of_50_models_ci": [
+      0.33035714285714285,
+      0.8303571428571428
+     ]
+    },
+    "features": [
+     "nihss",
+     "age",
+     "mrs_pre",
+     "glucose",
+     "centre_2"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.5625,
+     "test_auc_ci": [
+      0.3035714285714286,
+      0.812723214285713
+     ],
+     "test_mae": 1.8636363636363635,
+     "what": "a full-development fit refitted here with the recorded procedure (post hoc; not a frozen model)"
+    },
+    "gate": {
+     "aggregate": {
+      "auc": 0.7715617715617715,
+      "mae": 1.223529411764706,
+      "recorded_auc": 0.7715617715617715,
+      "recorded_mae": 1.223529411764706
+     },
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "aggregate only: AUC and 0-6 MAE against r5b's saved table, analysis (c) (1e-9); no per-patient predictions were saved"
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.5714285714285714,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.44
+    },
+    "label": "A3 + a centre-2 indicator (outcome centre check r5b, analysis (c))",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.7558275058275058,
+      "pooled_oof_mae": 1.3176470588235294,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.5714285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5892857142857143,
+        0.625
+       ],
+       "mean": 0.5982142857142857,
+       "median": 0.5982142857142857,
+       "n": 5,
+       "range": [
+        0.5178571428571428,
+        0.6607142857142857
+       ],
+       "sd": 0.05282214092053231
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7285714285714285,
+        0.8571428571428572
+       ],
+       "mean": 0.8000865800865802,
+       "median": 0.7575757575757576,
+       "n": 5,
+       "range": [
+        0.6571428571428571,
+        1.0
+       ],
+       "sd": 0.1328300503169328
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7692307692307693,
+      "pooled_oof_mae": 1.2588235294117647,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.6160714285714286,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5625,
+        0.6339285714285714
+       ],
+       "mean": 0.6,
+       "median": 0.6071428571428572,
+       "n": 5,
+       "range": [
+        0.5446428571428571,
+        0.6517857142857143
+       ],
+       "sd": 0.045701728185963325
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.803030303030303,
+        0.9393939393939393
+       ],
+       "mean": 0.7999134199134199,
+       "median": 0.8999999999999999,
+       "n": 5,
+       "range": [
+        0.4142857142857143,
+        0.9428571428571428
+       ],
+       "sd": 0.22283597614896447
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7616550116550116,
+      "pooled_oof_mae": 1.1647058823529413,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.5803571428571428,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5535714285714286,
+        0.6696428571428571
+       ],
+       "mean": 0.6017857142857144,
+       "median": 0.5714285714285714,
+       "n": 5,
+       "range": [
+        0.5446428571428571,
+        0.6696428571428572
+       ],
+       "sd": 0.06269103457693558
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.787878787878788,
+        0.8857142857142858
+       ],
+       "mean": 0.8069264069264068,
+       "median": 0.8181818181818182,
+       "n": 5,
+       "range": [
+        0.6285714285714286,
+        0.9142857142857143
+       ],
+       "sd": 0.1118408971468847
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7406759906759907,
+      "pooled_oof_mae": 1.2823529411764707,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.5625,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5446428571428572,
+        0.5714285714285714
+       ],
+       "mean": 0.5732142857142858,
+       "median": 0.5535714285714286,
+       "n": 5,
+       "range": [
+        0.5357142857142858,
+        0.6607142857142857
+       ],
+       "sd": 0.05066521771111106
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142857,
+        0.8484848484848485
+       ],
+       "mean": 0.7704761904761905,
+       "median": 0.8181818181818182,
+       "n": 5,
+       "range": [
+        0.6428571428571429,
+        0.8571428571428572
+       ],
+       "sd": 0.09917596806216437
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7837995337995338,
+      "pooled_oof_mae": 1.188235294117647,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.5714285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5625,
+        0.6071428571428572
+       ],
+       "mean": 0.5767857142857143,
+       "median": 0.5714285714285715,
+       "n": 5,
+       "range": [
+        0.5267857142857142,
+        0.6160714285714286
+       ],
+       "sd": 0.03604755221104711
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7571428571428571,
+        0.9545454545454546
+       ],
+       "mean": 0.828051948051948,
+       "median": 0.7857142857142857,
+       "n": 5,
+       "range": [
+        0.6428571428571429,
+        1.0
+       ],
+       "sd": 0.14721110050762665
+      }
+     },
+     {
+      "pooled_oof_auc": 0.8024475524475524,
+      "pooled_oof_mae": 1.2117647058823529,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.5892857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5446428571428572,
+        0.6071428571428571
+       ],
+       "mean": 0.5875,
+       "median": 0.5982142857142857,
+       "n": 5,
+       "range": [
+        0.5267857142857142,
+        0.6607142857142857
+       ],
+       "sd": 0.053347747308177346
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7428571428571429,
+        0.9090909090909091
+       ],
+       "mean": 0.8244155844155845,
+       "median": 0.7571428571428571,
+       "n": 5,
+       "range": [
+        0.7272727272727273,
+        0.9857142857142858
+       ],
+       "sd": 0.11597555299237565
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7325174825174825,
+      "pooled_oof_mae": 1.2352941176470589,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.5535714285714286,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5267857142857143,
+        0.5892857142857143
+       ],
+       "mean": 0.5660714285714287,
+       "median": 0.5625,
+       "n": 5,
+       "range": [
+        0.5267857142857143,
+        0.625
+       ],
+       "sd": 0.04216328197541998
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142857,
+        0.8428571428571429
+       ],
+       "mean": 0.7531601731601731,
+       "median": 0.712121212121212,
+       "n": 5,
+       "range": [
+        0.5857142857142857,
+        0.9393939393939394
+       ],
+       "sd": 0.1387442173006624
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7832167832167832,
+      "pooled_oof_mae": 1.2470588235294118,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.6071428571428572,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5535714285714286,
+        0.6071428571428572
+       ],
+       "mean": 0.5785714285714285,
+       "median": 0.5714285714285714,
+       "n": 5,
+       "range": [
+        0.5446428571428572,
+        0.6160714285714286
+       ],
+       "sd": 0.03181880300215261
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7999999999999999,
+        0.8285714285714285
+       ],
+       "mean": 0.8072727272727273,
+       "median": 0.8030303030303031,
+       "n": 5,
+       "range": [
+        0.7714285714285715,
+        0.8333333333333334
+       ],
+       "sd": 0.024942354033218813
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7424242424242424,
+      "pooled_oof_mae": 1.188235294117647,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.5714285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5535714285714286,
+        0.6517857142857143
+       ],
+       "mean": 0.5839285714285714,
+       "median": 0.6071428571428571,
+       "n": 5,
+       "range": [
+        0.4464285714285714,
+        0.6607142857142857
+       ],
+       "sd": 0.08784552768749175
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7121212121212122,
+        0.8428571428571427
+       ],
+       "mean": 0.7596536796536796,
+       "median": 0.7575757575757575,
+       "n": 5,
+       "range": [
+        0.6000000000000001,
+        0.8857142857142858
+       ],
+       "sd": 0.112435585276931
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7540792540792541,
+      "pooled_oof_mae": 1.223529411764706,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.5803571428571428,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5446428571428572,
+        0.625
+       ],
+       "mean": 0.5857142857142857,
+       "median": 0.5625,
+       "n": 5,
+       "range": [
+        0.5446428571428572,
+        0.6517857142857142
+       ],
+       "sd": 0.049551560448255684
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142856,
+        0.8571428571428571
+       ],
+       "mean": 0.7792207792207793,
+       "median": 0.7272727272727273,
+       "n": 5,
+       "range": [
+        0.6714285714285714,
+        0.9545454545454546
+       ],
+       "sd": 0.12234359044836916
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.5625,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.7453379953379954,
+       0.7797202797202798
+      ],
+      "mean": 0.7625874125874126,
+      "median": 0.7587412587412588,
+      "n": 10,
+      "range": [
+       0.7325174825174825,
+       0.8024475524475524
+      ],
+      "sd": 0.02215678718126672
+     },
+     "repeat_averaged_oof_auc": 0.7715617715617715,
+     "repeat_averaged_oof_mae": 1.223529411764706
+    },
+    "status": "reconstructed"
+   },
+   "A4o": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": 0.15058441350946522,
+     "test_auc": {
+      "iqr": [
+       0.6517857142857143,
+       0.7142857142857143
+      ],
+      "mean": 0.6857142857142858,
+      "median": 0.6785714285714286,
+      "n": 50,
+      "range": [
+       0.5535714285714286,
+       0.8035714285714286
+      ],
+      "sd": 0.04900350181708814
+     },
+     "test_mae": {
+      "iqr": [
+       1.6363636363636365,
+       1.7727272727272727
+      ],
+      "mean": 1.7109090909090907,
+      "median": 1.7045454545454546,
+      "n": 50,
+      "range": [
+       1.5,
+       1.9545454545454546
+      ],
+      "sd": 0.0939922447933622
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6571428571428571,
+       0.8435064935064934
+      ],
+      "mean": 0.7363463203463203,
+      "median": 0.7354978354978354,
+      "n": 50,
+      "range": [
+       0.32857142857142857,
+       1.0
+      ],
+      "sd": 0.1332492899705782
+     },
+     "validation_mae": {
+      "iqr": [
+       1.3088235294117647,
+       1.6470588235294117
+      ],
+      "mean": 1.4976470588235296,
+      "median": 1.5294117647058822,
+      "n": 50,
+      "range": [
+       0.8235294117647058,
+       2.3529411764705883
+      ],
+      "sd": 0.285271530398793
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.6808035714285714,
+       0.7053571428571428
+      ],
+      "mean": 0.69375,
+      "median": 0.6964285714285714,
+      "n": 10,
+      "range": [
+       0.6696428571428572,
+       0.7142857142857143
+      ],
+      "sd": 0.014610640129325662
+     },
+     "test_auc_mean_of_50_models": 0.7053571428571429,
+     "test_auc_mean_of_50_models_ci": [
+      0.4642857142857143,
+      0.9107142857142857
+     ]
+    },
+    "features": [
+     "nihss",
+     "age",
+     "mrs_pre",
+     "glucose",
+     "htn",
+     "dm",
+     "hld",
+     "anticoag",
+     "lipid_drugs",
+     "antiplatelet",
+     "crp",
+     "leucocytes",
+     "inr",
+     "wake_up",
+     "log_onset_to_door"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.6964285714285714,
+     "test_auc_ci": [
+      0.4642857142857143,
+      0.9017857142857143
+     ],
+     "test_mae": 1.5909090909090908,
+     "what": "a full-development fit refitted here with the recorded procedure (post hoc; not a frozen model)"
+    },
+    "gate": {
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "patient level: repeat-averaged P(good) (1e-12) and rounded expected mRS (exact) against r4b's saved per-patient table",
+     "max_abs_p_diff": 1.1102230246251565e-16,
+     "mrs_exact": true,
+     "r4b_aggregate": {
+      "auc": 0.7086247086247086,
+      "mae": 1.4941176470588236,
+      "recorded_auc": 0.7086247086247086,
+      "recorded_mae": 1.4941176470588236
+     }
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.6785714285714286,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.64
+    },
+    "label": "all admission clinical fields (r4b A4)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.6998834498834499,
+      "pooled_oof_mae": 1.588235294117647,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.7053571428571428,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6785714285714286,
+        0.7142857142857143
+       ],
+       "mean": 0.6946428571428572,
+       "median": 0.7142857142857143,
+       "n": 5,
+       "range": [
+        0.6428571428571429,
+        0.7232142857142857
+       ],
+       "sd": 0.03364543514538708
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6285714285714286,
+        0.7857142857142857
+       ],
+       "mean": 0.7406926406926406,
+       "median": 0.7285714285714285,
+       "n": 5,
+       "range": [
+        0.5909090909090909,
+        0.9696969696969697
+       ],
+       "sd": 0.14968561470608688
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7004662004662005,
+      "pooled_oof_mae": 1.6,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.6875,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6785714285714286,
+        0.7142857142857143
+       ],
+       "mean": 0.6964285714285714,
+       "median": 0.6875,
+       "n": 5,
+       "range": [
+        0.6339285714285714,
+        0.7678571428571429
+       ],
+       "sd": 0.04930964739815744
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7424242424242424,
+        0.8285714285714285
+       ],
+       "mean": 0.7187012987012987,
+       "median": 0.8,
+       "n": 5,
+       "range": [
+        0.32857142857142857,
+        0.8939393939393939
+       ],
+       "sd": 0.2248073663826664
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7132867132867132,
+      "pooled_oof_mae": 1.4470588235294117,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.6964285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6517857142857143,
+        0.6785714285714286
+       ],
+       "mean": 0.6714285714285714,
+       "median": 0.6607142857142857,
+       "n": 5,
+       "range": [
+        0.6428571428571429,
+        0.7232142857142857
+       ],
+       "sd": 0.03181880300215259
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5757575757575758,
+        0.8714285714285714
+       ],
+       "mean": 0.7318614718614719,
+       "median": 0.7121212121212122,
+       "n": 5,
+       "range": [
+        0.5428571428571429,
+        0.9571428571428572
+       ],
+       "sd": 0.1807701706945024
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7226107226107226,
+      "pooled_oof_mae": 1.4588235294117646,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.6785714285714286,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6339285714285714,
+        0.6785714285714286
+       ],
+       "mean": 0.6785714285714286,
+       "median": 0.6517857142857143,
+       "n": 5,
+       "range": [
+        0.625,
+        0.8035714285714286
+       ],
+       "sd": 0.07281029656383971
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181819,
+        0.8
+       ],
+       "mean": 0.7596536796536796,
+       "median": 0.7878787878787878,
+       "n": 5,
+       "range": [
+        0.6714285714285715,
+        0.8571428571428571
+       ],
+       "sd": 0.08026620782115464
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7237762237762237,
+      "pooled_oof_mae": 1.5411764705882354,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.6785714285714286,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6696428571428572,
+        0.7321428571428572
+       ],
+       "mean": 0.6803571428571429,
+       "median": 0.6696428571428572,
+       "n": 5,
+       "range": [
+        0.5892857142857142,
+        0.7410714285714286
+       ],
+       "sd": 0.06101553415453537
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6571428571428571,
+        0.8484848484848484
+       ],
+       "mean": 0.7668398268398269,
+       "median": 0.6857142857142857,
+       "n": 5,
+       "range": [
+        0.6428571428571429,
+        1.0
+       ],
+       "sd": 0.1541233762433994
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7261072261072261,
+      "pooled_oof_mae": 1.4588235294117646,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.6964285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6517857142857143,
+        0.6696428571428572
+       ],
+       "mean": 0.6857142857142857,
+       "median": 0.6696428571428572,
+       "n": 5,
+       "range": [
+        0.6517857142857142,
+        0.7857142857142858
+       ],
+       "sd": 0.05661024101481204
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6571428571428571,
+        0.7121212121212122
+       ],
+       "mean": 0.7212987012987012,
+       "median": 0.6714285714285714,
+       "n": 5,
+       "range": [
+        0.6515151515151515,
+        0.9142857142857143
+       ],
+       "sd": 0.11045469603219481
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6730769230769231,
+      "pooled_oof_mae": 1.4823529411764707,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.7053571428571429,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6517857142857143,
+        0.6875
+       ],
+       "mean": 0.6839285714285714,
+       "median": 0.6785714285714286,
+       "n": 5,
+       "range": [
+        0.6517857142857143,
+        0.75
+       ],
+       "sd": 0.040228144021674316
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5428571428571429,
+        0.7878787878787877
+       ],
+       "mean": 0.6933333333333332,
+       "median": 0.7428571428571429,
+       "n": 5,
+       "range": [
+        0.5142857142857143,
+        0.8787878787878789
+       ],
+       "sd": 0.15849761268041018
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7173659673659674,
+      "pooled_oof_mae": 1.4941176470588236,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.6696428571428572,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6607142857142857,
+        0.7232142857142857
+       ],
+       "mean": 0.6839285714285716,
+       "median": 0.7142857142857142,
+       "n": 5,
+       "range": [
+        0.5535714285714286,
+        0.7678571428571429
+       ],
+       "sd": 0.08222046023729526
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142857,
+        0.8285714285714285
+       ],
+       "mean": 0.7490909090909093,
+       "median": 0.696969696969697,
+       "n": 5,
+       "range": [
+        0.6857142857142857,
+        0.8484848484848485
+       ],
+       "sd": 0.08207636946674791
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7115384615384615,
+      "pooled_oof_mae": 1.4470588235294117,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.7142857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6696428571428572,
+        0.7142857142857143
+       ],
+       "mean": 0.7,
+       "median": 0.6875,
+       "n": 5,
+       "range": [
+        0.6607142857142857,
+        0.7678571428571428
+       ],
+       "sd": 0.04309827995052557
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6515151515151516,
+        0.8285714285714285
+       ],
+       "mean": 0.7389610389610389,
+       "median": 0.7575757575757576,
+       "n": 5,
+       "range": [
+        0.5571428571428572,
+        0.8999999999999999
+       ],
+       "sd": 0.13694406807033224
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7097902097902098,
+      "pooled_oof_mae": 1.4588235294117646,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.7053571428571428,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6607142857142857,
+        0.7142857142857143
+       ],
+       "mean": 0.6821428571428572,
+       "median": 0.6607142857142857,
+       "n": 5,
+       "range": [
+        0.6428571428571428,
+        0.7321428571428572
+       ],
+       "sd": 0.03871336319406933
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6666666666666666,
+        0.8484848484848485
+       ],
+       "mean": 0.743030303030303,
+       "median": 0.7571428571428571,
+       "n": 5,
+       "range": [
+        0.5857142857142857,
+        0.8571428571428572
+       ],
+       "sd": 0.11717639972446063
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.6964285714285714,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.7027972027972028,
+       0.7212995337995338
+      ],
+      "mean": 0.7097902097902098,
+      "median": 0.7124125874125873,
+      "n": 10,
+      "range": [
+       0.6730769230769231,
+       0.7261072261072261
+      ],
+      "sd": 0.015747450038470254
+     },
+     "repeat_averaged_oof_auc": 0.7086247086247086,
+     "repeat_averaged_oof_mae": 1.4941176470588236
+    },
+    "status": "reconstructed"
+   },
+   "AL": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": -0.011943760444902146,
+     "test_auc": {
+      "iqr": [
+       0.45535714285714285,
+       0.5
+      ],
+      "mean": 0.4728571428571429,
+      "median": 0.4732142857142857,
+      "n": 50,
+      "range": [
+       0.36607142857142855,
+       0.5714285714285714
+      ],
+      "sd": 0.049563378918100996
+     },
+     "test_mae": {
+      "iqr": [
+       1.8181818181818181,
+       1.9431818181818183
+      ],
+      "mean": 1.8863636363636362,
+      "median": 1.8863636363636362,
+      "n": 50,
+      "range": [
+       1.6818181818181819,
+       2.090909090909091
+      ],
+      "sd": 0.07641949542818066
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6464285714285714,
+       0.8285714285714285
+      ],
+      "mean": 0.7303636363636363,
+      "median": 0.7428571428571429,
+      "n": 50,
+      "range": [
+       0.4,
+       0.9696969696969697
+      ],
+      "sd": 0.1286814883348845
+     },
+     "validation_mae": {
+      "iqr": [
+       1.1911764705882353,
+       1.6323529411764706
+      ],
+      "mean": 1.4376470588235295,
+      "median": 1.4411764705882355,
+      "n": 50,
+      "range": [
+       0.7647058823529411,
+       2.235294117647059
+      ],
+      "sd": 0.2928327274825457
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.4575892857142857,
+       0.47991071428571425
+      ],
+      "mean": 0.46964285714285714,
+      "median": 0.4732142857142857,
+      "n": 10,
+      "range": [
+       0.4464285714285714,
+       0.4910714285714286
+      ],
+      "sd": 0.014085904245475277
+     },
+     "test_auc_mean_of_50_models": 0.4642857142857143,
+     "test_auc_mean_of_50_models_ci": [
+      0.1875,
+      0.75
+     ]
+    },
+    "features": [
+     "nihss",
+     "age",
+     "mrs_pre",
+     "glucose",
+     "pred_deep_share",
+     "pred_insular_share",
+     "pred_left_share"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.4821428571428571,
+     "test_auc_ci": [
+      0.20535714285714288,
+      0.7678571428571428
+     ],
+     "test_mae": 1.9090909090909092,
+     "what": "the frozen full-development model (test_outcome)"
+    },
+    "gate": {
+     "aggregate": {
+      "auc": 0.7086247086247087,
+      "mae": 1.3529411764705883,
+      "recorded_auc": 0.7086247086247087,
+      "recorded_mae": 1.3529411764705883
+     },
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "patient level: repeat-averaged P(good) (1e-12) against the case review's saved predictions",
+     "max_abs_e_diff": null,
+     "max_abs_p_diff": 8.326672684688674e-17
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.4732142857142857,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.54
+    },
+    "label": "A3 + predicted-mask location (frozen; same raw features and QC exclusions)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.7173659673659674,
+      "pooled_oof_mae": 1.4470588235294117,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.45535714285714285,
+      "test_auc_of_5": {
+       "iqr": [
+        0.44642857142857145,
+        0.4732142857142857
+       ],
+       "mean": 0.45714285714285713,
+       "median": 0.4553571428571429,
+       "n": 5,
+       "range": [
+        0.42857142857142855,
+        0.48214285714285715
+       ],
+       "sd": 0.02131667211841665
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6000000000000001,
+        0.8142857142857143
+       ],
+       "mean": 0.7363636363636363,
+       "median": 0.7727272727272727,
+       "n": 5,
+       "range": [
+        0.5857142857142857,
+        0.9090909090909091
+       ],
+       "sd": 0.14010633746771398
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7226107226107226,
+      "pooled_oof_mae": 1.4941176470588236,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.4910714285714286,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4642857142857143,
+        0.5
+       ],
+       "mean": 0.48571428571428565,
+       "median": 0.48214285714285715,
+       "n": 5,
+       "range": [
+        0.4107142857142857,
+        0.5714285714285714
+       ],
+       "sd": 0.05841224012070045
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7424242424242424,
+        0.8939393939393939
+       ],
+       "mean": 0.7472727272727272,
+       "median": 0.7999999999999999,
+       "n": 5,
+       "range": [
+        0.4,
+        0.8999999999999999
+       ],
+       "sd": 0.20508458690735515
+      }
+     },
+     {
+      "pooled_oof_auc": 0.715034965034965,
+      "pooled_oof_mae": 1.3647058823529412,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.4821428571428571,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4910714285714286,
+        0.5089285714285714
+       ],
+       "mean": 0.48035714285714287,
+       "median": 0.5,
+       "n": 5,
+       "range": [
+        0.39285714285714285,
+        0.5089285714285714
+       ],
+       "sd": 0.0494710542042681
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6363636363636364,
+        0.8428571428571429
+       ],
+       "mean": 0.7187878787878789,
+       "median": 0.7575757575757576,
+       "n": 5,
+       "range": [
+        0.4714285714285714,
+        0.8857142857142857
+       ],
+       "sd": 0.16788574227238515
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6911421911421912,
+      "pooled_oof_mae": 1.5176470588235293,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.45535714285714285,
+      "test_auc_of_5": {
+       "iqr": [
+        0.41964285714285715,
+        0.49107142857142855
+       ],
+       "mean": 0.45892857142857146,
+       "median": 0.46428571428571425,
+       "n": 5,
+       "range": [
+        0.38392857142857145,
+        0.5357142857142858
+       ],
+       "sd": 0.05942700461533479
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.696969696969697,
+        0.7727272727272728
+       ],
+       "mean": 0.7282251082251083,
+       "median": 0.7428571428571429,
+       "n": 5,
+       "range": [
+        0.5857142857142857,
+        0.8428571428571429
+       ],
+       "sd": 0.09568343340436056
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6934731934731936,
+      "pooled_oof_mae": 1.411764705882353,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.4821428571428571,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4732142857142857,
+        0.4732142857142857
+       ],
+       "mean": 0.47857142857142854,
+       "median": 0.4732142857142857,
+       "n": 5,
+       "range": [
+        0.4553571428571429,
+        0.5178571428571429
+       ],
+       "sd": 0.023282865732866614
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5857142857142857,
+        0.8636363636363638
+       ],
+       "mean": 0.7352380952380952,
+       "median": 0.6857142857142857,
+       "n": 5,
+       "range": [
+        0.5714285714285714,
+        0.9696969696969697
+       ],
+       "sd": 0.17542848724990623
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7505827505827506,
+      "pooled_oof_mae": 1.3647058823529412,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.4732142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.45535714285714285,
+        0.5
+       ],
+       "mean": 0.475,
+       "median": 0.48214285714285715,
+       "n": 5,
+       "range": [
+        0.36607142857142855,
+        0.5714285714285714
+       ],
+       "sd": 0.07454154094550643
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7428571428571428,
+        0.7878787878787878
+       ],
+       "mean": 0.7413852813852815,
+       "median": 0.7428571428571429,
+       "n": 5,
+       "range": [
+        0.6000000000000001,
+        0.8333333333333333
+       ],
+       "sd": 0.08747888452061338
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6655011655011654,
+      "pooled_oof_mae": 1.4352941176470588,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.4464285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.45535714285714285,
+        0.5
+       ],
+       "mean": 0.47142857142857136,
+       "median": 0.4910714285714286,
+       "n": 5,
+       "range": [
+        0.375,
+        0.5357142857142857
+       ],
+       "sd": 0.06101553415453531
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5909090909090908,
+        0.7428571428571429
+       ],
+       "mean": 0.6767965367965367,
+       "median": 0.6571428571428571,
+       "n": 5,
+       "range": [
+        0.5142857142857143,
+        0.8787878787878787
+       ],
+       "sd": 0.1408342943237728
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6952214452214452,
+      "pooled_oof_mae": 1.5529411764705883,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.4732142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.45535714285714285,
+        0.5089285714285714
+       ],
+       "mean": 0.47857142857142854,
+       "median": 0.4732142857142857,
+       "n": 5,
+       "range": [
+        0.4375,
+        0.5178571428571429
+       ],
+       "sd": 0.03434890011012741
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7142857142857143,
+        0.787878787878788
+       ],
+       "mean": 0.7470995670995672,
+       "median": 0.7428571428571429,
+       "n": 5,
+       "range": [
+        0.6571428571428571,
+        0.8333333333333334
+       ],
+       "sd": 0.06761317189053814
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6958041958041958,
+      "pooled_oof_mae": 1.4,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.4732142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4732142857142857,
+        0.4910714285714286
+       ],
+       "mean": 0.4714285714285714,
+       "median": 0.4732142857142857,
+       "n": 5,
+       "range": [
+        0.39285714285714285,
+        0.5267857142857143
+       ],
+       "sd": 0.0490665416572646
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.696969696969697,
+        0.7428571428571429
+       ],
+       "mean": 0.6935930735930735,
+       "median": 0.7424242424242424,
+       "n": 5,
+       "range": [
+        0.4714285714285714,
+        0.8142857142857143
+       ],
+       "sd": 0.131097876312571
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7412587412587414,
+      "pooled_oof_mae": 1.388235294117647,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.4642857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.4375,
+        0.5267857142857143
+       ],
+       "mean": 0.4714285714285714,
+       "median": 0.4642857142857143,
+       "n": 5,
+       "range": [
+        0.36607142857142855,
+        0.5625
+       ],
+       "sd": 0.07691019809770726
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7142857142857142,
+        0.8857142857142857
+       ],
+       "mean": 0.7788744588744588,
+       "median": 0.7272727272727273,
+       "n": 5,
+       "range": [
+        0.6428571428571428,
+        0.9242424242424243
+       ],
+       "sd": 0.12029313035538214
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.4821428571428571,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.6939102564102565,
+       0.7212995337995338
+      ],
+      "mean": 0.7087995337995339,
+      "median": 0.7054195804195804,
+      "n": 10,
+      "range": [
+       0.6655011655011654,
+       0.7505827505827506
+      ],
+      "sd": 0.025554128021858136
+     },
+     "repeat_averaged_oof_auc": 0.7086247086247087,
+     "repeat_averaged_oof_mae": 1.3529411764705883
+    },
+    "status": "reconstructed"
+   },
+   "RL": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": 0.11806501998301414,
+     "test_auc": {
+      "iqr": [
+       0.6696428571428571,
+       0.7299107142857143
+      ],
+      "mean": 0.6985714285714286,
+      "median": 0.6875,
+      "n": 50,
+      "range": [
+       0.5803571428571428,
+       0.8303571428571428
+      ],
+      "sd": 0.0511973970958266
+     },
+     "test_mae": {
+      "iqr": [
+       1.5454545454545454,
+       1.6818181818181819
+      ],
+      "mean": 1.6218181818181818,
+      "median": 1.6363636363636365,
+      "n": 50,
+      "range": [
+       1.3636363636363635,
+       1.9545454545454546
+      ],
+      "sd": 0.1209397062527046
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6857142857142857,
+       0.883982683982684
+      ],
+      "mean": 0.7754805194805193,
+      "median": 0.7878787878787878,
+      "n": 50,
+      "range": [
+       0.37142857142857144,
+       1.0
+      ],
+      "sd": 0.13982006347301212
+     },
+     "validation_mae": {
+      "iqr": [
+       1.1323529411764706,
+       1.5294117647058822
+      ],
+      "mean": 1.3541176470588234,
+      "median": 1.3529411764705883,
+      "n": 50,
+      "range": [
+       0.7058823529411765,
+       2.235294117647059
+      ],
+      "sd": 0.27679861003556144
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.6897321428571428,
+       0.7053571428571428
+      ],
+      "mean": 0.6973214285714285,
+      "median": 0.6964285714285715,
+      "n": 10,
+      "range": [
+       0.6696428571428572,
+       0.7142857142857143
+      ],
+      "sd": 0.013606106488883862
+     },
+     "test_auc_mean_of_50_models": 0.7053571428571428,
+     "test_auc_mean_of_50_models_ci": [
+      0.4375,
+      0.9198660714285702
+     ]
+    },
+    "features": [
+     "nihss",
+     "age",
+     "mrs_pre",
+     "glucose",
+     "log_true_vol",
+     "true_deep_share",
+     "true_insular_share",
+     "true_left_share"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.6964285714285715,
+     "test_auc_ci": [
+      0.4285714285714286,
+      0.9196428571428572
+     ],
+     "test_mae": 1.5454545454545454,
+     "what": "the frozen full-development model (test_outcome)"
+    },
+    "gate": {
+     "aggregate": {
+      "auc": 0.7523310023310024,
+      "mae": 1.3176470588235294,
+      "recorded_auc": 0.7523310023310024,
+      "recorded_mae": 1.3176470588235294
+     },
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "aggregate only: AUC and 0-6 MAE against the development report (1e-9); no per-patient predictions were saved for this set"
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.6875,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.62
+    },
+    "label": "A3 + true volume and true location (follow-up reference only)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.7435897435897436,
+      "pooled_oof_mae": 1.4,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.7053571428571428,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6785714285714286,
+        0.7232142857142857
+       ],
+       "mean": 0.6964285714285714,
+       "median": 0.6875,
+       "n": 5,
+       "range": [
+        0.6517857142857143,
+        0.7410714285714286
+       ],
+       "sd": 0.03571428571428571
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7,
+        0.8714285714285714
+       ],
+       "mean": 0.7913419913419913,
+       "median": 0.7424242424242424,
+       "n": 5,
+       "range": [
+        0.6428571428571428,
+        1.0
+       ],
+       "sd": 0.14381940121047526
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7587412587412588,
+      "pooled_oof_mae": 1.388235294117647,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.6964285714285715,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6785714285714286,
+        0.7232142857142857
+       ],
+       "mean": 0.7,
+       "median": 0.6875,
+       "n": 5,
+       "range": [
+        0.6517857142857143,
+        0.7589285714285714
+       ],
+       "sd": 0.04168791974974552
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.8484848484848485,
+        0.8857142857142857
+       ],
+       "mean": 0.7768831168831168,
+       "median": 0.8787878787878787,
+       "n": 5,
+       "range": [
+        0.37142857142857144,
+        0.8999999999999999
+       ],
+       "sd": 0.22743502759830073
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7744755244755245,
+      "pooled_oof_mae": 1.3176470588235294,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.6875,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6785714285714286,
+        0.6875
+       ],
+       "mean": 0.6946428571428571,
+       "median": 0.6785714285714286,
+       "n": 5,
+       "range": [
+        0.6339285714285714,
+        0.7946428571428571
+       ],
+       "sd": 0.05969469518016705
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7272727272727273,
+        0.8857142857142858
+       ],
+       "mean": 0.8206926406926407,
+       "median": 0.8333333333333333,
+       "n": 5,
+       "range": [
+        0.6857142857142857,
+        0.9714285714285715
+       ],
+       "sd": 0.11624904169780449
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7424242424242424,
+      "pooled_oof_mae": 1.3411764705882352,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.7142857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6517857142857143,
+        0.7142857142857143
+       ],
+       "mean": 0.7035714285714285,
+       "median": 0.6785714285714286,
+       "n": 5,
+       "range": [
+        0.6428571428571429,
+        0.8303571428571428
+       ],
+       "sd": 0.07612883481175783
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7121212121212122,
+        0.8571428571428572
+       ],
+       "mean": 0.7860606060606061,
+       "median": 0.8181818181818182,
+       "n": 5,
+       "range": [
+        0.6000000000000001,
+        0.942857142857143
+       ],
+       "sd": 0.13299924411646927
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7552447552447553,
+      "pooled_oof_mae": 1.3647058823529412,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.7053571428571428,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6964285714285714,
+        0.7053571428571428
+       ],
+       "mean": 0.7035714285714285,
+       "median": 0.6964285714285714,
+       "n": 5,
+       "range": [
+        0.6696428571428572,
+        0.75
+       ],
+       "sd": 0.02920612006035021
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142858,
+        0.9545454545454546
+       ],
+       "mean": 0.8223376623376624,
+       "median": 0.7857142857142857,
+       "n": 5,
+       "range": [
+        0.6857142857142857,
+        1.0
+       ],
+       "sd": 0.1480844120251596
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7867132867132867,
+      "pooled_oof_mae": 1.3647058823529412,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.6875,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6964285714285714,
+        0.7410714285714286
+       ],
+       "mean": 0.7089285714285715,
+       "median": 0.7321428571428572,
+       "n": 5,
+       "range": [
+        0.6071428571428572,
+        0.7678571428571428
+       ],
+       "sd": 0.062372318559189184
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7285714285714285,
+        0.787878787878788
+       ],
+       "mean": 0.7894372294372294,
+       "median": 0.7878787878787877,
+       "n": 5,
+       "range": [
+        0.7142857142857142,
+        0.9285714285714286
+       ],
+       "sd": 0.08472835828915384
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6940559440559441,
+      "pooled_oof_mae": 1.3529411764705883,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.6964285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6696428571428571,
+        0.6875
+       ],
+       "mean": 0.6964285714285714,
+       "median": 0.6696428571428572,
+       "n": 5,
+       "range": [
+        0.6607142857142857,
+        0.7946428571428572
+       ],
+       "sd": 0.05575891069998573
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5606060606060606,
+        0.8285714285714286
+       ],
+       "mean": 0.7107359307359308,
+       "median": 0.7285714285714286,
+       "n": 5,
+       "range": [
+        0.5571428571428572,
+        0.8787878787878788
+       ],
+       "sd": 0.14880740651779847
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7325174825174824,
+      "pooled_oof_mae": 1.3764705882352941,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.6964285714285715,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6875,
+        0.7053571428571428
+       ],
+       "mean": 0.7107142857142857,
+       "median": 0.6964285714285714,
+       "n": 5,
+       "range": [
+        0.6517857142857143,
+        0.8125
+       ],
+       "sd": 0.060424729698887965
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6428571428571429,
+        0.8333333333333334
+       ],
+       "mean": 0.7499567099567099,
+       "median": 0.7878787878787878,
+       "n": 5,
+       "range": [
+        0.6428571428571428,
+        0.8428571428571429
+       ],
+       "sd": 0.09995107590533062
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7266899766899767,
+      "pooled_oof_mae": 1.3294117647058823,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.6696428571428572,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6339285714285714,
+        0.75
+       ],
+       "mean": 0.6803571428571429,
+       "median": 0.6875,
+       "n": 5,
+       "range": [
+        0.5803571428571428,
+        0.75
+       ],
+       "sd": 0.0740048778039361
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6000000000000001,
+        0.8857142857142857
+       ],
+       "mean": 0.7315151515151515,
+       "median": 0.7424242424242424,
+       "n": 5,
+       "range": [
+        0.5151515151515151,
+        0.9142857142857143
+       ],
+       "sd": 0.17422034761060684
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7354312354312355,
+      "pooled_oof_mae": 1.3058823529411765,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.7142857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6607142857142857,
+        0.7232142857142857
+       ],
+       "mean": 0.6910714285714284,
+       "median": 0.6696428571428572,
+       "n": 5,
+       "range": [
+        0.6517857142857142,
+        0.75
+       ],
+       "sd": 0.04309827995052562
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181818,
+        0.9545454545454546
+       ],
+       "mean": 0.7758441558441558,
+       "median": 0.7142857142857142,
+       "n": 5,
+       "range": [
+        0.5714285714285714,
+        0.9571428571428571
+       ],
+       "sd": 0.17264083375662365
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.6964285714285715,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.7332459207459207,
+       0.7578671328671329
+      ],
+      "mean": 0.744988344988345,
+      "median": 0.743006993006993,
+      "n": 10,
+      "range": [
+       0.6940559440559441,
+       0.7867132867132867
+      ],
+      "sd": 0.02601096416878539
+     },
+     "repeat_averaged_oof_auc": 0.7523310023310024,
+     "repeat_averaged_oof_mae": 1.3176470588235294
+    },
+    "status": "reconstructed"
+   },
+   "RV": {
+    "across_50_models": {
+     "spearman_note": "descriptive; fold fits overlap in training data and score the same 22 test patients, so the 50 models are not independent",
+     "spearman_validation_vs_test_auc": 0.17614949717560405,
+     "test_auc": {
+      "iqr": [
+       0.6339285714285714,
+       0.6875
+      ],
+      "mean": 0.6598214285714284,
+      "median": 0.6607142857142858,
+      "n": 50,
+      "range": [
+       0.5267857142857142,
+       0.7767857142857143
+      ],
+      "sd": 0.04756302128057163
+     },
+     "test_mae": {
+      "iqr": [
+       1.6363636363636365,
+       1.7159090909090908
+      ],
+      "mean": 1.661818181818182,
+      "median": 1.6818181818181819,
+      "n": 50,
+      "range": [
+       1.5,
+       1.8181818181818181
+      ],
+      "sd": 0.07854727545473995
+     },
+     "validation_auc": {
+      "iqr": [
+       0.6885281385281384,
+       0.8883116883116883
+      ],
+      "mean": 0.7776796536796536,
+      "median": 0.793939393939394,
+      "n": 50,
+      "range": [
+       0.4,
+       1.0
+      ],
+      "sd": 0.13827889053194145
+     },
+     "validation_mae": {
+      "iqr": [
+       1.0588235294117647,
+       1.4705882352941178
+      ],
+      "mean": 1.2941176470588234,
+      "median": 1.323529411764706,
+      "n": 50,
+      "range": [
+       0.5882352941176471,
+       2.2941176470588234
+      ],
+      "sd": 0.2889094695406905
+     },
+     "weighting": "each fitted model weighted equally (50 per set)"
+    },
+    "ensembles": {
+     "label": "ensemble",
+     "per_repeat_5_model_test_auc": {
+      "iqr": [
+       0.6517857142857143,
+       0.6607142857142857
+      ],
+      "mean": 0.6544642857142857,
+      "median": 0.65625,
+      "n": 10,
+      "range": [
+       0.6339285714285714,
+       0.6785714285714286
+      ],
+      "sd": 0.01334316176872614
+     },
+     "test_auc_mean_of_50_models": 0.6517857142857143,
+     "test_auc_mean_of_50_models_ci": [
+      0.3839285714285714,
+      0.8841517857142844
+     ]
+    },
+    "features": [
+     "nihss",
+     "age",
+     "mrs_pre",
+     "glucose",
+     "log_true_vol"
+    ],
+    "full_development_fit": {
+     "test_auc": 0.6696428571428571,
+     "test_auc_ci": [
+      0.4015625,
+      0.9017857142857143
+     ],
+     "test_mae": 1.7272727272727273,
+     "what": "the frozen full-development model (test_outcome)"
+    },
+    "gate": {
+     "aggregate": {
+      "auc": 0.7465034965034965,
+      "mae": 1.2588235294117647,
+      "recorded_auc": 0.7465034965034965,
+      "recorded_mae": 1.2588235294117647
+     },
+     "fit_failures": {
+      "log": 0,
+      "ord": 0
+     },
+     "level": "patient level: repeat-averaged P(good) (1e-12) against the case review's saved predictions",
+     "max_abs_e_diff": null,
+     "max_abs_p_diff": 1.1102230246251565e-16
+    },
+    "key_reading": {
+     "fold_models_test_auc_median": 0.6607142857142858,
+     "note": "descriptive: do most fold models also score low on these test patients, or does the full-development fit look unusual among them?",
+     "share_of_fold_models_with_test_auc_at_or_below_full_fit": 0.56
+    },
+    "label": "A3 + true follow-up volume (follow-up reference only)",
+    "n_development": 85,
+    "n_test": 22,
+    "per_repeat": [
+     {
+      "pooled_oof_auc": 0.75,
+      "pooled_oof_mae": 1.3176470588235294,
+      "repeat": 0,
+      "test_auc_ensemble_of_5": 0.6607142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6607142857142857,
+        0.6785714285714286
+       ],
+       "mean": 0.6642857142857143,
+       "median": 0.6607142857142858,
+       "n": 5,
+       "range": [
+        0.6339285714285714,
+        0.6875
+       ],
+       "sd": 0.020555115059323833
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7285714285714285,
+        0.8571428571428571
+       ],
+       "mean": 0.7899567099567099,
+       "median": 0.7428571428571428,
+       "n": 5,
+       "range": [
+        0.6212121212121212,
+        1.0
+       ],
+       "sd": 0.14412964674922496
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7604895104895104,
+      "pooled_oof_mae": 1.2941176470588236,
+      "repeat": 1,
+      "test_auc_ensemble_of_5": 0.6607142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6160714285714286,
+        0.6964285714285714
+       ],
+       "mean": 0.6553571428571429,
+       "median": 0.6339285714285714,
+       "n": 5,
+       "range": [
+        0.6071428571428572,
+        0.7232142857142857
+       ],
+       "sd": 0.05152335016519107
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.8484848484848485,
+        0.9142857142857143
+       ],
+       "mean": 0.7999134199134199,
+       "median": 0.8939393939393939,
+       "n": 5,
+       "range": [
+        0.4,
+        0.942857142857143
+       ],
+       "sd": 0.22618838417392503
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7540792540792541,
+      "pooled_oof_mae": 1.2823529411764707,
+      "repeat": 2,
+      "test_auc_ensemble_of_5": 0.6339285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6428571428571428,
+        0.6785714285714286
+       ],
+       "mean": 0.6446428571428571,
+       "median": 0.6696428571428572,
+       "n": 5,
+       "range": [
+        0.5267857142857142,
+        0.7053571428571428
+       ],
+       "sd": 0.0695626827885088
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7272727272727273,
+        0.9
+       ],
+       "mean": 0.7916017316017318,
+       "median": 0.7878787878787878,
+       "n": 5,
+       "range": [
+        0.6142857142857143,
+        0.9285714285714286
+       ],
+       "sd": 0.12855342623249397
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7307692307692308,
+      "pooled_oof_mae": 1.3411764705882352,
+      "repeat": 3,
+      "test_auc_ensemble_of_5": 0.6607142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.625,
+        0.6785714285714286
+       ],
+       "mean": 0.6696428571428572,
+       "median": 0.6607142857142858,
+       "n": 5,
+       "range": [
+        0.6071428571428572,
+        0.7767857142857143
+       ],
+       "sd": 0.06621605792049698
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6818181818181819,
+        0.8571428571428572
+       ],
+       "mean": 0.7717748917748919,
+       "median": 0.8484848484848485,
+       "n": 5,
+       "range": [
+        0.5714285714285714,
+        0.9
+       ],
+       "sd": 0.13950326438061975
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7768065268065267,
+      "pooled_oof_mae": 1.2941176470588236,
+      "repeat": 4,
+      "test_auc_ensemble_of_5": 0.6517857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6517857142857143,
+        0.6875
+       ],
+       "mean": 0.6625,
+       "median": 0.6607142857142857,
+       "n": 5,
+       "range": [
+        0.6160714285714286,
+        0.6964285714285714
+       ],
+       "sd": 0.03181880300215259
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7428571428571429,
+        0.9696969696969697
+       ],
+       "mean": 0.8310822510822511,
+       "median": 0.7714285714285715,
+       "n": 5,
+       "range": [
+        0.6714285714285715,
+        1.0
+       ],
+       "sd": 0.14541215110900543
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7803030303030303,
+      "pooled_oof_mae": 1.2588235294117647,
+      "repeat": 5,
+      "test_auc_ensemble_of_5": 0.6517857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6071428571428572,
+        0.6875
+       ],
+       "mean": 0.6589285714285715,
+       "median": 0.6785714285714286,
+       "n": 5,
+       "range": [
+        0.5803571428571428,
+        0.7410714285714286
+       ],
+       "sd": 0.06481675504600551
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7,
+        0.8181818181818181
+       ],
+       "mean": 0.7870995670995671,
+       "median": 0.8030303030303031,
+       "n": 5,
+       "range": [
+        0.6857142857142856,
+        0.9285714285714286
+       ],
+       "sd": 0.0988679575727814
+      }
+     },
+     {
+      "pooled_oof_auc": 0.6789044289044288,
+      "pooled_oof_mae": 1.3176470588235294,
+      "repeat": 6,
+      "test_auc_ensemble_of_5": 0.6607142857142857,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6517857142857143,
+        0.6607142857142857
+       ],
+       "mean": 0.6714285714285714,
+       "median": 0.6607142857142857,
+       "n": 5,
+       "range": [
+        0.6339285714285714,
+        0.75
+       ],
+       "sd": 0.04526354234155921
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.5571428571428572,
+        0.8
+       ],
+       "mean": 0.698961038961039,
+       "median": 0.7285714285714285,
+       "n": 5,
+       "range": [
+        0.5454545454545454,
+        0.8636363636363636
+       ],
+       "sd": 0.14307362581946173
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7587412587412588,
+      "pooled_oof_mae": 1.3058823529411765,
+      "repeat": 7,
+      "test_auc_ensemble_of_5": 0.6785714285714286,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6339285714285714,
+        0.6785714285714286
+       ],
+       "mean": 0.6660714285714286,
+       "median": 0.6785714285714286,
+       "n": 5,
+       "range": [
+        0.625,
+        0.7142857142857143
+       ],
+       "sd": 0.03659625273557001
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.7285714285714285,
+        0.8333333333333334
+       ],
+       "mean": 0.7961904761904762,
+       "median": 0.8333333333333334,
+       "n": 5,
+       "range": [
+        0.7142857142857143,
+        0.8714285714285714
+       ],
+       "sd": 0.07017955591215445
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7191142191142191,
+      "pooled_oof_mae": 1.2823529411764707,
+      "repeat": 8,
+      "test_auc_ensemble_of_5": 0.6339285714285714,
+      "test_auc_of_5": {
+       "iqr": [
+        0.5892857142857142,
+        0.7053571428571428
+       ],
+       "mean": 0.6482142857142856,
+       "median": 0.6875,
+       "n": 5,
+       "range": [
+        0.5535714285714286,
+        0.7053571428571428
+       ],
+       "sd": 0.07159578641689089
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6285714285714286,
+        0.8428571428571427
+       ],
+       "mean": 0.7288311688311688,
+       "median": 0.7575757575757577,
+       "n": 5,
+       "range": [
+        0.5151515151515151,
+        0.8999999999999999
+       ],
+       "sd": 0.15719251955164623
+      }
+     },
+     {
+      "pooled_oof_auc": 0.7348484848484848,
+      "pooled_oof_mae": 1.2470588235294118,
+      "repeat": 9,
+      "test_auc_ensemble_of_5": 0.6517857142857143,
+      "test_auc_of_5": {
+       "iqr": [
+        0.6339285714285715,
+        0.6696428571428571
+       ],
+       "mean": 0.6571428571428573,
+       "median": 0.6607142857142858,
+       "n": 5,
+       "range": [
+        0.625,
+        0.6964285714285714
+       ],
+       "sd": 0.028655011671216424
+      },
+      "validation_auc_of_5": {
+       "iqr": [
+        0.6857142857142856,
+        0.9242424242424242
+       ],
+       "mean": 0.7813852813852813,
+       "median": 0.696969696969697,
+       "n": 5,
+       "range": [
+        0.6,
+        1.0
+       ],
+       "sd": 0.1713039032453878
+      }
+     }
+    ],
+    "references": {
+     "full_fit_test_auc": 0.6696428571428571,
+     "note": "historical references: the repeat-averaged out-of-fold AUC (A3 0.751) averages each patient's 10 predictions before one AUC; the full-development fit's test AUC (A3 0.554) is one model. Neither is interchangeable with an average of per-model AUCs.",
+     "pooled_oof_auc_per_repeat": {
+      "iqr": [
+       0.7317890442890443,
+       0.7600524475524475
+      ],
+      "mean": 0.7444055944055943,
+      "median": 0.752039627039627,
+      "n": 10,
+      "range": [
+       0.6789044289044288,
+       0.7803030303030303
+      ],
+      "sd": 0.03006450864555176
+     },
+     "repeat_averaged_oof_auc": 0.7465034965034965,
+     "repeat_averaged_oof_mae": 1.2588235294117647
+    },
+    "status": "reconstructed"
+   }
+  }
+ },
+ "status": "POST HOC and EXPLORATORY (written after F3, test_outcome and the case review): nothing here changes a frozen result, retrains a network or is used to select a model",
+ "test_mode": false,
+ "warnings": []
+}

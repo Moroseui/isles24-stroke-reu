@@ -1,0 +1,34 @@
+centre,file,unrecognised_header,files
+1,baseline,alert to door,67
+1,baseline,door to first series,67
+1,baseline,door to groin,67
+1,baseline,door to imaging,67
+1,baseline,door to recanalization,67
+1,baseline,in-house,67
+1,baseline,mrs at admission,67
+1,baseline,referral,67
+1,baseline,sex,67
+1,baseline,time of intervention,67
+1,outcome,mrs 24h,67
+2,baseline,alert to door,31
+2,baseline,door to first series,31
+2,baseline,door to groin,31
+2,baseline,door to imaging,31
+2,baseline,door to recanalization,31
+2,baseline,in-house,31
+2,baseline,mrs at admission,31
+2,baseline,referral,31
+2,baseline,sex,31
+2,baseline,time of intervention,31
+2,outcome,mrs 24h,31
+not recorded,baseline,alert to door,1
+not recorded,baseline,door to first series,1
+not recorded,baseline,door to groin,1
+not recorded,baseline,door to imaging,1
+not recorded,baseline,door to recanalization,1
+not recorded,baseline,in-house,1
+not recorded,baseline,mrs at admission,1
+not recorded,baseline,referral,1
+not recorded,baseline,sex,1
+not recorded,baseline,time of intervention,1
+not recorded,outcome,mrs 24h,1

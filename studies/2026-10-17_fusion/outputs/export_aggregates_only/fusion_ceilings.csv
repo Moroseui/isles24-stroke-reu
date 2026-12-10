@@ -1,0 +1,2 @@
+"true infarct, ml (pooled)","infarct captured by the union of the evaluated masks, ml",share captured by the union of the evaluated masks (NOT a bound on probability fusion),share captured by the best single model,mean Dice when choosing the best existing mask per patient (oracle choice of one mask; not a bound on fusion),models
+1147.4,620.3,0.541,0.363,0.338,9

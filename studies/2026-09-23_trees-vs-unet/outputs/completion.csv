@@ -1,0 +1,151 @@
+run,group,shuffle,fold,train_seed,state,reason,file
+sprint 8,"part1 (B, C, D)",101,0,1,complete,complete,part1_s101_f0_t1.csv
+sprint 8,part1 E,101,0,1,complete,complete,part1E_s101_f0_t1.csv
+sprint 8,part2 (clinical),101,0,1,complete,complete,part2_s101_f0_t1.csv
+sprint 8,"part1 (B, C, D)",101,0,2,complete,complete,part1_s101_f0_t2.csv
+sprint 8,part2 (clinical),101,0,2,complete,complete,part2_s101_f0_t2.csv
+sprint 9,U_base fold table,101,0,1,complete,complete,unet_U_base_s101_f0_t1.csv
+sprint 9,U_base fold table,101,0,2,complete,complete,unet_U_base_s101_f0_t2.csv
+sprint 9,U_bc_baseclin fold table,101,0,1,complete,complete,unet_U_bc_baseclin_s101_f0_t1.csv
+sprint 9,U_film_baseclin fold table,101,0,1,complete,complete,unet_U_film_baseclin_s101_f0_t1.csv
+sprint 9,U_bc_postint fold table,101,0,1,complete,complete,unet_U_bc_postint_s101_f0_t1.csv
+sprint 8,"part1 (B, C, D)",101,1,1,complete,complete,part1_s101_f1_t1.csv
+sprint 8,part1 E,101,1,1,complete,complete,part1E_s101_f1_t1.csv
+sprint 8,part2 (clinical),101,1,1,complete,complete,part2_s101_f1_t1.csv
+sprint 8,"part1 (B, C, D)",101,1,2,complete,complete,part1_s101_f1_t2.csv
+sprint 8,part2 (clinical),101,1,2,complete,complete,part2_s101_f1_t2.csv
+sprint 9,U_base fold table,101,1,1,complete,complete,unet_U_base_s101_f1_t1.csv
+sprint 9,U_base fold table,101,1,2,complete,complete,unet_U_base_s101_f1_t2.csv
+sprint 9,U_bc_baseclin fold table,101,1,1,complete,complete,unet_U_bc_baseclin_s101_f1_t1.csv
+sprint 9,U_film_baseclin fold table,101,1,1,complete,complete,unet_U_film_baseclin_s101_f1_t1.csv
+sprint 9,U_bc_postint fold table,101,1,1,complete,complete,unet_U_bc_postint_s101_f1_t1.csv
+sprint 8,"part1 (B, C, D)",101,2,1,complete,complete,part1_s101_f2_t1.csv
+sprint 8,part1 E,101,2,1,complete,complete,part1E_s101_f2_t1.csv
+sprint 8,part2 (clinical),101,2,1,complete,complete,part2_s101_f2_t1.csv
+sprint 8,"part1 (B, C, D)",101,2,2,complete,complete,part1_s101_f2_t2.csv
+sprint 8,part2 (clinical),101,2,2,complete,complete,part2_s101_f2_t2.csv
+sprint 9,U_base fold table,101,2,1,complete,complete,unet_U_base_s101_f2_t1.csv
+sprint 9,U_base fold table,101,2,2,complete,complete,unet_U_base_s101_f2_t2.csv
+sprint 9,U_bc_baseclin fold table,101,2,1,complete,complete,unet_U_bc_baseclin_s101_f2_t1.csv
+sprint 9,U_film_baseclin fold table,101,2,1,complete,complete,unet_U_film_baseclin_s101_f2_t1.csv
+sprint 9,U_bc_postint fold table,101,2,1,complete,complete,unet_U_bc_postint_s101_f2_t1.csv
+sprint 8,"part1 (B, C, D)",101,3,1,complete,complete,part1_s101_f3_t1.csv
+sprint 8,part1 E,101,3,1,complete,complete,part1E_s101_f3_t1.csv
+sprint 8,part2 (clinical),101,3,1,complete,complete,part2_s101_f3_t1.csv
+sprint 8,"part1 (B, C, D)",101,3,2,complete,complete,part1_s101_f3_t2.csv
+sprint 8,part2 (clinical),101,3,2,complete,complete,part2_s101_f3_t2.csv
+sprint 9,U_base fold table,101,3,1,complete,complete,unet_U_base_s101_f3_t1.csv
+sprint 9,U_base fold table,101,3,2,complete,complete,unet_U_base_s101_f3_t2.csv
+sprint 9,U_bc_baseclin fold table,101,3,1,complete,complete,unet_U_bc_baseclin_s101_f3_t1.csv
+sprint 9,U_film_baseclin fold table,101,3,1,complete,complete,unet_U_film_baseclin_s101_f3_t1.csv
+sprint 9,U_bc_postint fold table,101,3,1,complete,complete,unet_U_bc_postint_s101_f3_t1.csv
+sprint 8,"part1 (B, C, D)",101,4,1,complete,complete,part1_s101_f4_t1.csv
+sprint 8,part1 E,101,4,1,complete,complete,part1E_s101_f4_t1.csv
+sprint 8,part2 (clinical),101,4,1,complete,complete,part2_s101_f4_t1.csv
+sprint 8,"part1 (B, C, D)",101,4,2,complete,complete,part1_s101_f4_t2.csv
+sprint 8,part2 (clinical),101,4,2,complete,complete,part2_s101_f4_t2.csv
+sprint 9,U_base fold table,101,4,1,complete,complete,unet_U_base_s101_f4_t1.csv
+sprint 9,U_base fold table,101,4,2,complete,complete,unet_U_base_s101_f4_t2.csv
+sprint 9,U_bc_baseclin fold table,101,4,1,complete,complete,unet_U_bc_baseclin_s101_f4_t1.csv
+sprint 9,U_film_baseclin fold table,101,4,1,complete,complete,unet_U_film_baseclin_s101_f4_t1.csv
+sprint 9,U_bc_postint fold table,101,4,1,complete,complete,unet_U_bc_postint_s101_f4_t1.csv
+sprint 8,"part1 (B, C, D)",202,0,1,complete,complete,part1_s202_f0_t1.csv
+sprint 8,part1 E,202,0,1,complete,complete,part1E_s202_f0_t1.csv
+sprint 8,part2 (clinical),202,0,1,complete,complete,part2_s202_f0_t1.csv
+sprint 8,"part1 (B, C, D)",202,0,2,complete,complete,part1_s202_f0_t2.csv
+sprint 8,part2 (clinical),202,0,2,complete,complete,part2_s202_f0_t2.csv
+sprint 9,U_base fold table,202,0,1,complete,complete,unet_U_base_s202_f0_t1.csv
+sprint 9,U_base fold table,202,0,2,complete,complete,unet_U_base_s202_f0_t2.csv
+sprint 9,U_bc_baseclin fold table,202,0,1,complete,complete,unet_U_bc_baseclin_s202_f0_t1.csv
+sprint 9,U_film_baseclin fold table,202,0,1,complete,complete,unet_U_film_baseclin_s202_f0_t1.csv
+sprint 9,U_bc_postint fold table,202,0,1,complete,complete,unet_U_bc_postint_s202_f0_t1.csv
+sprint 8,"part1 (B, C, D)",202,1,1,complete,complete,part1_s202_f1_t1.csv
+sprint 8,part1 E,202,1,1,complete,complete,part1E_s202_f1_t1.csv
+sprint 8,part2 (clinical),202,1,1,complete,complete,part2_s202_f1_t1.csv
+sprint 8,"part1 (B, C, D)",202,1,2,complete,complete,part1_s202_f1_t2.csv
+sprint 8,part2 (clinical),202,1,2,complete,complete,part2_s202_f1_t2.csv
+sprint 9,U_base fold table,202,1,1,complete,complete,unet_U_base_s202_f1_t1.csv
+sprint 9,U_base fold table,202,1,2,complete,complete,unet_U_base_s202_f1_t2.csv
+sprint 9,U_bc_baseclin fold table,202,1,1,complete,complete,unet_U_bc_baseclin_s202_f1_t1.csv
+sprint 9,U_film_baseclin fold table,202,1,1,complete,complete,unet_U_film_baseclin_s202_f1_t1.csv
+sprint 9,U_bc_postint fold table,202,1,1,complete,complete,unet_U_bc_postint_s202_f1_t1.csv
+sprint 8,"part1 (B, C, D)",202,2,1,complete,complete,part1_s202_f2_t1.csv
+sprint 8,part1 E,202,2,1,complete,complete,part1E_s202_f2_t1.csv
+sprint 8,part2 (clinical),202,2,1,complete,complete,part2_s202_f2_t1.csv
+sprint 8,"part1 (B, C, D)",202,2,2,complete,complete,part1_s202_f2_t2.csv
+sprint 8,part2 (clinical),202,2,2,complete,complete,part2_s202_f2_t2.csv
+sprint 9,U_base fold table,202,2,1,complete,complete,unet_U_base_s202_f2_t1.csv
+sprint 9,U_base fold table,202,2,2,complete,complete,unet_U_base_s202_f2_t2.csv
+sprint 9,U_bc_baseclin fold table,202,2,1,complete,complete,unet_U_bc_baseclin_s202_f2_t1.csv
+sprint 9,U_film_baseclin fold table,202,2,1,complete,complete,unet_U_film_baseclin_s202_f2_t1.csv
+sprint 9,U_bc_postint fold table,202,2,1,complete,complete,unet_U_bc_postint_s202_f2_t1.csv
+sprint 8,"part1 (B, C, D)",202,3,1,complete,complete,part1_s202_f3_t1.csv
+sprint 8,part1 E,202,3,1,complete,complete,part1E_s202_f3_t1.csv
+sprint 8,part2 (clinical),202,3,1,complete,complete,part2_s202_f3_t1.csv
+sprint 8,"part1 (B, C, D)",202,3,2,complete,complete,part1_s202_f3_t2.csv
+sprint 8,part2 (clinical),202,3,2,complete,complete,part2_s202_f3_t2.csv
+sprint 9,U_base fold table,202,3,1,complete,complete,unet_U_base_s202_f3_t1.csv
+sprint 9,U_base fold table,202,3,2,complete,complete,unet_U_base_s202_f3_t2.csv
+sprint 9,U_bc_baseclin fold table,202,3,1,complete,complete,unet_U_bc_baseclin_s202_f3_t1.csv
+sprint 9,U_film_baseclin fold table,202,3,1,complete,complete,unet_U_film_baseclin_s202_f3_t1.csv
+sprint 9,U_bc_postint fold table,202,3,1,complete,complete,unet_U_bc_postint_s202_f3_t1.csv
+sprint 8,"part1 (B, C, D)",202,4,1,complete,complete,part1_s202_f4_t1.csv
+sprint 8,part1 E,202,4,1,complete,complete,part1E_s202_f4_t1.csv
+sprint 8,part2 (clinical),202,4,1,complete,complete,part2_s202_f4_t1.csv
+sprint 8,"part1 (B, C, D)",202,4,2,complete,complete,part1_s202_f4_t2.csv
+sprint 8,part2 (clinical),202,4,2,complete,complete,part2_s202_f4_t2.csv
+sprint 9,U_base fold table,202,4,1,complete,complete,unet_U_base_s202_f4_t1.csv
+sprint 9,U_base fold table,202,4,2,complete,complete,unet_U_base_s202_f4_t2.csv
+sprint 9,U_bc_baseclin fold table,202,4,1,complete,complete,unet_U_bc_baseclin_s202_f4_t1.csv
+sprint 9,U_film_baseclin fold table,202,4,1,complete,complete,unet_U_film_baseclin_s202_f4_t1.csv
+sprint 9,U_bc_postint fold table,202,4,1,complete,complete,unet_U_bc_postint_s202_f4_t1.csv
+sprint 9,U_base score file,101,0,1,complete,complete,U_base_s101_f0_t1.npz
+sprint 9,U_base score file,101,0,2,complete,complete,U_base_s101_f0_t2.npz
+sprint 9,U_base score file,101,1,1,complete,complete,U_base_s101_f1_t1.npz
+sprint 9,U_base score file,101,1,2,complete,complete,U_base_s101_f1_t2.npz
+sprint 9,U_base score file,101,2,1,complete,complete,U_base_s101_f2_t1.npz
+sprint 9,U_base score file,101,2,2,complete,complete,U_base_s101_f2_t2.npz
+sprint 9,U_base score file,101,3,1,complete,complete,U_base_s101_f3_t1.npz
+sprint 9,U_base score file,101,3,2,complete,complete,U_base_s101_f3_t2.npz
+sprint 9,U_base score file,101,4,1,complete,complete,U_base_s101_f4_t1.npz
+sprint 9,U_base score file,101,4,2,complete,complete,U_base_s101_f4_t2.npz
+sprint 9,U_base score file,202,0,1,complete,complete,U_base_s202_f0_t1.npz
+sprint 9,U_base score file,202,0,2,complete,complete,U_base_s202_f0_t2.npz
+sprint 9,U_base score file,202,1,1,complete,complete,U_base_s202_f1_t1.npz
+sprint 9,U_base score file,202,1,2,complete,complete,U_base_s202_f1_t2.npz
+sprint 9,U_base score file,202,2,1,complete,complete,U_base_s202_f2_t1.npz
+sprint 9,U_base score file,202,2,2,complete,complete,U_base_s202_f2_t2.npz
+sprint 9,U_base score file,202,3,1,complete,complete,U_base_s202_f3_t1.npz
+sprint 9,U_base score file,202,3,2,complete,complete,U_base_s202_f3_t2.npz
+sprint 9,U_base score file,202,4,1,complete,complete,U_base_s202_f4_t1.npz
+sprint 9,U_base score file,202,4,2,complete,complete,U_base_s202_f4_t2.npz
+sprint 9,U_bc_baseclin score file,101,0,1,complete,complete,U_bc_baseclin_s101_f0_t1.npz
+sprint 9,U_bc_baseclin score file,101,1,1,complete,complete,U_bc_baseclin_s101_f1_t1.npz
+sprint 9,U_bc_baseclin score file,101,2,1,complete,complete,U_bc_baseclin_s101_f2_t1.npz
+sprint 9,U_bc_baseclin score file,101,3,1,complete,complete,U_bc_baseclin_s101_f3_t1.npz
+sprint 9,U_bc_baseclin score file,101,4,1,complete,complete,U_bc_baseclin_s101_f4_t1.npz
+sprint 9,U_bc_baseclin score file,202,0,1,complete,complete,U_bc_baseclin_s202_f0_t1.npz
+sprint 9,U_bc_baseclin score file,202,1,1,complete,complete,U_bc_baseclin_s202_f1_t1.npz
+sprint 9,U_bc_baseclin score file,202,2,1,complete,complete,U_bc_baseclin_s202_f2_t1.npz
+sprint 9,U_bc_baseclin score file,202,3,1,complete,complete,U_bc_baseclin_s202_f3_t1.npz
+sprint 9,U_bc_baseclin score file,202,4,1,complete,complete,U_bc_baseclin_s202_f4_t1.npz
+sprint 9,U_film_baseclin score file,101,0,1,complete,complete,U_film_baseclin_s101_f0_t1.npz
+sprint 9,U_film_baseclin score file,101,1,1,complete,complete,U_film_baseclin_s101_f1_t1.npz
+sprint 9,U_film_baseclin score file,101,2,1,complete,complete,U_film_baseclin_s101_f2_t1.npz
+sprint 9,U_film_baseclin score file,101,3,1,complete,complete,U_film_baseclin_s101_f3_t1.npz
+sprint 9,U_film_baseclin score file,101,4,1,complete,complete,U_film_baseclin_s101_f4_t1.npz
+sprint 9,U_film_baseclin score file,202,0,1,complete,complete,U_film_baseclin_s202_f0_t1.npz
+sprint 9,U_film_baseclin score file,202,1,1,complete,complete,U_film_baseclin_s202_f1_t1.npz
+sprint 9,U_film_baseclin score file,202,2,1,complete,complete,U_film_baseclin_s202_f2_t1.npz
+sprint 9,U_film_baseclin score file,202,3,1,complete,complete,U_film_baseclin_s202_f3_t1.npz
+sprint 9,U_film_baseclin score file,202,4,1,complete,complete,U_film_baseclin_s202_f4_t1.npz
+sprint 9,U_bc_postint score file,101,0,1,complete,complete,U_bc_postint_s101_f0_t1.npz
+sprint 9,U_bc_postint score file,101,1,1,complete,complete,U_bc_postint_s101_f1_t1.npz
+sprint 9,U_bc_postint score file,101,2,1,complete,complete,U_bc_postint_s101_f2_t1.npz
+sprint 9,U_bc_postint score file,101,3,1,complete,complete,U_bc_postint_s101_f3_t1.npz
+sprint 9,U_bc_postint score file,101,4,1,complete,complete,U_bc_postint_s101_f4_t1.npz
+sprint 9,U_bc_postint score file,202,0,1,complete,complete,U_bc_postint_s202_f0_t1.npz
+sprint 9,U_bc_postint score file,202,1,1,complete,complete,U_bc_postint_s202_f1_t1.npz
+sprint 9,U_bc_postint score file,202,2,1,complete,complete,U_bc_postint_s202_f2_t1.npz
+sprint 9,U_bc_postint score file,202,3,1,complete,complete,U_bc_postint_s202_f3_t1.npz
+sprint 9,U_bc_postint score file,202,4,1,complete,complete,U_bc_postint_s202_f4_t1.npz

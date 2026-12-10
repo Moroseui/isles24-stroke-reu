@@ -1,0 +1,4 @@
+2026-09-13: exploratory sprint 3b 'sprint3b-cache-experiments' on the cached 2 mm features (no download). 69 dev / 30 pseudo-test census cases (seed 20260908); reserved 49 untouched.
+Primary metric mean Dice over all pseudo-test patients (amended after review before results existed); co-primary median absolute volume error; decision rule = paired improvement over v2 Model 1 with no worsening of volume error. 30 ledger rows; 7 variant(s) met the rule.
+E4 read the post-treatment mTICI grade from the private phenotype copies (explanatory/association only; estimability recorded in E4_treatment_test.json). Per-patient tables stay in sprint3b-cache-experiments-PRIVATE.
+Stages completed ['preflight', 'E0_baselines', 'E1_calibrated', 'E3_territory', 'E2_hybrid', 'E4_treatment_explanatory', 'E5_ablations', 'E6_refined']; failed {}; skipped {}.

@@ -1,0 +1,13 @@
+{
+  "m1_cutoff": 0.2,
+  "m2_offset_mm": 4.0,
+  "folds_completed": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "folds_skipped": [],
+  "note": "development metrics at these settings are OOF-tuned, not independent validation"
+}

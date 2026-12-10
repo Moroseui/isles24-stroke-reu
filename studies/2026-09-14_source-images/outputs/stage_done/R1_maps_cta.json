@@ -1,0 +1,356 @@
+{
+  "stage": "R1_maps_cta",
+  "fingerprint": "f673a676d91b",
+  "utc": "2026-09-15T00:45:40.091433",
+  "session": "20260914T160907Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0008.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0009.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0012.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0013.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0019.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0025.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0026.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0030.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0036.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0038.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0055.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0071.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0082.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0088.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0090.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0095.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0100.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0109.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0114.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0142.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0147.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0153.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0154.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0157.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0169.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0174.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0183.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0187.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0188.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0189.npz",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__argmax_native_grid.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__smoothed2mm_native_grid.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_training_record.json"
+  ],
+  "output_hashes": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0008.npz": "07c0c3607e9f9890",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0009.npz": "0703110bbd4829f8",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0012.npz": "5b5854836bec4ac0",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0013.npz": "6b520941fb31d615",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0019.npz": "0d5687c0fe44867d",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0025.npz": "93a9da5ec68762f2",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0026.npz": "0e84c6aa9082de49",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0030.npz": "a90d27674bf6f428",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0036.npz": "26ae32fef14f6ef1",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0038.npz": "2e3056f96978f9fb",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0055.npz": "6fc8a142d347d437",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0071.npz": "59fe9cb9ab466d2d",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0082.npz": "c44922abd92e9f64",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0088.npz": "229387849b7d68e7",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0090.npz": "da8f42b3dbed16ac",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0095.npz": "1b7d70ecded03810",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0100.npz": "b7bc0d767116b910",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0109.npz": "d5cb1724d4dc14a9",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0114.npz": "9d64008676589034",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0142.npz": "6bd1c6efe814e88e",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0147.npz": "12b0113027518f0c",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0153.npz": "03e172847d2e264b",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0154.npz": "d51653904103e81a",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0157.npz": "9a9963bfd0cb107b",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0169.npz": "1853490ab66df82e",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0174.npz": "3393e53d3ffa6197",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0183.npz": "cbc5a29fa2789e7a",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0187.npz": "fe9d778bd8d90f23",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0188.npz": "ab03232d36c9433d",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_probabilities_devval/sub-stroke0189.npz": "16288e6ed26be14d",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__argmax_native_grid.csv": "421790b0629b8a42",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__smoothed2mm_native_grid.csv": "a80cce85e55fb8a2",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_training_record.json": "70584faf3b6b8049"
+  },
+  "inputs": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/extracted_paths.json": "06aeb9785c2c3187",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/roster.json": "8676c0e2e7f44c7f"
+  },
+  "expected_cases": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__argmax_native_grid.csv": {
+      "cases": [
+        "sub-stroke0008",
+        "sub-stroke0009",
+        "sub-stroke0012",
+        "sub-stroke0013",
+        "sub-stroke0019",
+        "sub-stroke0025",
+        "sub-stroke0026",
+        "sub-stroke0030",
+        "sub-stroke0036",
+        "sub-stroke0038",
+        "sub-stroke0055",
+        "sub-stroke0071",
+        "sub-stroke0082",
+        "sub-stroke0088",
+        "sub-stroke0090",
+        "sub-stroke0095",
+        "sub-stroke0100",
+        "sub-stroke0109",
+        "sub-stroke0114",
+        "sub-stroke0142",
+        "sub-stroke0147",
+        "sub-stroke0153",
+        "sub-stroke0154",
+        "sub-stroke0157",
+        "sub-stroke0169",
+        "sub-stroke0174",
+        "sub-stroke0183",
+        "sub-stroke0187",
+        "sub-stroke0188",
+        "sub-stroke0189"
+      ],
+      "columns": [
+        "dice",
+        "abs_vol_err_ml",
+        "signed_vol_err_ml",
+        "lesion_ml",
+        "pred_ml",
+        "official_dice",
+        "official_avd_ml",
+        "official_lesion_f1",
+        "official_lesion_count_diff"
+      ]
+    },
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__smoothed2mm_native_grid.csv": {
+      "cases": [
+        "sub-stroke0008",
+        "sub-stroke0009",
+        "sub-stroke0012",
+        "sub-stroke0013",
+        "sub-stroke0019",
+        "sub-stroke0025",
+        "sub-stroke0026",
+        "sub-stroke0030",
+        "sub-stroke0036",
+        "sub-stroke0038",
+        "sub-stroke0055",
+        "sub-stroke0071",
+        "sub-stroke0082",
+        "sub-stroke0088",
+        "sub-stroke0090",
+        "sub-stroke0095",
+        "sub-stroke0100",
+        "sub-stroke0109",
+        "sub-stroke0114",
+        "sub-stroke0142",
+        "sub-stroke0147",
+        "sub-stroke0153",
+        "sub-stroke0154",
+        "sub-stroke0157",
+        "sub-stroke0169",
+        "sub-stroke0174",
+        "sub-stroke0183",
+        "sub-stroke0187",
+        "sub-stroke0188",
+        "sub-stroke0189"
+      ],
+      "columns": [
+        "dice",
+        "abs_vol_err_ml",
+        "signed_vol_err_ml",
+        "lesion_ml",
+        "pred_ml",
+        "official_dice",
+        "official_avd_ml",
+        "official_lesion_f1",
+        "official_lesion_count_diff"
+      ]
+    }
+  },
+  "ledger_rows": [
+    {
+      "experiment": "R1_maps_cta",
+      "variant": "argmax_native_grid",
+      "training_regime": "nnUNetResEncUNetMPlans 3d_fullres nnUNetTrainer_250epochs_ckpt10, fold 0 = fixed 69/30, channels cbf+cbv+mtt+tmax+cta windowed + brain-masked ({'synthstrip': 124})",
+      "decision_rule": "nnU-Net argmax (probability > 0.5)",
+      "features": "cbf+cbv+mtt+tmax+cta",
+      "comparable": true,
+      "note": "{\"reader\": \"SimpleITKIO\", \"probability_layout\": [\"transpose_210\"], \"epochs_logged\": 250, \"median_epoch_s\": 34.66, \"parameters\": 381294890}",
+      "percase": "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__argmax_native_grid.csv",
+      "stage": "R1_maps_cta"
+    },
+    {
+      "experiment": "R1_maps_cta",
+      "variant": "smoothed2mm_native_grid",
+      "training_regime": "nnUNetResEncUNetMPlans 3d_fullres nnUNetTrainer_250epochs_ckpt10, fold 0 = fixed 69/30, channels cbf+cbv+mtt+tmax+cta windowed + brain-masked ({'synthstrip': 124})",
+      "decision_rule": "probabilities smoothed 2.0 mm, threshold 0.5",
+      "features": "cbf+cbv+mtt+tmax+cta",
+      "comparable": true,
+      "note": "development-only ablation",
+      "percase": "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/R1_maps_cta__smoothed2mm_native_grid.csv",
+      "stage": "R1_maps_cta"
+    }
+  ],
+  "gates": {},
+  "not_run": {},
+  "records": {
+    "R1_maps_cta.training": {
+      "trainer": "nnUNetTrainer_250epochs_ckpt10",
+      "epochs_logged": 250,
+      "median_epoch_s": 34.66,
+      "wall_h_this_session": 2.7,
+      "trained_this_session": true,
+      "parameters": 381294890,
+      "gpu": "NVIDIA A100-SXM4-80GB",
+      "durable_checkpoint": {
+        "path": "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R1_maps_cta_checkpoints/49361d5b9449/checkpoint_final.pth",
+        "epoch": 250,
+        "utc": "2026-09-15T00:24:30"
+      },
+      "bundle_hashes": {
+        "plans.json": "92255b3e13f51128",
+        "dataset.json": "dbaf65ed59a86c7c",
+        "dataset_fingerprint.json": "f8e1354d4638565b",
+        "fold_0/checkpoint_final.pth": "44fe5dc423a9325b"
+      },
+      "realized_plan": {
+        "spacing": [
+          2.0,
+          0.41015625,
+          0.41015625
+        ],
+        "patch_size": [
+          32,
+          224,
+          192
+        ],
+        "batch_size": 2,
+        "architecture": {
+          "network_class_name": "dynamic_network_architectures.architectures.unet.ResidualEncoderUNet",
+          "arch_kwargs": {
+            "n_stages": 6,
+            "features_per_stage": [
+              32,
+              64,
+              128,
+              256,
+              320,
+              320
+            ],
+            "conv_op": "torch.nn.modules.conv.Conv3d",
+            "kernel_sizes": [
+              [
+                1,
+                3,
+                3
+              ],
+              [
+                1,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ],
+              [
+                3,
+                3,
+                3
+              ]
+            ],
+            "strides": [
+              [
+                1,
+                1,
+                1
+              ],
+              [
+                1,
+                2,
+                2
+              ],
+              [
+                1,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2
+              ],
+              [
+                2,
+                2,
+                2
+              ]
+            ],
+            "n_blocks_per_stage": [
+              1,
+              3,
+              4,
+              6,
+              6,
+              6
+            ],
+            "n_conv_per_stage_decoder": [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "conv_bias": true,
+            "norm_op": "torch.nn.modules.instancenorm.InstanceNorm3d",
+            "norm_op_kwargs": {
+              "eps": 1e-05,
+              "affine": true
+            },
+            "dropout_op": null,
+            "dropout_op_kwargs": null,
+            "nonlin": "torch.nn.LeakyReLU",
+            "nonlin_kwargs": {
+              "inplace": true
+            }
+          },
+          "_kw_requires_import": [
+            "conv_op",
+            "norm_op",
+            "dropout_op",
+            "nonlin"
+          ]
+        }
+      },
+      "reader": "SimpleITKIO",
+      "probability_layout": [
+        "transpose_210"
+      ],
+      "model_identity": {
+        "dataset_identity": "36f702d7b0aa",
+        "plans": "nnUNetResEncUNetMPlans",
+        "configuration": "3d_fullres",
+        "trainer": "nnUNetTrainer_250epochs_ckpt10",
+        "fold": 0
+      }
+    }
+  }
+}

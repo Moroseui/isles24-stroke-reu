@@ -1,0 +1,190 @@
+{
+  "utc": "2026-09-15T00:45:43.486728",
+  "mode_written_in": "DEVELOPMENT",
+  "test_cases_hash": "2601ff8950b1",
+  "n_test": 25,
+  "panel": [
+    {
+      "experiment": "H_tree_2mm",
+      "variant": "smoothed_native_grid",
+      "binding": {
+        "roster_hash": "fc4abbdd0185",
+        "windows": {
+          "cbf": [
+            0,
+            35
+          ],
+          "cbv": [
+            0,
+            10
+          ],
+          "mtt": [
+            0,
+            20
+          ],
+          "tmax": [
+            0,
+            7
+          ],
+          "cta": [
+            0,
+            90
+          ]
+        },
+        "mask_methods": {
+          "synthstrip": 124
+        },
+        "smoothing_mm": 2.0,
+        "prob_threshold": null,
+        "model_hash": "68bd61b2e273e5ed",
+        "normative_hash": "6fd8cb07ae8d8196",
+        "feature_hash": "6e63b7e4349d"
+      }
+    },
+    {
+      "experiment": "H1_tree_1mm",
+      "variant": "smoothed_native_grid",
+      "binding": {
+        "roster_hash": "fc4abbdd0185",
+        "windows": {
+          "cbf": [
+            0,
+            35
+          ],
+          "cbv": [
+            0,
+            10
+          ],
+          "mtt": [
+            0,
+            20
+          ],
+          "tmax": [
+            0,
+            7
+          ],
+          "cta": [
+            0,
+            90
+          ]
+        },
+        "mask_methods": {
+          "synthstrip": 124
+        },
+        "smoothing_mm": 2.0,
+        "prob_threshold": null,
+        "predictor_hash": "d92be78938986dda",
+        "model_hash": "2e78d3dc9ebf85f1",
+        "feature_hash": "d8cfcc48f9f2"
+      }
+    },
+    {
+      "experiment": "R0_maps",
+      "variant": "argmax_native_grid",
+      "binding": {
+        "roster_hash": "fc4abbdd0185",
+        "windows": {
+          "cbf": [
+            0,
+            35
+          ],
+          "cbv": [
+            0,
+            10
+          ],
+          "mtt": [
+            0,
+            20
+          ],
+          "tmax": [
+            0,
+            7
+          ],
+          "cta": [
+            0,
+            90
+          ]
+        },
+        "mask_methods": {
+          "synthstrip": 124
+        },
+        "smoothing_mm": null,
+        "prob_threshold": 0.5,
+        "trainer": "nnUNetTrainer_250epochs_ckpt10",
+        "plans": "nnUNetResEncUNetMPlans",
+        "configuration": "3d_fullres",
+        "fold": 0,
+        "bundle_hashes": {
+          "plans.json": "32daf9b860b3ea56",
+          "dataset.json": "d2c3e92cd449758f",
+          "dataset_fingerprint.json": "f6f1d7db3260a626",
+          "fold_0/checkpoint_final.pth": "08f00076451a0d2e"
+        },
+        "channels": [
+          "cbf",
+          "cbv",
+          "mtt",
+          "tmax"
+        ]
+      }
+    },
+    {
+      "experiment": "R1_maps_cta",
+      "variant": "argmax_native_grid",
+      "binding": {
+        "roster_hash": "fc4abbdd0185",
+        "windows": {
+          "cbf": [
+            0,
+            35
+          ],
+          "cbv": [
+            0,
+            10
+          ],
+          "mtt": [
+            0,
+            20
+          ],
+          "tmax": [
+            0,
+            7
+          ],
+          "cta": [
+            0,
+            90
+          ]
+        },
+        "mask_methods": {
+          "synthstrip": 124
+        },
+        "smoothing_mm": null,
+        "prob_threshold": 0.5,
+        "trainer": "nnUNetTrainer_250epochs_ckpt10",
+        "plans": "nnUNetResEncUNetMPlans",
+        "configuration": "3d_fullres",
+        "fold": 0,
+        "bundle_hashes": {
+          "plans.json": "92255b3e13f51128",
+          "dataset.json": "dbaf65ed59a86c7c",
+          "dataset_fingerprint.json": "f8e1354d4638565b",
+          "fold_0/checkpoint_final.pth": "44fe5dc423a9325b"
+        },
+        "channels": [
+          "cbf",
+          "cbv",
+          "mtt",
+          "tmax",
+          "cta"
+        ]
+      }
+    }
+  ],
+  "final_refit_on_all_dev": false,
+  "decision_rule": {
+    "text": "dice_delta >= 0 and vol_delta <= 0 and (dice_delta > 0 or vol_delta < 0)",
+    "equality_tolerance": 1e-09
+  },
+  "config_hash": "fde97c7f7335",
+  "note": "written before any test label was opened; FINAL_EVAL generates every prediction listed here with labels closed, records prediction hashes, then opens the labels once for scoring"
+}

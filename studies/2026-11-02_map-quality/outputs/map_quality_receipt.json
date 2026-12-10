@@ -1,0 +1,250 @@
+{
+ "checks": {
+  "a completed follow-up r1b run exists (0 failed checks, all sections, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache rows equal eligible-mask voxels": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every patient with all inputs was measured or explicitly excluded": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "its predictability run is the approved r1b": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the five single-model scores are finite for every development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the rebuilt shared-hard group matches the follow-up run (17 patients)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "036580e045de985244ca9ec4319a2490d19b252db1429a16306bef6fb5165d1c",
+ "fixed_settings": {
+  "blank_slice_fraction": 0.95,
+  "csf_like_hu": [
+   -10.0,
+   15.0
+  ],
+  "hyperdense_hu": 80.0,
+  "min_slice_area_mm2": 500.0,
+  "rim_mm": 5.0
+ },
+ "notebook": "map-quality-cpu-r1b",
+ "results": {
+  "M2": {
+   "flags": [
+    {
+     "all_measured": 0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "flag": "any blank brain slice",
+     "measured": 99,
+     "others": "0/81",
+     "share_difference_hard_minus_others": 0.0,
+     "shared_hard": "0/17"
+    },
+    {
+     "all_measured": 0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "flag": "an infarct-bearing slice is blank",
+     "measured": 99,
+     "others": "0/81",
+     "share_difference_hard_minus_others": 0.0,
+     "shared_hard": "0/17"
+    },
+    {
+     "all_measured": 0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "flag": "at least 10% of the infarct in zero-or-missing Tmax",
+     "measured": 99,
+     "others": "0/81",
+     "share_difference_hard_minus_others": 0.0,
+     "shared_hard": "0/17"
+    },
+    {
+     "all_measured": 3,
+     "ci95": [
+      -0.049,
+      0.164
+     ],
+     "flag": "Tmax > 6 s at least twice as concentrated in the outer 5 mm as the brain is",
+     "measured": 99,
+     "others": "2/81",
+     "share_difference_hard_minus_others": 0.034,
+     "shared_hard": "1/17"
+    },
+    {
+     "all_measured": 57,
+     "ci95": [
+      -0.002,
+      0.435
+     ],
+     "flag": "Tmax > 6 s at least twice as concentrated in CSF-like tissue as the brain is",
+     "measured": 99,
+     "others": "43/81",
+     "share_difference_hard_minus_others": 0.234,
+     "shared_hard": "13/17"
+    },
+    {
+     "all_measured": 95,
+     "ci95": [
+      0.012,
+      0.099
+     ],
+     "flag": "under half of the core-rule region inside Tmax > 6 s",
+     "measured": 99,
+     "others": "77/81",
+     "share_difference_hard_minus_others": 0.049,
+     "shared_hard": "17/17"
+    },
+    {
+     "all_measured": 22,
+     "ci95": [
+      -0.012,
+      0.487
+     ],
+     "flag": "at least 10% of the core-rule region outside the brain mask",
+     "measured": 99,
+     "others": "15/81",
+     "share_difference_hard_minus_others": 0.227,
+     "shared_hard": "7/17"
+    }
+   ],
+   "key_medians": {
+    "blank_slice_share": 0.0,
+    "cache_vs_native_tmax6_dice_footprint": 0.8477995424219824,
+    "cache_vs_native_tmax6_dice_shared_region": 0.8952219152289956,
+    "core_rule_median_rel_cbf": 0.19539833068847656,
+    "core_rule_share_in_tmax6": 0.1667224723141982,
+    "core_rule_share_outside_brainmask": 0.04150829292806692,
+    "eligible_mask_share_outside_brainmask": 0.008699111298747316,
+    "infarct_share_in_zero_or_missing_tmax": 0.0,
+    "infarct_share_outside_brainmask": 0.00045627693434988775,
+    "tmax6_csf_enrichment": 2.142289517799556,
+    "tmax6_rim_enrichment": 0.7802955511731395,
+    "tmax_exact_zero_share": 0.00041408431248057424,
+    "tmax_nan_share": 0.0
+   },
+   "lesion_patients": 98,
+   "relation_to_difficulty": [
+    {
+     "measure": "blank_slice_share",
+     "n": 98,
+     "spearman_with_difficulty": null
+    },
+    {
+     "ci95": [
+      -0.074,
+      0.378
+     ],
+     "measure": "infarct_share_in_zero_or_missing_tmax",
+     "n": 98,
+     "spearman_with_difficulty": 0.167
+    },
+    {
+     "ci95": [
+      -0.413,
+      -0.015
+     ],
+     "measure": "tmax6_rim_enrichment",
+     "n": 98,
+     "spearman_with_difficulty": -0.216
+    },
+    {
+     "ci95": [
+      -0.582,
+      -0.251
+     ],
+     "measure": "tmax6_csf_enrichment",
+     "n": 98,
+     "spearman_with_difficulty": -0.423
+    },
+    {
+     "ci95": [
+      0.205,
+      0.555
+     ],
+     "measure": "core_rule_share_in_tmax6",
+     "n": 98,
+     "spearman_with_difficulty": 0.399
+    },
+    {
+     "ci95": [
+      -0.426,
+      -0.026
+     ],
+     "measure": "core_rule_share_outside_brainmask",
+     "n": 98,
+     "spearman_with_difficulty": -0.235
+    },
+    {
+     "ci95": [
+      -0.401,
+      -0.015
+     ],
+     "measure": "inbrain_core_rule_share_in_rim",
+     "n": 98,
+     "spearman_with_difficulty": -0.216
+    },
+    {
+     "ci95": [
+      0.266,
+      0.569
+     ],
+     "measure": "cache_vs_native_tmax6_dice_shared_region",
+     "n": 98,
+     "spearman_with_difficulty": 0.429
+    },
+    {
+     "ci95": [
+      -0.235,
+      0.157
+     ],
+     "measure": "tmax_exact_zero_share",
+     "n": 98,
+     "spearman_with_difficulty": -0.044
+    }
+   ],
+   "shared_hard": 17
+  },
+  "excluded_missing_inputs": {},
+  "followup_run": "20261101-233757",
+  "inputs_note": {},
+  "measured_patients": 99,
+  "sections": {
+   "M0 inputs": "completed",
+   "M1 per-patient map measurements": "completed",
+   "M2 summaries, flags and relation to difficulty": "completed"
+  }
+ },
+ "stamp": "20261102-030020",
+ "test_mode": false,
+ "warnings": []
+}

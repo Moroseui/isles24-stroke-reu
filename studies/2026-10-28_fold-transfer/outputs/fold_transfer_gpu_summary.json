@@ -1,0 +1,5094 @@
+{
+ "checks": {
+  "F3 reproduction: every recipe's mean Dice equals results.json (from the per-patient file)": {
+   "failed": 0,
+   "passed": 19
+  },
+  "F3 reproduction: the native rows' mean Dice equals results.json": {
+   "failed": 0,
+   "passed": 2
+  },
+  "F3 reproduction: the true voxels on the 2 mm grid equal F3's": {
+   "failed": 0,
+   "passed": 25
+  },
+  "F3: results.json is the recorded F3 result (results SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "F3: the receipt belongs to this seal and this result": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 5
+  },
+  "T reproduction: recorded headline means (E6 and A1 at S; native rows) from the per-patient rows": {
+   "failed": 0,
+   "passed": 1
+  },
+  "T reproduction: the sealed native masks reproduce F3's native Dice": {
+   "failed": 0,
+   "passed": 50
+  },
+  "XGBoost device: cuda, as Sprint 8 trained (exact reproduction needs the same device)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "XGBoost: the pinned version is loaded (restart the runtime if an older one was already imported)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "admission inputs: F2 recorded each required admission image": {
+   "failed": 0,
+   "passed": 25
+  },
+  "admission inputs: a known admission kind": {
+   "failed": 0,
+   "passed": 200
+  },
+  "admission inputs: every recorded admission image of every test patient matches F2's SHA-256 now": {
+   "failed": 0,
+   "passed": 200
+  },
+  "arithmetic: the decomposition identity holds in every resample": {
+   "failed": 0,
+   "passed": 24
+  },
+  "cache: schema, Sprint 8 feature configuration hash, patient and feature list": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 81
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "embedded pipeline: the cut point exists exactly once": {
+   "failed": 0,
+   "passed": 9
+  },
+  "embedded training pipeline: byte-identical to F1's (recorded SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "inputs: brain mask on the plain-CT grid": {
+   "failed": 0,
+   "passed": 706
+  },
+  "inputs: every required development file exists (rehearsal table, Sprint 8 fold scores, the 99 caches)": {
+   "failed": 0,
+   "passed": 105
+  },
+  "lesions: each test lesion is the file F3 scored": {
+   "failed": 0,
+   "passed": 25
+  },
+  "networks (test): prepared inputs are byte-identical to the F2 member's for every test patient": {
+   "failed": 0,
+   "passed": 13
+  },
+  "networks (test): the native output is on the plain-CT grid": {
+   "failed": 0,
+   "passed": 625
+  },
+  "networks (test): the plain CT used for the grid check is the verified one": {
+   "failed": 0,
+   "passed": 625
+  },
+  "networks: compatibility gate on 3 validation patients (per patient; pre-stated bounds)": {
+   "failed": 2,
+   "passed": 25
+  },
+  "networks: each arm is used only with its own verified recipe": {
+   "failed": 0,
+   "passed": 9
+  },
+  "networks: the fold model passes the compatibility gate before any test patient": {
+   "failed": 2,
+   "passed": 25
+  },
+  "networks: the loaded checkpoint is the inventoried file": {
+   "failed": 0,
+   "passed": 25
+  },
+  "privacy: the summary has no patient identifier": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 967
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 967
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 1754
+  },
+  "pseudonyms: the key covers exactly the predicted patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "repaired distance (test): each test patient has its occlusion annotation file, the one F2 inventoried": {
+   "failed": 0,
+   "passed": 25
+  },
+  "repaired distance: the rebuilt builder reproduces every saved development side file exactly": {
+   "failed": 0,
+   "passed": 99
+  },
+  "runtime: a GPU with at least 24 GB (A1_L needs it; use an A100 runtime)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: each feature and mask file matches the manifest": {
+   "failed": 0,
+   "passed": 25
+  },
+  "seal: each member's native segmentation matches the manifest": {
+   "failed": 0,
+   "passed": 150
+  },
+  "seal: no test patient is a development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: the F2 manifest is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  },
+  "trees: the refitted tree reproduces the saved held-out scores (saved precision) and decoded output": {
+   "failed": 0,
+   "passed": 5
+  },
+  "trees: the refitted tree_TD reproduces the saved held-out scores (saved precision) and decoded output": {
+   "failed": 0,
+   "passed": 5
+  }
+ },
+ "decomposition": {
+  "identity": "T - D = (F - D) + (T - F); F - D = cohort difference with fold models; T - F = final-versus-fold pipeline difference on test (bundles training-set size, retraining, software and, for S rows, the amount)",
+  "reading": "both components are reported with joint-bootstrap intervals (2000 resamples, seed 0); no component is called dominant, and an interval that excludes 0 does not establish a mechanism",
+  "rows": {
+   "A0_ct_maps | S-own": {
+    "D": 0.27481609724414136,
+    "F": 0.30195807058722973,
+    "F_minus_D": 0.027141973343088377,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.2228404011158071,
+      0.3251151293844388
+     ],
+     "F": [
+      0.20288730377761297,
+      0.3971826923788308
+     ],
+     "F-D": [
+      -0.08064090340867033,
+      0.13828765614510244
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.22297719553802625,
+      "D_pooled_k": 0.38870412044689623,
+      "F_k": 0.3022588972973441,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.3206551612305552,
+      "D_pooled_k": 0.43293044469783354,
+      "F_k": 0.3237870125859334,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.3231812048041451,
+      "D_pooled_k": 0.5019485828970702,
+      "F_k": 0.2924940494312549,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.23245082740383888,
+      "D_pooled_k": 0.3945297916176938,
+      "F_k": 0.28929232303438646,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.1275
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8334
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.8476
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.1775
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.3022588972973441,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.5726
+      },
+      {
+       "F_k": 0.3237870125859334,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8067
+      },
+      {
+       "F_k": 0.2924940494312549,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.4574
+      },
+      {
+       "F_k": 0.28929232303438646,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.4224
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.27362114398286713,
+       0.31721922785019896
+      ],
+      "mean": 0.29584837950286236,
+      "median": 0.296281739878578,
+      "n": 10000,
+      "range": [
+       0.18095341568155146,
+       0.4297811272344066
+      ],
+      "sd": 0.032677505678072524
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A0_ct_maps | native-0.5": {
+    "D": 0.19494081781365774,
+    "F": 0.2802799182510221,
+    "F_minus_D": 0.08533910043736437,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 99,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.1516878405979267,
+      0.24164641787216973
+     ],
+     "F": [
+      0.1782779838301257,
+      0.3884332265269857
+     ],
+     "F-D": [
+      -0.021091681102647527,
+      0.20485767541700092
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.19521081764050674,
+      "D_pooled_k": 0.43712178056695156,
+      "F_k": 0.2758197669252889,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.23261582808091247,
+      "D_pooled_k": 0.41042166743212677,
+      "F_k": 0.29522217016690405,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2685478297984277,
+      "D_pooled_k": 0.5323323017913961,
+      "F_k": 0.28336446897176665,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.12521780344727038,
+      "D_pooled_k": 0.3909169697639488,
+      "F_k": 0.2920913196185233,
+      "fold": 3,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.1531118101011715,
+      "D_pooled_k": 0.3198589656001439,
+      "F_k": 0.25490186557262773,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.5034
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7857
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9344
+      },
+      {
+       "fold": 3,
+       "share_of_subsets_at_or_below": 0.0647
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.1932
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.2758197669252889,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.9163
+      },
+      {
+       "F_k": 0.29522217016690405,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.9715
+      },
+      {
+       "F_k": 0.28336446897176665,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9431
+      },
+      {
+       "F_k": 0.2920913196185233,
+       "fold": 3,
+       "share_of_subsets_at_or_below": 0.9647
+      },
+      {
+       "F_k": 0.25490186557262773,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.7843
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.20387058403892083,
+       0.250726471916104
+      ],
+      "mean": 0.22759967123158126,
+      "median": 0.22703841180325257,
+      "n": 10000,
+      "range": [
+       0.11101061634390322,
+       0.38416828204178194
+      ],
+      "sd": 0.03463715593276303
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1 | S-own": {
+    "D": 0.2574215999157756,
+    "F": 0.30988621489949586,
+    "F_minus_D": 0.05246461498372024,
+    "T": 0.32974197227037905,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.07232037235460342,
+    "T_minus_F": 0.019855757370883187,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.2024423410365391,
+      0.3109688216285473
+     ],
+     "F": [
+      0.21295176594923232,
+      0.40136139914579033
+     ],
+     "F-D": [
+      -0.05216268916734826,
+      0.16114284002917212
+     ],
+     "T": [
+      0.22608170149091691,
+      0.42717587932654083
+     ],
+     "T-D": [
+      -0.038467647975004245,
+      0.18805997187923187
+     ],
+     "T-F": [
+      -0.008268030521184183,
+      0.04802136660123896
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.19934882426775574,
+      "D_pooled_k": 0.3674480048327458,
+      "F_k": 0.30636722875777556,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.27889488168488386,
+      "D_pooled_k": 0.41008893956670467,
+      "F_k": 0.32091102265545496,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.3333472477378271,
+      "D_pooled_k": 0.507597880451519,
+      "F_k": 0.30912886290876335,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.21809544597263592,
+      "D_pooled_k": 0.3804532695418908,
+      "F_k": 0.3031377452759895,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.1102
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6652
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9372
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.2076
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.30636722875777556,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.7944
+      },
+      {
+       "F_k": 0.32091102265545496,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8904
+      },
+      {
+       "F_k": 0.30912886290876335,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.8155
+      },
+      {
+       "F_k": 0.3031377452759895,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.7676
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.2545921086461867,
+       0.301522547328829
+      ],
+      "mean": 0.27822658984271337,
+      "median": 0.27806320814102603,
+      "n": 10000,
+      "range": [
+       0.16020137693724948,
+       0.41562336055584914
+      ],
+      "sd": 0.03485599765899163
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1 | native-0.5": {
+    "D": 0.21455308994927147,
+    "F": 0.2882320951969479,
+    "F_minus_D": 0.07367900524767645,
+    "T": 0.3205871576402688,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.10603406769099732,
+    "T_minus_F": 0.03235506244332087,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.15818688724613783,
+      0.26759534474870444
+     ],
+     "F": [
+      0.1851091791193617,
+      0.3854495872295694
+     ],
+     "F-D": [
+      -0.03575665443364163,
+      0.18903522963110136
+     ],
+     "T": [
+      0.21422789382471358,
+      0.42259481139723826
+     ],
+     "T-D": [
+      -0.010098009361276014,
+      0.22591849603368566
+     ],
+     "T-F": [
+      0.0035311206708178804,
+      0.06533612543562013
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.17693490573208004,
+      "D_pooled_k": 0.4033106230133363,
+      "F_k": 0.27252432316463737,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.22362378649351305,
+      "D_pooled_k": 0.4094901817612851,
+      "F_k": 0.3075194400587369,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.295301251942962,
+      "D_pooled_k": 0.5548690659264666,
+      "F_k": 0.2915936689736815,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.16235241562853076,
+      "D_pooled_k": 0.34179149622141136,
+      "F_k": 0.2812909485907359,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.2207
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.5649
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9453
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.1369
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.27252432316463737,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.8523
+      },
+      {
+       "F_k": 0.3075194400587369,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.9784
+      },
+      {
+       "F_k": 0.2915936689736815,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.943
+      },
+      {
+       "F_k": 0.2812909485907359,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.9047
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.21251820510729297,
+       0.25965637179617923
+      ],
+      "mean": 0.23615102487329437,
+      "median": 0.23587334985774805,
+      "n": 10000,
+      "range": [
+       0.11733278354001411,
+       0.36244792343964954
+      ],
+      "sd": 0.0347171853570191
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_L | S-own": {
+    "D": 0.2425259846005333,
+    "F": 0.3006713091391075,
+    "F_minus_D": 0.05814532453857421,
+    "T": 0.306358319233913,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.0638323346333797,
+    "T_minus_F": 0.005687010094805489,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.1739577855163384,
+      0.31561978928895484
+     ],
+     "F": [
+      0.2171725436828471,
+      0.39244386110754403
+     ],
+     "F-D": [
+      -0.05278431533268803,
+      0.17455434234599343
+     ],
+     "T": [
+      0.2200090333586483,
+      0.4037814961111895
+     ],
+     "T-D": [
+      -0.05131187130365395,
+      0.1867208210809223
+     ],
+     "T-F": [
+      -0.018329082122711553,
+      0.031313596154058584
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.20919172035394,
+      "D_pooled_k": 0.38069822555911814,
+      "F_k": 0.287599682470677,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.27586024884712657,
+      "D_pooled_k": 0.41038084378563283,
+      "F_k": 0.3137429358075379,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.1946
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8057
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_L | native-0.5": {
+    "D": 0.20934039059698412,
+    "F": 0.26989149183349825,
+    "F_minus_D": 0.06055110123651414,
+    "T": 0.2781613047111016,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.0688209141141175,
+    "T_minus_F": 0.008269812877603366,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 5.551115123125783e-17,
+    "intervals": {
+     "D": [
+      0.1423494522388789,
+      0.28296292646669663
+     ],
+     "F": [
+      0.17861457183632784,
+      0.3704948821135028
+     ],
+     "F-D": [
+      -0.055684426618731464,
+      0.18318599259105145
+     ],
+     "T": [
+      0.18306050650065828,
+      0.3841045505089878
+     ],
+     "T-D": [
+      -0.0510804001868992,
+      0.19477430461696196
+     ],
+     "T-F": [
+      -0.021300469186659038,
+      0.03886364869660628
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.1825566993805457,
+      "D_pooled_k": 0.4315712507884942,
+      "F_k": 0.25689214570286906,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.23612408181342256,
+      "D_pooled_k": 0.42255788650679577,
+      "F_k": 0.2828908379641275,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.2466
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7561
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_bigspec | S-own": {
+    "D": 0.2596174864419484,
+    "F": 0.31935908031246873,
+    "F_minus_D": 0.05974159387052036,
+    "T": 0.3050783762422429,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.0454608898002945,
+    "T_minus_F": -0.014280704070225858,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.19580843662893543,
+      0.3277393991897087
+     ],
+     "F": [
+      0.2315482444020374,
+      0.41378363170268706
+     ],
+     "F-D": [
+      -0.04905394534342025,
+      0.17907227833032097
+     ],
+     "T": [
+      0.2137445716054687,
+      0.40845921255998513
+     ],
+     "T-D": [
+      -0.06940598046643082,
+      0.16672466705748215
+     ],
+     "T-F": [
+      -0.041692937458206965,
+      0.011736482748690788
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.21329515564521903,
+      "D_pooled_k": 0.38003438684537205,
+      "F_k": 0.308167049582835,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.30593981723867775,
+      "D_pooled_k": 0.4129532497149373,
+      "F_k": 0.3305511110421025,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.0951
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.9043
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_bigspec | native-0.5": {
+    "D": 0.19265854667427768,
+    "F": 0.2820177049401606,
+    "F_minus_D": 0.08935915826588292,
+    "T": 0.3087265486147854,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.1160680019405077,
+    "T_minus_F": 0.026708843674624783,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 5.551115123125783e-17,
+    "intervals": {
+     "D": [
+      0.12846103913766432,
+      0.26173402709325055
+     ],
+     "F": [
+      0.1877132166635564,
+      0.3898094613307413
+     ],
+     "F-D": [
+      -0.02591032357695502,
+      0.21586987557436244
+     ],
+     "T": [
+      0.20537592463870105,
+      0.42171560505978434
+     ],
+     "T-D": [
+      -0.0068608236617365235,
+      0.2415442051773704
+     ],
+     "T-F": [
+      -0.017226275400652573,
+      0.07683658795584246
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.1703318734528851,
+      "D_pooled_k": 0.414328701502949,
+      "F_k": 0.28710326824068944,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.21498521989567027,
+      "D_pooled_k": 0.3986114281717192,
+      "F_k": 0.27693214163963187,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.2762
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7298
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_histeq | S-own": {
+    "D": 0.25822150638642566,
+    "F": 0.3080467891204241,
+    "F_minus_D": 0.049825282733998444,
+    "T": 0.30542542392511524,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.04720391753868958,
+    "T_minus_F": -0.002621365195308867,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.19215460696846026,
+      0.3277645351067586
+     ],
+     "F": [
+      0.22294579793960773,
+      0.3982282194485161
+     ],
+     "F-D": [
+      -0.057034111318105346,
+      0.16625179750425728
+     ],
+     "T": [
+      0.21135596056923303,
+      0.40585141850949474
+     ],
+     "T-D": [
+      -0.06668138421011276,
+      0.1678188503031835
+     ],
+     "T-F": [
+      -0.02932458159656833,
+      0.025208301904490128
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.21801504626634283,
+      "D_pooled_k": 0.38558407849228954,
+      "F_k": 0.3119313022424678,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2984279665065085,
+      "D_pooled_k": 0.4115119726339795,
+      "F_k": 0.30416227599838036,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.129
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8645
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_histeq | native-0.5": {
+    "D": 0.21298929648523068,
+    "F": 0.29598848293386193,
+    "F_minus_D": 0.08299918644863125,
+    "T": 0.2960134128055911,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.08302411632036044,
+    "T_minus_F": 2.4929871729195696e-05,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 2.7755575615628914e-17,
+    "intervals": {
+     "D": [
+      0.1421275841012697,
+      0.28870587961188393
+     ],
+     "F": [
+      0.20524290946734838,
+      0.39277787140287374
+     ],
+     "F-D": [
+      -0.03595792898107226,
+      0.2039426438960663
+     ],
+     "T": [
+      0.196861941016917,
+      0.40220157233377607
+     ],
+     "T-D": [
+      -0.03950709062884445,
+      0.21199088922350143
+     ],
+     "T-F": [
+      -0.02918289578962009,
+      0.025120779684341753
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.19005055560331124,
+      "D_pooled_k": 0.4137647258772911,
+      "F_k": 0.28085031321330084,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.23592803736715012,
+      "D_pooled_k": 0.43999087278717414,
+      "F_k": 0.31112665265442313,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.2807
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7204
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_multiwin | S-own": {
+    "D": 0.24475141504046521,
+    "F": 0.3040345988799677,
+    "F_minus_D": 0.059283183839502485,
+    "T": 0.32286201912257995,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.07811060408211473,
+    "T_minus_F": 0.018827420242612247,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.1769021641690369,
+      0.3160234660072407
+     ],
+     "F": [
+      0.21808588694838882,
+      0.4015226671665042
+     ],
+     "F-D": [
+      -0.0507405919866161,
+      0.17956345472557617
+     ],
+     "T": [
+      0.2407683151065603,
+      0.4129642959273117
+     ],
+     "T-D": [
+      -0.03130569731385451,
+      0.19676872534944728
+     ],
+     "T-F": [
+      -0.004416969855505852,
+      0.04413641132939399
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.2124654412468705,
+      "D_pooled_k": 0.3870179701139811,
+      "F_k": 0.2932634422166196,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.27703738883405993,
+      "D_pooled_k": 0.4102896237172178,
+      "F_k": 0.3148057555433158,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.198
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8034
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_multiwin | native-0.5": {
+    "D": 0.2139006134329632,
+    "F": 0.27013757479944916,
+    "F_minus_D": 0.056236961366485955,
+    "T": 0.29281242518329337,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.07891181175033016,
+    "T_minus_F": 0.022674850383844203,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.14573976446325107,
+      0.2853183312368731
+     ],
+     "F": [
+      0.18196632537016105,
+      0.3764806853744259
+     ],
+     "F-D": [
+      -0.05863827202750875,
+      0.1807324907924033
+     ],
+     "T": [
+      0.19991525803967755,
+      0.39617949662093394
+     ],
+     "T-D": [
+      -0.04163506385672438,
+      0.20251333313514094
+     ],
+     "T-F": [
+      -0.018153734645277884,
+      0.06306566736077786
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.19594899375666977,
+      "D_pooled_k": 0.43550518158667534,
+      "F_k": 0.26660630430937254,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.23185223310925665,
+      "D_pooled_k": 0.4330821182513691,
+      "F_k": 0.27366884528952573,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.3278
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6813
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_occdist | S-own": {
+    "D": 0.23416881213791949,
+    "F": 0.30604925059603166,
+    "F_minus_D": 0.07188043845811218,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.16329802637789537,
+      0.3091949863172855
+     ],
+     "F": [
+      0.22195701878354887,
+      0.40164645433675067
+     ],
+     "F-D": [
+      -0.04267885764245624,
+      0.19158151903585438
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.20898590727226313,
+      "D_pooled_k": 0.38343324105975213,
+      "F_k": 0.28668507673933574,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.25935171700357584,
+      "D_pooled_k": 0.4064401368301026,
+      "F_k": 0.3254134244527276,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.2601
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7432
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_occdist | native-0.5": {
+    "D": 0.2093761021443401,
+    "F": 0.28091834348972394,
+    "F_minus_D": 0.07154224134538384,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 40,
+    "folds": [
+     0,
+     1
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.14171348322381308,
+      0.2818872242425911
+     ],
+     "F": [
+      0.19007189780374584,
+      0.38525313607974204
+     ],
+     "F-D": [
+      -0.04781244931802819,
+      0.19763176673115948
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.19673365930587838,
+      "D_pooled_k": 0.4043083402830099,
+      "F_k": 0.257453259551949,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.22201854498280182,
+      "D_pooled_k": 0.4343494177406577,
+      "F_k": 0.3043834274274989,
+      "fold": 1,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.3814
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6254
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_pnorm_v2 | S-own": {
+    "D": 0.27311098931184813,
+    "F": 0.3027857246679191,
+    "F_minus_D": 0.029674735356070958,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.22100119088475323,
+      0.32321639759324
+     ],
+     "F": [
+      0.20476421982088247,
+      0.39357939587774454
+     ],
+     "F-D": [
+      -0.0773174667353639,
+      0.13906723095395215
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.2512507141981661,
+      "D_pooled_k": 0.3951433559702335,
+      "F_k": 0.3131842634073839,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.29080860426150906,
+      "D_pooled_k": 0.41291676168757124,
+      "F_k": 0.302318693182952,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.3300543439075124,
+      "D_pooled_k": 0.5009822556838093,
+      "F_k": 0.29946370514154935,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.220330294880205,
+      "D_pooled_k": 0.3748115986117065,
+      "F_k": 0.2961762369397911,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.3141
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6326
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.8864
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.128
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.3131842634073839,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.7298
+      },
+      {
+       "F_k": 0.302318693182952,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6079
+      },
+      {
+       "F_k": 0.29946370514154935,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.5765
+      },
+      {
+       "F_k": 0.2961762369397911,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.5363
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.2702893860037252,
+       0.31564913448299636
+      ],
+      "mean": 0.29310803124706075,
+      "median": 0.2932049832347118,
+      "n": 10000,
+      "range": [
+       0.17301074842045192,
+       0.4273262525592997
+      ],
+      "sd": 0.03362464111586368
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1_pnorm_v2 | native-0.5": {
+    "D": 0.20242647111411904,
+    "F": 0.27845795600646556,
+    "F_minus_D": 0.07603148489234651,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 99,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.15855200052803714,
+      0.24829715648515127
+     ],
+     "F": [
+      0.1842776152365616,
+      0.38065137444593394
+     ],
+     "F-D": [
+      -0.02744004879308886,
+      0.19110660466642929
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.2344187955194021,
+      "D_pooled_k": 0.4590188050601406,
+      "F_k": 0.28219525798105105,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.22250791951729215,
+      "D_pooled_k": 0.437267630629405,
+      "F_k": 0.2783507027985989,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2662943293283756,
+      "D_pooled_k": 0.5312257290459229,
+      "F_k": 0.2852464114749614,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.15227514267833564,
+      "D_pooled_k": 0.3977291198674032,
+      "F_k": 0.2736928658595281,
+      "fold": 3,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.13663616852718966,
+      "D_pooled_k": 0.2781056134370739,
+      "F_k": 0.2728045419181882,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.7499
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6602
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9023
+      },
+      {
+       "fold": 3,
+       "share_of_subsets_at_or_below": 0.143
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.078
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.28219525798105105,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.905
+      },
+      {
+       "F_k": 0.2783507027985989,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8855
+      },
+      {
+       "F_k": 0.2852464114749614,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9194
+      },
+      {
+       "F_k": 0.2736928658595281,
+       "fold": 3,
+       "share_of_subsets_at_or_below": 0.8598
+      },
+      {
+       "F_k": 0.2728045419181882,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.8536
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.21359298994245032,
+       0.25961155580693596
+      ],
+      "mean": 0.23681664557596674,
+      "median": 0.2362490702532787,
+      "n": 10000,
+      "range": [
+       0.11351532108149319,
+       0.3722046976075004
+      ],
+      "sd": 0.03403717774945585
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1b | S-own": {
+    "D": 0.21221878741813266,
+    "F": 0.28712131779200617,
+    "F_minus_D": 0.07490253037387351,
+    "T": 0.3235571131641791,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.11133832574604646,
+    "T_minus_F": 0.03643579537217295,
+    "development_patients": 20,
+    "folds": [
+     0
+    ],
+    "identity_max_abs_error_over_resamples": 5.551115123125783e-17,
+    "intervals": {
+     "D": [
+      0.11875837859045008,
+      0.3183808209336902
+     ],
+     "F": [
+      0.18690611094450404,
+      0.39081191820837147
+     ],
+     "F-D": [
+      -0.07156695090994379,
+      0.21265504122101472
+     ],
+     "T": [
+      0.22640025975895867,
+      0.4231441916505173
+     ],
+     "T-D": [
+      -0.029627927430178433,
+      0.24599849775844526
+     ],
+     "T-F": [
+      0.0012739990603485645,
+      0.0738353789032309
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.21221878741813266,
+      "D_pooled_k": 0.38368549977097566,
+      "F_k": 0.28712131779200617,
+      "fold": 0,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.9945
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "A1b | native-0.5": {
+    "D": 0.18490568146419203,
+    "F": 0.24746926729214683,
+    "F_minus_D": 0.06256358582795479,
+    "T": 0.307200458912392,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.12229477744819997,
+    "T_minus_F": 0.05973119162024518,
+    "development_patients": 20,
+    "folds": [
+     0
+    ],
+    "identity_max_abs_error_over_resamples": 5.551115123125783e-17,
+    "intervals": {
+     "D": [
+      0.0911051951768299,
+      0.2903611194636703
+     ],
+     "F": [
+      0.144274784528679,
+      0.3601499670427999
+     ],
+     "F-D": [
+      -0.08929752244314584,
+      0.20616726256876539
+     ],
+     "T": [
+      0.20250264020379366,
+      0.4146334652848435
+     ],
+     "T-D": [
+      -0.02592671445465844,
+      0.2607763077735624
+     ],
+     "T-F": [
+      0.024931289185739273,
+      0.10104289532332025
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.18490568146419203,
+      "D_pooled_k": 0.4055148159609857,
+      "F_k": 0.24746926729214683,
+      "fold": 0,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.6308
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "E6 | S-own": {
+    "D": 0.2368206376745662,
+    "F": 0.32477705898060955,
+    "F_minus_D": 0.08795642130604334,
+    "T": 0.33786027573169375,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.10103963805712754,
+    "T_minus_F": 0.013083216751084203,
+    "development_patients": 20,
+    "folds": [
+     0
+    ],
+    "identity_max_abs_error_over_resamples": 5.551115123125783e-17,
+    "intervals": {
+     "D": [
+      0.14416919207044687,
+      0.34022911950673607
+     ],
+     "F": [
+      0.2263690724910093,
+      0.4228576529269986
+     ],
+     "F-D": [
+      -0.05001891702005539,
+      0.21749486964691492
+     ],
+     "T": [
+      0.2398595849645024,
+      0.43826937659755977
+     ],
+     "T-D": [
+      -0.039332084325711496,
+      0.2339381662981057
+     ],
+     "T-F": [
+      -0.011263972785247513,
+      0.03907927392209455
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.2368206376745662,
+      "D_pooled_k": 0.39846254953896404,
+      "F_k": 0.32477705898060955,
+      "fold": 0,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.8767
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "E6 | native-0.5": {
+    "D": 0.1840259217919972,
+    "F": 0.2697232186677928,
+    "F_minus_D": 0.08569729687579561,
+    "T": 0.31671852676379886,
+    "T_definition": "the recorded final model's native output",
+    "T_minus_D": 0.13269260497180166,
+    "T_minus_F": 0.04699530809600605,
+    "development_patients": 20,
+    "folds": [
+     0
+    ],
+    "identity_max_abs_error_over_resamples": 5.551115123125783e-17,
+    "intervals": {
+     "D": [
+      0.08932733341632675,
+      0.29409196838310275
+     ],
+     "F": [
+      0.1626895848341433,
+      0.38443637689136767
+     ],
+     "F-D": [
+      -0.0635681596758298,
+      0.23018530531794285
+     ],
+     "T": [
+      0.20890538042991968,
+      0.42690735426616905
+     ],
+     "T-D": [
+      -0.016870582869300405,
+      0.27744720613307305
+     ],
+     "T-F": [
+      0.008039392429059582,
+      0.09628494739958025
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.1840259217919972,
+      "D_pooled_k": 0.4282989643363759,
+      "F_k": 0.2697232186677928,
+      "fold": 0,
+      "n_dev": 20
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.7591
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": "infeasible: a development size group is smaller than the test's count",
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "mean(tree, A1) | S-own": {
+    "D": 0.26445017503331436,
+    "F": 0.30775231085199484,
+    "F_minus_D": 0.043302135818680476,
+    "T": 0.3264922865524372,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.06204211151912287,
+    "T_minus_F": 0.01873997570044239,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.21035646777904696,
+      0.3167867406981897
+     ],
+     "F": [
+      0.20677515112963066,
+      0.40315450472981845
+     ],
+     "F-D": [
+      -0.06426462685917408,
+      0.15917219719066578
+     ],
+     "T": [
+      0.22404891911913596,
+      0.4269878260916987
+     ],
+     "T-D": [
+      -0.04941414409412666,
+      0.1792445471645794
+     ],
+     "T-F": [
+      -0.002224190203851703,
+      0.04296383475395287
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.21592085038463335,
+      "D_pooled_k": 0.38513266816694214,
+      "F_k": 0.2949160188613122,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2827421227415535,
+      "D_pooled_k": 0.4197582668187001,
+      "F_k": 0.32160011080119283,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.3359621865085211,
+      "D_pooled_k": 0.5169107262320672,
+      "F_k": 0.31258253669388014,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2231755404985493,
+      "D_pooled_k": 0.38155947952820146,
+      "F_k": 0.3019105770515942,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.1532
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.6392
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9296
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.1929
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.2949160188613122,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.6038
+      },
+      {
+       "F_k": 0.32160011080119283,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8536
+      },
+      {
+       "F_k": 0.31258253669388014,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.7862
+      },
+      {
+       "F_k": 0.3019105770515942,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.6806
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.2632484842759893,
+       0.3088004997530613
+      ],
+      "mean": 0.28624078242802,
+      "median": 0.28597341705678037,
+      "n": 10000,
+      "range": [
+       0.17244808061254815,
+       0.4317893115120547
+      ],
+      "sd": 0.03364414794270539
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "mean(tree_TD, A1) | S-own": {
+    "D": 0.2710393218534655,
+    "F": 0.32394805042243696,
+    "F_minus_D": 0.05290872856897144,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.21748582758568122,
+      0.32366292380504147
+     ],
+     "F": [
+      0.2259750353765859,
+      0.4152209129041087
+     ],
+     "F-D": [
+      -0.05229564574688298,
+      0.16705353400931905
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.21930472934260656,
+      "D_pooled_k": 0.3878145765704764,
+      "F_k": 0.31567102187257506,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2989505765039092,
+      "D_pooled_k": 0.4315621436716078,
+      "F_k": 0.3384030143134767,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.3429966091497668,
+      "D_pooled_k": 0.5195654713234436,
+      "F_k": 0.321808893130814,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2229053724175794,
+      "D_pooled_k": 0.38507169623473775,
+      "F_k": 0.3199092723728825,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.1374
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7106
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9311
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.1546
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.31567102187257506,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.7541
+      },
+      {
+       "F_k": 0.3384030143134767,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.9122
+      },
+      {
+       "F_k": 0.321808893130814,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.8104
+      },
+      {
+       "F_k": 0.3199092723728825,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.794
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.2694904148903511,
+       0.3152399253553525
+      ],
+      "mean": 0.2925120141365564,
+      "median": 0.29233388847404596,
+      "n": 10000,
+      "range": [
+       0.17892668546852353,
+       0.4421331571973252
+      ],
+      "sd": 0.03388332655066844
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "tree | S-own": {
+    "D": 0.21404765386531902,
+    "F": 0.22695346126950208,
+    "F_minus_D": 0.012905807404183067,
+    "T": 0.2310426489800881,
+    "T_definition": "the recorded final model at the final amount S (F3)",
+    "T_minus_D": 0.016994995114769096,
+    "T_minus_F": 0.004089187710586029,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.16744327884368035,
+      0.26142014999929913
+     ],
+     "F": [
+      0.14299270888931823,
+      0.3148775907918708
+     ],
+     "F-D": [
+      -0.08017368463643373,
+      0.11189253508925791
+     ],
+     "T": [
+      0.14562944921987744,
+      0.3201642001774538
+     ],
+     "T-D": [
+      -0.07819192520009237,
+      0.11707065385671156
+     ],
+     "T-F": [
+      -0.0034332496863280606,
+      0.01270661126050003
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.16697549054716654,
+      "D_pooled_k": 0.34123965241404947,
+      "F_k": 0.2270441156212704,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.21886607812598916,
+      "D_pooled_k": 0.3612497149372862,
+      "F_k": 0.23137821767814468,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2764665902339258,
+      "D_pooled_k": 0.46912531458729334,
+      "F_k": 0.22222823544052378,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.1938824565541947,
+      "D_pooled_k": 0.3514152574012362,
+      "F_k": 0.22716327633806954,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.1279
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.5368
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.9297
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.313
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.2270441156212704,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.3744
+      },
+      {
+       "F_k": 0.23137821767814468,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.4373
+      },
+      {
+       "F_k": 0.22222823544052378,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.3151
+      },
+      {
+       "F_k": 0.22716327633806954,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.3755
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.21689685636560596,
+       0.2537801225172002
+      ],
+      "mean": 0.2357081130975046,
+      "median": 0.23569700895392598,
+      "n": 10000,
+      "range": [
+       0.13097469812228577,
+       0.33340121054944477
+      ],
+      "sd": 0.027127987027265814
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   },
+   "tree_TD | S-own": {
+    "D": 0.2294686265000286,
+    "F": 0.2739747589021781,
+    "F_minus_D": 0.044506132402149484,
+    "T": null,
+    "T_definition": "no final model for this row",
+    "T_minus_D": null,
+    "T_minus_F": null,
+    "development_patients": 79,
+    "folds": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "identity_max_abs_error_over_resamples": 0.0,
+    "intervals": {
+     "D": [
+      0.1822987931950817,
+      0.2781381607483463
+     ],
+     "F": [
+      0.18892820685192532,
+      0.36023770912070524
+     ],
+     "F-D": [
+      -0.0495749058874854,
+      0.14606521340484235
+     ]
+    },
+    "per_fold": [
+     {
+      "D_k": 0.17789026803114244,
+      "D_pooled_k": 0.3501749215010721,
+      "F_k": 0.27913459529491824,
+      "fold": 0,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.2603675277276364,
+      "D_pooled_k": 0.3910057012542759,
+      "F_k": 0.2824769402045378,
+      "fold": 1,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.27663116450440334,
+      "D_pooled_k": 0.4721941999129244,
+      "F_k": 0.2620088504913431,
+      "fold": 2,
+      "n_dev": 20
+     },
+     {
+      "D_k": 0.20298554573693228,
+      "D_pooled_k": 0.3651737441059749,
+      "F_k": 0.2722786496179134,
+      "fold": 4,
+      "n_dev": 19
+     }
+    ],
+    "reference_subsets": {
+     "D_k_vs_random_subsets_of_the_same_size": [
+      {
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.115
+      },
+      {
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.7519
+      },
+      {
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.8575
+      },
+      {
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.2682
+      }
+     ],
+     "F_k_vs_size_matched_25_patient_subsets": [
+      {
+       "F_k": 0.27913459529491824,
+       "fold": 0,
+       "share_of_subsets_at_or_below": 0.8376
+      },
+      {
+       "F_k": 0.2824769402045378,
+       "fold": 1,
+       "share_of_subsets_at_or_below": 0.8644
+      },
+      {
+       "F_k": 0.2620088504913431,
+       "fold": 2,
+       "share_of_subsets_at_or_below": 0.649
+      },
+      {
+       "F_k": 0.2722786496179134,
+       "fold": 4,
+       "share_of_subsets_at_or_below": 0.7696
+      }
+     ],
+     "development_matched_subsets": {
+      "iqr": [
+       0.23090286753215913,
+       0.2703069057763513
+      ],
+      "mean": 0.2507990706243214,
+      "median": 0.25066624731966114,
+      "n": 10000,
+      "range": [
+       0.13838714680727235,
+       0.3728229493911684
+      ],
+      "sd": 0.028906858361185086
+     },
+     "test_size_group_counts": {
+      "5 to 50 ml": 13,
+      "50 ml or more": 7,
+      "under 5 ml": 5
+     }
+    },
+    "weighting": "D and F: mean of the fold means (folds weighted equally); T: the 25 test patients"
+   }
+  },
+  "weighting": "D and F are means of fold means (folds weighted equally); the bootstrap resamples development patients within folds"
+ },
+ "dependence_note": "fold fits overlap in training data, and several models scoring the same 25 patients are not independent patients: spreads are described, not tested",
+ "development_tables": {
+  "gates": {
+   "S_own_valid": true,
+   "amount_rule": {
+    "different": 0,
+    "rule": "S_k = round(0.5 x A1 probability summed over the whole 2 mm grid + 0.5 x tree scores summed over the tissue mask), identical on test",
+    "same": 99
+   },
+   "excluded_arm_folds": [],
+   "fold_tables": {
+    "A0_ct_maps fold 0": "reproduced",
+    "A0_ct_maps fold 1": "reproduced",
+    "A0_ct_maps fold 2": "reproduced",
+    "A0_ct_maps fold 3": "reproduced",
+    "A0_ct_maps fold 4": "reproduced",
+    "A1 fold 0": "reproduced",
+    "A1 fold 1": "reproduced",
+    "A1 fold 2": "reproduced",
+    "A1 fold 3": "reproduced",
+    "A1 fold 4": "reproduced",
+    "A1_L fold 0": "reproduced",
+    "A1_L fold 1": "reproduced",
+    "A1_bigspec fold 0": "reproduced",
+    "A1_bigspec fold 1": "reproduced",
+    "A1_histeq fold 0": "reproduced",
+    "A1_histeq fold 1": "reproduced",
+    "A1_multiwin fold 0": "reproduced",
+    "A1_multiwin fold 1": "reproduced",
+    "A1_occdist fold 0": "reproduced",
+    "A1_occdist fold 1": "reproduced",
+    "A1_pnorm_v2 fold 0": "reproduced",
+    "A1_pnorm_v2 fold 1": "reproduced",
+    "A1_pnorm_v2 fold 2": "reproduced",
+    "A1_pnorm_v2 fold 3": "reproduced",
+    "A1_pnorm_v2 fold 4": "reproduced",
+    "A1b fold 0": "reproduced",
+    "A1b fold 1": "reproduced"
+   },
+   "load_failures": {},
+   "rehearsal": {
+    "A1": "reproduced exactly (40 patients)",
+    "A1_L": "reproduced exactly (40 patients)",
+    "A1_bigspec": "reproduced exactly (40 patients)",
+    "A1_histeq": "reproduced exactly (40 patients)",
+    "A1_multiwin": "reproduced exactly (40 patients)",
+    "A1b": "reproduced exactly (40 patients)",
+    "E6": "reproduced exactly (40 patients)",
+    "mean(tree, A1)": "reproduced exactly (40 patients)",
+    "tree": "reproduced exactly (40 patients)"
+   },
+   "td_folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "td_source": {
+    "0": {
+     "file_sha256": "6bbcd620e36cd83e348ce42c6f0d6c73cf965d9bf11b8ee23be2de930753f03a",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "1": {
+     "file_sha256": "9de14126b184893c72595a69257da144b4776786392e85a094e1820a7fe40da6",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "2": {
+     "file_sha256": "19f462ef28424356c518943d26e83d9fb83e1e88cf1e3da1fee59cd24eba8e8f",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "3": {
+     "file_sha256": "7135f66816de844f98cc0abb0ec26da92d96a223e443b2f6c2a63d3a8505aaad",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "4": {
+     "file_sha256": "6916b8a6bd7e29d69ee66aaf1113129e38f25d25be16c2ba3f9991a8974b5db3",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    }
+   }
+  },
+  "source": "reused from notebook 1 (fold-transfer-PRIVATE/cpu/20261028-051029), same module and inventory"
+ },
+ "excluded": [
+  {
+   "item": "A1 fold 3",
+   "kind": "fold model",
+   "reason": "networks: the fold model passes the compatibility gate before any test patient: D072: p99.9 1.52e-07, mean 1.56e-08, Dice 1.000/1.000; D001: p99.9 1.75e-06, mean 1.21e-07, Dice 1.000/1.000; D008: p99.9 0.000253, mean 1.6e-06, Dice 1.000/1.000"
+  },
+  {
+   "item": "A1b fold 1",
+   "kind": "fold model",
+   "reason": "networks: the fold model passes the compatibility gate before any test patient: D060: p99.9 4.94e-07, mean 1.11e-08, Dice 1.000/0.999; D067: p99.9 0.000137, mean 5.04e-07, Dice 1.000/1.000; D003: p99.9 0.000318, mean 1.68e-06, Dice 1.000/1.000"
+  }
+ ],
+ "finished_utc": "2026-10-28T11:02:54.278393+00:00",
+ "five_fold_average": {},
+ "inventory": {
+  "arms": {
+   "A0_ct_maps": {
+    "folder": "sprint12-nnunet-r8-PRIVATE/A0_ct_maps",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test",
+     "2": "verified on test",
+     "3": "verified on test",
+     "4": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1": {
+    "folder": "sprint12-nnunet-r8-PRIVATE/A1_ct_maps_cta",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test",
+     "2": "verified on test",
+     "3": "excluded (see 'excluded')",
+     "4": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "the screen A1_repeat preparation, with Sprint 12 A1's channels and windows (field by field)",
+    "status": "ok"
+   },
+   "A1_L": {
+    "folder": "sprint13b-screen-PRIVATE/A1_L",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1_bigspec": {
+    "folder": "sprint13b-screen-PRIVATE/A1_bigspec",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1_histeq": {
+    "folder": "sprint13b-screen-PRIVATE/A1_histeq",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1_multiwin": {
+    "folder": "sprint13b-screen-PRIVATE/A1_multiwin",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1_occdist": {
+    "folder": "sprint13b-screen-PRIVATE/A1_occdist",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1_pnorm_v2": {
+    "folder": "sprint12-nnunet-r8-PRIVATE/A1_pnorm_v2",
+    "folds": {
+     "0": "verified on test",
+     "1": "verified on test",
+     "2": "verified on test",
+     "3": "verified on test",
+     "4": "verified on test"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   },
+   "A1_pnormct": {
+    "folder": "sprint13b-screen-PRIVATE/A1_pnormct",
+    "folds": {},
+    "reason": "no model_bundle folder",
+    "recipe_check": null,
+    "status": "not on Drive"
+   },
+   "A1_zscore": {
+    "folder": "sprint13b-screen-PRIVATE/A1_zscore",
+    "folds": {},
+    "reason": "no model_bundle folder",
+    "recipe_check": null,
+    "status": "not on Drive"
+   },
+   "A1b": {
+    "folder": "sprint13b-screen-PRIVATE/A1_repeat",
+    "folds": {
+     "0": "verified on test",
+     "1": "excluded (see 'excluded')"
+    },
+    "reason": "",
+    "recipe_check": "run identity reproduced exactly",
+    "status": "ok"
+   }
+  },
+  "other_folders": [
+   {
+    "folder": "sprint12-nnunet-r8-PRIVATE/C_mri_ceiling",
+    "reason": "needs follow-up MRI inputs (DWI, ADC); the test patients' follow-up MRI is not on Drive (if it ever ran: 'follow-up MRI reference')",
+    "status": "excluded"
+   }
+  ]
+ },
+ "limits": [
+  "25 test patients for segmentation; about 20 per development fold",
+  "post hoc on already-examined test patients: descriptive, no re-estimate of performance",
+  "T - F bundles training size, retraining, software and amount",
+  "E6 transfer rests on two folds",
+  "nothing is promoted or recommended from these results"
+ ],
+ "network_gates": {
+  "A0_ct_maps fold 0": {
+   "checkpoint_sha256_loaded": "6f79d3e51f03cee4cc50c5e07822e7626be9f68c79feed154befbe2194f6717e",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "722",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 538,
+     "max_abs_diff": 0.001586824655532837,
+     "mean_abs_diff": 7.301952820171209e-09,
+     "mean_abs_diff_in_foreground": 0.0003875548136420548,
+     "native_dice": 1.0,
+     "p999_abs_diff": 5.824549589306116e-07,
+     "p999_abs_diff_in_foreground": 0.0010510921711102128,
+     "passed": true,
+     "patient": "D083",
+     "saved_voxels": 11,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 2570,
+     "max_abs_diff": 0.0015028119087219238,
+     "mean_abs_diff": 2.1375240066845436e-07,
+     "mean_abs_diff_in_foreground": 0.00010652767377905548,
+     "native_dice": 1.0,
+     "p999_abs_diff": 4.233419895172119e-05,
+     "p999_abs_diff_in_foreground": 0.0009115302236750722,
+     "passed": true,
+     "patient": "D005",
+     "saved_voxels": 9714,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0017890632152557373,
+     "mean_abs_diff": 2.3558022803626955e-06,
+     "mean_abs_diff_in_foreground": 4.292267840355635e-05,
+     "native_dice": 0.9999607314656981,
+     "p999_abs_diff": 0.0002893209457397461,
+     "p999_abs_diff_in_foreground": 0.0005678832530975342,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 560245,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A0_ct_maps fold 1": {
+   "checkpoint_sha256_loaded": "b00f5f1f51e992e163fe80c1b6be614559c82138e45e5c521d8b57f58e095364",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "722",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 605,
+     "max_abs_diff": 0.0011763721704483032,
+     "mean_abs_diff": 2.454590841693971e-08,
+     "mean_abs_diff_in_foreground": 0.0006729960441589355,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.4915501601062715e-07,
+     "p999_abs_diff_in_foreground": 0.0008028082083910704,
+     "passed": true,
+     "patient": "D089",
+     "saved_voxels": 8,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1864,
+     "max_abs_diff": 0.0019925832748413086,
+     "mean_abs_diff": 3.650895905593643e-07,
+     "mean_abs_diff_in_foreground": 0.00017149062477983534,
+     "native_dice": 0.9996191201675871,
+     "p999_abs_diff": 9.132921695709229e-05,
+     "p999_abs_diff_in_foreground": 0.0014731287956237793,
+     "passed": true,
+     "patient": "D023",
+     "saved_voxels": 15754,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0012141764163970947,
+     "mean_abs_diff": 1.5311338756873738e-06,
+     "mean_abs_diff_in_foreground": 5.01361682836432e-05,
+     "native_dice": 0.9999668126174004,
+     "p999_abs_diff": 0.00028514862060546875,
+     "p999_abs_diff_in_foreground": 0.0007647871971130371,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 225991,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A0_ct_maps fold 2": {
+   "checkpoint_sha256_loaded": "e26e1d9566cd8889619ed87e0c44621ba538e42d1b80cf28475a403b5a88fc9e",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "722",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "2",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 1056,
+     "max_abs_diff": 0.0020288825035095215,
+     "mean_abs_diff": 3.229375522550981e-08,
+     "mean_abs_diff_in_foreground": 0.0005726626259274781,
+     "native_dice": 1.0,
+     "p999_abs_diff": 1.256965333595872e-06,
+     "p999_abs_diff_in_foreground": 0.0017184236785396934,
+     "passed": true,
+     "patient": "D035",
+     "saved_voxels": 187,
+     "top_S_dice": 0.9981060606060606
+    },
+    {
+     "S": 2613,
+     "max_abs_diff": 0.0019835233688354492,
+     "mean_abs_diff": 8.411068819214051e-08,
+     "mean_abs_diff_in_foreground": 4.961026206729002e-05,
+     "native_dice": 0.9998865312606376,
+     "p999_abs_diff": 5.12157566845417e-06,
+     "p999_abs_diff_in_foreground": 0.0010640770196914673,
+     "passed": true,
+     "patient": "D019",
+     "saved_voxels": 8814,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 13320,
+     "max_abs_diff": 0.0014081001281738281,
+     "mean_abs_diff": 2.817057747961371e-06,
+     "mean_abs_diff_in_foreground": 6.579928594874218e-05,
+     "native_dice": 0.999933027907519,
+     "p999_abs_diff": 0.0003361701965332031,
+     "p999_abs_diff_in_foreground": 0.000658910721540451,
+     "passed": true,
+     "patient": "D032",
+     "saved_voxels": 403147,
+     "top_S_dice": 0.9999249249249249
+    }
+   ]
+  },
+  "A0_ct_maps fold 3": {
+   "checkpoint_sha256_loaded": "fcfd2d3916e8b51da97bb8d69e8e54a3105dce45f64488ad95a61402250dd33b",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "722",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "3",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 2005,
+     "max_abs_diff": 0.0017196834087371826,
+     "mean_abs_diff": 4.285748644861087e-08,
+     "mean_abs_diff_in_foreground": 0.0005617054412141442,
+     "native_dice": 0.9961389961389961,
+     "p999_abs_diff": 9.305658750236034e-07,
+     "p999_abs_diff_in_foreground": 0.0015639995690435171,
+     "passed": true,
+     "patient": "D085",
+     "saved_voxels": 129,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 2354,
+     "max_abs_diff": 0.0032813549041748047,
+     "mean_abs_diff": 3.0442026854871074e-07,
+     "mean_abs_diff_in_foreground": 0.00017057602235581726,
+     "native_dice": 0.9998662565199946,
+     "p999_abs_diff": 5.7460740208625793e-05,
+     "p999_abs_diff_in_foreground": 0.0017644476611167192,
+     "passed": true,
+     "patient": "D039",
+     "saved_voxels": 11215,
+     "top_S_dice": 0.9995751911639762
+    },
+    {
+     "S": 10748,
+     "max_abs_diff": 0.0018195807933807373,
+     "mean_abs_diff": 1.7654449493420543e-06,
+     "mean_abs_diff_in_foreground": 4.886714305030182e-05,
+     "native_dice": 0.9999548603749324,
+     "p999_abs_diff": 0.00026895850896835327,
+     "p999_abs_diff_in_foreground": 0.0005720853805541992,
+     "passed": true,
+     "patient": "D008",
+     "saved_voxels": 365524,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A0_ct_maps fold 4": {
+   "checkpoint_sha256_loaded": "639ed95fe7f6719f90966a38e5258ed3e2fa1f5cc813d9cb550be92f3937c80c",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "722",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "4",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 594,
+     "max_abs_diff": 0.001757591962814331,
+     "mean_abs_diff": 2.301052148823146e-08,
+     "mean_abs_diff_in_foreground": 0.0003350503684487194,
+     "native_dice": 1.0,
+     "p999_abs_diff": 1.8260107026435435e-07,
+     "p999_abs_diff_in_foreground": 0.0016245658043771982,
+     "passed": true,
+     "patient": "D043",
+     "saved_voxels": 443,
+     "top_S_dice": 0.9983164983164983
+    },
+    {
+     "S": 1433,
+     "max_abs_diff": 0.0028268098831176758,
+     "mean_abs_diff": 8.920216032493045e-08,
+     "mean_abs_diff_in_foreground": 0.00010080866195494309,
+     "native_dice": 0.9998042925174506,
+     "p999_abs_diff": 2.5924528017640114e-06,
+     "p999_abs_diff_in_foreground": 0.0015693921595811844,
+     "passed": true,
+     "patient": "D054",
+     "saved_voxels": 7666,
+     "top_S_dice": 0.9993021632937893
+    },
+    {
+     "S": 9227,
+     "max_abs_diff": 0.002791166305541992,
+     "mean_abs_diff": 1.297306425840361e-06,
+     "mean_abs_diff_in_foreground": 5.933822103543207e-05,
+     "native_dice": 0.9999663746868642,
+     "p999_abs_diff": 0.00025998055934906006,
+     "p999_abs_diff_in_foreground": 0.0006972290575504303,
+     "passed": true,
+     "patient": "D036",
+     "saved_voxels": 178434,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1 fold 0": {
+   "checkpoint_sha256_loaded": "cc7b518ccc01a11da02e45ba871cf9ef0049b6775dbf9f55efea337f329cf99e",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 975,
+     "S_with_new_A1": 975,
+     "max_abs_diff": 0.0016211271286010742,
+     "mean_abs_diff": 4.3430414820022634e-08,
+     "mean_abs_diff_in_foreground": 0.0009558523306623101,
+     "native_dice": 1.0,
+     "p999_abs_diff": 8.4078055806458e-07,
+     "p999_abs_diff_in_foreground": 0.0016035970766097307,
+     "passed": true,
+     "patient": "D090",
+     "saved_voxels": 109,
+     "summed_probability_2mm_new": 12.571820437908173,
+     "summed_probability_2mm_saved": 12.55775111913681,
+     "top_S_dice": 0.9989743589743589
+    },
+    {
+     "S": 718,
+     "S_with_new_A1": 718,
+     "max_abs_diff": 0.002253890037536621,
+     "mean_abs_diff": 5.88697055547982e-08,
+     "mean_abs_diff_in_foreground": 0.0001573933259351179,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.746317815966904e-07,
+     "p999_abs_diff_in_foreground": 0.0016110461438074708,
+     "passed": true,
+     "patient": "D011",
+     "saved_voxels": 2787,
+     "summed_probability_2mm_new": 163.33822923898697,
+     "summed_probability_2mm_saved": 163.33942687511444,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "S_with_new_A1": 22158,
+     "max_abs_diff": 0.000863879919052124,
+     "mean_abs_diff": 2.4333776309504174e-06,
+     "mean_abs_diff_in_foreground": 3.915379420504905e-05,
+     "native_dice": 0.9999663250729328,
+     "p999_abs_diff": 0.0002856254577636719,
+     "p999_abs_diff_in_foreground": 0.00048467516899108887,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 564226,
+     "summed_probability_2mm_new": 23913.58120661974,
+     "summed_probability_2mm_saved": 23914.76081597805,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1 fold 1": {
+   "checkpoint_sha256_loaded": "9fbb83424da0c1f935fccc87134d22d190c3664eb49869bdd47adf1e27399732",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 1158,
+     "S_with_new_A1": 1157,
+     "max_abs_diff": 0.001094818115234375,
+     "mean_abs_diff": 2.3646116176223586e-08,
+     "mean_abs_diff_in_foreground": 0.00033256798633374274,
+     "native_dice": 0.9972222222222222,
+     "p999_abs_diff": 4.536559572443366e-07,
+     "p999_abs_diff_in_foreground": 0.0010722455335780978,
+     "passed": true,
+     "patient": "D060",
+     "saved_voxels": 361,
+     "summed_probability_2mm_new": 17.007245302200317,
+     "summed_probability_2mm_saved": 17.012320339679718,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1588,
+     "S_with_new_A1": 1588,
+     "max_abs_diff": 0.0015294849872589111,
+     "mean_abs_diff": 7.46547854646451e-08,
+     "mean_abs_diff_in_foreground": 5.05722091475036e-05,
+     "native_dice": 0.9999147557752962,
+     "p999_abs_diff": 5.598878487944603e-06,
+     "p999_abs_diff_in_foreground": 0.0009357854723930359,
+     "passed": true,
+     "patient": "D015",
+     "saved_voxels": 11730,
+     "summed_probability_2mm_new": 727.3736580014229,
+     "summed_probability_2mm_saved": 727.3449301123619,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8435,
+     "S_with_new_A1": 8435,
+     "max_abs_diff": 0.0013140439987182617,
+     "mean_abs_diff": 1.7783628436518484e-06,
+     "mean_abs_diff_in_foreground": 6.215841131052002e-05,
+     "native_dice": 0.9999357367778421,
+     "p999_abs_diff": 0.0003154873847961426,
+     "p999_abs_diff_in_foreground": 0.0008138725534081459,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 233408,
+     "summed_probability_2mm_new": 9938.916958808899,
+     "summed_probability_2mm_saved": 9938.520551860332,
+     "top_S_dice": 0.9998814463544754
+    }
+   ]
+  },
+  "A1 fold 2": {
+   "checkpoint_sha256_loaded": "2bc108182f7fad006cbe30ec2b89a566018e9c10b6e44bc885c815786a0f6c6b",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "2",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 1111,
+     "S_with_new_A1": 1111,
+     "max_abs_diff": 0.0014493763446807861,
+     "mean_abs_diff": 2.185952752142839e-08,
+     "mean_abs_diff_in_foreground": 0.00028172763995826244,
+     "native_dice": 1.0,
+     "p999_abs_diff": 7.333292160183191e-07,
+     "p999_abs_diff_in_foreground": 0.001351799350231886,
+     "passed": true,
+     "patient": "D038",
+     "saved_voxels": 185,
+     "summed_probability_2mm_new": 20.562820076942444,
+     "summed_probability_2mm_saved": 20.555606722831726,
+     "top_S_dice": 0.9990999099909991
+    },
+    {
+     "S": 1299,
+     "S_with_new_A1": 1298,
+     "max_abs_diff": 0.0019563138484954834,
+     "mean_abs_diff": 2.4029372980294283e-07,
+     "mean_abs_diff_in_foreground": 0.00016491604037582874,
+     "native_dice": 0.9996946191901301,
+     "p999_abs_diff": 4.9591064453125e-05,
+     "p999_abs_diff_in_foreground": 0.001233109156601131,
+     "passed": true,
+     "patient": "D024",
+     "saved_voxels": 8187,
+     "summed_probability_2mm_new": 416.9936492443085,
+     "summed_probability_2mm_saved": 417.02418690919876,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 13320,
+     "S_with_new_A1": 13320,
+     "max_abs_diff": 0.0011067688465118408,
+     "mean_abs_diff": 2.476901499903761e-06,
+     "mean_abs_diff_in_foreground": 5.8858193369815126e-05,
+     "native_dice": 0.9999564923631301,
+     "p999_abs_diff": 0.00029855966567993164,
+     "p999_abs_diff_in_foreground": 0.0005868822336196899,
+     "passed": true,
+     "patient": "D032",
+     "saved_voxels": 390729,
+     "summed_probability_2mm_new": 17673.455232083797,
+     "summed_probability_2mm_saved": 17673.188604533672,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1 fold 3": {
+   "checkpoint_sha256_loaded": "a9c82a9feb97f4e9531cba844a2d3068226a208392783027b92278a6fbafb4db",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "3",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": false,
+   "patients": [
+    {
+     "S": 797,
+     "S_with_new_A1": 797,
+     "max_abs_diff": 0.0024261176586151123,
+     "mean_abs_diff": 1.5555906784925355e-08,
+     "mean_abs_diff_in_foreground": 0.0018206775421276689,
+     "native_dice": 1.0,
+     "p999_abs_diff": 1.5197292668744922e-07,
+     "p999_abs_diff_in_foreground": 0.00231184926815331,
+     "passed": false,
+     "patient": "D072",
+     "saved_voxels": 20,
+     "summed_probability_2mm_new": 5.945865750312805,
+     "summed_probability_2mm_saved": 5.95940887928009,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1379,
+     "S_with_new_A1": 1379,
+     "max_abs_diff": 0.0026769042015075684,
+     "mean_abs_diff": 1.2071225796717044e-07,
+     "mean_abs_diff_in_foreground": 0.00010252027277601883,
+     "native_dice": 0.9999186925766322,
+     "p999_abs_diff": 1.7518759705126286e-06,
+     "p999_abs_diff_in_foreground": 0.0020348012913018465,
+     "passed": true,
+     "patient": "D001",
+     "saved_voxels": 12300,
+     "summed_probability_2mm_new": 917.1809166073799,
+     "summed_probability_2mm_saved": 917.2577914595604,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 10748,
+     "S_with_new_A1": 10747,
+     "max_abs_diff": 0.0017531514167785645,
+     "mean_abs_diff": 1.5953788761180476e-06,
+     "mean_abs_diff_in_foreground": 4.592845289153047e-05,
+     "native_dice": 0.9999487201632318,
+     "p999_abs_diff": 0.00025263428688049316,
+     "p999_abs_diff_in_foreground": 0.0005249585956335068,
+     "passed": true,
+     "patient": "D008",
+     "saved_voxels": 370518,
+     "summed_probability_2mm_new": 13593.39086842537,
+     "summed_probability_2mm_saved": 13593.563326895237,
+     "top_S_dice": 0.9999069594343134
+    }
+   ]
+  },
+  "A1 fold 4": {
+   "checkpoint_sha256_loaded": "f4b08e3a2824825faf7c8338dcaa5e6a38b1c03172f0f9002c25b7822ea14392",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "4",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 515,
+     "S_with_new_A1": 515,
+     "max_abs_diff": 0.001468360424041748,
+     "mean_abs_diff": 2.5105469703134986e-08,
+     "mean_abs_diff_in_foreground": 0.0003925675991922617,
+     "native_dice": 1.0,
+     "p999_abs_diff": 6.151531124487519e-07,
+     "p999_abs_diff_in_foreground": 0.001467055408284068,
+     "passed": true,
+     "patient": "D070",
+     "saved_voxels": 162,
+     "summed_probability_2mm_new": 16.591903030872345,
+     "summed_probability_2mm_saved": 16.59237629175186,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1846,
+     "S_with_new_A1": 1846,
+     "max_abs_diff": 0.002152562141418457,
+     "mean_abs_diff": 7.201322915761921e-08,
+     "mean_abs_diff_in_foreground": 0.00010560713417362422,
+     "native_dice": 0.9999326281748973,
+     "p999_abs_diff": 7.877242751419544e-07,
+     "p999_abs_diff_in_foreground": 0.001654517138376832,
+     "passed": true,
+     "patient": "D099",
+     "saved_voxels": 7422,
+     "summed_probability_2mm_new": 318.8304914236069,
+     "summed_probability_2mm_saved": 318.8168242573738,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 9227,
+     "S_with_new_A1": 9227,
+     "max_abs_diff": 0.0025385618209838867,
+     "mean_abs_diff": 1.3257049431558698e-06,
+     "mean_abs_diff_in_foreground": 6.262405804591253e-05,
+     "native_dice": 0.9999610011309672,
+     "p999_abs_diff": 0.0002911388874053955,
+     "p999_abs_diff_in_foreground": 0.0008931336924433708,
+     "passed": true,
+     "patient": "D036",
+     "saved_voxels": 166675,
+     "summed_probability_2mm_new": 7219.022562146187,
+     "summed_probability_2mm_saved": 7219.580283999443,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_L fold 0": {
+   "checkpoint_sha256_loaded": "4d786b55d77dd24a81a6647c6a75527094c8a746d69a2f534b85b4d763768a8f",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "736",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetLPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 708,
+     "max_abs_diff": 0.0011541247367858887,
+     "mean_abs_diff": 2.039217905647206e-09,
+     "mean_abs_diff_in_foreground": 0.000802360475063324,
+     "native_dice": 1.0,
+     "p999_abs_diff": 6.744448910467327e-08,
+     "p999_abs_diff_in_foreground": 0.0011532414937391877,
+     "passed": true,
+     "patient": "D029",
+     "saved_voxels": 8,
+     "top_S_dice": 0.998587570621469
+    },
+    {
+     "S": 550,
+     "max_abs_diff": 0.002441227436065674,
+     "mean_abs_diff": 8.75605081773756e-08,
+     "mean_abs_diff_in_foreground": 0.0001378591259708628,
+     "native_dice": 0.999693846310848,
+     "p999_abs_diff": 5.824549589306116e-07,
+     "p999_abs_diff_in_foreground": 0.0018592504784464836,
+     "passed": true,
+     "patient": "D020",
+     "saved_voxels": 4898,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0013323426246643066,
+     "mean_abs_diff": 1.8716654039963032e-06,
+     "mean_abs_diff_in_foreground": 3.34874821419362e-05,
+     "native_dice": 0.9999755569096251,
+     "p999_abs_diff": 0.00032842159271240234,
+     "p999_abs_diff_in_foreground": 0.0006608068943023682,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 572759,
+     "top_S_dice": 0.9999548695730661
+    }
+   ]
+  },
+  "A1_L fold 1": {
+   "checkpoint_sha256_loaded": "995e0b8f5e3e01db6aa1c115f30b6f510c40bed94847961ddb540b1c10c05d83",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "736",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetLPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 881,
+     "max_abs_diff": 0.0017141103744506836,
+     "mean_abs_diff": 6.525612494812094e-09,
+     "mean_abs_diff_in_foreground": 0.000448208098532632,
+     "native_dice": 1.0,
+     "p999_abs_diff": 9.191080607706681e-08,
+     "p999_abs_diff_in_foreground": 0.0007753062527626753,
+     "passed": true,
+     "patient": "D095",
+     "saved_voxels": 19,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 2451,
+     "max_abs_diff": 0.001893758773803711,
+     "mean_abs_diff": 1.2635283042072842e-07,
+     "mean_abs_diff_in_foreground": 0.000101256555353757,
+     "native_dice": 0.9999025341130604,
+     "p999_abs_diff": 1.3944809325039387e-06,
+     "p999_abs_diff_in_foreground": 0.0016228539170697331,
+     "passed": true,
+     "patient": "D073",
+     "saved_voxels": 10259,
+     "top_S_dice": 0.9995920032639739
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0015709996223449707,
+     "mean_abs_diff": 1.3155927263142075e-06,
+     "mean_abs_diff_in_foreground": 4.7147110308287665e-05,
+     "native_dice": 0.9999558225834954,
+     "p999_abs_diff": 0.0003231912851333618,
+     "p999_abs_diff_in_foreground": 0.0008791685104370117,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 248994,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_bigspec fold 0": {
+   "checkpoint_sha256_loaded": "c775737976ea1d05c7a52ae1b1b6910b8889ffefe9ced7d5741f6ef887d7943f",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "737",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 708,
+     "max_abs_diff": 0.0007346868515014648,
+     "mean_abs_diff": 4.612434878481508e-09,
+     "mean_abs_diff_in_foreground": 0.00021369052410591394,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.033528628293425e-07,
+     "p999_abs_diff_in_foreground": 0.0007294117822311819,
+     "passed": true,
+     "patient": "D029",
+     "saved_voxels": 53,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1487,
+     "max_abs_diff": 0.001927196979522705,
+     "mean_abs_diff": 1.50808418197812e-07,
+     "mean_abs_diff_in_foreground": 0.00010268738697050139,
+     "native_dice": 0.9999121754149711,
+     "p999_abs_diff": 5.600042641162872e-06,
+     "p999_abs_diff_in_foreground": 0.0013054078444838524,
+     "passed": true,
+     "patient": "D048",
+     "saved_voxels": 17079,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0009458661079406738,
+     "mean_abs_diff": 1.7397234159943764e-06,
+     "mean_abs_diff_in_foreground": 3.0156435968820006e-05,
+     "native_dice": 0.9999795533927589,
+     "p999_abs_diff": 0.00026507675647735596,
+     "p999_abs_diff_in_foreground": 0.0005031563341617584,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 562447,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_bigspec fold 1": {
+   "checkpoint_sha256_loaded": "06ae129194abc3664497331ae7d34fbd8bf495fc846cf51923da1ff965c2fb73",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "737",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 605,
+     "max_abs_diff": 0.00045990943908691406,
+     "mean_abs_diff": 6.873499547310757e-09,
+     "mean_abs_diff_in_foreground": 0.00016481195052620023,
+     "native_dice": 1.0,
+     "p999_abs_diff": 4.0666782297194004e-07,
+     "p999_abs_diff_in_foreground": 0.0003357353270985186,
+     "passed": true,
+     "patient": "D089",
+     "saved_voxels": 35,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1864,
+     "max_abs_diff": 0.0015436410903930664,
+     "mean_abs_diff": 2.0381800425184338e-07,
+     "mean_abs_diff_in_foreground": 0.0001500119105912745,
+     "native_dice": 0.9995573262505534,
+     "p999_abs_diff": 3.197416663169861e-05,
+     "p999_abs_diff_in_foreground": 0.001100530382245779,
+     "passed": true,
+     "patient": "D023",
+     "saved_voxels": 6776,
+     "top_S_dice": 0.9994635193133047
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.001110851764678955,
+     "mean_abs_diff": 1.2946494507559692e-06,
+     "mean_abs_diff_in_foreground": 4.6349097829079255e-05,
+     "native_dice": 0.9999765454221355,
+     "p999_abs_diff": 0.0002635642886161804,
+     "p999_abs_diff_in_foreground": 0.0006153937429189682,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 213178,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_histeq fold 0": {
+   "checkpoint_sha256_loaded": "69860bf18dd6e49dbdcdbf76103c344661902345ebdad33f2bc608ad1db10062",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "732",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 527,
+     "max_abs_diff": 0.0022944211959838867,
+     "mean_abs_diff": 3.355725297637946e-08,
+     "mean_abs_diff_in_foreground": 0.00048142398009076715,
+     "native_dice": 1.0,
+     "p999_abs_diff": 4.0820305002853274e-07,
+     "p999_abs_diff_in_foreground": 0.0021098265424370766,
+     "passed": true,
+     "patient": "D088",
+     "saved_voxels": 175,
+     "top_S_dice": 0.9981024667931688
+    },
+    {
+     "S": 451,
+     "max_abs_diff": 0.0011865496635437012,
+     "mean_abs_diff": 1.0372200875963244e-07,
+     "mean_abs_diff_in_foreground": 0.00011291340342722833,
+     "native_dice": 0.9997198094704399,
+     "p999_abs_diff": 9.82909114100039e-07,
+     "p999_abs_diff_in_foreground": 0.0011101713171228766,
+     "passed": true,
+     "patient": "D081",
+     "saved_voxels": 5352,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0012753009796142578,
+     "mean_abs_diff": 6.103157375036972e-06,
+     "mean_abs_diff_in_foreground": 0.00010865142394322902,
+     "native_dice": 0.9999098434403744,
+     "p999_abs_diff": 0.000538945198059082,
+     "p999_abs_diff_in_foreground": 0.0007834099233150482,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 543450,
+     "top_S_dice": 0.9999548695730661
+    }
+   ]
+  },
+  "A1_histeq fold 1": {
+   "checkpoint_sha256_loaded": "c33b3217e32b0ef996101746ff1a0f23e444f1bf1446d78cfa66c2006041e77b",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "732",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 881,
+     "max_abs_diff": 0.0013740360736846924,
+     "mean_abs_diff": 8.294925635254913e-09,
+     "mean_abs_diff_in_foreground": 0.00019585192785598338,
+     "native_dice": 1.0,
+     "p999_abs_diff": 2.9402508516795933e-07,
+     "p999_abs_diff_in_foreground": 0.0013098819181323051,
+     "passed": true,
+     "patient": "D095",
+     "saved_voxels": 180,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 605,
+     "max_abs_diff": 0.00215911865234375,
+     "mean_abs_diff": 1.8108055144239188e-07,
+     "mean_abs_diff_in_foreground": 9.557050361763686e-05,
+     "native_dice": 1.0,
+     "p999_abs_diff": 2.505071461200714e-05,
+     "p999_abs_diff_in_foreground": 0.0015844880836084485,
+     "passed": true,
+     "patient": "D089",
+     "saved_voxels": 9555,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0011650919914245605,
+     "mean_abs_diff": 1.5734402722955565e-06,
+     "mean_abs_diff_in_foreground": 4.214216460241005e-05,
+     "native_dice": 0.9999559145692175,
+     "p999_abs_diff": 0.00027239322662353516,
+     "p999_abs_diff_in_foreground": 0.0006005540490150452,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 294877,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_multiwin fold 0": {
+   "checkpoint_sha256_loaded": "fbb12a1a2c2ddf387ce29eecc706385726e4cd5308ae9b38eb60381eecad6ff2",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "733",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 451,
+     "max_abs_diff": 0.0016437172889709473,
+     "mean_abs_diff": 2.863773396200031e-08,
+     "mean_abs_diff_in_foreground": 0.0005457159131765366,
+     "native_dice": 1.0,
+     "p999_abs_diff": 1.928565325215459e-07,
+     "p999_abs_diff_in_foreground": 0.0016344937030225992,
+     "passed": true,
+     "patient": "D081",
+     "saved_voxels": 209,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 3467,
+     "max_abs_diff": 0.0036329030990600586,
+     "mean_abs_diff": 1.963543923011457e-07,
+     "mean_abs_diff_in_foreground": 0.00016629027959425002,
+     "native_dice": 0.9999400946504523,
+     "p999_abs_diff": 1.2008938938379288e-05,
+     "p999_abs_diff_in_foreground": 0.0027168141677975655,
+     "passed": true,
+     "patient": "D009",
+     "saved_voxels": 8347,
+     "top_S_dice": 0.9997115661955581
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.001277536153793335,
+     "mean_abs_diff": 2.401398205620353e-06,
+     "mean_abs_diff_in_foreground": 3.968612145399675e-05,
+     "native_dice": 0.9999770377898447,
+     "p999_abs_diff": 0.0002810359001159668,
+     "p999_abs_diff_in_foreground": 0.0004660002887248993,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 587927,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_multiwin fold 1": {
+   "checkpoint_sha256_loaded": "025cefd41b05b290abf646b6a157199903ed6c5f23970d86d08b2df7a0c41441",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "733",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 881,
+     "max_abs_diff": 0.0007486343383789062,
+     "mean_abs_diff": 1.0270569283932218e-08,
+     "mean_abs_diff_in_foreground": 0.0001960458030225709,
+     "native_dice": 1.0,
+     "p999_abs_diff": 2.8278736863285303e-07,
+     "p999_abs_diff_in_foreground": 0.0007195686921477318,
+     "passed": true,
+     "patient": "D095",
+     "saved_voxels": 107,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1588,
+     "max_abs_diff": 0.001435011625289917,
+     "mean_abs_diff": 9.725727068143897e-08,
+     "mean_abs_diff_in_foreground": 9.29686866584234e-05,
+     "native_dice": 0.9999510403916768,
+     "p999_abs_diff": 3.248918801546097e-06,
+     "p999_abs_diff_in_foreground": 0.001146347844041884,
+     "passed": true,
+     "patient": "D015",
+     "saved_voxels": 10213,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0017389655113220215,
+     "mean_abs_diff": 1.9706753846548963e-06,
+     "mean_abs_diff_in_foreground": 6.66291598463431e-05,
+     "native_dice": 0.9999445214979196,
+     "p999_abs_diff": 0.00036340951919555664,
+     "p999_abs_diff_in_foreground": 0.0010065073147416115,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 225318,
+     "top_S_dice": 0.9997628927089508
+    }
+   ]
+  },
+  "A1_occdist fold 0": {
+   "checkpoint_sha256_loaded": "626bbe5616084191e4c5c73bb2fa7f2121d2c3373046021ae22c6d78b89bc363",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "738",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 538,
+     "max_abs_diff": 0.0020144879817962646,
+     "mean_abs_diff": 3.114029922812733e-08,
+     "mean_abs_diff_in_foreground": 0.0006550418911501765,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.910681698471308e-07,
+     "p999_abs_diff_in_foreground": 0.001961442409083247,
+     "passed": true,
+     "patient": "D083",
+     "saved_voxels": 154,
+     "top_S_dice": 0.9981412639405205
+    },
+    {
+     "S": 3467,
+     "max_abs_diff": 0.002196371555328369,
+     "mean_abs_diff": 2.003128827254841e-07,
+     "mean_abs_diff_in_foreground": 0.0001632676285225898,
+     "native_dice": 0.9996437477734236,
+     "p999_abs_diff": 3.3855438232421875e-05,
+     "p999_abs_diff_in_foreground": 0.0014724807115271688,
+     "passed": true,
+     "patient": "D009",
+     "saved_voxels": 8418,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0024397969245910645,
+     "mean_abs_diff": 2.379791567364009e-06,
+     "mean_abs_diff_in_foreground": 4.362229446996935e-05,
+     "native_dice": 0.9999685130324558,
+     "p999_abs_diff": 0.0003398507833480835,
+     "p999_abs_diff_in_foreground": 0.0006974264979362488,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 555794,
+     "top_S_dice": 0.9999548695730661
+    }
+   ]
+  },
+  "A1_occdist fold 1": {
+   "checkpoint_sha256_loaded": "27e5262ee5ace6c5491d24b5b26005f200807cd37ebf5085f7479b5428c9d4e4",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "738",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 1030,
+     "max_abs_diff": 0.0011843442916870117,
+     "mean_abs_diff": 1.2226165857498472e-08,
+     "mean_abs_diff_in_foreground": 0.0003056745626963675,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.616878530010581e-07,
+     "p999_abs_diff_in_foreground": 0.0011655883863568306,
+     "passed": true,
+     "patient": "D094",
+     "saved_voxels": 106,
+     "top_S_dice": 0.9990291262135922
+    },
+    {
+     "S": 1588,
+     "max_abs_diff": 0.002925008535385132,
+     "mean_abs_diff": 2.1494193447324506e-07,
+     "mean_abs_diff_in_foreground": 0.00020669755758717656,
+     "native_dice": 0.9995281683495328,
+     "p999_abs_diff": 9.747687727212906e-06,
+     "p999_abs_diff_in_foreground": 0.002053983975201845,
+     "passed": true,
+     "patient": "D015",
+     "saved_voxels": 10600,
+     "top_S_dice": 0.9993702770780857
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0032407641410827637,
+     "mean_abs_diff": 1.806750788091449e-06,
+     "mean_abs_diff_in_foreground": 5.686675649485551e-05,
+     "native_dice": 0.9999630517755469,
+     "p999_abs_diff": 0.0003298521041870117,
+     "p999_abs_diff_in_foreground": 0.0009022187441587448,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 270646,
+     "top_S_dice": 0.9998814463544754
+    }
+   ]
+  },
+  "A1_pnorm_v2 fold 0": {
+   "checkpoint_sha256_loaded": "392bdb33e5e44d3de504ddf6e5013e25dc6d5586049a2a49cb6656f4395d5584",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "725",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 527,
+     "max_abs_diff": 0.0017901062965393066,
+     "mean_abs_diff": 3.152708316633834e-08,
+     "mean_abs_diff_in_foreground": 0.00039566715713590384,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.987479431089014e-07,
+     "p999_abs_diff_in_foreground": 0.0017648185603320599,
+     "passed": true,
+     "patient": "D088",
+     "saved_voxels": 274,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 715,
+     "max_abs_diff": 0.0011227726936340332,
+     "mean_abs_diff": 9.174712545245711e-08,
+     "mean_abs_diff_in_foreground": 9.411928476765752e-05,
+     "native_dice": 0.9998345192785041,
+     "p999_abs_diff": 1.6206176951527596e-06,
+     "p999_abs_diff_in_foreground": 0.00089041399769485,
+     "passed": true,
+     "patient": "D062",
+     "saved_voxels": 6044,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0014863759279251099,
+     "mean_abs_diff": 2.1811306396557484e-06,
+     "mean_abs_diff_in_foreground": 3.493663461995311e-05,
+     "native_dice": 0.9999797819561735,
+     "p999_abs_diff": 0.0002687722444534302,
+     "p999_abs_diff_in_foreground": 0.00046819448471069336,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 642995,
+     "top_S_dice": 0.9999548695730661
+    }
+   ]
+  },
+  "A1_pnorm_v2 fold 1": {
+   "checkpoint_sha256_loaded": "d9fb019ce9a19f4e40844084f45c4e5ff3c66c36bcfd22448f81c3688e9c94e3",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "725",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 1158,
+     "max_abs_diff": 0.0008994489908218384,
+     "mean_abs_diff": 1.060486720660947e-08,
+     "mean_abs_diff_in_foreground": 0.0001375021383864805,
+     "native_dice": 1.0,
+     "p999_abs_diff": 4.6803324948996305e-07,
+     "p999_abs_diff_in_foreground": 0.0006981673650443554,
+     "passed": true,
+     "patient": "D060",
+     "saved_voxels": 227,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 1864,
+     "max_abs_diff": 0.002568066120147705,
+     "mean_abs_diff": 4.5948073079671303e-07,
+     "mean_abs_diff_in_foreground": 0.00023425210383720696,
+     "native_dice": 0.9998114274938714,
+     "p999_abs_diff": 0.00010983645915985107,
+     "p999_abs_diff_in_foreground": 0.002165457233786583,
+     "passed": true,
+     "patient": "D023",
+     "saved_voxels": 10608,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0013322830200195312,
+     "mean_abs_diff": 1.8580142295832047e-06,
+     "mean_abs_diff_in_foreground": 5.185503323446028e-05,
+     "native_dice": 0.9999382760874301,
+     "p999_abs_diff": 0.00032573938369750977,
+     "p999_abs_diff_in_foreground": 0.0006902217864990234,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 275432,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_pnorm_v2 fold 2": {
+   "checkpoint_sha256_loaded": "a104c9b37aa67afe519ed2548a6a0dabcd4544322f8c4cea058197f6f7d8cbb7",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "725",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "2",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 1702,
+     "max_abs_diff": 0.0013799667358398438,
+     "mean_abs_diff": 1.6253858703407786e-08,
+     "mean_abs_diff_in_foreground": 0.0003329621977172792,
+     "native_dice": 1.0,
+     "p999_abs_diff": 7.061280484776944e-07,
+     "p999_abs_diff_in_foreground": 0.001363422372378409,
+     "passed": true,
+     "patient": "D025",
+     "saved_voxels": 140,
+     "top_S_dice": 0.999412455934195
+    },
+    {
+     "S": 1830,
+     "max_abs_diff": 0.0026203393936157227,
+     "mean_abs_diff": 2.9263401302159764e-07,
+     "mean_abs_diff_in_foreground": 0.000172534171724692,
+     "native_dice": 0.9998576242228655,
+     "p999_abs_diff": 5.612475797533989e-05,
+     "p999_abs_diff_in_foreground": 0.001470198156312108,
+     "passed": true,
+     "patient": "D026",
+     "saved_voxels": 10537,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 13320,
+     "max_abs_diff": 0.0010288357734680176,
+     "mean_abs_diff": 2.8448471312003676e-06,
+     "mean_abs_diff_in_foreground": 5.939949915045872e-05,
+     "native_dice": 0.9999414255639513,
+     "p999_abs_diff": 0.00029465556144714355,
+     "p999_abs_diff_in_foreground": 0.0005477666854858398,
+     "passed": true,
+     "patient": "D032",
+     "saved_voxels": 435342,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_pnorm_v2 fold 3": {
+   "checkpoint_sha256_loaded": "9e969a1cc30b3df4cc7e1991b772ab36ad35cc72866d746187d7536898dc2cd3",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "725",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "3",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 797,
+     "max_abs_diff": 0.0014439821243286133,
+     "mean_abs_diff": 2.078219019097105e-08,
+     "mean_abs_diff_in_foreground": 0.00034153086016885936,
+     "native_dice": 1.0,
+     "p999_abs_diff": 3.384157025720924e-07,
+     "p999_abs_diff_in_foreground": 0.0014268255326896906,
+     "passed": true,
+     "patient": "D072",
+     "saved_voxels": 190,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 2563,
+     "max_abs_diff": 0.0024704933166503906,
+     "mean_abs_diff": 3.5268931242171675e-07,
+     "mean_abs_diff_in_foreground": 0.00013617868535220623,
+     "native_dice": 0.9998495742952556,
+     "p999_abs_diff": 8.07642936706543e-05,
+     "p999_abs_diff_in_foreground": 0.00148247298784554,
+     "passed": true,
+     "patient": "D033",
+     "saved_voxels": 16619,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 10748,
+     "max_abs_diff": 0.0015257596969604492,
+     "mean_abs_diff": 1.4672498309664661e-06,
+     "mean_abs_diff_in_foreground": 4.495155735639855e-05,
+     "native_dice": 0.9999390548628125,
+     "p999_abs_diff": 0.0002532005310058594,
+     "p999_abs_diff_in_foreground": 0.0005855448544025421,
+     "passed": true,
+     "patient": "D008",
+     "saved_voxels": 328170,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1_pnorm_v2 fold 4": {
+   "checkpoint_sha256_loaded": "56c515376f48f5413995ac4be3aad6ba78e26d25022ca9523f11378a26775816",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "725",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "4",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 2413,
+     "max_abs_diff": 0.0014217495918273926,
+     "mean_abs_diff": 4.529360353444645e-08,
+     "mean_abs_diff_in_foreground": 0.0006863060989417136,
+     "native_dice": 0.995850622406639,
+     "p999_abs_diff": 2.493034116923809e-06,
+     "p999_abs_diff_in_foreground": 0.0013223602436482906,
+     "passed": true,
+     "patient": "D007",
+     "saved_voxels": 121,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 515,
+     "max_abs_diff": 0.001898437738418579,
+     "mean_abs_diff": 2.752402394889941e-07,
+     "mean_abs_diff_in_foreground": 0.0001431404089089483,
+     "native_dice": 0.9996980220443907,
+     "p999_abs_diff": 7.31348991394043e-05,
+     "p999_abs_diff_in_foreground": 0.0015785165596753359,
+     "passed": true,
+     "patient": "D070",
+     "saved_voxels": 6623,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8827,
+     "max_abs_diff": 0.0017902255058288574,
+     "mean_abs_diff": 8.212371653826267e-07,
+     "mean_abs_diff_in_foreground": 5.312670691637322e-05,
+     "native_dice": 0.9999521618841839,
+     "p999_abs_diff": 0.00018852949142456055,
+     "p999_abs_diff_in_foreground": 0.000754235778003931,
+     "passed": true,
+     "patient": "D097",
+     "saved_voxels": 125423,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1b fold 0": {
+   "checkpoint_sha256_loaded": "04b8260a6dcc5be388655e02184f6a1a3c7c4bdb690576eb597cb4c8d8f750c9",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "0",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": true,
+   "patients": [
+    {
+     "S": 451,
+     "max_abs_diff": 0.0022047758102416992,
+     "mean_abs_diff": 1.9397701223056174e-08,
+     "mean_abs_diff_in_foreground": 0.00041785798384808004,
+     "native_dice": 1.0,
+     "p999_abs_diff": 2.2194581106305122e-07,
+     "p999_abs_diff_in_foreground": 0.002157275564968586,
+     "passed": true,
+     "patient": "D081",
+     "saved_voxels": 158,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 715,
+     "max_abs_diff": 0.002136141061782837,
+     "mean_abs_diff": 8.862285483246524e-08,
+     "mean_abs_diff_in_foreground": 8.005685958778486e-05,
+     "native_dice": 0.9998771800540408,
+     "p999_abs_diff": 1.3776880223304033e-06,
+     "p999_abs_diff_in_foreground": 0.001379002584144473,
+     "passed": true,
+     "patient": "D062",
+     "saved_voxels": 8143,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 22158,
+     "max_abs_diff": 0.0018615126609802246,
+     "mean_abs_diff": 2.1770786133856745e-06,
+     "mean_abs_diff_in_foreground": 3.608134647947736e-05,
+     "native_dice": 0.9999779810671052,
+     "p999_abs_diff": 0.000269085168838501,
+     "p999_abs_diff_in_foreground": 0.0004962235689163208,
+     "passed": true,
+     "patient": "D034",
+     "saved_voxels": 590407,
+     "top_S_dice": 1.0
+    }
+   ]
+  },
+  "A1b fold 1": {
+   "checkpoint_sha256_loaded": "db62f7982966026f359c682e6ceaf896a5ee54651902138e8e204959514735fe",
+   "command": [
+    "nnUNetv2_predict",
+    "-i",
+    "-o",
+    "-d",
+    "735",
+    "-tr",
+    "nnUNetTrainer_250epochs_ckpt10",
+    "-p",
+    "nnUNetResEncUNetMPlans",
+    "-c",
+    "3d_fullres",
+    "-f",
+    "1",
+    "-chk",
+    "checkpoint_final.pth",
+    "--save_probabilities"
+   ],
+   "passed": false,
+   "patients": [
+    {
+     "S": 1158,
+     "max_abs_diff": 0.001551806926727295,
+     "mean_abs_diff": 1.106777158810246e-08,
+     "mean_abs_diff_in_foreground": 0.0014443546533584595,
+     "native_dice": 1.0,
+     "p999_abs_diff": 4.94292180519551e-07,
+     "p999_abs_diff_in_foreground": 0.001551689812913537,
+     "passed": false,
+     "patient": "D060",
+     "saved_voxels": 4,
+     "top_S_dice": 0.9991364421416234
+    },
+    {
+     "S": 4614,
+     "max_abs_diff": 0.00206562876701355,
+     "mean_abs_diff": 5.036054631091247e-07,
+     "mean_abs_diff_in_foreground": 0.00016910741396714002,
+     "native_dice": 0.999834584973699,
+     "p999_abs_diff": 0.00013683736324310303,
+     "p999_abs_diff_in_foreground": 0.001695255865342915,
+     "passed": true,
+     "patient": "D067",
+     "saved_voxels": 15113,
+     "top_S_dice": 1.0
+    },
+    {
+     "S": 8435,
+     "max_abs_diff": 0.0013053417205810547,
+     "mean_abs_diff": 1.6828645357236383e-06,
+     "mean_abs_diff_in_foreground": 5.5959906603675336e-05,
+     "native_dice": 0.9999571525284293,
+     "p999_abs_diff": 0.0003184080123901367,
+     "p999_abs_diff_in_foreground": 0.0007100785151124001,
+     "passed": true,
+     "patient": "D003",
+     "saved_voxels": 233381,
+     "top_S_dice": 0.9998814463544754
+    }
+   ]
+  }
+ },
+ "notebook": "fold-transfer-gpu-r2",
+ "placement_at_the_final_amount": {
+  "A1": {
+   "F_at_S_final": 0.3160725399111557,
+   "F_k_at_S_final": [
+    0.3121476216054291,
+    0.3218929274736324,
+    0.3145305345653548,
+    0.31571907600020654
+   ],
+   "T": 0.32974197227037905,
+   "T_minus_F_at_S_final": 0.013669432359223355,
+   "ci": [
+    -0.01338612655429959,
+    0.039653958912738256
+   ],
+   "folds": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "A1_L": {
+   "F_at_S_final": 0.3054385582755346,
+   "F_k_at_S_final": [
+    0.29508630801757063,
+    0.3157908085334986
+   ],
+   "T": 0.306358319233913,
+   "T_minus_F_at_S_final": 0.0009197609583783684,
+   "ci": [
+    -0.021028598958330397,
+    0.022072271314719692
+   ],
+   "folds": [
+    0,
+    1
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "A1_bigspec": {
+   "F_at_S_final": 0.3256905961499736,
+   "F_k_at_S_final": [
+    0.3189497584585583,
+    0.33243143384138885
+   ],
+   "T": 0.3050783762422429,
+   "T_minus_F_at_S_final": -0.02061221990773071,
+   "ci": [
+    -0.04535692573882257,
+    0.002765388326459786
+   ],
+   "folds": [
+    0,
+    1
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "A1_histeq": {
+   "F_at_S_final": 0.31524962760612296,
+   "F_k_at_S_final": [
+    0.321831110421931,
+    0.30866814479031474
+   ],
+   "T": 0.30542542392511524,
+   "T_minus_F_at_S_final": -0.009824203681007726,
+   "ci": [
+    -0.03413928460995622,
+    0.015506154754848043
+   ],
+   "folds": [
+    0,
+    1
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "A1_multiwin": {
+   "F_at_S_final": 0.3074098658110519,
+   "F_k_at_S_final": [
+    0.29726938700386774,
+    0.3175503446182361
+   ],
+   "T": 0.32286201912257995,
+   "T_minus_F_at_S_final": 0.01545215331152805,
+   "ci": [
+    -0.00417036354415182,
+    0.038668288495567034
+   ],
+   "folds": [
+    0,
+    1
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "A1b": {
+   "F_at_S_final": 0.29411589452174824,
+   "F_k_at_S_final": [
+    0.29411589452174824
+   ],
+   "T": 0.3235571131641791,
+   "T_minus_F_at_S_final": 0.029441218642430877,
+   "ci": [
+    -0.0028494929837009045,
+    0.06297197363292954
+   ],
+   "folds": [
+    0
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "E6": {
+   "F_at_S_final": 0.3339207185615887,
+   "F_k_at_S_final": [
+    0.3339207185615887
+   ],
+   "T": 0.33786027573169375,
+   "T_minus_F_at_S_final": 0.003939557170105024,
+   "ci": [
+    -0.013318254273859246,
+    0.020812083177019543
+   ],
+   "folds": [
+    0
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "mean(tree, A1)": {
+   "F_at_S_final": 0.313639280562449,
+   "F_k_at_S_final": [
+    0.29804160751237524,
+    0.32318197924797126,
+    0.31862789626976,
+    0.3147056392196898
+   ],
+   "T": 0.3264922865524372,
+   "T_minus_F_at_S_final": 0.012853005989988231,
+   "ci": [
+    -0.008422762388538738,
+    0.03634428026883935
+   ],
+   "folds": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  },
+  "tree": {
+   "F_at_S_final": 0.23116470263274982,
+   "F_k_at_S_final": [
+    0.2309600054107121,
+    0.2302462223325681,
+    0.2260589101864859,
+    0.23286357111992534,
+    0.23569480411405766
+   ],
+   "T": 0.2310426489800881,
+   "T_minus_F_at_S_final": -0.00012205365266171331,
+   "ci": [
+    -0.004687076628650099,
+    0.005940664612917753
+   ],
+   "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "note": "fold and final rankings mark the same amount (the final S), so this compares placement alone; it is never paired with development S-own as a cohort effect"
+  }
+ },
+ "procedures": {
+  "S-final": "test only: the same decoding at the recorded final S from F2's mask files; compares placement alone against T; never paired with development S-own",
+  "S-own": "2 mm linear probabilities, mean fusion, 4 mm smoothing, top S_k with S_k = round(0.5 x A1_k probability summed over the whole 2 mm grid + 0.5 x tree_k scores summed), the same rule on development (saved outputs) and test (this run's verified outputs); T = the recorded final models at the final S (E6 0.338, A1 0.330)",
+  "native-0.5": "the model's own native segmentation on the native grid against the native lesion (E6 and the five-fold average: mean probability > 0.5); T = the recorded native rows (A1 0.321, E6 0.317) and, for the other members, their sealed F2 segmentations scored here"
+ },
+ "receipt": {
+  "admission_inputs_verified_digest": "c7765210c7dacb97f90320552d188c18471b4565988dac0846f7a528566c522b",
+  "code_sha256": "7aaa3473357e2f0dc4f0a808f72470a025b4093ccdec27ff4eb1772166b5a707",
+  "dseg_code_sha256": "a1892d536555f9e8b255d87f0732192983f5b225a5758fa7c7388190e5b3564d",
+  "gate_bounds": {
+   "decoded_dice": 0.99,
+   "mean_abs_diff": 0.001,
+   "p999_abs_diff": 0.01
+  },
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8",
+  "notebook": "fold-transfer-gpu-r2",
+  "s12_pipe_sha256": "e4f9521ed239174b0637cf6654ef1e4b4bb06bf4f0fdadcaf871513a611bcabe",
+  "started_utc": "2026-10-28T05:20:25.034484+00:00",
+  "state_version": "fold-transfer-gpu-state-r2",
+  "test_mode": false,
+  "train_pipe_sha256": "663329887e1793157fd2e683234e8bc43e75064db3c51e6c667c883ca83bb4a4",
+  "xgboost_device": "cuda"
+ },
+ "size_groups": {
+  "A1 | S-own": {
+   "by_size_group": {
+    "5 to 50 ml": {
+     "development": {
+      "mean_dice": 0.24828296506586217,
+      "n": 41
+     },
+     "test_fold_average": {
+      "mean_dice": 0.35963363761644634,
+      "n": 13
+     }
+    },
+    "50 ml or more": {
+     "development": {
+      "mean_dice": 0.4717842770456733,
+      "n": 18
+     },
+     "test_fold_average": {
+      "mean_dice": 0.39555294733907465,
+      "n": 7
+     }
+    },
+    "under 5 ml": {
+     "development": {
+      "mean_dice": 0.08519569963834737,
+      "n": 20
+     },
+     "test_fold_average": {
+      "mean_dice": 0.060609490420014234,
+      "n": 5
+     }
+    }
+   },
+   "decomposition_F_minus_D": {
+    "mix": 0.01885640288259163,
+    "mix_ci": [
+     -0.041912352893565596,
+     0.07450538836827522
+    ],
+    "total": 0.05246461498372018,
+    "within_group": 0.03360821210112859,
+    "within_group_ci": [
+     -0.0609669419216699,
+     0.1255305260211579
+    ]
+   },
+   "model_adjusted_F_minus_D": {
+    "ci": [
+     -0.04608687130042623,
+     0.14377669310393432
+    ],
+    "difference": 0.0497397480233226
+   },
+   "note": "descriptive; within-group differences are not pure model effects (sizes still differ inside the broad groups, and other patient differences remain)"
+  },
+  "A1 | native-0.5": {
+   "by_size_group": {
+    "5 to 50 ml": {
+     "development": {
+      "mean_dice": 0.19590876069961755,
+      "n": 41
+     },
+     "test_fold_average": {
+      "mean_dice": 0.3236933468286598,
+      "n": 13
+     }
+    },
+    "50 ml or more": {
+     "development": {
+      "mean_dice": 0.4446687243532048,
+      "n": 18
+     },
+     "test_fold_average": {
+      "mean_dice": 0.3835240710986994,
+      "n": 7
+     }
+    },
+    "under 5 ml": {
+     "development": {
+      "mean_dice": 0.04827992766355893,
+      "n": 20
+     },
+     "test_fold_average": {
+      "mean_dice": 0.06262407469204496,
+      "n": 5
+     }
+    }
+   },
+   "decomposition_F_minus_D": {
+    "mix": 0.018643949722433335,
+    "mix_ci": [
+     -0.04037166886699135,
+     0.07344970414308309
+    ],
+    "total": 0.07367900524767637,
+    "within_group": 0.05503505552524314,
+    "within_group_ci": [
+     -0.046884641333125074,
+     0.15409338257757896
+    ]
+   },
+   "model_adjusted_F_minus_D": {
+    "ci": [
+     -0.030143263483197374,
+     0.17088734098278238
+    ],
+    "difference": 0.07098902908835993
+   },
+   "note": "descriptive; within-group differences are not pure model effects (sizes still differ inside the broad groups, and other patient differences remain)"
+  },
+  "E6 | S-own": {
+   "by_size_group": {
+    "5 to 50 ml": {
+     "development": {
+      "mean_dice": 0.2799185054765303,
+      "n": 12
+     },
+     "test_fold_average": {
+      "mean_dice": 0.37239290150757853,
+      "n": 13
+     }
+    },
+    "50 ml or more": {
+     "development": {
+      "mean_dice": 0.3468906843702229,
+      "n": 3
+     },
+     "test_fold_average": {
+      "mean_dice": 0.41440042215425016,
+      "n": 7
+     }
+    },
+    "under 5 ml": {
+     "development": {
+      "mean_dice": 0.06734372693245823,
+      "n": 5
+     },
+     "test_fold_average": {
+      "mean_dice": 0.07550315996739321,
+      "n": 5
+     }
+    }
+   },
+   "decomposition_F_minus_D": {
+    "mix": 0.019820293472230136,
+    "mix_ci": [
+     -0.0551755261889388,
+     0.10645895553607126
+    ],
+    "total": 0.08795642130604334,
+    "within_group": 0.06813612783381325,
+    "within_group_ci": [
+     -0.061127388901809146,
+     0.1902123164095874
+    ]
+   },
+   "model_adjusted_F_minus_D": {
+    "ci": [
+     -0.023844955196415288,
+     0.20457191353039586
+    ],
+    "difference": 0.08963698302096448
+   },
+   "note": "descriptive; within-group differences are not pure model effects (sizes still differ inside the broad groups, and other patient differences remain)"
+  },
+  "E6 | native-0.5": {
+   "by_size_group": {
+    "5 to 50 ml": {
+     "development": {
+      "mean_dice": 0.20582908531922972,
+      "n": 12
+     },
+     "test_fold_average": {
+      "mean_dice": 0.2937614256583138,
+      "n": 13
+     }
+    },
+    "50 ml or more": {
+     "development": {
+      "mean_dice": 0.33881848348204785,
+      "n": 3
+     },
+     "test_fold_average": {
+      "mean_dice": 0.39072693447803764,
+      "n": 7
+     }
+    },
+    "under 5 ml": {
+     "development": {
+      "mean_dice": 0.03882279231260878,
+      "n": 5
+     },
+     "test_fold_average": {
+      "mean_dice": 0.037818678358095256,
+      "n": 5
+     }
+    }
+   },
+   "decomposition_F_minus_D": {
+    "mix": 0.025520794961536242,
+    "mix_ci": [
+     -0.04763923135004768,
+     0.11435576027788623
+    ],
+    "total": 0.08569729687579561,
+    "within_group": 0.06017650191425934,
+    "within_group_ci": [
+     -0.08186407899056498,
+     0.19973691681773317
+    ]
+   },
+   "model_adjusted_F_minus_D": {
+    "ci": [
+     -0.04122294030999085,
+     0.2196840562670568
+    ],
+    "difference": 0.08747608740552199
+   },
+   "note": "descriptive; within-group differences are not pure model effects (sizes still differ inside the broad groups, and other patient differences remain)"
+  }
+ },
+ "status": "POST HOC and EXPLORATORY (written after F3, test_outcome and the case review): nothing here changes a frozen result, retrains a network or selects a model",
+ "trees": {
+  "distance_repaired": "builder reproduced exactly on the development patients",
+  "gates": {
+   "0": {
+    "tree": {
+     "decoded_identical": true,
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "96211902e43e36f712a146ea6e5925c56481848b805f4da23ccdae6923c679fa",
+     "xgboost": "3.4.1"
+    },
+    "tree_TD": {
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "96211902e43e36f712a146ea6e5925c56481848b805f4da23ccdae6923c679fa",
+     "xgboost": "3.4.1"
+    }
+   },
+   "1": {
+    "tree": {
+     "decoded_identical": true,
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "eb440f029101d04af55a8c8c99ebdb42be9180526070e40c595395dcb7bf3ed5",
+     "xgboost": "3.4.1"
+    },
+    "tree_TD": {
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "eb440f029101d04af55a8c8c99ebdb42be9180526070e40c595395dcb7bf3ed5",
+     "xgboost": "3.4.1"
+    }
+   },
+   "2": {
+    "tree": {
+     "decoded_identical": true,
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "1fe9264f0deec8d920595baec6da18842fbb3185ab566cbbcf6ee80936605f61",
+     "xgboost": "3.4.1"
+    },
+    "tree_TD": {
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "1fe9264f0deec8d920595baec6da18842fbb3185ab566cbbcf6ee80936605f61",
+     "xgboost": "3.4.1"
+    }
+   },
+   "3": {
+    "tree": {
+     "decoded_identical": true,
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "a18a277b3b1a0f4aa5024498022281cb2a3ac6510a65cb8e6fd2a79485f72b8d",
+     "xgboost": "3.4.1"
+    },
+    "tree_TD": {
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4740000,
+     "rows_sha256": "a18a277b3b1a0f4aa5024498022281cb2a3ac6510a65cb8e6fd2a79485f72b8d",
+     "xgboost": "3.4.1"
+    }
+   },
+   "4": {
+    "tree": {
+     "decoded_identical": true,
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4800000,
+     "rows_sha256": "670ba2d2d40d1bb3ebe87415c1e0e6600fd38d76d468e8a8fdaaff11c3efb657",
+     "xgboost": "3.4.1"
+    },
+    "tree_TD": {
+     "device": "cuda",
+     "first_differing_patient": null,
+     "max_abs_diff": 0.0,
+     "passed": true,
+     "rows": 4800000,
+     "rows_sha256": "670ba2d2d40d1bb3ebe87415c1e0e6600fd38d76d468e8a8fdaaff11c3efb657",
+     "xgboost": "3.4.1"
+    }
+   }
+  },
+  "td_source": {
+   "0": {
+    "file_sha256": "6bbcd620e36cd83e348ce42c6f0d6c73cf965d9bf11b8ee23be2de930753f03a",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "1": {
+    "file_sha256": "9de14126b184893c72595a69257da144b4776786392e85a094e1820a7fe40da6",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "2": {
+    "file_sha256": "19f462ef28424356c518943d26e83d9fb83e1e88cf1e3da1fee59cd24eba8e8f",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "3": {
+    "file_sha256": "7135f66816de844f98cc0abb0ec26da92d96a223e443b2f6c2a63d3a8505aaad",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "4": {
+    "file_sha256": "6916b8a6bd7e29d69ee66aaf1113129e38f25d25be16c2ba3f9991a8974b5db3",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   }
+  }
+ },
+ "variation_families_with_3_or_more_folds": {
+  "A0_ct_maps | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.015562584007863024,
+   "sd_across_folds_of_D_k": 0.05453589409792166
+  },
+  "A0_ct_maps | native-0.5": {
+   "folds": 5,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.016095287006811437,
+   "sd_across_folds_of_D_k": 0.05798369626545251
+  },
+  "A1 | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.007746936465871089,
+   "sd_across_folds_of_D_k": 0.06095025152411453
+  },
+  "A1 | native-0.5": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.015035684980538424,
+   "sd_across_folds_of_D_k": 0.05984029128855014
+  },
+  "A1_pnorm_v2 | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.0073726717926397515,
+   "sd_across_folds_of_D_k": 0.047677473857320275
+  },
+  "A1_pnorm_v2 | native-0.5": {
+   "folds": 5,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.005355586613751155,
+   "sd_across_folds_of_D_k": 0.055563918962875755
+  },
+  "mean(tree, A1) | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.011747182513003298,
+   "sd_across_folds_of_D_k": 0.05629462361252199
+  },
+  "mean(tree_TD, A1) | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.00997234350187821,
+   "sd_across_folds_of_D_k": 0.06041587672614273
+  },
+  "tree | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.0037398069907933255,
+   "sd_across_folds_of_D_k": 0.046696768524140196
+  },
+  "tree_TD | S-own": {
+   "folds": 4,
+   "note": "descriptive: D_k differ in both models and patients; F_k differ in models only (the same 25 patients); fold fits overlap in training data",
+   "sd_across_fold_models_of_F_k": 0.009036421660862244,
+   "sd_across_folds_of_D_k": 0.046693067712231674
+  }
+ },
+ "warnings": []
+}

@@ -1,0 +1,21 @@
+comparison,true group,patients,Dice (95% CI),better / worse / tied,lesion F1,"median change in abs. volume error, ml"
+"router minus tree, as reported",all patients,99,+0.000 (+0.000 to +0.000),0 / 0 / 99,+0.000 (+0.000 to +0.000),0.0
+"router minus tree, as reported",no infarct,1,+0.000 (+0.000 to +0.000),0 / 0 / 1,+0.000 (+0.000 to +0.000),0.0
+"router minus tree, as reported",under 5 ml,28,+0.000 (+0.000 to +0.000),0 / 0 / 28,+0.000 (+0.000 to +0.000),0.0
+"router minus tree, as reported",5 to 50 ml,50,+0.000 (+0.000 to +0.000),0 / 0 / 50,+0.000 (+0.000 to +0.000),0.0
+"router minus tree, as reported",50 ml or more,20,+0.000 (+0.000 to +0.000),0 / 0 / 20,+0.000 (+0.000 to +0.000),0.0
+"router minus nnU-Net + CTA, as reported",all patients,99,+0.008 (-0.014 to +0.031),53 / 39 / 7,+0.028 (-0.001 to +0.057),5.2
+"router minus nnU-Net + CTA, as reported",no infarct,1,+0.000 (+0.000 to +0.000),0 / 0 / 1,+0.000 (+0.000 to +0.000),15.2
+"router minus nnU-Net + CTA, as reported",under 5 ml,28,-0.010 (-0.032 to +0.010),15 / 9 / 4,-0.009 (-0.025 to +0.000),14.5
+"router minus nnU-Net + CTA, as reported",5 to 50 ml,50,+0.020 (-0.014 to +0.056),29 / 19 / 2,+0.025 (-0.014 to +0.062),-2.8
+"router minus nnU-Net + CTA, as reported",50 ml or more,20,+0.006 (-0.052 to +0.069),9 / 11 / 0,+0.087 (-0.025 to +0.201),-2.9
+router minus union of tree and nnU-Net,all patients,99,-0.031 (-0.041 to -0.022),33 / 59 / 7,+0.015 (-0.008 to +0.039),-0.4
+router minus union of tree and nnU-Net,no infarct,1,+0.000 (+0.000 to +0.000),0 / 0 / 1,+0.000 (+0.000 to +0.000),-0.1
+router minus union of tree and nnU-Net,under 5 ml,28,-0.006 (-0.012 to -0.001),14 / 10 / 4,-0.010 (-0.027 to +0.000),-0.7
+router minus union of tree and nnU-Net,5 to 50 ml,50,-0.024 (-0.035 to -0.015),18 / 30 / 2,+0.011 (-0.015 to +0.033),-0.8
+router minus union of tree and nnU-Net,50 ml or more,20,-0.084 (-0.111 to -0.059),1 / 19 / 0,+0.064 (-0.037 to +0.152),11.7
+"router minus average tree + nnU-Net, self-volume",all patients,99,-0.020 (-0.033 to -0.007),37 / 56 / 6,+0.058 (+0.031 to +0.088),4.7
+"router minus average tree + nnU-Net, self-volume",no infarct,1,+0.000 (+0.000 to +0.000),0 / 0 / 1,+0.000 (+0.000 to +0.000),7.6
+"router minus average tree + nnU-Net, self-volume",under 5 ml,28,-0.016 (-0.029 to -0.005),8 / 16 / 4,-0.001 (-0.004 to +0.000),7.6
+"router minus average tree + nnU-Net, self-volume",5 to 50 ml,50,-0.021 (-0.041 to -0.002),19 / 30 / 1,+0.060 (+0.029 to +0.095),2.8
+"router minus average tree + nnU-Net, self-volume",50 ml or more,20,-0.022 (-0.058 to +0.017),10 / 10 / 0,+0.138 (+0.037 to +0.251),-1.0

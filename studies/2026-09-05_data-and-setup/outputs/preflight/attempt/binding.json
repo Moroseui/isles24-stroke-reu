@@ -1,0 +1,15 @@
+{
+  "runner_sha256": "d54e3ea5c45c0d47fe8bace014058e1660d92b72abc36cc2fdc077acae3d47b0",
+  "approval_sha256": "56fa21d431ad60f5c6241d059e144bf7de0c2956eda85cf871c6955498c5c643",
+  "archive": "/content/drive/MyDrive/isles-pilot/archive-preservation-ec3e76e9b91f40ca847b490f9b5f7bfa/train.7z",
+  "source_root": "/content/scout-pilot-d6a1184b4378",
+  "pid": 6283,
+  "status": "STARTED",
+  "patient_launch": false,
+  "execution_reconciliation": {
+    "process_scan_complete": true,
+    "matching_processes": 0,
+    "existing_execution_paths": false,
+    "disposition": "NO_MATCH_IN_CHECKED_RUNTIME_AND_PATHS"
+  }
+}

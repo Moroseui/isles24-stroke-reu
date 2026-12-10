@@ -1,0 +1,8 @@
+variant,comparison,role,Dice (95% CI),better / worse / tied,lesion F1,matched-lesion recall,false-alarm components,"predicted volume difference, ml (should be 0)"
+primary,average tree + nnU-Net minus tree,PRIMARY,+0.039 (+0.027 to +0.052),58 / 25 / 16,+0.026 (+0.000 to +0.056),+0.032 (+0.008 to +0.064),+0.01 (-0.29 to +0.26),0.0
+primary,nnU-Net + CTA minus tree,secondary,+0.029 (+0.008 to +0.048),54 / 40 / 5,+0.026 (-0.003 to +0.058),+0.031 (+0.003 to +0.065),+0.16 (-0.43 to +0.76),0.0
+primary,average tree + nnU-Net minus nnU-Net + CTA,secondary,+0.010 (-0.002 to +0.023),52 / 38 / 9,+0.000 (-0.019 to +0.019),+0.001 (-0.013 to +0.016),-0.15 (-0.69 to +0.38),0.0
+no smoothing,average tree + nnU-Net minus tree,sensitivity,+0.040 (+0.029 to +0.053),63 / 20 / 16,+0.040 (+0.016 to +0.069),+0.045 (+0.014 to +0.083),-13.03 (-17.49 to -9.05),0.0
+no smoothing,nnU-Net + CTA minus tree,sensitivity,+0.055 (+0.037 to +0.074),68 / 26 / 5,+0.063 (+0.043 to +0.085),+0.056 (+0.024 to +0.095),-47.27 (-53.84 to -40.75),0.0
+wider domain,average tree + nnU-Net minus tree,sensitivity,+0.041 (+0.029 to +0.053),62 / 23 / 14,+0.040 (+0.016 to +0.069),+0.045 (+0.014 to +0.083),-12.81 (-17.36 to -8.66),0.0
+wider domain,nnU-Net + CTA minus tree,sensitivity,+0.050 (+0.033 to +0.069),66 / 29 / 4,+0.060 (+0.041 to +0.081),+0.056 (+0.024 to +0.095),-47.20 (-53.92 to -40.64),0.0

@@ -1,0 +1,16 @@
+label,patient A,patient B,patient C,patient D,patient E,patient F,patient G,patient H,patient I
+"B  tree, natural sampling",0.03,0.19,0.21,0.17,0.53,0.25,0.02,0.02,0.14
+"C  tree, no slice position",0.0,0.14,0.21,0.14,0.56,0.3,0.05,0.02,0.14
+D  tree reference (smoothed),0.0,0.13,0.25,0.18,0.55,0.31,0.06,0.0,0.18
+"E  tree, every voxel",0.0,0.19,0.25,0.19,0.55,0.3,0.03,0.0,0.18
+F  tree + baseline clinical,0.0,0.0,0.2,0.15,0.61,0.07,0.31,0.1,0.16
+G  tree + post-intervention,0.0,0.29,0.32,0.07,0.51,0.3,0.26,0.0,0.16
+H  tree + both,0.0,0.0,0.26,0.13,0.58,0.11,0.28,0.07,0.17
+"K  D, amount recalibrated",0.0,0.1,0.26,0.17,0.33,0.19,0.03,0.0,0.11
+"I  D, amount + baseline clin.",0.0,0.06,0.26,0.17,0.36,0.14,0.02,0.0,0.19
+"J  D, amount + both",0.0,0.05,0.27,0.16,0.31,0.16,0.01,0.0,0.17
+U-Net (raw),0.0,0.11,0.21,0.0,0.62,0.57,0.07,0.0,0.31
+U-Net (smoothed),0.0,0.1,0.24,0.0,0.62,0.63,0.08,0.01,0.32
+U-Net + baseline clin. (broadcast),0.0,0.08,0.25,0.53,0.61,0.51,0.08,0.0,0.28
+U-Net + baseline clin. (FiLM),0.0,0.16,0.13,0.24,0.62,0.11,0.01,0.0,0.16
+U-Net + post-intervention (broadcast),0.0,0.0,0.11,0.19,0.61,0.46,0.0,0.08,0.23

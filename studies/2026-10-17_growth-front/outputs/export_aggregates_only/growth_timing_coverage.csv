@@ -1,0 +1,25 @@
+file,column,centre,patients with a value,patients with the column
+baseline,alert to door,,0,1
+baseline,alert to door,1,0,67
+baseline,alert to door,2,0,31
+baseline,door to first series,,0,1
+baseline,door to first series,1,0,67
+baseline,door to first series,2,0,31
+baseline,door to groin,,0,1
+baseline,door to groin,1,0,67
+baseline,door to groin,2,0,31
+baseline,door to imaging,,0,1
+baseline,door to imaging,1,0,67
+baseline,door to imaging,2,0,31
+baseline,door to recanalization,,0,1
+baseline,door to recanalization,1,0,67
+baseline,door to recanalization,2,0,31
+baseline,onset to door,,0,1
+baseline,onset to door,1,0,67
+baseline,onset to door,2,0,31
+baseline,time of intervention,,0,1
+baseline,time of intervention,1,0,67
+baseline,time of intervention,2,0,31
+baseline,wake-up,,1,1
+baseline,wake-up,1,66,67
+baseline,wake-up,2,31,31

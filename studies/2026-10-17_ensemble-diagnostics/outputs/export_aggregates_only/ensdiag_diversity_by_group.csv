@@ -1,0 +1,13 @@
+ensemble,voxels,group,n_voxels,ensemble error (per 1000 voxels),average member error,best member error,best member,spread (= average member error - ensemble error),spread as share of average member error
+A1 + A1_repeat,non-infarct,5 to 50 ml,3493661,3.267,3.763,3.404,A1_repeat,0.496,0.132
+A1 + A1_repeat,non-infarct,50 ml or more,815379,15.448,16.139,15.743,A1,0.691,0.043
+A1 + A1_repeat,non-infarct,under 5 ml,1408419,2.176,2.783,1.694,A1,0.607,0.218
+A1 + A1_repeat,true infarct,5 to 50 ml,50800,666.071,677.492,669.865,A1,11.421,0.017
+A1 + A1_repeat,true infarct,50 ml or more,81697,628.296,636.371,627.736,A1_repeat,8.075,0.013
+A1 + A1_repeat,true infarct,under 5 ml,3446,893.049,903.805,892.752,A1_repeat,10.757,0.012
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,5 to 50 ml,3493661,2.283,3.301,2.833,A1_pnormct,1.018,0.308
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,50 ml or more,815379,14.955,16.846,15.743,A1,1.891,0.112
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,under 5 ml,1408419,1.382,2.566,1.418,A1_L,1.184,0.461
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,5 to 50 ml,50800,668.053,699.876,669.865,A1,31.823,0.045
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,50 ml or more,81697,547.294,582.393,535.032,A1_pnormct,35.098,0.06
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,under 5 ml,3446,867.721,891.998,858.912,A1_histeq,24.277,0.027

@@ -1,0 +1,44 @@
+{
+ "arm": "U_base",
+ "fields": [],
+ "fusion": null,
+ "in_channels": 21,
+ "n_cond": 0,
+ "clinical_stats": {},
+ "inner_curve": [
+  {
+   "epoch": 1,
+   "train_loss": 1.1748896872997283,
+   "train_seconds": 5.463489294052124,
+   "val_dice_own_unsmoothed": 0.1807947111358666,
+   "epoch_seconds_total": 24.865751028060913
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.0250819492340089,
+   "train_seconds": 4.744506359100342,
+   "val_dice_own_unsmoothed": 0.22034977797048505,
+   "epoch_seconds_total": 23.279340267181396
+  }
+ ],
+ "final_curve": [
+  {
+   "epoch": 1,
+   "train_loss": 1.1995507824420928,
+   "train_seconds": 4.763087272644043,
+   "epoch_seconds_total": 4.763088941574097
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.0304142475128173,
+   "train_seconds": 4.718573808670044,
+   "epoch_seconds_total": 4.718575954437256
+  }
+ ],
+ "best_epoch": 2,
+ "best_inner_val": 0.22034977797048505,
+ "width": 4.0,
+ "minutes": 2.107715650399526,
+ "peak_gpu_gb": 0.534557184,
+ "host_ram_free_gb": 171.063328768
+}

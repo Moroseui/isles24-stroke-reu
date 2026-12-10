@@ -1,0 +1,10 @@
+{
+ "session_utc": "2026-09-22T07:36:55.666453",
+ "execution": {
+  "map_shuffle": 101,
+  "map_seed": 1,
+  "device": "cuda"
+ },
+ "continued_from": null,
+ "skipped_arms": {}
+}

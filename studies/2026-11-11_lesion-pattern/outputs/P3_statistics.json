@@ -1,0 +1,158 @@
+{
+ "reading": "A more concentrated infarct is associated with better performance after the specified rank adjustment for infarct volume",
+ "reading_rule": {
+  "applies_to": "largest component's share of the reference infarct (CT-registered mask) against the mean Dice of the five single models at S_TD, all eligible lesion patients; partial rank correlation given the 2 mm scoring-reference volume; the unrounded 95% interval decides",
+  "interval entirely above zero": "A more concentrated infarct is associated with better performance after the specified rank adjustment for infarct volume",
+  "interval entirely below zero": "A more concentrated infarct is associated with worse performance after the specified rank adjustment for infarct volume",
+  "interval includes zero": "No clear association with performance after the specified rank adjustment for infarct volume",
+  "notes": [
+   "A1 at S and the 5 ml or more subset are sensitivities without their own rule",
+   "the secondary rows cannot change the reading"
+  ]
+ },
+ "statistics": {
+  "PRIMARY: largest share (CT-registered mask) against the five-model mean at S_TD, given the 2 mm volume; all eligible lesion patients": {
+   "ci95": [
+    0.0889329872946582,
+    0.4432623539089978
+   ],
+   "estimate": 0.2655057690094983,
+   "leave_one_out_range": [
+    0.24427036656367287,
+    0.3128240985808861
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "descriptive: Spearman of the largest share with the 2 mm volume": {
+   "ci95": [
+    0.44218747051884383,
+    0.7263785150483284
+   ],
+   "estimate": 0.5999254004971095,
+   "leave_one_out_range": [
+    0.589500716716994,
+    0.6473924429394091
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "descriptive: raw Spearman of the largest share with the five-model mean (no volume adjustment)": {
+   "ci95": [
+    0.42245897579873115,
+    0.7016554212407365
+   ],
+   "estimate": 0.5773153138214079,
+   "leave_one_out_range": [
+    0.5675351294849833,
+    0.6217241764818066
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "secondary (same patients): relative CBF against A1 at S, given the 2 mm volume only": {
+   "ci95": [
+    -0.6895605089481326,
+    -0.3918087239557008
+   ],
+   "estimate": -0.5593665756369155,
+   "leave_one_out_range": [
+    -0.591354125018596,
+    -0.5426722551301746
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary (same patients): relative CBF against five-model mean at S_TD, given the 2 mm volume only": {
+   "ci95": [
+    -0.7775598707827243,
+    -0.5306598635822718
+   ],
+   "estimate": -0.6722629717729031,
+   "leave_one_out_range": [
+    -0.6955740694600572,
+    -0.6557571421429379
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary: Spearman of the largest share with relative CBF": {
+   "ci95": [
+    -0.5784478200888024,
+    -0.2755752661591987
+   ],
+   "estimate": -0.43506478850106095,
+   "leave_one_out_range": [
+    -0.47128806999819933,
+    -0.4203079437193578
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary: relative CBF against A1 at S, given the 2 mm volume AND the largest share": {
+   "ci95": [
+    -0.6714225959322,
+    -0.35192069143698473
+   ],
+   "estimate": -0.5295309216251098,
+   "leave_one_out_range": [
+    -0.563350008512307,
+    -0.5095720792056242
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary: relative CBF against five-model mean at S_TD, given the 2 mm volume AND the largest share": {
+   "ci95": [
+    -0.7578481815163323,
+    -0.4760997482389694
+   ],
+   "estimate": -0.6416120672417339,
+   "leave_one_out_range": [
+    -0.6688868345041025,
+    -0.6157982087416062
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "sensitivity: the primary restricted to 5 ml or more (CT-registered volume)": {
+   "ci95": [
+    0.04215281594701087,
+    0.4918111808936736
+   ],
+   "estimate": 0.2859779221893521,
+   "leave_one_out_range": [
+    0.25778704073602265,
+    0.348256382973262
+   ],
+   "n": 70,
+   "undefined_resamples": 0
+  },
+  "sensitivity: the primary with the largest share taken on the 2 mm grid": {
+   "ci95": [
+    0.08488902732902422,
+    0.446214977517191
+   ],
+   "estimate": 0.25792525848666525,
+   "leave_one_out_range": [
+    0.24038267482170037,
+    0.29876075605527364
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "sensitivity: the same against A1 at S": {
+   "ci95": [
+    0.036681389805000124,
+    0.38476990325578914
+   ],
+   "estimate": 0.20333574846270414,
+   "leave_one_out_range": [
+    0.17419422621393774,
+    0.2322568073484764
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  }
+ }
+}

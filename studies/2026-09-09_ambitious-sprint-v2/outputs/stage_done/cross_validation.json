@@ -1,0 +1,26 @@
+{
+  "stage": "cross_validation",
+  "utc": "2026-09-09T07:56:29.443636",
+  "config_hash": "415f1f08956c",
+  "session": "20260909T053021Z",
+  "cutoff": 0.2,
+  "offset": 4.0,
+  "folds": {
+    "completed_folds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "skipped_folds": [],
+    "m2_disabled_reason": null,
+    "fold_seconds": [
+      18.211538314819336,
+      17.440732955932617,
+      17.514504194259644,
+      17.479166984558105,
+      17.345290660858154
+    ]
+  }
+}

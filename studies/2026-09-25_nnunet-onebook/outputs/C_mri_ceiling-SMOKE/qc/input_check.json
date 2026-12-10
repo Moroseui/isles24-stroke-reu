@@ -1,0 +1,18 @@
+{
+ "problems": [],
+ "clipping_report": {
+  "dwi": {
+   "median_clip_low": 0.0,
+   "median_clip_high": 0.0008465639742793511,
+   "median_sd": 0.09902482479810715,
+   "patients_over_98pct_clipped": 0
+  },
+  "adc": {
+   "median_clip_low": 0.0,
+   "median_clip_high": 0.0,
+   "median_sd": 0.09984084591269493,
+   "patients_over_98pct_clipped": 0
+  }
+ },
+ "lesion_in_brain_min": 0.8328859906688524
+}

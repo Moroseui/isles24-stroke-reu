@@ -1,0 +1,56 @@
+{
+ "primary_T1_minus_B1": {
+  "mean": 0.0027438056429436725,
+  "ci95": [
+   0.0008872913763848469,
+   0.004835080632773247
+  ]
+ },
+ "group_means": {
+  "under 5 ml": 0.001103494417968605,
+  "5 to 50 ml": 0.004959735250953671,
+  "50 ml or more": -0.0003623923799690468
+ },
+ "criteria": {
+  "T1 - B1: mean gain >= +0.01": false,
+  "T1 - B1: lower 95% bound > -0.005": true,
+  "T1 - B1: no size group (>= 10 patients) worse by more than 0.01": true
+ },
+ "reading": "NOT PROMISING",
+ "convergence_behind_each_verdict": {
+  "primary": {
+   "converged": true,
+   "not converged": ""
+  },
+  "practical": {
+   "converged": true,
+   "not converged": ""
+  },
+  "context gating": {
+   "converged": true,
+   "not converged": ""
+  },
+  "data efficiency": {
+   "converged": true,
+   "not converged": ""
+  },
+  "50% fraction": {
+   "converged": true,
+   "not converged": ""
+  }
+ },
+ "practical_fused_T1_minus_average": {
+  "mean": 0.004971765645468574,
+  "ci95": [
+   -0.007354772512036925,
+   0.016735247700896558
+  ]
+ },
+ "practical": "NOT USEFUL",
+ "parameters": {
+  "B0": 15,
+  "B1": 1751,
+  "T1": 193,
+  "T2": 233
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "at": "2026-10-11T22:47:19.163912+00:00",
+  "automatic_launch": false,
+  "contract_sha256": "9b43e3bdfc4b120379e750d874484ded904f03a6caf17e23f22aa72f7208f2bb",
+  "files": {
+    "accounting-opinion.json": "f7f0ec96641e386841be423dff37cae8d1c4a31b59d43166b416bf0f6dbd0883",
+    "accounting-originals.json": "d57b48e481a57e37e5a0766acc2adac371baf9430cde750b67189fdffddb7333",
+    "accounting-readonly.json": "ed180575880e5d11d60907f9d5a458fa98063af42c40b96c1d28379cd5f6c05b",
+    "checks.json": "6b45579a35d554ca71b73b09bc3f56b8e5f2169caff7310721071fcb0cc5a0db",
+    "contract-segment1.json": "9b43e3bdfc4b120379e750d874484ded904f03a6caf17e23f22aa72f7208f2bb",
+    "operator-unit-price.json": "32151e7e5783336f757abb76ff4dced1ac2e925e57677ea16310509bc813b207",
+    "provider-billing.json": "4750b1e88c17d54fae1f282b1fa9cc7c8e91c96822dbdd57f22ba71f4c35f2ad",
+    "reservation-proposal.json": "73d3c08d863f7678267da7932bd3f75e759c18eb4cc562094689815e354a1b47",
+    "scientific-review.json": "ffe0c6b70d522e472f1846b716301589939912b804c408730b07034a3e143bdc"
+  },
+  "no_automatic_purchase": true,
+  "original_compute_and_asset_rows_unchanged": true,
+  "other_item4_compute": "HELD_BY_OPERATOR_WHILE_THIS_RESERVATION_OPEN",
+  "prior_stage1_exposure_micro_usd": 115516623,
+  "proposal_sha256": "73d3c08d863f7678267da7932bd3f75e759c18eb4cc562094689815e354a1b47",
+  "provider_compute_launched": false,
+  "reservation_release": false,
+  "reserved_micro_usd": 1360000,
+  "run_id": "colab-1ad5fafc220b3d65f576ce08",
+  "schema": "human-colab-one-use-reservation/v1",
+  "segment": 1,
+  "stage1_exposure_micro_usd": 116876623,
+  "status": "RESERVED_AWAITING_OPERATOR_LAUNCH",
+  "supervised_wall_seconds": 7200
+}

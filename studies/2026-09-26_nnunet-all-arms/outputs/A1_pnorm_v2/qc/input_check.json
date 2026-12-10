@@ -1,0 +1,42 @@
+{
+ "problems": [],
+ "clipping_report": {
+  "ncct": {
+   "median_clip_low": 0.002280286266081879,
+   "median_clip_high": 0.09223138912894108,
+   "median_sd": 0.21760554611682892,
+   "patients_over_98pct_clipped": 0
+  },
+  "cbf": {
+   "median_clip_low": 0.12250508381739518,
+   "median_clip_high": 0.06177210834008477,
+   "median_sd": 0.24334964156150818,
+   "patients_over_98pct_clipped": 0
+  },
+  "cbv": {
+   "median_clip_low": 0.18391581262112003,
+   "median_clip_high": 0.05972027420282706,
+   "median_sd": 0.26302260160446167,
+   "patients_over_98pct_clipped": 0
+  },
+  "mtt": {
+   "median_clip_low": 0.2166635898386542,
+   "median_clip_high": 0.009534398510702815,
+   "median_sd": 0.25437986850738525,
+   "patients_over_98pct_clipped": 0
+  },
+  "tmax": {
+   "median_clip_low": 0.27129239150619394,
+   "median_clip_high": 0.057131766296040595,
+   "median_sd": 0.2994360625743866,
+   "patients_over_98pct_clipped": 0
+  },
+  "cta": {
+   "median_clip_low": 0.008021014955177555,
+   "median_clip_high": 0.10718114652010861,
+   "median_sd": 0.23844507336616516,
+   "patients_over_98pct_clipped": 0
+  }
+ },
+ "lesion_in_brain_min": 0.6217674739886888
+}

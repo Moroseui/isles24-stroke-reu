@@ -1,0 +1,83 @@
+{
+  "stage": "H1_tree_1mm",
+  "fingerprint": "0fa3fdeb17ba",
+  "utc": "2026-09-14T18:16:13.461719",
+  "session": "20260914T160907Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/H1_tree_1mm_model.json",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/H1_predictor.json",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/H1_tree_1mm__smoothed_native_grid.csv"
+  ],
+  "output_hashes": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/H1_tree_1mm_model.json": "2e78d3dc9ebf85f1",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/H1_predictor.json": "d92be78938986dda",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/H1_tree_1mm__smoothed_native_grid.csv": "969390debf5ee5c3"
+  },
+  "inputs": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/extracted_paths.json": "06aeb9785c2c3187",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/roster.json": "8676c0e2e7f44c7f"
+  },
+  "expected_cases": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/H1_tree_1mm__smoothed_native_grid.csv": {
+      "cases": [
+        "sub-stroke0008",
+        "sub-stroke0009",
+        "sub-stroke0012",
+        "sub-stroke0013",
+        "sub-stroke0019",
+        "sub-stroke0025",
+        "sub-stroke0026",
+        "sub-stroke0030",
+        "sub-stroke0036",
+        "sub-stroke0038",
+        "sub-stroke0055",
+        "sub-stroke0071",
+        "sub-stroke0082",
+        "sub-stroke0088",
+        "sub-stroke0090",
+        "sub-stroke0095",
+        "sub-stroke0100",
+        "sub-stroke0109",
+        "sub-stroke0114",
+        "sub-stroke0142",
+        "sub-stroke0147",
+        "sub-stroke0153",
+        "sub-stroke0154",
+        "sub-stroke0157",
+        "sub-stroke0169",
+        "sub-stroke0174",
+        "sub-stroke0183",
+        "sub-stroke0187",
+        "sub-stroke0188",
+        "sub-stroke0189"
+      ],
+      "columns": [
+        "dice",
+        "abs_vol_err_ml",
+        "signed_vol_err_ml",
+        "lesion_ml",
+        "pred_ml",
+        "official_dice",
+        "official_avd_ml",
+        "official_lesion_f1",
+        "official_lesion_count_diff"
+      ]
+    }
+  },
+  "ledger_rows": [
+    {
+      "experiment": "H1_tree_1mm",
+      "variant": "smoothed_native_grid",
+      "training_regime": "same tree recipe with features at 1 mm (neighbourhood filters in voxels: a higher-resolution recipe, not a pure resolution control); trained on 69 dev-train",
+      "decision_rule": "2 mm smoothing, top-k by own expected volume",
+      "features": "20 features",
+      "comparable": true,
+      "note": "assisted reference at 1 mm",
+      "percase": "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/percase/H1_tree_1mm__smoothed_native_grid.csv",
+      "stage": "H1_tree_1mm"
+    }
+  ],
+  "gates": {},
+  "not_run": {},
+  "records": {}
+}

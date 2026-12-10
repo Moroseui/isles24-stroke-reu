@@ -1,0 +1,28 @@
+{
+ "A1 fold 3": {
+  "checkpoint_vs_fold_receipt": "no checkpoint hash field in the fold receipt",
+  "checkpoint_vs_fold_transfer_record": true,
+  "gate_failed_criteria_counts": {
+   "mean foreground": 1
+  },
+  "known_mismatch": false,
+  "validation_files": {
+   "mismatch": 0,
+   "unverified (no historical hash)": 55,
+   "verified": 6
+  }
+ },
+ "A1b fold 1": {
+  "checkpoint_vs_fold_receipt": "no checkpoint hash field in the fold receipt",
+  "checkpoint_vs_fold_transfer_record": true,
+  "gate_failed_criteria_counts": {
+   "mean foreground": 1
+  },
+  "known_mismatch": false,
+  "validation_files": {
+   "mismatch": 0,
+   "unverified (no historical hash)": 55,
+   "verified": 6
+  }
+ }
+}

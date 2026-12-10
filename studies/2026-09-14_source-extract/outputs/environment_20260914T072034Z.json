@@ -1,0 +1,214 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-80GB",
+    "gpu_gb": 85.1,
+    "host_ram_gb": 179.4,
+    "local_disk_free_gb": 201.4,
+    "torch": "2.11.0+cu128",
+    "nnunet_installed": true,
+    "nnunet_version": "2.8.1",
+    "nnunet_error": null,
+    "surfa": true,
+    "panoptica": "1.1.19",
+    "nibabel": "5.4.2",
+    "xgboost": "3.4.1",
+    "trainer_variants": {
+      "nnUNetTrainer_250epochs_ckpt10": "/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_250epochs_ckpt10.py",
+      "nnUNetTrainer_5epochs_ckpt2": "/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_5epochs_ckpt2.py"
+    },
+    "apt_tools": true,
+    "panoptica_installed": true,
+    "metric_backend": "fixture-checked fallback aligned with the pinned evaluator (official backend unavailable or rejected: ModuleNotFoundError(\"No module named 'ruamel'\"))"
+  },
+  "config": {
+    "run_name": "sprint6-source-images",
+    "drive_base": "/content/drive/MyDrive/isles-pilot",
+    "local_root": "/content/work-sprint6",
+    "archive": {
+      "drive_fallback": "/content/drive/MyDrive/isles-pilot/archive-preservation-ec3e76e9b91f40ca847b490f9b5f7bfa/train.7z",
+      "zenodo_record": 16813698,
+      "pinned_size_bytes": 99014629647,
+      "pinned_md5": "36ae28b9a17f7340b8bbef62b595cb57",
+      "download_timeout_s": 5400,
+      "copy_stall_s": 600
+    },
+    "repo": {
+      "url": "https://github.com/Moroseui/concept-research-scout",
+      "commit": "c17281a11dd2ed15e59cc38bbb526fb6c466b145",
+      "dir": "scout-repo-sprint6"
+    },
+    "official_eval": {
+      "repo": "ezequieldlrosa/isles24",
+      "commit": "6b4dea6f07bf1717cca638ea1fe9345a47c3cd41",
+      "path": "utils/eval_utils.py",
+      "sha256": "fc8b144c906837988191a9016d33582070f79fe6b9e06253643a490038de934a",
+      "panoptica_version": "1.1.19",
+      "backend_policy": "use the official file with panoptica 1.1.19 only if it imports and passes the fixture check; otherwise the verified-equivalent reimplementation (300/300 random fixtures identical to eval_utils+panoptica 1.1.19)",
+      "fixture_expected": {
+        "two_blobs": [
+          0.5,
+          0,
+          0.7868852459016393
+        ],
+        "empty_empty": [
+          1.0,
+          0,
+          1.0
+        ],
+        "one_hit_one_fp": [
+          0.6666666666666666,
+          1,
+          0.9296875
+        ]
+      }
+    },
+    "pins": {
+      "nnunetv2": "2.8.1",
+      "nibabel": ">=5.2,<6",
+      "xgboost": ">=2.0",
+      "surfa": null
+    },
+    "roster": {
+      "seed": 20260908,
+      "test_fraction": 0.3,
+      "n_fresh_test": 25,
+      "excluded": [
+        "sub-stroke0043"
+      ],
+      "earlier_run_dirs": [
+        "ambitious-sprint-v2-PRIVATE",
+        "sprint3-cache-experiments-PRIVATE",
+        "sprint3b-cache-experiments-PRIVATE",
+        "sprint4-diagnose-and-target-PRIVATE",
+        "sprint5-learned-context-r1-PRIVATE",
+        "sprint5b-closeout-r1-PRIVATE"
+      ]
+    },
+    "extraction": {
+      "dev_kinds": [
+        "cbf",
+        "cbv",
+        "mtt",
+        "tmax",
+        "cta",
+        "ncct",
+        "lvo",
+        "cow",
+        "lesion",
+        "dwi",
+        "adc"
+      ],
+      "test_kinds": [
+        "cbf",
+        "cbv",
+        "mtt",
+        "tmax",
+        "cta",
+        "ncct",
+        "lvo",
+        "cow",
+        "lesion"
+      ]
+    },
+    "brain_mask": {
+      "method": "synthstrip",
+      "script_url": "https://raw.githubusercontent.com/freesurfer/freesurfer/dev/mri_synthstrip/mri_synthstrip",
+      "weights_url": "https://surfer.nmr.mgh.harvard.edu/docs/synthstrip/synthstrip.1.pt",
+      "note": "default (CSF-including) SynthStrip model, invoked with --model; the no-CSF model has separate weights and is NOT used",
+      "min_ml": 400,
+      "max_ml": 2500,
+      "asset_timeout_s": 300
+    },
+    "windows": {
+      "cbf": [
+        0,
+        35
+      ],
+      "cbv": [
+        0,
+        10
+      ],
+      "mtt": [
+        0,
+        20
+      ],
+      "tmax": [
+        0,
+        7
+      ],
+      "cta": [
+        0,
+        90
+      ]
+    },
+    "qc": {
+      "max_nonfinite_fraction": 0.01,
+      "small_lesion_ml": 5.0,
+      "n_largest_for_dwi_qc": 5,
+      "smoke_cases": 4
+    },
+    "arms": {
+      "H_tree_2mm": true,
+      "H1_tree_1mm": true,
+      "R0_maps": true,
+      "R1_maps_cta": true
+    },
+    "tree": {
+      "feature_cfg": {
+        "target_mm": 2.0,
+        "vessel_pct": 98.0,
+        "core_thr": 0.3,
+        "penumbra_tmax": 6.0,
+        "schema": "isles24-features-2mm-v2"
+      },
+      "sprint3b_dir": "/content/drive/MyDrive/isles-pilot/sprint3b-cache-experiments-PRIVATE",
+      "cache_2mm": "/content/drive/MyDrive/isles-pilot/feature-cache-2mm-v2",
+      "smoothing_mm": 2.0,
+      "refined_drop": [
+        "slice_pos"
+      ],
+      "n_trees": 400,
+      "natural_voxels_per_case": 60000,
+      "fine_mm": 1.0,
+      "h1_min_free_ram_gb": 12
+    },
+    "nnunet": {
+      "planner": "nnUNetPlannerResEncM",
+      "plans": "nnUNetResEncUNetMPlans",
+      "configuration": "3d_fullres",
+      "base_trainer": "nnUNetTrainer_250epochs",
+      "trainer": "nnUNetTrainer_250epochs_ckpt10",
+      "save_every": 10,
+      "smoke_trainer": "nnUNetTrainer_5epochs_ckpt2",
+      "smoke_base_trainer": "nnUNetTrainer_5epochs",
+      "smoke_save_every": 2,
+      "fold": 0,
+      "dataset_ids": {
+        "DEVELOPMENT": {
+          "R0_maps": 601,
+          "R1_maps_cta": 602
+        },
+        "SMOKE": {
+          "R0_maps": 651,
+          "R1_maps_cta": 652
+        }
+      },
+      "checkpoint_sync_s": 300,
+      "final_refit_on_all_dev": false
+    },
+    "dev_ablations": {
+      "smoothing_mm": 2.0,
+      "prob_threshold": 0.5
+    },
+    "decision_rule": {
+      "text": "dice_delta >= 0 and vol_delta <= 0 and (dice_delta > 0 or vol_delta < 0)",
+      "equality_tolerance": 1e-09
+    },
+    "smoke": {
+      "n_dev_train": 4,
+      "n_dev_val": 2,
+      "n_test": 2
+    }
+  },
+  "mode": "DEVELOPMENT"
+}

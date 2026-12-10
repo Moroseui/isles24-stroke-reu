@@ -1,0 +1,98 @@
+{
+ "arm": "A1_histeq",
+ "smoke": false,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "f38a3177fa",
+ "plans_digest": "d86a35279cc4",
+ "recipe": "N13_cta_window_histeq",
+ "pipeline_sha256": "663329887e1793157fd2e683234e8bc43e75064db3c51e6c667c883ca83bb4a4",
+ "folds": [
+  "all"
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/final-run-PRIVATE/train/A1_histeq",
+ "checks": {
+  "folds_scored": null,
+  "recovery_test": null,
+  "recovery_detail": null,
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "92a75bb3d6",
+   "plans_digest": "46838066a978"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 35.224999999999994,
+  "peak_gpu_gb": 7.23828125,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.6217674739886888,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.002280286266081879,
+    "median_clip_high": 0.09223138912894108,
+    "median_sd": 0.29420092701911926,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.1419224731934783,
+    "median_clip_high": 0.0886124805382349,
+    "median_sd": 0.2807635962963104,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.18391642549915851,
+    "median_clip_high": 0.05918702942349911,
+    "median_sd": 0.2677716612815857,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.18713927289959553,
+    "median_clip_high": 0.034480643774973854,
+    "median_sd": 0.26667389273643494,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.27132023504437114,
+    "median_clip_high": 0.07747816672652492,
+    "median_sd": 0.2474294751882553,
+    "patients_over_98pct_clipped": 0
+   },
+   "cta": {
+    "median_clip_low": 0.008021014955177555,
+    "median_clip_high": 0.10718114652010861,
+    "median_sd": 0.2965319752693176,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "measured on this run",
+  "final_model": {
+   "bundle_verified": true,
+   "checkpoint_final_sha256": "a76375544b7b9723cfe31acd50ab8c4a2620031045eb5e6249b9a551f0231645",
+   "checkpoint_final_size": 813893157,
+   "trainer": "nnUNetTrainer_250epochs_ckpt10_final",
+   "plans": "nnUNetResEncUNetMPlans",
+   "configuration": "3d_fullres",
+   "dataset": "Dataset832_ISLES24_A1_histeq_final",
+   "training_patients": 99,
+   "prediction_path_check": {
+    "loaded checkpoint SHA-256 equals the final receipt": true,
+    "explicit fold all, checkpoint_final.pth, trainer, plans and configuration": true,
+    "segmentations on the plain-CT grid": true,
+    "probabilities agree with the segmentations (after the reader's axis order)": true
+   },
+   "prediction_path_passed": true
+  }
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2",
+  "dynamic_network_architectures": "0.4.4",
+  "batchgeneratorsv2": "0.3.6"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-10-26T07:27:41.818802"
+}

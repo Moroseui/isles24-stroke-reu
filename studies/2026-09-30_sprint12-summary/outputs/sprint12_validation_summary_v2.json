@@ -1,0 +1,122 @@
+{
+ "export_version": "sprint12-stats-v2",
+ "all_checks_passed": true,
+ "checks": {
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: development cohort has the expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: saved fingerprint present": {
+   "passed": 6,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference exists": {
+   "passed": 4,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds as scored": {
+   "passed": 4,
+   "failed": 0
+  },
+  "tables: result files found": {
+   "passed": 6,
+   "failed": 0
+  },
+  "tables: required column present": {
+   "passed": 66,
+   "failed": 0
+  },
+  "tables: rows found for this recipe, split 101 and training seed 1": {
+   "passed": 6,
+   "failed": 0
+  },
+  "identity: every row's fingerprint matches the run's saved identity": {
+   "passed": 6,
+   "failed": 0
+  },
+  "tables: no conflicting duplicate patient rows": {
+   "passed": 6,
+   "failed": 0
+  },
+  "tables: one row per patient after removing identical duplicates": {
+   "passed": 6,
+   "failed": 0
+  },
+  "cohort: table covers exactly the development patients": {
+   "passed": 6,
+   "failed": 0
+  },
+  "folds: each patient's table fold matches the saved partition": {
+   "passed": 6,
+   "failed": 0
+  },
+  "tables: true infarct volume agrees across models": {
+   "passed": 6,
+   "failed": 0
+  },
+  "size groups: every positive-volume patient is in exactly one group": {
+   "passed": 1,
+   "failed": 0
+  },
+  "masks: saved mask file exists": {
+   "passed": 24,
+   "failed": 0
+  },
+  "masks: recipe, split, seed, fold and grid match": {
+   "passed": 24,
+   "failed": 0
+  },
+  "identity: mask fingerprint matches the run's saved identity": {
+   "passed": 24,
+   "failed": 0
+  },
+  "masks: recomputed Dice matches the saved row": {
+   "passed": 24,
+   "failed": 0
+  },
+  "masks: recomputed predicted volume matches the saved row": {
+   "passed": 24,
+   "failed": 0
+  },
+  "masks: recomputed true volume matches the saved row": {
+   "passed": 24,
+   "failed": 0
+  }
+ },
+ "note": "every check stops the cell on its first failure, so a saved summary means every listed check passed",
+ "identical_duplicate_rows_removed": {
+  "small U-Net": 0,
+  "tree": 0,
+  "nnU-Net no CTA": 0,
+  "nnU-Net + CTA": 0,
+  "nnU-Net + CTA + norm.": 0,
+  "follow-up MRI (positive control)": 0
+ },
+ "rows_for_other_recipes_splits_or_seeds_set_aside": {
+  "small U-Net": 99,
+  "tree": 198,
+  "nnU-Net no CTA": 0,
+  "nnU-Net + CTA": 0,
+  "nnU-Net + CTA + norm.": 0,
+  "follow-up MRI (positive control)": 0
+ },
+ "patients_per_size_group": {
+  "under 5 ml": 28,
+  "5 to under 50 ml": 50,
+  "50 ml or more": 20
+ },
+ "empty_true_infarcts": 1,
+ "masks_checked": "4 displayed patients x 6 models",
+ "tolerances": {
+  "dice": 1e-06,
+  "volume_ml": 1e-06
+ }
+}

@@ -1,0 +1,67 @@
+{
+  "config": {
+    "method": "isotonic (sklearn IsotonicRegression, increasing, out_of_bounds clip)",
+    "dev_estimate": "leave-one-patient-out calibration on frozen OOF predictions; exploratory second-stage diagnostic, not nested validation",
+    "input": "expected volume of the tree's OOF scores (sprint 3b E6_oof)",
+    "applies_to": "2 mm smoothed tree on the 30 pseudo-test patients"
+  },
+  "dev_summary": {
+    "estimate": "leave-one-patient-out calibration on frozen OOF predictions; exploratory second-stage diagnostic, not nested validation",
+    "n_dev": 69,
+    "realized_mask": {
+      "median_abs_vol_err_uncal_ml": 19.176000000000002,
+      "median_abs_vol_err_cal_ml": 18.656000000000002,
+      "mean_dice_uncal": 0.18690980420641795,
+      "mean_dice_cal": 0.18397916274117565
+    },
+    "requested_volume_regression_diagnostic": {
+      "median_abs_err_uncal_ml": 19.17292022705078,
+      "median_abs_err_cal_ml": 18.657600000000002
+    },
+    "clipped_by_support": {
+      "uncal": 0,
+      "cal": 0
+    },
+    "calibrator_inputs_out_of_fit_range": 2,
+    "zero_prediction_baseline_dev_ml": 11.048
+  },
+  "isotonic_knots": {
+    "x": [
+      4.496738433837891,
+      5.368687629699707,
+      6.0949554443359375,
+      28.36956787109375,
+      28.614246368408203,
+      34.9156379699707,
+      35.07413864135742,
+      43.03346633911133,
+      43.478416442871094,
+      89.81664276123047,
+      102.71946716308594,
+      169.47276306152344
+    ],
+    "y": [
+      3.336,
+      13.368,
+      19.739600000000003,
+      19.739600000000003,
+      23.37142857142857,
+      23.37142857142857,
+      25.93,
+      25.93,
+      73.24685714285714,
+      73.24685714285714,
+      143.61599999999999,
+      143.61599999999999
+    ]
+  },
+  "test_inputs_out_of_fit_range": 0,
+  "test_clipped_by_support": 0,
+  "test_components": {
+    "pred_uncal": 245,
+    "pred_cal": 240,
+    "detected_uncal": 60,
+    "detected_cal": 61,
+    "truth": 334
+  }
+}

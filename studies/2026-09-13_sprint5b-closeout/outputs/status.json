@@ -1,0 +1,31 @@
+{
+  "session": "20260913T231256Z",
+  "planned": [
+    "preflight",
+    "S0_carry",
+    "S1_matched",
+    "S2_calibration",
+    "summary"
+  ],
+  "completed": [
+    "preflight",
+    "S0_carry",
+    "S1_matched",
+    "S2_calibration",
+    "summary"
+  ],
+  "failed": {},
+  "skipped": {},
+  "not_run": {},
+  "fingerprints": {
+    "preflight": "8d2b48b53879",
+    "S0_carry": "b3ece5ee0e73",
+    "S1_matched": "aa89e1490800",
+    "S2_calibration": "a05fcf3297a6",
+    "summary": "4e04c672e41e"
+  },
+  "gates": {},
+  "notes": [],
+  "elapsed_min": 5.2,
+  "utc": "2026-09-13T23:18:10.219137"
+}

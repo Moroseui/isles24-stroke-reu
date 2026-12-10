@@ -1,0 +1,29 @@
+{
+ "cases": [
+  {
+   "pseudonym": "T10",
+   "why": "closest to the median E6 Dice of the under 5 ml group"
+  },
+  {
+   "pseudonym": "T13",
+   "why": "closest to the median E6 Dice of the 5 to 50 ml group"
+  },
+  {
+   "pseudonym": "T03",
+   "why": "closest to the median E6 Dice of the 50 ml or more group"
+  },
+  {
+   "pseudonym": "T08",
+   "why": "largest E6 gain over A1"
+  },
+  {
+   "pseudonym": "T19",
+   "why": "largest E6 loss against A1"
+  },
+  {
+   "pseudonym": "T24",
+   "why": "largest clinical-model (A3) miss among patients with an mRS"
+  }
+ ],
+ "rule": "one case per size group closest to that group's median E6 Dice; the largest E6 gain over A1; the largest E6 loss; the largest A3 miss (|outcome - P(good)|) among patients with an mRS; each next-ranked case if already chosen; ties by pseudonym order"
+}

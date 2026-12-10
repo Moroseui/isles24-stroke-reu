@@ -1,0 +1,93 @@
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.7 min]   loaded 25/99 caches
+[+   1.3 min]   loaded 50/99 caches
+[+   2.0 min]   loaded 75/99 caches
+[+   2.6 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   2.6 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   5.5 min] clinical headers available: 33 | excluded as outcome-like: ['mrs at admission', 'mrs premorbid', 'nihss 24h', 'nihss discharge', 'mrs 24h', 'mrs 3 months', 'mrs discharge']
+[+   5.5 min] mapped features (header(s) -> non-missing values per header): {'age': {'age': 99}, 'sex': {'sex': 98}, 'nihss_admission': {'nihss at admission': 97}, 'mtici': {'tici postinterventional': 68}}
+[+   5.5 min] absent or refused: {'onset_to_imaging_min': 'absent', 'ivt': 'absent', 'evt': 'absent'}
+[+   5.5 min] parse counts per field (ok / missing / unparsed / out_of_range): {'age': {'ok': 99}, 'sex': {'ok': 98, 'missing': 1}, 'nihss_admission': {'ok': 97, 'missing': 2}, 'mtici': {'ok': 68, 'missing': 31}}
+[+   5.5 min] headers present but not in the manifest (dictionary check, names only): ['alert to door', 'anticoagulation', 'atrial fibrillation', 'crp', 'center', 'diabetes', 'door to first series', 'door to groin', 'door to imaging', 'door to recanalization', 'glucose', 'hyperlipidemia', 'hypertension', 'inr', 'in-house', 'leucocytes', 'lipid lowering drugs', 'onset to door', 'pais', 'referral', 'time of intervention', 'wake-up']
+[+   5.5 min] reperfusion grade: 68 parsed of 99 (historical census in sprint 4: 68); grade counts {4.0: 12, 5.0: 54, 3.0: 2}
+[+   5.5 min] baseline clinical fields (admission): ['age', 'sex', 'nihss_admission'] (of which demographic: ['age', 'sex']) | extended baseline (optional arm): [] | post-intervention fields: ['mtici', 'mtici_recorded']
+[+   5.5 min] stratification field 'center' (descriptive only): {'1': 67, '2': 31}, missing 1
+[+   5.5 min] run fingerprint 875c56c278 -> /content/drive/MyDrive/isles-pilot/sprint8-seeds-features-PRIVATE/run-875c56c278
+[+   5.5 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   6.5 min] part1 shuffle 101 fold 1/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.144, C=0.161, D=0.181 | training rows 4,740,000 (131,234 lesion)
+[+   7.5 min] part1 shuffle 101 fold 1/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.146, C=0.158, D=0.181 | training rows 4,740,000 (131,642 lesion)
+[+   8.5 min] part1 shuffle 101 fold 2/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.185, C=0.191, D=0.220 | training rows 4,740,000 (140,551 lesion)
+[+   9.4 min] part1 shuffle 101 fold 2/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.184, C=0.193, D=0.223 | training rows 4,740,000 (140,342 lesion)
+[+  10.4 min] part1 shuffle 101 fold 3/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.224, C=0.235, D=0.264 | training rows 4,740,000 (122,295 lesion)
+[+  11.4 min] part1 shuffle 101 fold 3/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.225, C=0.234, D=0.261 | training rows 4,740,000 (122,526 lesion)
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.6 min]   loaded 25/99 caches
+[+   1.3 min]   loaded 50/99 caches
+[+   1.9 min]   loaded 75/99 caches
+[+   2.4 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   2.4 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   4.6 min] clinical headers available: 33 | excluded as outcome-like: ['mrs at admission', 'mrs premorbid', 'nihss 24h', 'nihss discharge', 'mrs 24h', 'mrs 3 months', 'mrs discharge']
+[+   4.6 min] mapped features (header(s) -> non-missing values per header): {'age': {'age': 99}, 'sex': {'sex': 98}, 'nihss_admission': {'nihss at admission': 97}, 'mtici': {'tici postinterventional': 68}}
+[+   4.6 min] absent or refused: {'onset_to_imaging_min': 'absent', 'ivt': 'absent', 'evt': 'absent'}
+[+   4.6 min] parse counts per field (ok / missing / unparsed / out_of_range): {'age': {'ok': 99}, 'sex': {'ok': 98, 'missing': 1}, 'nihss_admission': {'ok': 97, 'missing': 2}, 'mtici': {'ok': 68, 'missing': 31}}
+[+   4.6 min] headers present but not in the manifest (dictionary check, names only): ['alert to door', 'anticoagulation', 'atrial fibrillation', 'crp', 'center', 'diabetes', 'door to first series', 'door to groin', 'door to imaging', 'door to recanalization', 'glucose', 'hyperlipidemia', 'hypertension', 'inr', 'in-house', 'leucocytes', 'lipid lowering drugs', 'onset to door', 'pais', 'referral', 'time of intervention', 'wake-up']
+[+   4.6 min] reperfusion grade: 68 parsed of 99 (historical census in sprint 4: 68); grade counts {4.0: 12, 5.0: 54, 3.0: 2}
+[+   4.6 min] baseline clinical fields (admission): ['age', 'sex', 'nihss_admission'] (of which demographic: ['age', 'sex']) | extended baseline (optional arm): [] | post-intervention fields: ['mtici', 'mtici_recorded']
+[+   4.6 min] stratification field 'center' (descriptive only): {'1': 67, '2': 31}, missing 1
+[+   4.7 min] continuing run-875c56c278: scientific configuration identical; code identity now sprint8-r4 (was sprint8-r3 / 2a66af405975)
+[+   4.7 min] run fingerprint 875c56c278 -> /content/drive/MyDrive/isles-pilot/sprint8-seeds-features-PRIVATE/run-875c56c278
+[+   4.7 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   6.0 min] part1 shuffle 101 fold 1/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.144, C=0.161, D=0.181 | training rows 4,740,000 (131,234 lesion)
+[+   7.0 min] part1 shuffle 101 fold 1/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.146, C=0.158, D=0.181 | training rows 4,740,000 (131,642 lesion)
+[+   8.4 min] part1 shuffle 101 fold 2/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.185, C=0.191, D=0.220 | training rows 4,740,000 (140,551 lesion)
+[+   9.3 min] part1 shuffle 101 fold 2/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.184, C=0.193, D=0.223 | training rows 4,740,000 (140,342 lesion)
+[+  10.9 min] part1 shuffle 101 fold 3/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.224, C=0.235, D=0.264 | training rows 4,740,000 (122,295 lesion)
+[+  11.8 min] part1 shuffle 101 fold 3/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.225, C=0.234, D=0.261 | training rows 4,740,000 (122,526 lesion)
+[+  13.2 min] part1 shuffle 101 fold 4/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.146, C=0.144, D=0.163 | training rows 4,740,000 (131,039 lesion)
+[+  14.2 min] part1 shuffle 101 fold 4/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.144, C=0.143, D=0.159 | training rows 4,740,000 (131,003 lesion)
+[+  15.1 min] part1 shuffle 101 fold 5/5 seed 1 (19 held out) in 0.9 min | smoothing 4.0 mm | Dice B=0.185, C=0.193, D=0.213 | training rows 4,800,000 (127,720 lesion)
+[+  16.0 min] part1 shuffle 101 fold 5/5 seed 2 (19 held out) in 0.9 min | smoothing 4.0 mm | Dice B=0.187, C=0.193, D=0.213 | training rows 4,800,000 (127,806 lesion)
+[+  17.0 min] part1 shuffle 202 fold 1/5 seed 1 (20 held out) in 0.9 min | smoothing 4.0 mm | Dice B=0.118, C=0.119, D=0.137 | training rows 4,740,000 (146,441 lesion)
+[+  17.9 min] part1 shuffle 202 fold 1/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.122, C=0.120, D=0.139 | training rows 4,740,000 (146,457 lesion)
+[+  18.9 min] part1 shuffle 202 fold 2/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.141, C=0.150, D=0.171 | training rows 4,740,000 (135,462 lesion)
+[+  19.9 min] part1 shuffle 202 fold 2/5 seed 2 (20 held out) in 1.0 min | smoothing 3.0 mm | Dice B=0.146, C=0.147, D=0.166 | training rows 4,740,000 (136,110 lesion)
+[+  20.8 min] part1 shuffle 202 fold 3/5 seed 1 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.234, C=0.241, D=0.263 | training rows 4,740,000 (106,541 lesion)
+[+  21.8 min] part1 shuffle 202 fold 3/5 seed 2 (20 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.232, C=0.241, D=0.263 | training rows 4,740,000 (106,257 lesion)
+[+  22.7 min] part1 shuffle 202 fold 4/5 seed 1 (20 held out) in 0.9 min | smoothing 4.0 mm | Dice B=0.222, C=0.222, D=0.256 | training rows 4,740,000 (138,505 lesion)
+[+  23.7 min] part1 shuffle 202 fold 4/5 seed 2 (20 held out) in 0.9 min | smoothing 4.0 mm | Dice B=0.220, C=0.222, D=0.256 | training rows 4,740,000 (138,979 lesion)
+[+  24.7 min] part1 shuffle 202 fold 5/5 seed 1 (19 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.161, C=0.171, D=0.189 | training rows 4,800,000 (127,097 lesion)
+[+  25.6 min] part1 shuffle 202 fold 5/5 seed 2 (19 held out) in 1.0 min | smoothing 4.0 mm | Dice B=0.164, C=0.176, D=0.199 | training rows 4,800,000 (126,718 lesion)
+[+  25.6 min] part 1 (B, C, D) complete
+[+  26.1 min] part1 E shuffle 101 fold 1/5 seed 1 in 0.4 min | rows 11,462,549 (0.9 GB) | Dice E=0.182
+[+  26.5 min] part1 E shuffle 101 fold 2/5 seed 1 in 0.4 min | rows 11,513,605 (0.9 GB) | Dice E=0.221
+[+  26.9 min] part1 E shuffle 101 fold 3/5 seed 1 in 0.4 min | rows 11,492,775 (0.9 GB) | Dice E=0.266
+[+  27.4 min] part1 E shuffle 101 fold 4/5 seed 1 in 0.4 min | rows 11,657,570 (0.9 GB) | Dice E=0.158
+[+  27.8 min] part1 E shuffle 101 fold 5/5 seed 1 in 0.4 min | rows 11,532,613 (0.9 GB) | Dice E=0.215
+[+  28.2 min] part1 E shuffle 202 fold 1/5 seed 1 in 0.4 min | rows 11,432,326 (0.9 GB) | Dice E=0.140
+[+  28.6 min] part1 E shuffle 202 fold 2/5 seed 1 in 0.4 min | rows 11,379,976 (0.9 GB) | Dice E=0.170
+[+  29.0 min] part1 E shuffle 202 fold 3/5 seed 1 in 0.4 min | rows 11,519,858 (0.9 GB) | Dice E=0.264
+[+  29.5 min] part1 E shuffle 202 fold 4/5 seed 1 in 0.4 min | rows 11,581,567 (0.9 GB) | Dice E=0.256
+[+  29.9 min] part1 E shuffle 202 fold 5/5 seed 1 in 0.4 min | rows 11,745,385 (0.9 GB) | Dice E=0.192
+[+  29.9 min] part 1 E complete
+[+  29.9 min] Part 2 arms: ['F_baseclin_broadcast', 'G_postint_broadcast', 'H_both_broadcast', 'K_D_amount_volonly', 'I_D_amount_baseclin', 'J_D_amount_both'] | skipped: {}
+[+  32.5 min] part2 shuffle 101 fold 1/5 seed 1 in 2.6 min | Dice F=0.148, G=0.187, H=0.128, K=0.159, I=0.154, J=0.155
+[+  35.1 min] part2 shuffle 101 fold 1/5 seed 2 in 2.6 min | Dice F=0.140, G=0.186, H=0.133, K=0.159, I=0.154, J=0.156
+[+  37.8 min] part2 shuffle 101 fold 2/5 seed 1 in 2.6 min | Dice F=0.180, G=0.239, H=0.182, K=0.203, I=0.194, J=0.193
+[+  40.4 min] part2 shuffle 101 fold 2/5 seed 2 in 2.6 min | Dice F=0.191, G=0.240, H=0.197, K=0.205, I=0.196, J=0.194
+[+  43.0 min] part2 shuffle 101 fold 3/5 seed 1 in 2.7 min | Dice F=0.279, G=0.229, H=0.279, K=0.192, I=0.192, J=0.181
+[+  45.7 min] part2 shuffle 101 fold 3/5 seed 2 in 2.6 min | Dice F=0.296, G=0.230, H=0.286, K=0.191, I=0.191, J=0.179
+[+  48.3 min] part2 shuffle 101 fold 4/5 seed 1 in 2.7 min | Dice F=0.128, G=0.158, H=0.132, K=0.157, I=0.153, J=0.156
+[+  51.0 min] part2 shuffle 101 fold 4/5 seed 2 in 2.7 min | Dice F=0.126, G=0.159, H=0.132, K=0.154, I=0.149, J=0.153
+[+  53.6 min] part2 shuffle 101 fold 5/5 seed 1 in 2.6 min | Dice F=0.174, G=0.219, H=0.197, K=0.172, I=0.185, J=0.182
+[+  56.1 min] part2 shuffle 101 fold 5/5 seed 2 in 2.5 min | Dice F=0.171, G=0.215, H=0.204, K=0.173, I=0.184, J=0.183
+[+  58.7 min] part2 shuffle 202 fold 1/5 seed 1 in 2.6 min | Dice F=0.123, G=0.152, H=0.126, K=0.126, I=0.117, J=0.119
+[+  61.3 min] part2 shuffle 202 fold 1/5 seed 2 in 2.6 min | Dice F=0.121, G=0.155, H=0.125, K=0.125, I=0.116, J=0.119
+[+  63.9 min] part2 shuffle 202 fold 2/5 seed 1 in 2.6 min | Dice F=0.175, G=0.158, H=0.170, K=0.143, I=0.146, J=0.151
+[+  66.5 min] part2 shuffle 202 fold 2/5 seed 2 in 2.6 min | Dice F=0.171, G=0.159, H=0.177, K=0.138, I=0.144, J=0.148
+[+  69.1 min] part2 shuffle 202 fold 3/5 seed 1 in 2.6 min | Dice F=0.240, G=0.235, H=0.234, K=0.207, I=0.203, J=0.198
+[+  71.7 min] part2 shuffle 202 fold 3/5 seed 2 in 2.6 min | Dice F=0.239, G=0.234, H=0.241, K=0.208, I=0.205, J=0.200
+[+  74.3 min] part2 shuffle 202 fold 4/5 seed 1 in 2.6 min | Dice F=0.231, G=0.264, H=0.257, K=0.241, I=0.236, J=0.225
+[+  76.9 min] part2 shuffle 202 fold 4/5 seed 2 in 2.6 min | Dice F=0.213, G=0.266, H=0.250, K=0.239, I=0.236, J=0.224
+[+  79.5 min] part2 shuffle 202 fold 5/5 seed 1 in 2.6 min | Dice F=0.214, G=0.205, H=0.232, K=0.171, I=0.170, J=0.166
+[+  82.1 min] part2 shuffle 202 fold 5/5 seed 2 in 2.6 min | Dice F=0.205, G=0.211, H=0.210, K=0.184, I=0.185, J=0.182
+[+  82.1 min] part 2 complete

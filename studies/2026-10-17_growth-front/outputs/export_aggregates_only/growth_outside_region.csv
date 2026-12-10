@@ -1,0 +1,6 @@
+true group,patients,true infarct ml (pooled),"outside the eligible region, ml",share outside (pooled),patients with > 20% outside,patients with > 50% outside
+no infarct,1,0.0,0.0,,0,0
+under 5 ml,28,62.6,3.3,0.052,4,1
+5 to 50 ml,50,951.5,54.9,0.058,3,1
+50 ml or more,20,2344.6,154.7,0.066,0,0
+all patients,99,3358.7,212.8,0.063,7,2

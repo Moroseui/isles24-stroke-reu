@@ -1,0 +1,5 @@
+recipe,mean_dice,dice_spread_across_shuffles,median_abs_vol_err_ml,median_signed_vol_err_ml,shuffles,patients_scored
+A_start_cutoff,0.169,0.014,28.456,19.443,3,297
+B_natural_scoresum,0.177,0.002,15.661,7.197,3,297
+C_noslice_scoresum,0.183,0.004,15.821,7.515,3,297
+D_noslice_smoothed,0.199,0.006,15.821,7.515,3,297

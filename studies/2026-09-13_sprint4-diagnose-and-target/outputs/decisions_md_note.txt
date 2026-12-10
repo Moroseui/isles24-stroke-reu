@@ -1,0 +1,4 @@
+2026-09-13: exploratory sprint 4 'sprint4-diagnose-and-target' on cached features (no download). 69 dev / 30 pseudo-test census cases (seed 20260908); reserved 49 untouched.
+S0 corrected sprint 3b's paired statistics (difference of medians) and labelled duplicate recipes; sprint 3b's E4 status recorded as SCHEMA_UNRESOLVED (no treatment comparison was performed there).
+S1 gates: {"S1_diagnose.gate_2A_inadequate_sampling": false, "S1_diagnose.preprocessing_repair_recommended": false}.
+Stages completed ['preflight', 'S0_correct', 'S1_diagnose', 'S2A_weighted', 'S2B_smoothing', 'S3_phenotype']; failed {}; skipped {}. Zero-prediction volume baseline 13.9 ml.

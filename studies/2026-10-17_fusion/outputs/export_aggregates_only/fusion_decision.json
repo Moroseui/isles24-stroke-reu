@@ -1,0 +1,15 @@
+{
+ "primary": {
+  "comparison": "max(tree, A1) minus mean(tree, A1)",
+  "pooled_dice": "-0.002 (-0.004 to +0.001)",
+  "mean_dice": "-0.003 (-0.005 to -0.001)",
+  "ge_50ml": "-0.001 (20 patients)",
+  "under_5ml": "-0.002 (28 patients)"
+ },
+ "criteria": {
+  "pooled Dice gain >= +0.01": false,
+  "lower 95% bound > -0.005": true,
+  "guardrail: per-patient mean Dice change >= -0.01": true
+ },
+ "reading": "NOT PROMISING"
+}

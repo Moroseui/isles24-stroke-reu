@@ -1,0 +1,5 @@
+,used in folds,mean |contribution| when used (log-odds),range across folds
+pz_cbf,10 of 10,0.37110660672187806,0.2459–0.4817
+pz_hu,10 of 10,0.36689421236515046,0.1251–0.4883
+pz_tmax,10 of 10,0.33718070983886717,0.2451–0.4755
+pz_cbv,10 of 10,0.2076769322156906,0.1105–0.2931

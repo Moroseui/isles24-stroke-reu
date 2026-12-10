@@ -1,0 +1,401 @@
+row,case,procedure,k,tp,n_true,source,dice,pseudonym
+A1,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+A1b,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+A1_multiwin,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+A1_histeq,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+A1_L,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+A1_bigspec,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+E6,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+"mean(tree, A1)",sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+tree,sub-stroke0003,S,2603,0,95,F3 per-patient file,0.0,T01
+A1,sub-stroke0003,native-0.5,11441,0,2217,F2 sealed native mask (reproduces F3),0.0,T01
+E6,sub-stroke0003,native-0.5,6346,0,2217,F2 sealed native mask (reproduces F3),0.0,T01
+A1b,sub-stroke0003,native-0.5,12790,0,2217,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T01
+A1_multiwin,sub-stroke0003,native-0.5,3183,0,2217,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T01
+A1_histeq,sub-stroke0003,native-0.5,4716,0,2217,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T01
+A1_L,sub-stroke0003,native-0.5,3476,0,2217,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T01
+A1_bigspec,sub-stroke0003,native-0.5,17757,0,2217,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T01
+A1,sub-stroke0007,S,6991,2518,7727,F3 per-patient file,0.3421660551705395,T02
+A1b,sub-stroke0007,S,6991,2337,7727,F3 per-patient file,0.317570322054627,T02
+A1_multiwin,sub-stroke0007,S,6991,2330,7727,F3 per-patient file,0.316619105856774,T02
+A1_histeq,sub-stroke0007,S,6991,2450,7727,F3 per-patient file,0.3329256692485392,T02
+A1_L,sub-stroke0007,S,6991,2220,7727,F3 per-patient file,0.3016714227476559,T02
+A1_bigspec,sub-stroke0007,S,6991,2712,7727,F3 per-patient file,0.3685283326538932,T02
+E6,sub-stroke0007,S,6991,2564,7727,F3 per-patient file,0.3484169044707161,T02
+"mean(tree, A1)",sub-stroke0007,S,6991,2784,7727,F3 per-patient file,0.3783122706889523,T02
+tree,sub-stroke0007,S,6991,3654,7727,F3 per-patient file,0.4965348552792499,T02
+A1,sub-stroke0007,native-0.5,130387,53959,183873,F2 sealed native mask (reproduces F3),0.3434035511996436,T02
+E6,sub-stroke0007,native-0.5,64351,37441,183873,F2 sealed native mask (reproduces F3),0.30167107129044735,T02
+A1b,sub-stroke0007,native-0.5,89505,40684,183873,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.2976391662825831,T02
+A1_multiwin,sub-stroke0007,native-0.5,18639,3996,183873,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.03946432803981986,T02
+A1_histeq,sub-stroke0007,native-0.5,70466,35677,183873,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.280546829231852,T02
+A1_L,sub-stroke0007,native-0.5,35041,18932,183873,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.17296289867253808,T02
+A1_bigspec,sub-stroke0007,native-0.5,104945,54613,183873,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3781828002409822,T02
+A1,sub-stroke0011,S,4088,2811,9799,F3 per-patient file,0.40483905811190324,T03
+A1b,sub-stroke0011,S,4088,2967,9799,F3 per-patient file,0.4273061136314539,T03
+A1_multiwin,sub-stroke0011,S,4088,3201,9799,F3 per-patient file,0.4610066969107799,T03
+A1_histeq,sub-stroke0011,S,4088,3276,9799,F3 per-patient file,0.47180816591056385,T03
+A1_L,sub-stroke0011,S,4088,3317,9799,F3 per-patient file,0.47771296896377907,T03
+A1_bigspec,sub-stroke0011,S,4088,3202,9799,F3 per-patient file,0.46115071649744366,T03
+E6,sub-stroke0011,S,4088,3314,9799,F3 per-patient file,0.4772809102037877,T03
+"mean(tree, A1)",sub-stroke0011,S,4088,2817,9799,F3 per-patient file,0.40570317563188596,T03
+tree,sub-stroke0011,S,4088,1788,9799,F3 per-patient file,0.25750702095484984,T03
+A1,sub-stroke0011,native-0.5,123211,79669,231784,F2 sealed native mask (reproduces F3),0.44884575839096325,T03
+E6,sub-stroke0011,native-0.5,140143,110189,231784,F2 sealed native mask (reproduces F3),0.5925302545929712,T03
+A1b,sub-stroke0011,native-0.5,64526,47610,231784,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3213526374405184,T03
+A1_multiwin,sub-stroke0011,native-0.5,155833,114881,231784,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5927552197143057,T03
+A1_histeq,sub-stroke0011,native-0.5,129195,101073,231784,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5599937946528746,T03
+A1_L,sub-stroke0011,native-0.5,160915,128371,231784,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6537882704055779,T03
+A1_bigspec,sub-stroke0011,native-0.5,192890,144844,231784,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6821420666205136,T03
+A1,sub-stroke0016,S,3424,1625,2183,F3 per-patient file,0.5796326021045122,T04
+A1b,sub-stroke0016,S,3424,1679,2183,F3 per-patient file,0.5988942393436776,T04
+A1_multiwin,sub-stroke0016,S,3424,1486,2183,F3 per-patient file,0.5300517210629571,T04
+A1_histeq,sub-stroke0016,S,3424,1445,2183,F3 per-patient file,0.5154271446406278,T04
+A1_L,sub-stroke0016,S,3424,1512,2183,F3 per-patient file,0.5393258426966292,T04
+A1_bigspec,sub-stroke0016,S,3424,1583,2183,F3 per-patient file,0.5646513286962725,T04
+E6,sub-stroke0016,S,3424,1624,2183,F3 per-patient file,0.5792759051186017,T04
+"mean(tree, A1)",sub-stroke0016,S,3424,1515,2183,F3 per-patient file,0.5403959336543607,T04
+tree,sub-stroke0016,S,3424,793,2183,F3 per-patient file,0.28286070982700195,T04
+A1,sub-stroke0016,native-0.5,17497,12884,27941,F2 sealed native mask (reproduces F3),0.567102425282803,T04
+E6,sub-stroke0016,native-0.5,16386,13024,27941,F2 sealed native mask (reproduces F3),0.5876328197261262,T04
+A1b,sub-stroke0016,native-0.5,19893,13950,27941,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5832671321654054,T04
+A1_multiwin,sub-stroke0016,native-0.5,19427,11472,27941,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.48437763891234586,T04
+A1_histeq,sub-stroke0016,native-0.5,17467,13961,27941,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6149136715997181,T04
+A1_L,sub-stroke0016,native-0.5,23054,13654,27941,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5355034807334053,T04
+A1_bigspec,sub-stroke0016,native-0.5,15082,13055,27941,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6068846895846408,T04
+A1,sub-stroke0017,S,1658,129,17336,F3 per-patient file,0.013583236811624724,T05
+A1b,sub-stroke0017,S,1658,622,17336,F3 per-patient file,0.0654943666420975,T05
+A1_multiwin,sub-stroke0017,S,1658,477,17336,F3 per-patient file,0.05022638728019375,T05
+A1_histeq,sub-stroke0017,S,1658,592,17336,F3 per-patient file,0.062335474360324314,T05
+A1_L,sub-stroke0017,S,1658,136,17336,F3 per-patient file,0.014320311677371802,T05
+A1_bigspec,sub-stroke0017,S,1658,13,17336,F3 per-patient file,0.0013688533221017163,T05
+E6,sub-stroke0017,S,1658,521,17336,F3 per-patient file,0.05485942929346109,T05
+"mean(tree, A1)",sub-stroke0017,S,1658,202,17336,F3 per-patient file,0.021269874697272824,T05
+tree,sub-stroke0017,S,1658,210,17336,F3 per-patient file,0.02211224597241234,T05
+A1,sub-stroke0017,native-0.5,522,0,315470,F2 sealed native mask (reproduces F3),0.0,T05
+E6,sub-stroke0017,native-0.5,260,0,315470,F2 sealed native mask (reproduces F3),0.0,T05
+A1b,sub-stroke0017,native-0.5,1285,390,315470,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0024624709949329924,T05
+A1_multiwin,sub-stroke0017,native-0.5,1468,316,315470,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.001994080861241,T05
+A1_histeq,sub-stroke0017,native-0.5,9153,2489,315470,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.01533471134207989,T05
+A1_L,sub-stroke0017,native-0.5,12,0,315470,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T05
+A1_bigspec,sub-stroke0017,native-0.5,1098,0,315470,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T05
+A1,sub-stroke0020,S,1007,87,133,F3 per-patient file,0.15263157894736842,T06
+A1b,sub-stroke0020,S,1007,91,133,F3 per-patient file,0.15964912280701754,T06
+A1_multiwin,sub-stroke0020,S,1007,94,133,F3 per-patient file,0.1649122807017544,T06
+A1_histeq,sub-stroke0020,S,1007,49,133,F3 per-patient file,0.08596491228070176,T06
+A1_L,sub-stroke0020,S,1007,7,133,F3 per-patient file,0.012280701754385965,T06
+A1_bigspec,sub-stroke0020,S,1007,95,133,F3 per-patient file,0.16666666666666666,T06
+E6,sub-stroke0020,S,1007,97,133,F3 per-patient file,0.17017543859649123,T06
+"mean(tree, A1)",sub-stroke0020,S,1007,2,133,F3 per-patient file,0.0035087719298245615,T06
+tree,sub-stroke0020,S,1007,2,133,F3 per-patient file,0.0035087719298245615,T06
+A1,sub-stroke0020,native-0.5,93,0,3668,F2 sealed native mask (reproduces F3),0.0,T06
+E6,sub-stroke0020,native-0.5,305,210,3668,F2 sealed native mask (reproduces F3),0.10571356657437704,T06
+A1b,sub-stroke0020,native-0.5,5195,805,3668,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.18165406747151078,T06
+A1_multiwin,sub-stroke0020,native-0.5,3934,994,3668,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.26151012891344383,T06
+A1_histeq,sub-stroke0020,native-0.5,2088,258,3668,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.08964558721334259,T06
+A1_L,sub-stroke0020,native-0.5,2548,0,3668,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T06
+A1_bigspec,sub-stroke0020,native-0.5,3882,1162,3668,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.30781456953642383,T06
+A1,sub-stroke0054,S,2488,1255,1363,F3 per-patient file,0.6517787587639574,T07
+A1b,sub-stroke0054,S,2488,1226,1363,F3 per-patient file,0.6367177356530771,T07
+A1_multiwin,sub-stroke0054,S,2488,1218,1363,F3 per-patient file,0.6325629706569722,T07
+A1_histeq,sub-stroke0054,S,2488,1259,1363,F3 per-patient file,0.6538561412620099,T07
+A1_L,sub-stroke0054,S,2488,1217,1363,F3 per-patient file,0.6320436250324591,T07
+A1_bigspec,sub-stroke0054,S,2488,1267,1363,F3 per-patient file,0.6580109062581148,T07
+E6,sub-stroke0054,S,2488,1253,1363,F3 per-patient file,0.6507400675149312,T07
+"mean(tree, A1)",sub-stroke0054,S,2488,1251,1363,F3 per-patient file,0.649701376265905,T07
+tree,sub-stroke0054,S,2488,841,1363,F3 per-patient file,0.4367696702155284,T07
+A1,sub-stroke0054,native-0.5,33934,24736,32561,F2 sealed native mask (reproduces F3),0.7439957891570795,T07
+E6,sub-stroke0054,native-0.5,33410,25126,32561,F2 sealed native mask (reproduces F3),0.7617286383410893,T07
+A1b,sub-stroke0054,native-0.5,30685,22434,32561,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7094203585997534,T07
+A1_multiwin,sub-stroke0054,native-0.5,34724,25577,32561,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7602586014713532,T07
+A1_histeq,sub-stroke0054,native-0.5,36370,25493,32561,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7396672034353193,T07
+A1_L,sub-stroke0054,native-0.5,34865,24405,32561,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7239047251801976,T07
+A1_bigspec,sub-stroke0054,native-0.5,37851,26408,32561,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7500994148724649,T07
+A1,sub-stroke0062,S,1330,60,1388,F3 per-patient file,0.04415011037527594,T08
+A1b,sub-stroke0062,S,1330,153,1388,F3 per-patient file,0.11258278145695365,T08
+A1_multiwin,sub-stroke0062,S,1330,352,1388,F3 per-patient file,0.25901398086828553,T08
+A1_histeq,sub-stroke0062,S,1330,31,1388,F3 per-patient file,0.022810890360559236,T08
+A1_L,sub-stroke0062,S,1330,197,1388,F3 per-patient file,0.14495952906548934,T08
+A1_bigspec,sub-stroke0062,S,1330,196,1388,F3 per-patient file,0.14422369389256806,T08
+E6,sub-stroke0062,S,1330,203,1388,F3 per-patient file,0.14937454010301693,T08
+"mean(tree, A1)",sub-stroke0062,S,1330,153,1388,F3 per-patient file,0.11258278145695365,T08
+tree,sub-stroke0062,S,1330,201,1388,F3 per-patient file,0.1479028697571744,T08
+A1,sub-stroke0062,native-0.5,2747,386,32802,F2 sealed native mask (reproduces F3),0.02171650398042139,T08
+E6,sub-stroke0062,native-0.5,1382,290,32802,F2 sealed native mask (reproduces F3),0.016967002106248536,T08
+A1b,sub-stroke0062,native-0.5,4472,954,32802,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.05118849600257552,T08
+A1_multiwin,sub-stroke0062,native-0.5,4544,1264,32802,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.06769131901676217,T08
+A1_histeq,sub-stroke0062,native-0.5,5097,306,32802,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.016148183329375444,T08
+A1_L,sub-stroke0062,native-0.5,2834,802,32802,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.045010663374116064,T08
+A1_bigspec,sub-stroke0062,native-0.5,1016,63,32802,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0037258264829380804,T08
+A1,sub-stroke0097,S,2850,508,7249,F3 per-patient file,0.10060402020001981,T09
+A1b,sub-stroke0097,S,2850,722,7249,F3 per-patient file,0.14298445390632736,T09
+A1_multiwin,sub-stroke0097,S,2850,894,7249,F3 per-patient file,0.17704723239924744,T09
+A1_histeq,sub-stroke0097,S,2850,874,7249,F3 per-patient file,0.17308644420239627,T09
+A1_L,sub-stroke0097,S,2850,679,7249,F3 per-patient file,0.13446875928309734,T09
+A1_bigspec,sub-stroke0097,S,2850,331,7249,F3 per-patient file,0.06555104465788691,T09
+E6,sub-stroke0097,S,2850,620,7249,F3 per-patient file,0.12278443410238638,T09
+"mean(tree, A1)",sub-stroke0097,S,2850,587,7249,F3 per-patient file,0.11624913357758195,T09
+tree,sub-stroke0097,S,2850,1184,7249,F3 per-patient file,0.23447866125358946,T09
+A1,sub-stroke0097,native-0.5,77585,14306,172513,F2 sealed native mask (reproduces F3),0.11440315396364625,T09
+E6,sub-stroke0097,native-0.5,27972,7543,172513,F2 sealed native mask (reproduces F3),0.07524752475247524,T09
+A1b,sub-stroke0097,native-0.5,35018,8442,172513,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.08135652023071252,T09
+A1_multiwin,sub-stroke0097,native-0.5,12810,4029,172513,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.04348084155771275,T09
+A1_histeq,sub-stroke0097,native-0.5,36305,11414,172513,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.10932007777107337,T09
+A1_L,sub-stroke0097,native-0.5,23051,4739,172513,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.04846495264977194,T09
+A1_bigspec,sub-stroke0097,native-0.5,79220,9865,172513,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.07837669276574784,T09
+A1,sub-stroke0099,S,2343,10,135,F3 per-patient file,0.008071025020177562,T10
+A1b,sub-stroke0099,S,2343,13,135,F3 per-patient file,0.010492332526230832,T10
+A1_multiwin,sub-stroke0099,S,2343,13,135,F3 per-patient file,0.010492332526230832,T10
+A1_histeq,sub-stroke0099,S,2343,0,135,F3 per-patient file,0.0,T10
+A1_L,sub-stroke0099,S,2343,10,135,F3 per-patient file,0.008071025020177562,T10
+A1_bigspec,sub-stroke0099,S,2343,0,135,F3 per-patient file,0.0,T10
+E6,sub-stroke0099,S,2343,10,135,F3 per-patient file,0.008071025020177562,T10
+"mean(tree, A1)",sub-stroke0099,S,2343,11,135,F3 per-patient file,0.00887812752219532,T10
+tree,sub-stroke0099,S,2343,33,135,F3 per-patient file,0.026634382566585957,T10
+A1,sub-stroke0099,native-0.5,27551,240,3107,F2 sealed native mask (reproduces F3),0.01565659860395329,T10
+E6,sub-stroke0099,native-0.5,15073,207,3107,F2 sealed native mask (reproduces F3),0.02277227722772277,T10
+A1b,sub-stroke0099,native-0.5,36431,258,3107,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.013050736000809348,T10
+A1_multiwin,sub-stroke0099,native-0.5,16475,118,3107,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.012051884383617609,T10
+A1_histeq,sub-stroke0099,native-0.5,10826,0,3107,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T10
+A1_L,sub-stroke0099,native-0.5,83679,507,3107,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.011683912151729542,T10
+A1_bigspec,sub-stroke0099,native-0.5,62223,85,3107,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0026021735802847085,T10
+A1,sub-stroke0101,S,849,16,5385,F3 per-patient file,0.005133140840551813,T11
+A1b,sub-stroke0101,S,849,81,5385,F3 per-patient file,0.02598652550529355,T11
+A1_multiwin,sub-stroke0101,S,849,50,5385,F3 per-patient file,0.016041065126724416,T11
+A1_histeq,sub-stroke0101,S,849,13,5385,F3 per-patient file,0.004170676932948348,T11
+A1_L,sub-stroke0101,S,849,0,5385,F3 per-patient file,0.0,T11
+A1_bigspec,sub-stroke0101,S,849,0,5385,F3 per-patient file,0.0,T11
+E6,sub-stroke0101,S,849,38,5385,F3 per-patient file,0.012191209496310555,T11
+"mean(tree, A1)",sub-stroke0101,S,849,6,5385,F3 per-patient file,0.0019249278152069298,T11
+tree,sub-stroke0101,S,849,1,5385,F3 per-patient file,0.0003208213025344883,T11
+A1,sub-stroke0101,native-0.5,3140,110,97877,F2 sealed native mask (reproduces F3),0.0021778512527594364,T11
+E6,sub-stroke0101,native-0.5,729,70,97877,F2 sealed native mask (reproduces F3),0.0014197918990730787,T11
+A1b,sub-stroke0101,native-0.5,2803,221,97877,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.004390147000397298,T11
+A1_multiwin,sub-stroke0101,native-0.5,1619,92,97877,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0018493205757015357,T11
+A1_histeq,sub-stroke0101,native-0.5,4130,88,97877,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.001725371788210613,T11
+A1_L,sub-stroke0101,native-0.5,346,0,97877,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T11
+A1_bigspec,sub-stroke0101,native-0.5,397,0,97877,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T11
+A1,sub-stroke0103,S,1545,268,1048,F3 per-patient file,0.2067103740840725,T12
+A1b,sub-stroke0103,S,1545,239,1048,F3 per-patient file,0.1843424604704975,T12
+A1_multiwin,sub-stroke0103,S,1545,310,1048,F3 per-patient file,0.239105283455457,T12
+A1_histeq,sub-stroke0103,S,1545,40,1048,F3 per-patient file,0.030852294639413805,T12
+A1_L,sub-stroke0103,S,1545,91,1048,F3 per-patient file,0.0701889703046664,T12
+A1_bigspec,sub-stroke0103,S,1545,265,1048,F3 per-patient file,0.20439645198611647,T12
+E6,sub-stroke0103,S,1545,266,1048,F3 per-patient file,0.20516775935210183,T12
+"mean(tree, A1)",sub-stroke0103,S,1545,241,1048,F3 per-patient file,0.1858850752024682,T12
+tree,sub-stroke0103,S,1545,128,1048,F3 per-patient file,0.09872734284612418,T12
+A1,sub-stroke0103,native-0.5,17341,2371,25035,F2 sealed native mask (reproduces F3),0.11190296394185388,T12
+E6,sub-stroke0103,native-0.5,7267,921,25035,F2 sealed native mask (reproduces F3),0.057024332858646526,T12
+A1b,sub-stroke0103,native-0.5,16322,2406,25035,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.1163527335154871,T12
+A1_multiwin,sub-stroke0103,native-0.5,15285,3293,25035,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.16334325396825397,T12
+A1_histeq,sub-stroke0103,native-0.5,5629,51,25035,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.003326376206626663,T12
+A1_L,sub-stroke0103,native-0.5,5739,479,25035,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.03113017482290245,T12
+A1_bigspec,sub-stroke0103,native-0.5,7859,1388,25035,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.08439229038730467,T12
+A1,sub-stroke0108,S,3740,862,1104,F3 per-patient file,0.35590421139554085,T13
+A1b,sub-stroke0108,S,3740,855,1104,F3 per-patient file,0.35301403798513625,T13
+A1_multiwin,sub-stroke0108,S,3740,915,1104,F3 per-patient file,0.3777869529314616,T13
+A1_histeq,sub-stroke0108,S,3740,770,1104,F3 per-patient file,0.3179190751445087,T13
+A1_L,sub-stroke0108,S,3740,853,1104,F3 per-patient file,0.35218827415359205,T13
+A1_bigspec,sub-stroke0108,S,3740,930,1104,F3 per-patient file,0.38398018166804293,T13
+E6,sub-stroke0108,S,3740,898,1104,F3 per-patient file,0.3707679603633361,T13
+"mean(tree, A1)",sub-stroke0108,S,3740,841,1104,F3 per-patient file,0.347233691164327,T13
+tree,sub-stroke0108,S,3740,832,1104,F3 per-patient file,0.3435177539223782,T13
+A1,sub-stroke0108,native-0.5,110567,22584,25086,F2 sealed native mask (reproduces F3),0.3329672030843402,T13
+E6,sub-stroke0108,native-0.5,72388,19919,25086,F2 sealed native mask (reproduces F3),0.408703859490736,T13
+A1b,sub-stroke0108,native-0.5,62063,17159,25086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.39378535611424115,T13
+A1_multiwin,sub-stroke0108,native-0.5,90600,21475,25086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.37126359282886434,T13
+A1_histeq,sub-stroke0108,native-0.5,79140,17698,25086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.33960815919252396,T13
+A1_L,sub-stroke0108,native-0.5,67975,16607,25086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.35690568551810103,T13
+A1_bigspec,sub-stroke0108,native-0.5,64490,18676,25086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.41698669286416007,T13
+A1,sub-stroke0110,S,7938,20,1158,F3 per-patient file,0.0043975373790677225,T14
+A1b,sub-stroke0110,S,7938,8,1158,F3 per-patient file,0.001759014951627089,T14
+A1_multiwin,sub-stroke0110,S,7938,17,1158,F3 per-patient file,0.0037379067722075636,T14
+A1_histeq,sub-stroke0110,S,7938,17,1158,F3 per-patient file,0.0037379067722075636,T14
+A1_L,sub-stroke0110,S,7938,6,1158,F3 per-patient file,0.0013192612137203166,T14
+A1_bigspec,sub-stroke0110,S,7938,8,1158,F3 per-patient file,0.001759014951627089,T14
+E6,sub-stroke0110,S,7938,11,1158,F3 per-patient file,0.002418645558487247,T14
+"mean(tree, A1)",sub-stroke0110,S,7938,5,1158,F3 per-patient file,0.0010993843447669306,T14
+tree,sub-stroke0110,S,7938,2,1158,F3 per-patient file,0.00043975373790677223,T14
+A1,sub-stroke0110,native-0.5,227839,910,27487,F2 sealed native mask (reproduces F3),0.007128142061521349,T14
+E6,sub-stroke0110,native-0.5,222823,602,27487,F2 sealed native mask (reproduces F3),0.004810035555910671,T14
+A1b,sub-stroke0110,native-0.5,205079,358,27487,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0030786959400772255,T14
+A1_multiwin,sub-stroke0110,native-0.5,224480,707,27487,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.005611845995705787,T14
+A1_histeq,sub-stroke0110,native-0.5,242330,823,27487,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.006100431032885252,T14
+A1_L,sub-stroke0110,native-0.5,243550,488,27487,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0036009843674479868,T14
+A1_bigspec,sub-stroke0110,native-0.5,218404,496,27487,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.004034307884387798,T14
+A1,sub-stroke0115,S,11761,7754,13604,F3 per-patient file,0.6113936526710033,T15
+A1b,sub-stroke0115,S,11761,8087,13604,F3 per-patient file,0.6376503055391287,T15
+A1_multiwin,sub-stroke0115,S,11761,7551,13604,F3 per-patient file,0.5953873447664104,T15
+A1_histeq,sub-stroke0115,S,11761,7876,13604,F3 per-patient file,0.6210132071752414,T15
+A1_L,sub-stroke0115,S,11761,7603,13604,F3 per-patient file,0.5994874827518234,T15
+A1_bigspec,sub-stroke0115,S,11761,7723,13604,F3 per-patient file,0.6089493396412379,T15
+E6,sub-stroke0115,S,11761,8054,13604,F3 per-patient file,0.6350482948945397,T15
+"mean(tree, A1)",sub-stroke0115,S,11761,8387,13604,F3 per-patient file,0.6613049477626651,T15
+tree,sub-stroke0115,S,11761,9197,13604,F3 per-patient file,0.7251724817662133,T15
+A1,sub-stroke0115,native-0.5,338648,211153,322584,F2 sealed native mask (reproduces F3),0.6386654003436011,T15
+E6,sub-stroke0115,native-0.5,308181,204085,322584,F2 sealed native mask (reproduces F3),0.6471031208136152,T15
+A1b,sub-stroke0115,native-0.5,313616,203272,322584,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6390191763596353,T15
+A1_multiwin,sub-stroke0115,native-0.5,244154,157016,322584,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5541043656857313,T15
+A1_histeq,sub-stroke0115,native-0.5,401668,230288,322584,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6359333491657599,T15
+A1_L,sub-stroke0115,native-0.5,268517,165916,322584,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5613795273565769,T15
+A1_bigspec,sub-stroke0115,native-0.5,368890,218814,322584,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6328914753121593,T15
+A1,sub-stroke0116,S,5192,2960,4796,F3 per-patient file,0.5927112535042051,T16
+A1b,sub-stroke0116,S,5192,2787,4796,F3 per-patient file,0.5580696836203444,T16
+A1_multiwin,sub-stroke0116,S,5192,2714,4796,F3 per-patient file,0.5434521425710853,T16
+A1_histeq,sub-stroke0116,S,5192,2664,4796,F3 per-patient file,0.5334401281537845,T16
+A1_L,sub-stroke0116,S,5192,2575,4796,F3 per-patient file,0.5156187424909892,T16
+A1_bigspec,sub-stroke0116,S,5192,2314,4796,F3 per-patient file,0.4633560272326792,T16
+E6,sub-stroke0116,S,5192,3007,4796,F3 per-patient file,0.6021225470564677,T16
+"mean(tree, A1)",sub-stroke0116,S,5192,3061,4796,F3 per-patient file,0.6129355226271526,T16
+tree,sub-stroke0116,S,5192,2210,4796,F3 per-patient file,0.4425310372446936,T16
+A1,sub-stroke0116,native-0.5,119315,61290,114086,F2 sealed native mask (reproduces F3),0.5251905518828112,T16
+E6,sub-stroke0116,native-0.5,87517,51949,114086,F2 sealed native mask (reproduces F3),0.5153593944534556,T16
+A1b,sub-stroke0116,native-0.5,110046,58032,114086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.517837702782289,T16
+A1_multiwin,sub-stroke0116,native-0.5,102280,49900,114086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.46125546527642974,T16
+A1_histeq,sub-stroke0116,native-0.5,175988,72173,114086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.4976178492384702,T16
+A1_L,sub-stroke0116,native-0.5,63442,32980,114086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3715470235681132,T16
+A1_bigspec,sub-stroke0116,native-0.5,111615,46919,114086,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.4157624467769305,T16
+A1,sub-stroke0135,S,3230,1767,2197,F3 per-patient file,0.6511885019347706,T17
+A1b,sub-stroke0135,S,3230,1736,2197,F3 per-patient file,0.6397641422517044,T17
+A1_multiwin,sub-stroke0135,S,3230,1772,2197,F3 per-patient file,0.6530311405933297,T17
+A1_histeq,sub-stroke0135,S,3230,1623,2197,F3 per-patient file,0.5981205085682698,T17
+A1_L,sub-stroke0135,S,3230,1645,2197,F3 per-patient file,0.6062281186659296,T17
+A1_bigspec,sub-stroke0135,S,3230,1774,2197,F3 per-patient file,0.6537681960567533,T17
+E6,sub-stroke0135,S,3230,1767,2197,F3 per-patient file,0.6511885019347706,T17
+"mean(tree, A1)",sub-stroke0135,S,3230,1747,2197,F3 per-patient file,0.6438179473005343,T17
+tree,sub-stroke0135,S,3230,936,2197,F3 per-patient file,0.3449419568822554,T17
+A1,sub-stroke0135,native-0.5,68119,30898,34810,F2 sealed native mask (reproduces F3),0.6003750157875817,T17
+E6,sub-stroke0135,native-0.5,48485,28268,34810,F2 sealed native mask (reproduces F3),0.6787442223422775,T17
+A1b,sub-stroke0135,native-0.5,59239,29027,34810,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6172739742049357,T17
+A1_multiwin,sub-stroke0135,native-0.5,47812,27021,34810,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6540872890997556,T17
+A1_histeq,sub-stroke0135,native-0.5,39994,23617,34810,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6314368215603444,T17
+A1_L,sub-stroke0135,native-0.5,43015,23829,34810,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6123739158368133,T17
+A1_bigspec,sub-stroke0135,native-0.5,58878,29654,34810,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6330373153445479,T17
+A1,sub-stroke0144,S,2679,1078,1727,F3 per-patient file,0.4893327280980481,T18
+A1b,sub-stroke0144,S,2679,1076,1727,F3 per-patient file,0.48842487517022243,T18
+A1_multiwin,sub-stroke0144,S,2679,959,1727,F3 per-patient file,0.43531547889241945,T18
+A1_histeq,sub-stroke0144,S,2679,1047,1727,F3 per-patient file,0.4752610077167499,T18
+A1_L,sub-stroke0144,S,2679,955,1727,F3 per-patient file,0.43349977303676807,T18
+A1_bigspec,sub-stroke0144,S,2679,755,1727,F3 per-patient file,0.3427144802541988,T18
+E6,sub-stroke0144,S,2679,1061,1727,F3 per-patient file,0.48161597821152974,T18
+"mean(tree, A1)",sub-stroke0144,S,2679,1058,1727,F3 per-patient file,0.4802541988197912,T18
+tree,sub-stroke0144,S,2679,124,1727,F3 per-patient file,0.05628688152519292,T18
+A1,sub-stroke0144,native-0.5,38899,17334,31769,F2 sealed native mask (reproduces F3),0.4905756495160469,T18
+E6,sub-stroke0144,native-0.5,19608,11435,31769,F2 sealed native mask (reproduces F3),0.4451408217684956,T18
+A1b,sub-stroke0144,native-0.5,31015,15716,31769,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5006371049949032,T18
+A1_multiwin,sub-stroke0144,native-0.5,21303,11041,31769,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.41607627374133255,T18
+A1_histeq,sub-stroke0144,native-0.5,15172,9269,31769,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3949212841652287,T18
+A1_L,sub-stroke0144,native-0.5,18309,9349,31769,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3733775310515596,T18
+A1_bigspec,sub-stroke0144,native-0.5,19463,6903,31769,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.2694800124921924,T18
+A1,sub-stroke0150,S,1257,453,1572,F3 per-patient file,0.32025450689289503,T19
+A1b,sub-stroke0150,S,1257,354,1572,F3 per-patient file,0.25026511134676566,T19
+A1_multiwin,sub-stroke0150,S,1257,399,1572,F3 per-patient file,0.28207847295864263,T19
+A1_histeq,sub-stroke0150,S,1257,150,1572,F3 per-patient file,0.10604453870625663,T19
+A1_L,sub-stroke0150,S,1257,473,1572,F3 per-patient file,0.3343937787203959,T19
+A1_bigspec,sub-stroke0150,S,1257,331,1572,F3 per-patient file,0.23400494874513963,T19
+E6,sub-stroke0150,S,1257,361,1572,F3 per-patient file,0.25521385648639094,T19
+"mean(tree, A1)",sub-stroke0150,S,1257,340,1572,F3 per-patient file,0.24036762106751502,T19
+tree,sub-stroke0150,S,1257,116,1572,F3 per-patient file,0.08200777659950513,T19
+A1,sub-stroke0150,native-0.5,6686,2623,26558,F2 sealed native mask (reproduces F3),0.15780291180363373,T19
+E6,sub-stroke0150,native-0.5,3994,1437,26558,F2 sealed native mask (reproduces F3),0.09406912804399058,T19
+A1b,sub-stroke0150,native-0.5,6583,1616,26558,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.09752270601369904,T19
+A1_multiwin,sub-stroke0150,native-0.5,12451,4330,26558,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.22200005127021968,T19
+A1_histeq,sub-stroke0150,native-0.5,7430,904,26558,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.05319524538072261,T19
+A1_L,sub-stroke0150,native-0.5,1983,937,26558,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.06565992782313164,T19
+A1_bigspec,sub-stroke0150,native-0.5,6255,1893,26558,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.1153810989546826,T19
+A1,sub-stroke0158,S,5859,5744,14887,F3 per-patient file,0.5537453002988528,T20
+A1b,sub-stroke0158,S,5859,5750,14887,F3 per-patient file,0.5543237250554324,T20
+A1_multiwin,sub-stroke0158,S,5859,5749,14887,F3 per-patient file,0.5542273209293358,T20
+A1_histeq,sub-stroke0158,S,5859,5713,14887,F3 per-patient file,0.5507567723898583,T20
+A1_L,sub-stroke0158,S,5859,5746,14887,F3 per-patient file,0.553938108551046,T20
+A1_bigspec,sub-stroke0158,S,5859,5703,14887,F3 per-patient file,0.5497927311288923,T20
+E6,sub-stroke0158,S,5859,5764,14887,F3 per-patient file,0.5556733828207847,T20
+"mean(tree, A1)",sub-stroke0158,S,5859,5765,14887,F3 per-patient file,0.5557697869468813,T20
+tree,sub-stroke0158,S,5859,5608,14887,F3 per-patient file,0.5406343391497156,T20
+A1,sub-stroke0158,native-0.5,161417,155270,305200,F2 sealed native mask (reproduces F3),0.6655136868138108,T20
+E6,sub-stroke0158,native-0.5,139459,136260,305200,F2 sealed native mask (reproduces F3),0.6128741350113233,T20
+A1b,sub-stroke0158,native-0.5,160863,154552,305200,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6632236414390329,T20
+A1_multiwin,sub-stroke0158,native-0.5,147840,142579,305200,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6294322797104008,T20
+A1_histeq,sub-stroke0158,native-0.5,118282,114552,305200,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.541000562007358,T20
+A1_L,sub-stroke0158,native-0.5,129347,126198,305200,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.580825549365201,T20
+A1_bigspec,sub-stroke0158,native-0.5,139399,134566,305200,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.60533649423413,T20
+A1,sub-stroke0165,S,3107,2010,2761,F3 per-patient file,0.6850715746421268,T21
+A1b,sub-stroke0165,S,3107,1997,2761,F3 per-patient file,0.6806407634628494,T21
+A1_multiwin,sub-stroke0165,S,3107,1559,2761,F3 per-patient file,0.5313565098841172,T21
+A1_histeq,sub-stroke0165,S,3107,1963,2761,F3 per-patient file,0.669052488070893,T21
+A1_L,sub-stroke0165,S,3107,1683,2761,F3 per-patient file,0.5736196319018405,T21
+A1_bigspec,sub-stroke0165,S,3107,1955,2761,F3 per-patient file,0.6663258350374914,T21
+E6,sub-stroke0165,S,3107,1977,2761,F3 per-patient file,0.6738241308793456,T21
+"mean(tree, A1)",sub-stroke0165,S,3107,2062,2761,F3 per-patient file,0.7027948193592365,T21
+tree,sub-stroke0165,S,3107,990,2761,F3 per-patient file,0.3374233128834356,T21
+A1,sub-stroke0165,native-0.5,38760,27805,42244,F2 sealed native mask (reproduces F3),0.686509308182312,T21
+E6,sub-stroke0165,native-0.5,26196,20549,42244,F2 sealed native mask (reproduces F3),0.6004967855055523,T21
+A1b,sub-stroke0165,native-0.5,38864,28176,42244,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6947773339251369,T21
+A1_multiwin,sub-stroke0165,native-0.5,19719,13230,42244,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.42702903345544924,T21
+A1_histeq,sub-stroke0165,native-0.5,22008,16219,42244,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.5048558799726078,T21
+A1_L,sub-stroke0165,native-0.5,14175,9505,42244,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3369432283450611,T21
+A1_bigspec,sub-stroke0165,native-0.5,32995,23848,42244,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.6339265540477678,T21
+A1,sub-stroke0168,S,7517,5393,6618,F3 per-patient file,0.7630703926423771,T22
+A1b,sub-stroke0168,S,7517,5309,6618,F3 per-patient file,0.7511850017686593,T22
+A1_multiwin,sub-stroke0168,S,7517,5233,6618,F3 per-patient file,0.7404315528829147,T22
+A1_histeq,sub-stroke0168,S,7517,5223,6618,F3 per-patient file,0.7390166253979483,T22
+A1_L,sub-stroke0168,S,7517,5190,6618,F3 per-patient file,0.7343473646975592,T22
+A1_bigspec,sub-stroke0168,S,7517,5508,6618,F3 per-patient file,0.7793420587194906,T22
+E6,sub-stroke0168,S,7517,5456,6618,F3 per-patient file,0.7719844357976654,T22
+"mean(tree, A1)",sub-stroke0168,S,7517,5447,6618,F3 per-patient file,0.7707110010611956,T22
+tree,sub-stroke0168,S,7517,4912,6618,F3 per-patient file,0.6950123806154934,T22
+A1,sub-stroke0168,native-0.5,149001,96304,110655,F2 sealed native mask (reproduces F3),0.7417814338971562,T22
+E6,sub-stroke0168,native-0.5,131614,93835,110655,F2 sealed native mask (reproduces F3),0.7746348067643818,T22
+A1b,sub-stroke0168,native-0.5,141801,94458,110655,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7483125772411826,T22
+A1_multiwin,sub-stroke0168,native-0.5,106067,78263,110655,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7222432424949936,T22
+A1_histeq,sub-stroke0168,native-0.5,130349,87710,110655,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7278717365686876,T22
+A1_L,sub-stroke0168,native-0.5,140564,91658,110655,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7297059537694203,T22
+A1_bigspec,sub-stroke0168,native-0.5,148634,97084,110655,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.7488478107439961,T22
+A1,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+A1b,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+A1_multiwin,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+A1_histeq,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+A1_L,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+A1_bigspec,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+E6,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+"mean(tree, A1)",sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+tree,sub-stroke0171,S,5639,0,0,F3 per-patient file,0.0,T23
+A1,sub-stroke0171,native-0.5,87183,0,3,F2 sealed native mask (reproduces F3),0.0,T23
+E6,sub-stroke0171,native-0.5,86841,0,3,F2 sealed native mask (reproduces F3),0.0,T23
+A1b,sub-stroke0171,native-0.5,116331,0,3,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T23
+A1_multiwin,sub-stroke0171,native-0.5,80189,0,3,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T23
+A1_histeq,sub-stroke0171,native-0.5,73826,0,3,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T23
+A1_L,sub-stroke0171,native-0.5,96989,0,3,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T23
+A1_bigspec,sub-stroke0171,native-0.5,131444,0,3,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.0,T23
+A1,sub-stroke0172,S,1169,315,487,F3 per-patient file,0.3804347826086957,T24
+A1b,sub-stroke0172,S,1169,196,487,F3 per-patient file,0.23671497584541062,T24
+A1_multiwin,sub-stroke0172,S,1169,230,487,F3 per-patient file,0.2777777777777778,T24
+A1_histeq,sub-stroke0172,S,1169,301,487,F3 per-patient file,0.3635265700483092,T24
+A1_L,sub-stroke0172,S,1169,255,487,F3 per-patient file,0.3079710144927536,T24
+A1_bigspec,sub-stroke0172,S,1169,15,487,F3 per-patient file,0.018115942028985508,T24
+E6,sub-stroke0172,S,1169,291,487,F3 per-patient file,0.35144927536231885,T24
+"mean(tree, A1)",sub-stroke0172,S,1169,307,487,F3 per-patient file,0.37077294685990336,T24
+tree,sub-stroke0172,S,1169,0,487,F3 per-patient file,0.0,T24
+A1,sub-stroke0172,native-0.5,8486,3263,7383,F2 sealed native mask (reproduces F3),0.411242044237192,T24
+E6,sub-stroke0172,native-0.5,4248,1555,7383,F2 sealed native mask (reproduces F3),0.2673888745593672,T24
+A1b,sub-stroke0172,native-0.5,2747,651,7383,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.12852912142152023,T24
+A1_multiwin,sub-stroke0172,native-0.5,4554,1048,7383,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.17558850632487225,T24
+A1_histeq,sub-stroke0172,native-0.5,6426,2512,7383,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3638206966471142,T24
+A1_L,sub-stroke0172,native-0.5,19276,3691,7383,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.2769046100753967,T24
+A1_bigspec,sub-stroke0172,native-0.5,3533,92,7383,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.016855991205569805,T24
+A1,sub-stroke0176,S,2317,529,921,F3 per-patient file,0.32674490426189007,T25
+A1b,sub-stroke0176,S,2317,413,921,F3 per-patient file,0.2550957381099444,T25
+A1_multiwin,sub-stroke0176,S,2317,356,921,F3 per-patient file,0.2198888202594194,T25
+A1_histeq,sub-stroke0176,S,2317,493,921,F3 per-patient file,0.304508956145769,T25
+A1_L,sub-stroke0176,S,2317,504,921,F3 per-patient file,0.3113032736256949,T25
+A1_bigspec,sub-stroke0176,S,2317,470,921,F3 per-patient file,0.29030265596046945,T25
+E6,sub-stroke0176,S,2317,513,921,F3 per-patient file,0.3168622606547251,T25
+"mean(tree, A1)",sub-stroke0176,S,2317,568,921,F3 per-patient file,0.3508338480543545,T25
+tree,sub-stroke0176,S,2317,325,921,F3 per-patient file,0.20074119827053738,T25
+A1,sub-stroke0176,native-0.5,15872,5792,14005,F2 sealed native mask (reproduces F3),0.38772299762359,T25
+E6,sub-stroke0176,native-0.5,4438,3190,14005,F2 sealed native mask (reproduces F3),0.34593070541668924,T25
+A1b,sub-stroke0176,native-0.5,4569,2915,14005,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.3138796166684613,T25
+A1_multiwin,sub-stroke0176,native-0.5,13000,3414,14005,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.2528420662840215,T25
+A1_histeq,sub-stroke0176,native-0.5,4345,2508,14005,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.27335149863760216,T25
+A1_L,sub-stroke0176,native-0.5,7541,4981,14005,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.4623596027104799,T25
+A1_bigspec,sub-stroke0176,native-0.5,14142,4664,14005,"F2 sealed member segmentation, scored here (post hoc; not an F3 row)",0.33140299143780866,T25

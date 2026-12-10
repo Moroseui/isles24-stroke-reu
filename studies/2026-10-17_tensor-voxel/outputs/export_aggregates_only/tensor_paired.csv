@@ -1,0 +1,15 @@
+role,amount,comparison,Dice (95% CI),better / worse / tied,patients with infarct (95% CI),AUC change,fits behind it converged
+PRIMARY: low-rank constraint,tree's (primary),T1@100% (alone) minus B1@100% (alone),+0.003 (+0.001 to +0.005),45 / 35 / 19,+0.003 (+0.001 to +0.005),0.003,yes
+PRIMARY: low-rank constraint,summed probability,T1@100% (alone) minus B1@100% (alone),+0.002 (+0.000 to +0.004),43 / 30 / 26,+0.002 (+0.000 to +0.004),0.003,yes
+secondary: context gating,tree's (primary),T2@100% (alone) minus T1@100% (alone),-0.012 (-0.024 to +0.000),32 / 52 / 15,-0.012 (-0.025 to +0.000),-0.025,yes
+secondary: context gating,summed probability,T2@100% (alone) minus T1@100% (alone),-0.009 (-0.022 to +0.003),38 / 46 / 15,-0.009 (-0.022 to +0.002),-0.025,yes
+secondary: neighbourhood vs centre voxel,tree's (primary),B1@100% (alone) minus B0@100% (alone),-0.000 (-0.007 to +0.006),42 / 43 / 14,-0.000 (-0.007 to +0.006),-0.017,yes
+secondary: neighbourhood vs centre voxel,summed probability,B1@100% (alone) minus B0@100% (alone),+0.001 (-0.006 to +0.008),44 / 40 / 15,+0.001 (-0.006 to +0.008),-0.017,yes
+context: tensor model vs saved tree,tree's (primary),"T1@100% (alone) minus tree (saved, Sprint 8) (alone)",-0.011 (-0.032 to +0.008),44 / 46 / 9,-0.012 (-0.032 to +0.008),-0.024,yes
+context: tensor model vs saved tree,summed probability,"T1@100% (alone) minus tree (saved, Sprint 8) (alone)",-0.015 (-0.037 to +0.005),40 / 48 / 11,-0.016 (-0.037 to +0.005),-0.024,yes
+PRACTICAL: replaces the tree in the 50/50 average,tree's (primary),"T1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",+0.005 (-0.007 to +0.017),45 / 42 / 12,+0.005 (-0.007 to +0.017),-0.016,yes
+PRACTICAL: replaces the tree in the 50/50 average,summed probability,"T1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",+0.002 (-0.011 to +0.014),43 / 41 / 15,+0.002 (-0.011 to +0.014),-0.016,yes
+practical (dense),tree's (primary),"B1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",+0.003 (-0.010 to +0.015),44 / 43 / 12,+0.003 (-0.010 to +0.014),-0.019,yes
+practical (dense),summed probability,"B1@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",+0.000 (-0.012 to +0.012),42 / 43 / 14,+0.000 (-0.013 to +0.012),-0.019,yes
+practical (context-gated),tree's (primary),"T2@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",+0.000 (-0.012 to +0.012),42 / 44 / 13,+0.000 (-0.013 to +0.012),-0.029,yes
+practical (context-gated),summed probability,"T2@100% (fused with nnU-Net) minus tree (saved, Sprint 8) (fused with nnU-Net)",-0.003 (-0.016 to +0.009),43 / 43 / 13,-0.003 (-0.016 to +0.010),-0.029,yes

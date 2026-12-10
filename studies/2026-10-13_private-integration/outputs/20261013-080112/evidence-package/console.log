@@ -1,0 +1,45 @@
+test_fallbacks (__main__.synthetic_tests.<locals>.Tests.test_fallbacks) ... ok
+test_lease_and_corruption (__main__.synthetic_tests.<locals>.Tests.test_lease_and_corruption) ... ok
+test_membership (__main__.synthetic_tests.<locals>.Tests.test_membership) ... ok
+test_metrics (__main__.synthetic_tests.<locals>.Tests.test_metrics) ... ok
+test_resume_and_skip (__main__.synthetic_tests.<locals>.Tests.test_resume_and_skip) ... ok
+test_transform (__main__.synthetic_tests.<locals>.Tests.test_transform) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.274s
+
+OK
+580.82.07, NVIDIA A100-SXM4-80GB, 81920 MiB
+
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+Using device: cuda:0
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-10-13 08:01:58.581464: Using torch.compile...
+2026-10-13 08:02:02.076344: 
+2026-10-13 08:02:02.076622: Epoch 0
+2026-10-13 08:02:02.076785: Current learning rate: 0.01

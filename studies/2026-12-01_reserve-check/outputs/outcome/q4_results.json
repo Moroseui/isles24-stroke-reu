@@ -1,0 +1,80 @@
+{
+ "counts": {
+  "admission": {
+   "scored": 24
+  },
+  "of_these_with_an_admission_field_imputed": 10,
+  "of_these_without_admission_nihss": 0,
+  "outcome": {
+   "3-month mRS": 21,
+   "no 3-month mRS": 3
+  },
+  "reserve_patients": 24,
+  "with_mrs_and_four_field_score": 21
+ },
+ "four_field_all_with_mrs": {
+  "four_field": {
+   "auc": 0.6296296296296297,
+   "auc_ci": [
+    0.33333333333333337,
+    0.8981481481481481
+   ]
+  },
+  "good_outcome": 12,
+  "label": "every patient with a 3-month mRS and an admission file (missing fields filled by the model's saved rule)",
+  "patients": 21,
+  "poor_outcome": 9,
+  "reporting_floor_met": true
+ },
+ "interval": "paired, class-stratified percentile bootstrap, 2000 resamples, seed 0 (the 26 Oct outcome test's method; good and poor outcomes resampled separately)",
+ "label": "Q4 (clinical outcome, descriptive, no reading): 21 of 24 reserve patients have a 3-month mRS and an admission NIHSS (12 good outcome, mRS 0-2)",
+ "nihss_alone_definition": "an unfitted severity score (the admission NIHSS itself; nothing fitted): lower means a better predicted outcome (plan draft 3 correction to draft 1)",
+ "order": {
+  "note": "a departure from the planned order if sealed after; Q4's scores use admission data only, so the order cannot change them; if the times do not agree, the order is reported as uncertain",
+  "notebook_1_first_read_start_utc": "2026-12-03T20:40:37.191247+00:00",
+  "notebook_1_read_evidence_at_seal": [],
+  "q4_sealed_after_notebook_1_began_reading": false,
+  "sealed_utc": "2026-12-03T19:19:33.363089+00:00",
+  "times_agree_with_the_recorded_order": true
+ },
+ "paired": {
+  "difference_four_field_minus_nihss_alone": {
+   "auc_ci": [
+    -0.21307870370370374,
+    0.3425925925925926
+   ],
+   "auc_difference": 0.05092592592592593
+  },
+  "four_field": {
+   "auc": 0.6296296296296297,
+   "auc_ci": [
+    0.33333333333333337,
+    0.8981481481481481
+   ]
+  },
+  "good_outcome": 12,
+  "label": "patients with a 3-month mRS and an admission NIHSS; both scores on the same patients",
+  "nihss_alone": {
+   "auc": 0.5787037037037037,
+   "auc_ci": [
+    0.3055555555555556,
+    0.8473379629629623
+   ]
+  },
+  "patients": 21,
+  "poor_outcome": 9,
+  "reporting_floor_met": true
+ },
+ "plan_sha256": "6dd6a60504db1aea7d15a222b2fbabe0a8b83ade4eacdbd314b49de36cefa350",
+ "q4": "evaluated",
+ "reading": "none: Q4 is descriptive (plan draft 3)",
+ "test_reference_22": {
+  "four_field_auc_recorded": 0.5535714285714286,
+  "good_outcome": 14,
+  "nihss_alone": "an unfitted severity score (the admission NIHSS itself; nothing fitted)",
+  "nihss_alone_auc": 0.4951923076923077,
+  "nihss_alone_patients": 21,
+  "note": "the 22 test patients' outcomes were read on 26 Oct; descriptive context only, not blind",
+  "patients_with_mrs": 22
+ }
+}

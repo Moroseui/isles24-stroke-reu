@@ -1,0 +1,83 @@
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.7 min]   loaded 25/99 caches
+[+   1.4 min]   loaded 50/99 caches
+[+   2.1 min]   loaded 75/99 caches
+[+   2.8 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   2.9 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   6.3 min] arms: ['T_ref', 'T_cta', 'T_adm', 'T_hist', 'T_glu', 'T_exp', 'T_exp_no_adm', 'T_exp_no_hist', 'T_exp_no_glu', 'T_centre', 'T_cta_exp', 'T_pnorm', 'T_cow', 'T_extent', 'T_combined', 'V_ref', 'V_adm', 'V_exp', 'V_extent'] | expanded candidates (selection happens inside each training split): ['hypertension', 'diabetes', 'atrial_fibrillation', 'anticoagulation', 'wake_up', 'hyperlipidemia', 'lipid_lowering_drugs', 'pais', 'in_house', 'referral', 'glucose', 'crp', 'inr', 'leucocytes', 'mrs_premorbid', 'mrs_admission']
+[+   8.9 min]   engineered features: 20/99 patients (2.6 min)
+[+  11.2 min]   engineered features: 40/99 patients (4.9 min)
+[+  13.5 min]   engineered features: 60/99 patients (7.2 min)
+[+  15.5 min]   engineered features: 80/99 patients (9.2 min)
+[+  17.4 min] engineered features ready: groups ['cow', 'pnorm']; patient columns ['ext_delayed_ml', 'ext_tissue_ml', 'ext_delayed_low_cbf_ml', 'ext_delayed_ratio', 'desc_low_cbf_ml', 'cow_segments', 'cow_ml', 'cow_asym_affected'] (descriptive only, never inputs: ['cow_segments', 'desc_low_cbf_ml']); Circle of Willis files missing 0, invalid 0
+[+  18.8 min] run fingerprint 40f10751f2 -> /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-40f10751f2
+[+  18.8 min] partitions identical to Sprint 8 for all 10 shuffle/fold pairs
+[+  21.8 min]   angiogram features: 20/99 patients (20 computed, 3.0 min)
+[+  24.6 min]   angiogram features: 40/99 patients (40 computed, 5.8 min)
+[+  27.3 min]   angiogram features: 60/99 patients (60 computed, 8.5 min)
+[+  29.7 min]   angiogram features: 80/99 patients (80 computed, 10.9 min)
+[+  32.3 min]   cow_dist_mm: median 43.1 (5-95%: 11.2 to 72.6); missing 0.0% of eligible voxels
+[+  32.3 min]   cta_mean: median 44.6 (5-95%: 20.5 to 82.9); missing 3.9% of eligible voxels
+[+  32.3 min]   rel_cta: median 0.981 (5-95%: 0.511 to 1.67); missing 15.0% of eligible voxels
+[+  32.3 min]   vessel_frac: median 0 (5-95%: 0 to 0); missing 3.9% of eligible voxels
+[+  32.3 min]   vessel_frac_10mm: median 0 (5-95%: 0 to 0.0441); missing 4.6% of eligible voxels
+[+  32.3 min]   vessel_asym_10mm: median 0 (5-95%: -0.0309 to 0.027); missing 15.5% of eligible voxels
+[+  32.4 min]   pz_cbf: median -0.052 (5-95%: -1.73 to 4.63); missing 0.0% of eligible voxels
+[+  32.4 min]   pz_cbv: median 0.000467 (5-95%: -1.52 to 4.58); missing 4.8% of eligible voxels
+[+  32.4 min]   pz_tmax: median 0.155 (5-95%: -10 to 5.27); missing 0.0% of eligible voxels
+[+  32.4 min]   pz_hu: median -0.0477 (5-95%: -3.03 to 2.06); missing 0.0% of eligible voxels
+[+  32.5 min] QC pictures for 6 patients saved in /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-40f10751f2/qc (lowest angiogram support plus a fixed random draw; no infarct drawn)
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.0 min]   loaded 25/99 caches
+[+   0.1 min]   loaded 50/99 caches
+[+   0.1 min]   loaded 75/99 caches
+[+   0.1 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   0.2 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   0.4 min] arms: ['T_ref', 'T_cta', 'T_adm', 'T_hist', 'T_glu', 'T_exp', 'T_exp_no_adm', 'T_exp_no_hist', 'T_exp_no_glu', 'T_centre', 'T_cta_exp', 'T_pnorm', 'T_cow', 'T_extent', 'T_combined', 'V_ref', 'V_adm', 'V_exp', 'V_extent'] | expanded candidates (selection happens inside each training split): ['hypertension', 'diabetes', 'atrial_fibrillation', 'anticoagulation', 'wake_up', 'hyperlipidemia', 'lipid_lowering_drugs', 'pais', 'in_house', 'referral', 'glucose', 'crp', 'inr', 'leucocytes', 'mrs_premorbid', 'mrs_admission']
+[+   1.9 min]   engineered features: 20/99 patients (1.5 min)
+[+   3.4 min]   engineered features: 40/99 patients (2.9 min)
+[+   4.8 min]   engineered features: 60/99 patients (4.3 min)
+[+   5.8 min]   engineered features: 80/99 patients (5.3 min)
+[+   6.9 min] engineered features ready: groups ['cow', 'pnorm']; patient columns ['ext_delayed_ml', 'ext_tissue_ml', 'ext_delayed_low_cbf_ml', 'ext_delayed_ratio', 'desc_low_cbf_ml', 'cow_segments', 'cow_ml', 'cow_asym_affected'] (descriptive only, never inputs: ['cow_segments', 'desc_low_cbf_ml']); Circle of Willis files missing 0, invalid 0
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.0 min]   loaded 25/99 caches
+[+   0.1 min]   loaded 50/99 caches
+[+   0.1 min]   loaded 75/99 caches
+[+   0.1 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   0.2 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   0.4 min] arms: ['T_ref', 'T_cta', 'T_adm', 'T_hist', 'T_glu', 'T_exp', 'T_exp_no_adm', 'T_exp_no_hist', 'T_exp_no_glu', 'T_centre', 'T_cta_exp', 'T_pnorm', 'T_cow', 'T_extent', 'T_combined', 'V_ref', 'V_adm', 'V_exp', 'V_extent'] | expanded candidates (selection happens inside each training split): ['hypertension', 'diabetes', 'atrial_fibrillation', 'anticoagulation', 'wake_up', 'hyperlipidemia', 'lipid_lowering_drugs', 'pais', 'in_house', 'referral', 'glucose', 'crp', 'inr', 'leucocytes', 'mrs_premorbid', 'mrs_admission']
+[+   1.9 min]   engineered features: 20/99 patients (1.5 min)
+[+   3.4 min]   engineered features: 40/99 patients (2.9 min)
+[+   4.8 min]   engineered features: 60/99 patients (4.3 min)
+[+   5.8 min]   engineered features: 80/99 patients (5.3 min)
+[+   6.9 min] engineered features ready: groups ['cow', 'pnorm']; patient columns ['ext_delayed_ml', 'ext_tissue_ml', 'ext_delayed_low_cbf_ml', 'ext_delayed_ratio', 'desc_low_cbf_ml', 'cow_segments', 'cow_ml', 'cow_asym_affected'] (descriptive only, never inputs: ['cow_segments', 'desc_low_cbf_ml']); Circle of Willis files missing 0, invalid 0
+[+   6.9 min] run fingerprint 40f10751f2 -> /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-40f10751f2
+[+   6.9 min] partitions identical to Sprint 8 for all 10 shuffle/fold pairs
+[+   6.9 min]   angiogram features: 20/99 patients (0 computed, 0.0 min)
+[+   6.9 min]   angiogram features: 40/99 patients (0 computed, 0.0 min)
+[+   6.9 min]   angiogram features: 60/99 patients (0 computed, 0.0 min)
+[+   6.9 min]   angiogram features: 80/99 patients (0 computed, 0.0 min)
+[+   6.9 min]   cow_dist_mm: median 43.1 (5-95%: 11.2 to 72.6); missing 0.0% of eligible voxels
+[+   6.9 min]   cta_mean: median 44.6 (5-95%: 20.5 to 82.9); missing 3.9% of eligible voxels
+[+   6.9 min]   rel_cta: median 0.981 (5-95%: 0.511 to 1.67); missing 15.0% of eligible voxels
+[+   6.9 min]   vessel_frac: median 0 (5-95%: 0 to 0); missing 3.9% of eligible voxels
+[+   6.9 min]   vessel_frac_10mm: median 0 (5-95%: 0 to 0.0441); missing 4.6% of eligible voxels
+[+   6.9 min]   vessel_asym_10mm: median 0 (5-95%: -0.0309 to 0.027); missing 15.5% of eligible voxels
+[+   7.0 min]   pz_cbf: median -0.052 (5-95%: -1.73 to 4.63); missing 0.0% of eligible voxels
+[+   7.0 min]   pz_cbv: median 0.000467 (5-95%: -1.52 to 4.58); missing 4.8% of eligible voxels
+[+   7.0 min]   pz_tmax: median 0.155 (5-95%: -10 to 5.27); missing 0.0% of eligible voxels
+[+   7.0 min]   pz_hu: median -0.0477 (5-95%: -3.03 to 2.06); missing 0.0% of eligible voxels
+[+   7.1 min] QC pictures for 6 patients saved in /content/drive/MyDrive/isles-pilot/sprint12-trees-ablations-PRIVATE/run-40f10751f2/qc (lowest angiogram support plus a fixed random draw; no infarct drawn)
+[+   7.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+  17.6 min] shuffle 101 fold 1/5 seed 1 in 10.5 min | Dice T_ref=0.181, T_cta=0.184, T_adm=0.148, T_hist=0.142, T_glu=0.143, T_exp=0.113, T_exp_no_adm=0.129, T_exp_no_hist=0.134, T_exp_no_glu=0.120, T_centre=0.185, T_cta_exp=0.134, T_pnorm=0.180, T_cow=0.122, T_extent=0.139, T_combined=0.103, V_ref=0.159, V_adm=0.154, V_exp=0.156, V_extent=0.152
+[+  17.6 min] early reproduction check (shuffle 101, fold 1, seed 1): reference tree vs Sprint 8, 20 patients, largest per-patient Dice difference 0.0000
+[+  28.3 min] shuffle 101 fold 2/5 seed 1 in 10.7 min | Dice T_ref=0.220, T_cta=0.215, T_adm=0.180, T_hist=0.199, T_glu=0.193, T_exp=0.187, T_exp_no_adm=0.195, T_exp_no_hist=0.161, T_exp_no_glu=0.182, T_centre=0.224, T_cta_exp=0.185, T_pnorm=0.247, T_cow=0.220, T_extent=0.213, T_combined=0.180, V_ref=0.203, V_adm=0.194, V_exp=0.188, V_extent=0.201
+[+  38.9 min] shuffle 101 fold 3/5 seed 1 in 10.6 min | Dice T_ref=0.264, T_cta=0.260, T_adm=0.279, T_hist=0.236, T_glu=0.242, T_exp=0.253, T_exp_no_adm=0.235, T_exp_no_hist=0.269, T_exp_no_glu=0.266, T_centre=0.264, T_cta_exp=0.258, T_pnorm=0.271, T_cow=0.245, T_extent=0.265, T_combined=0.262, V_ref=0.192, V_adm=0.192, V_exp=0.206, V_extent=0.224
+[+  49.7 min] shuffle 101 fold 4/5 seed 1 in 10.8 min | Dice T_ref=0.163, T_cta=0.159, T_adm=0.128, T_hist=0.139, T_glu=0.150, T_exp=0.109, T_exp_no_adm=0.136, T_exp_no_hist=0.109, T_exp_no_glu=0.119, T_centre=0.161, T_cta_exp=0.105, T_pnorm=0.173, T_cow=0.161, T_extent=0.144, T_combined=0.163, V_ref=0.157, V_adm=0.153, V_exp=0.140, V_extent=0.145
+[+  59.9 min] shuffle 101 fold 5/5 seed 1 in 10.2 min | Dice T_ref=0.213, T_cta=0.213, T_adm=0.174, T_hist=0.193, T_glu=0.195, T_exp=0.184, T_exp_no_adm=0.200, T_exp_no_hist=0.172, T_exp_no_glu=0.199, T_centre=0.227, T_cta_exp=0.184, T_pnorm=0.221, T_cow=0.192, T_extent=0.141, T_combined=0.139, V_ref=0.172, V_adm=0.185, V_exp=0.185, V_extent=0.175
+[+  70.3 min] shuffle 202 fold 1/5 seed 1 in 10.4 min | Dice T_ref=0.137, T_cta=0.141, T_adm=0.123, T_hist=0.139, T_glu=0.130, T_exp=0.114, T_exp_no_adm=0.122, T_exp_no_hist=0.102, T_exp_no_glu=0.131, T_centre=0.149, T_cta_exp=0.124, T_pnorm=0.159, T_cow=0.137, T_extent=0.140, T_combined=0.136, V_ref=0.126, V_adm=0.117, V_exp=0.102, V_extent=0.123
+[+  80.8 min] shuffle 202 fold 2/5 seed 1 in 10.5 min | Dice T_ref=0.171, T_cta=0.173, T_adm=0.175, T_hist=0.151, T_glu=0.149, T_exp=0.174, T_exp_no_adm=0.148, T_exp_no_hist=0.175, T_exp_no_glu=0.172, T_centre=0.173, T_cta_exp=0.175, T_pnorm=0.171, T_cow=0.156, T_extent=0.118, T_combined=0.152, V_ref=0.143, V_adm=0.146, V_exp=0.149, V_extent=0.137
+[+  91.4 min] shuffle 202 fold 3/5 seed 1 in 10.6 min | Dice T_ref=0.263, T_cta=0.261, T_adm=0.240, T_hist=0.222, T_glu=0.220, T_exp=0.218, T_exp_no_adm=0.223, T_exp_no_hist=0.220, T_exp_no_glu=0.251, T_centre=0.261, T_cta_exp=0.235, T_pnorm=0.252, T_cow=0.192, T_extent=0.207, T_combined=0.232, V_ref=0.207, V_adm=0.203, V_exp=0.225, V_extent=0.215
+[+ 101.7 min] shuffle 202 fold 4/5 seed 1 in 10.4 min | Dice T_ref=0.256, T_cta=0.253, T_adm=0.231, T_hist=0.225, T_glu=0.251, T_exp=0.242, T_exp_no_adm=0.223, T_exp_no_hist=0.224, T_exp_no_glu=0.221, T_centre=0.261, T_cta_exp=0.224, T_pnorm=0.263, T_cow=0.222, T_extent=0.200, T_combined=0.202, V_ref=0.241, V_adm=0.236, V_exp=0.228, V_extent=0.243
+[+ 112.3 min] shuffle 202 fold 5/5 seed 1 in 10.6 min | Dice T_ref=0.189, T_cta=0.199, T_adm=0.214, T_hist=0.177, T_glu=0.205, T_exp=0.195, T_exp_no_adm=0.187, T_exp_no_hist=0.223, T_exp_no_glu=0.185, T_centre=0.203, T_cta_exp=0.198, T_pnorm=0.202, T_cow=0.181, T_extent=0.203, T_combined=0.210, V_ref=0.171, V_adm=0.170, V_exp=0.171, V_extent=0.155
+[+ 112.3 min] all planned combinations run

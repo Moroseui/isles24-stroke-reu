@@ -1,0 +1,25 @@
+{
+ "code_sha256": "f4299450e089df30110b890ee2854aad61874067c94d4965a0897487d3ef43dd",
+ "commit_attempt_id": "50134ee680d6721c1392017667158dd8",
+ "freeze_record_sha256": "ddd4b5de6033ec6e4fa15f315182e548ed71e1b097b547835f85e8ebc620b289",
+ "manifest_sha256": "856c1047d7934844be7fb4edae259bc9e169c69c0545fecd0fc8b02a4507230b",
+ "outputs": {
+  "export_aggregates_only/q4_results.json": "c3b7a45566f1a2d5e2e4aacc4eaac30819d8e52888567320279d3f354ec1e0a6",
+  "q4_pending.json": "143e9d166572f67972b9873745b5415e884cc0f36b3a6a2165773149763f8923",
+  "q4_per_patient_PRIVATE.csv": "7bc799ec20179974f9da527759055c329a2984b3b35136988994a12e5a6ef26a",
+  "q4_receipt_PRIVATE.json": "f503f1294f1c7efdc1ade539967b33fcfc239bc72045f0a987a2ee9a898e157c",
+  "q4_results.json": "c3b7a45566f1a2d5e2e4aacc4eaac30819d8e52888567320279d3f354ec1e0a6"
+ },
+ "read_counts": {
+  "committed_drop": 0,
+  "committed_evaluations": 1,
+  "note": "a read start records that reading began, not that it finished; recoveries repeat the same read with the same code and inputs; later reproductions are logged in q4_unblinding_log.json, not counted here",
+  "of_which_recoveries": 0,
+  "outcome_read_starts": 1
+ },
+ "read_log_prefix_sha256": "0ab3fd988ab264ea025f125617cb30795fc1d607e01b4c0ebf68068a10a0033b",
+ "read_starts": 1,
+ "recovered_interrupted_run": false,
+ "results_sha256": "e7ebc002e284034b87b945bd85d5160bc27e1967c50790571f171138ce74bfc9",
+ "utc": "2026-12-03T20:45:37.848492+00:00"
+}

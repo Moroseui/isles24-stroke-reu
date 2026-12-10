@@ -1,0 +1,77 @@
+{
+ "arm": "A1_pnorm",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "ec8beda1d5",
+ "plans_digest": "5796543348d4",
+ "recipe": "N_ct_maps_cta_pnorm",
+ "folds": [
+  0
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A1_pnorm-SMOKE",
+ "checks": {
+  "folds_scored": true,
+  "recovery_test": true,
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "105a9ae3ee",
+   "plans_digest": "3f10c38771b9"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 35.29,
+  "peak_gpu_gb": 7.720703125,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.003412003317790801,
+    "median_clip_high": 0.0956058774307465,
+    "median_sd": 0.22702669352293015,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.0,
+    "median_clip_high": 0.05482204117407431,
+    "median_sd": 0.18562085181474686,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.011105699000650521,
+    "median_clip_high": 0.049695183401073165,
+    "median_sd": 0.19189001619815826,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.04719803810637288,
+    "median_clip_high": 0.0022257663406604145,
+    "median_sd": 0.2271110936999321,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.23176330998121908,
+    "median_clip_high": 0.021422792149600516,
+    "median_sd": 0.2682756781578064,
+    "patients_over_98pct_clipped": 0
+   },
+   "cta": {
+    "median_clip_low": 0.012860822305912633,
+    "median_clip_high": 0.10171525602075243,
+    "median_sd": 0.24413950741291046,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately"
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-09-26T03:47:02.887592"
+}

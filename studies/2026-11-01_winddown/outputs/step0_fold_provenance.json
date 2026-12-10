@@ -1,0 +1,100 @@
+{
+ "A1 fold 3": {
+  "checkpoint_vs_fold_receipt": "no checkpoint hash field in the fold receipt",
+  "checkpoint_vs_fold_transfer_record": true,
+  "fold_transfer_checkpoint_sha256": "a9c82a9feb97f4e9531cba844a2d3068226a208392783027b92278a6fbafb4db",
+  "fold_transfer_gate": {
+   "checkpoint_loaded_equals_inventoried": true,
+   "passed": false,
+   "patients": [
+    {
+     "failed_criteria": [
+      "mean foreground"
+     ],
+     "mean_abs_diff": 1.5555906784925355e-08,
+     "mean_abs_diff_in_foreground": 0.0018206775421276689,
+     "native_dice": 1.0,
+     "p999_abs_diff": 1.5197292668744922e-07,
+     "p999_abs_diff_in_foreground": 0.00231184926815331,
+     "patient": "D072",
+     "top_S_dice": 1.0
+    },
+    {
+     "failed_criteria": [],
+     "mean_abs_diff": 1.2071225796717044e-07,
+     "mean_abs_diff_in_foreground": 0.00010252027277601883,
+     "native_dice": 0.9999186925766322,
+     "p999_abs_diff": 1.7518759705126286e-06,
+     "p999_abs_diff_in_foreground": 0.0020348012913018465,
+     "patient": "D001",
+     "top_S_dice": 1.0
+    },
+    {
+     "failed_criteria": [],
+     "mean_abs_diff": 1.5953788761180476e-06,
+     "mean_abs_diff_in_foreground": 4.592845289153047e-05,
+     "native_dice": 0.9999487201632318,
+     "p999_abs_diff": 0.00025263428688049316,
+     "p999_abs_diff_in_foreground": 0.0005249585956335068,
+     "patient": "D008",
+     "top_S_dice": 0.9999069594343134
+    }
+   ]
+  },
+  "note": "matching native Dice and checkpoint hashes do not show the probability arrays are unchanged; files without a historical hash stay unverified",
+  "validation_files_vs_historical_hashes": {
+   "mismatch": 0,
+   "unverified (no historical hash)": 55,
+   "verified": 6
+  }
+ },
+ "A1b fold 1": {
+  "checkpoint_vs_fold_receipt": "no checkpoint hash field in the fold receipt",
+  "checkpoint_vs_fold_transfer_record": true,
+  "fold_transfer_checkpoint_sha256": "db62f7982966026f359c682e6ceaf896a5ee54651902138e8e204959514735fe",
+  "fold_transfer_gate": {
+   "checkpoint_loaded_equals_inventoried": true,
+   "passed": false,
+   "patients": [
+    {
+     "failed_criteria": [
+      "mean foreground"
+     ],
+     "mean_abs_diff": 1.106777158810246e-08,
+     "mean_abs_diff_in_foreground": 0.0014443546533584595,
+     "native_dice": 1.0,
+     "p999_abs_diff": 4.94292180519551e-07,
+     "p999_abs_diff_in_foreground": 0.001551689812913537,
+     "patient": "D060",
+     "top_S_dice": 0.9991364421416234
+    },
+    {
+     "failed_criteria": [],
+     "mean_abs_diff": 5.036054631091247e-07,
+     "mean_abs_diff_in_foreground": 0.00016910741396714002,
+     "native_dice": 0.999834584973699,
+     "p999_abs_diff": 0.00013683736324310303,
+     "p999_abs_diff_in_foreground": 0.001695255865342915,
+     "patient": "D067",
+     "top_S_dice": 1.0
+    },
+    {
+     "failed_criteria": [],
+     "mean_abs_diff": 1.6828645357236383e-06,
+     "mean_abs_diff_in_foreground": 5.5959906603675336e-05,
+     "native_dice": 0.9999571525284293,
+     "p999_abs_diff": 0.0003184080123901367,
+     "p999_abs_diff_in_foreground": 0.0007100785151124001,
+     "patient": "D003",
+     "top_S_dice": 0.9998814463544754
+    }
+   ]
+  },
+  "note": "matching native Dice and checkpoint hashes do not show the probability arrays are unchanged; files without a historical hash stay unverified",
+  "validation_files_vs_historical_hashes": {
+   "mismatch": 0,
+   "unverified (no historical hash)": 55,
+   "verified": 6
+  }
+ }
+}

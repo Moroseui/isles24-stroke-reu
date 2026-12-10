@@ -1,0 +1,17 @@
+variable,key,1_univariable_rho_ci_excludes_0,2_drop_column_mae_ci_above_0,3_ordinal_sign_share_ge_0.90,verdict,rho,direction,adjusted_direction,stability_refits
+NIHSS at admission,nihss,True,True,True,CONSISTENT,0.3635252531923759,higher value -> worse outcome,higher value -> worse outcome,500/500
+CRP,crp,True,False,True,SOME EVIDENCE,0.44638835920361475,higher value -> worse outcome,higher value -> worse outcome,500/500
+High lipids,hld,True,False,True,SOME EVIDENCE,-0.27324225857119333,higher value -> better outcome,higher value -> better outcome,500/500
+Age,age,True,False,True,SOME EVIDENCE,0.26220900935398717,higher value -> worse outcome,higher value -> worse outcome,500/500
+Wake-up stroke,wake_up,True,False,False,NOT ESTABLISHED,0.28049319634908926,higher value -> worse outcome,higher value -> worse outcome,500/500
+mRS before stroke,mrs_pre,False,False,False,NOT ESTABLISHED,0.2633980977052849,higher value -> worse outcome,higher value -> worse outcome,500/500
+Anticoagulant,anticoag,False,False,False,NOT ESTABLISHED,0.16189117881209622,higher value -> worse outcome,higher value -> worse outcome,500/500
+INR,inr,False,False,False,NOT ESTABLISHED,-0.10494684871333486,higher value -> better outcome,higher value -> worse outcome,500/500
+Diabetes,dm,False,False,False,NOT ESTABLISHED,0.09107636845101105,higher value -> worse outcome,higher value -> worse outcome,500/500
+Lipid-lowering drug,lipid_drugs,False,False,False,NOT ESTABLISHED,-0.0736569111224296,higher value -> better outcome,higher value -> better outcome,500/500
+Hypertension,htn,False,False,False,NOT ESTABLISHED,-0.0657332592637319,higher value -> better outcome,higher value -> better outcome,500/500
+Glucose (mg/dl),glucose,False,False,False,NOT ESTABLISHED,0.057289762783048176,higher value -> worse outcome,higher value -> worse outcome,500/500
+Antiplatelet drug,antiplatelet,False,False,False,NOT ESTABLISHED,0.049609587634760824,higher value -> worse outcome,higher value -> worse outcome,500/500
+Leucocytes,leucocytes,False,False,False,NOT ESTABLISHED,0.022094673930193966,higher value -> worse outcome,higher value -> worse outcome,500/500
+Atrial fibrillation,af,False,False,False,outside the multivariable sets (univariable only),0.07619555057124518,higher value -> worse outcome,,
+log onset-to-door,log_onset_to_door,False,False,False,not usable (0 observed value(s)),,,,

@@ -1,0 +1,5 @@
+tici_as_recorded,lesion_patients,shared_hard,others,mean_single_model_dice,median_tmax6_fraction_overlapping_followup_infarct
+2b,2,0,2,0.153,0.0982
+2c,12,2,10,0.322,0.1685
+3,54,10,44,0.201,0.0276
+not recorded,30,5,25,0.27,0.0793

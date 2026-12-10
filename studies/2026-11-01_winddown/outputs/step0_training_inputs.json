@@ -1,0 +1,97 @@
+{
+ "all_development_inputs_present": true,
+ "arms": {
+  "A1": {
+   "dataset_json": true,
+   "fold_plans_digests": {
+    "fold_0": "46838066a978",
+    "fold_1": "46838066a978",
+    "fold_2": "46838066a978",
+    "fold_3": "46838066a978",
+    "fold_4": "46838066a978"
+   },
+   "folder": "sprint12-nnunet-r8-PRIVATE/A1_ct_maps_cta",
+   "plans_json": true,
+   "plans_sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+   "same_plans_digest_as_A1": true
+  },
+  "A1_L": {
+   "dataset_json": true,
+   "fold_plans_digests": {
+    "fold_0": "e89925e3d7a4",
+    "fold_1": "e89925e3d7a4"
+   },
+   "folder": "sprint13b-screen-PRIVATE/A1_L",
+   "plans_json": true,
+   "plans_sha256": "b8ec5a28be561fc1687edd1f83bd80c02fd0d95ae0663e33d3cb080eb4695dd3",
+   "same_plans_digest_as_A1": false
+  },
+  "A1_bigspec": {
+   "dataset_json": true,
+   "fold_plans_digests": {
+    "fold_0": "6f2b8c021a85",
+    "fold_1": "6f2b8c021a85"
+   },
+   "folder": "sprint13b-screen-PRIVATE/A1_bigspec",
+   "plans_json": true,
+   "plans_sha256": "1baaffc181c3453f0323ad5f65d355cdcc5302da85e4480ad2cfdbc56d0f3c9c",
+   "same_plans_digest_as_A1": false
+  },
+  "A1_histeq": {
+   "dataset_json": true,
+   "fold_plans_digests": {
+    "fold_0": "723f9ad31407",
+    "fold_1": "723f9ad31407"
+   },
+   "folder": "sprint13b-screen-PRIVATE/A1_histeq",
+   "plans_json": true,
+   "plans_sha256": "c4bacfb7a5ad563f474352267763f70652fb422d4c9765ffa5d834b6e056ea30",
+   "same_plans_digest_as_A1": false
+  },
+  "A1_multiwin": {
+   "dataset_json": true,
+   "fold_plans_digests": {
+    "fold_0": "0851ea4e8463",
+    "fold_1": "0851ea4e8463"
+   },
+   "folder": "sprint13b-screen-PRIVATE/A1_multiwin",
+   "plans_json": true,
+   "plans_sha256": "118197903d5ae82debd0c37a3d7ff1395ad2f0acc35c218e5c6904bea168bf25",
+   "same_plans_digest_as_A1": false
+  },
+  "A1b": {
+   "dataset_json": true,
+   "fold_plans_digests": {
+    "fold_0": "1595f2163a48",
+    "fold_1": "1595f2163a48"
+   },
+   "folder": "sprint13b-screen-PRIVATE/A1_repeat",
+   "plans_json": true,
+   "plans_sha256": "92dd4e6cab7dafc67297212af2911f3b5756fe054005d82d1d3a7a45ff19520e",
+   "same_plans_digest_as_A1": false
+  }
+ },
+ "development_inputs_missing_per_kind": {
+  "brain": 0,
+  "cbf": 0,
+  "cbv": 0,
+  "cta": 0,
+  "lesion": 0,
+  "mtt": 0,
+  "ncct": 0,
+  "tmax": 0
+ },
+ "preprocessed_dataset_folders_found": [],
+ "preprocessed_note": "none found by name: the training notebooks build the nnU-Net dataset from the source mirror at the start of each run (about 1 h per arm in the screens)",
+ "status": "partial: raw development inputs and model-bundle metadata; preprocessed datasets searched by folder name only",
+ "training_notebooks_on_drive": [
+  "isles24_final_train_r1.ipynb",
+  "isles24_final_train_r1_session1_A1_L.ipynb",
+  "isles24_final_train_r1_session2_A1_multiwin_A1_bigspec.ipynb",
+  "isles24_final_train_r1_session3_A1_A1_histeq_A1b.ipynb",
+  "isles24_sprint13b_screen_r2 (1).ipynb",
+  "isles24_sprint13b_screen_r2.ipynb",
+  "isles24_sprint13b_screen_r3b.ipynb",
+  "isles24_sprint13b_screen_r3c.ipynb"
+ ]
+}

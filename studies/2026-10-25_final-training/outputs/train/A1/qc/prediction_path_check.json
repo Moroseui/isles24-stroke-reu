@@ -1,0 +1,45 @@
+{
+ "fingerprint": "75aed6075a",
+ "plans_digest": "9225c926e77f",
+ "command": [
+  "nnUNetv2_predict",
+  "-i",
+  "/content/work-sprint13/A1-75aed6075a/predcheck/in",
+  "-o",
+  "/content/work-sprint13/A1-75aed6075a/predcheck/out",
+  "-d",
+  "839",
+  "-tr",
+  "nnUNetTrainer_250epochs_ckpt10_final",
+  "-p",
+  "nnUNetResEncUNetMPlans",
+  "-c",
+  "3d_fullres",
+  "-f",
+  "all",
+  "-chk",
+  "checkpoint_final.pth",
+  "--save_probabilities"
+ ],
+ "checkpoint_sha256": "30d2a478aa21195ab8a655b544161e12e3589e84814458d540279e1015792855",
+ "cases": 2,
+ "per_case": [
+  {
+   "segmentation_on_plain_ct_grid": true,
+   "probabilities_agree_with_segmentation": true
+  },
+  {
+   "segmentation_on_plain_ct_grid": true,
+   "probabilities_agree_with_segmentation": true
+  }
+ ],
+ "checks": {
+  "loaded checkpoint SHA-256 equals the final receipt": true,
+  "explicit fold all, checkpoint_final.pth, trainer, plans and configuration": true,
+  "segmentations on the plain-CT grid": true,
+  "probabilities agree with the segmentations (after the reader's axis order)": true
+ },
+ "passed": true,
+ "note": "in-sample development patients: a mechanical check of F2's prediction path, never a performance measure",
+ "utc": "2026-10-26T04:13:11.029080"
+}

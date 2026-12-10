@@ -1,0 +1,21 @@
+role,comparison,true group,patients,Dice (95% CI),mean Dice change,better / worse / tied,"median signed volume error, ml (x / y)",lesion F1 change,false-positive ml change (mean)
+PRIMARY,D1 minus S,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+17.3 / +7.7,0.0,9.58
+PRIMARY,D1 minus S,under 5 ml,28,-0.006 (-0.014 to +0.003),-0.005728989721854879,6 / 14 / 8,+14.4 / +10.2,0.0,7.55
+PRIMARY,D1 minus S,5 to 50 ml,50,-0.001 (-0.010 to +0.007),-0.0009401083327731136,30 / 17 / 3,+2.7 / -1.3,0.006,3.82
+PRIMARY,D1 minus S,50 ml or more,20,+0.017 (+0.003 to +0.031),0.017475944641525843,15 / 5 / 0,-36.0 / -40.0,0.013,3.26
+secondary (continuity with earlier notebooks),D1 minus T,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+17.3 / +15.3,0.0,2.02
+secondary (continuity with earlier notebooks),D1 minus T,under 5 ml,28,+0.006 (-0.004 to +0.020),0.005904465946249738,11 / 9 / 8,+14.4 / +17.1,-0.0,-1.77
+secondary (continuity with earlier notebooks),D1 minus T,5 to 50 ml,50,+0.001 (-0.014 to +0.015),0.0009071348830586823,24 / 23 / 3,+2.7 / +5.6,0.016,-3.03
+secondary (continuity with earlier notebooks),D1 minus T,50 ml or more,20,+0.008 (-0.023 to +0.039),0.008205189652563519,10 / 10 / 0,-36.0 / -38.9,0.007,4.11
+sensitivity (region-only probability total),D1r minus S,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+17.3 / +7.7,0.0,9.58
+sensitivity (region-only probability total),D1r minus S,under 5 ml,28,-0.006 (-0.014 to +0.003),-0.005660010309873026,6 / 14 / 8,+14.1 / +10.2,0.0,7.45
+sensitivity (region-only probability total),D1r minus S,5 to 50 ml,50,-0.001 (-0.009 to +0.008),-0.000800468866068319,30 / 17 / 3,+2.5 / -1.3,0.006,3.77
+sensitivity (region-only probability total),D1r minus S,50 ml or more,20,+0.017 (+0.003 to +0.030),0.016701977453551082,15 / 5 / 0,-36.0 / -40.0,0.013,2.72
+secondary (component decoder; read only alongside the 2c ceilings),CD minus S,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+7.7 / +7.7,0.0,0.0
+secondary (component decoder; read only alongside the 2c ceilings),CD minus S,under 5 ml,28,+0.000 (+0.000 to +0.000),4.187121316257253e-06,2 / 0 / 26,+10.2 / +10.2,0.0,-0.0
+secondary (component decoder; read only alongside the 2c ceilings),CD minus S,5 to 50 ml,50,+0.000 (+0.000 to +0.000),2.0048555268337154e-06,1 / 0 / 49,-1.3 / -1.3,0.0,-0.0
+secondary (component decoder; read only alongside the 2c ceilings),CD minus S,50 ml or more,20,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 20,-40.0 / -40.0,0.0,0.0
+context,S minus T,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+7.7 / +15.3,0.0,-7.56
+context,S minus T,under 5 ml,28,+0.012 (+0.002 to +0.025),0.011633455668104616,13 / 7 / 8,+10.2 / +17.1,-0.001,-9.32
+context,S minus T,5 to 50 ml,50,+0.002 (-0.010 to +0.014),0.001847243215831796,22 / 26 / 2,-1.3 / +5.6,0.01,-6.85
+context,S minus T,50 ml or more,20,-0.009 (-0.035 to +0.015),-0.009270754988962324,10 / 10 / 0,-40.0 / -38.9,-0.005,0.85

@@ -1,0 +1,25 @@
+{
+ "notebook_version": "decode-r2",
+ "cohort": "99 development patients, split 101 (seed 1); LOCKED folders never entered",
+ "ranking (fixed)": "Sprint 14 smoothed average of tree and nnU-Net + CTA inside the Sprint 8 tissue region",
+ "probabilities": "the UNSMOOTHED average 0.5 * nnU-Net + 0.5 * tree (tree 0 outside the region); p_total = its sum over the WHOLE grid (the same sum that defines S); the region-only total is a sensitivity row",
+ "D1": "for every k = 1..region size: 2 * (sum of the unsmoothed probabilities of the top-k ranked voxels) / (k + p_total); global maximum, smallest k on ties; a ratio-of-expectations approximation, not the exact expected Dice; it cannot choose an empty mask while probability mass is positive; no parameter is fitted",
+ "S": "round(p_total), exactly as in growth r2 and the amount notebook",
+ "T": "the tree's predicted voxel count (Sprint 14)",
+ "component decoder": "components (26-connected) of the summed-probability mask; the same objective on whole components (sizes and summed unsmoothed probabilities); the optimum is a prefix by mean probability (Dinkelbach); no parameter",
+ "ceilings": "best amount along this ranking (outcome-informed, conditional on the ranking); true amount = reference only; 2c oracle rows use the outcome; adding untouched true lesions with their exact shape is an unattainable reference",
+ "2a": "summed-probability mask; affected side; perfusion-available PROXY (not all four cached perfusion maps exactly 0; does not establish valid values in every channel); not marked; missed infarct vs non-infarct tissue; tie-aware AUC with pairs only within the same tissue class (Sprint 8, rounded) and distance band from the mask; >= 25 voxels per side; mirror = flip of the array about its centre (not a registered midline), Gaussian sigma 4.0 mm over valid voxels, used where >= 0.5 of the weight is valid; |AUC - 0.5| >= 0.2 is a descriptive flag, not a gate",
+ "2b": "geometric descriptors only (side, Sprint 8 distance to the occlusion mask, thirds of the region's world extent, within 6.0 mm of the region surface); occlusion site = most frequent NUMERIC vessel label under the occlusion mask, only when both masks share shape and affine; artery names not given (label dictionary unverified); no vascular territory is inferred",
+ "reading rule": {
+  "min_mean_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "worst_group_mean": -0.01,
+  "groups_with_at_least": 10
+ },
+ "reading meaning": "PROMISING = further work worthwhile, not established superiority",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "intervals": "95% percentile, patient resampling, conditional on the saved folds"
+ }
+}

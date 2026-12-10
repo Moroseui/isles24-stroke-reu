@@ -1,0 +1,74 @@
+{
+ "access_rule": "wind-down r3b access_class, verbatim; test material never opened (HASH_TEST_MATERIAL False)",
+ "budget_minutes": 300.0,
+ "budget_rule": "no new file is started once the elapsed time plus the file's estimated read time would exceed the budget; a file already being read finishes",
+ "excluded_folders": [
+  "this notebook's own preservation-PRIVATE folder",
+  "any folder whose name contains LOCKED or reserve (not listed)"
+ ],
+ "hash_tiers_in_priority_order": [
+  {
+   "extensions": [
+    ".cfg",
+    ".ipynb",
+    ".json",
+    ".log",
+    ".md",
+    ".patch",
+    ".py",
+    ".toml",
+    ".txt",
+    ".yaml",
+    ".yml"
+   ],
+   "tier": "1 notebooks, plans, receipts, manifests, notes"
+  },
+  {
+   "extensions": [
+    ".csv",
+    ".docx",
+    ".html",
+    ".pdf",
+    ".png",
+    ".pptx",
+    ".svg",
+    ".tsv",
+    ".xlsx",
+    ".zip"
+   ],
+   "tier": "2 results tables, bundles, documents, figures"
+  },
+  {
+   "extensions": [
+    ".bin",
+    ".joblib",
+    ".npy",
+    ".npz",
+    ".pkl",
+    ".pt",
+    ".ubj"
+   ],
+   "tier": "3 saved scores and fitted models"
+  },
+  {
+   "extensions": [
+    ".pth"
+   ],
+   "tier": "4 network checkpoints"
+  }
+ ],
+ "missing_roots": [],
+ "not_hashed": [
+  "test material (size and date only)",
+  "source mirror (size only)",
+  "per-patient files whose names carry a patient ID (size only)",
+  "file types outside the tiers (size only)"
+ ],
+ "note": "Fingerprints let later copies be matched and checked; they are not a backup.",
+ "roots": [
+  "isles-pilot",
+  "Colab Notebooks",
+  "research-system",
+  "concept-research-scout-results"
+ ]
+}

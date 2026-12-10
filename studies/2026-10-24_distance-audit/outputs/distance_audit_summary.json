@@ -1,0 +1,118 @@
+{
+ "patients": 99,
+ "occlusion_file": {
+  "exactly one (used by Sprint 8)": 99,
+  "none": 0,
+  "more than one (Sprint 8 treated as absent)": 0
+ },
+ "grid": {
+  "rebuilt": 99,
+  "matches the cache (shape and affine)": 99
+ },
+ "tolerances": {
+  "tmax": 0.0001,
+  "dist_mm": 0.001,
+  "side_voxels": 0
+ },
+ "reproduction, matching within tolerance (all patients; an unbuilt or mismatched grid counts as not matching)": {
+  "Tmax column": 99,
+  "distance column": 99,
+  "affected-side column (voxel for voxel)": 99,
+  "all three": 99,
+  "of": 99,
+  "largest |Tmax difference|": 0.0,
+  "largest |distance difference| (mm)": 0.0
+ },
+ "cached distance constant at 150 mm (no occlusion information)": 85,
+ "why the cached distance is constant": {
+  "no occlusion file": 0,
+  "more than one occlusion file": 0,
+  "file present but empty": 4,
+  "file present, annotation non-empty, but under 5 voxels after Sprint 8's nearest-neighbour resampling": 81,
+  "unresolved: annotation non-empty but the Sprint 8 grid could not be rebuilt or does not match": 0,
+  "other (not explained by these rules)": 0
+ },
+ "non-empty occlusion annotations": {
+  "patients": 95,
+  "native voxels": {
+   "0.1": 14.4,
+   "0.25": 21.0,
+   "0.5": 30.0,
+   "0.75": 49.0,
+   "0.9": 139.2
+  },
+  "native volume ml": {
+   "0.1": 0.01,
+   "0.25": 0.01,
+   "0.5": 0.01,
+   "0.75": 0.02,
+   "0.9": 0.05
+  },
+  "largest extent mm": {
+   "0.1": 2.05,
+   "0.25": 2.46,
+   "0.5": 3.67,
+   "0.75": 4.1,
+   "0.9": 21.32
+  },
+  "2 mm voxels kept by Sprint 8 (nearest neighbour)": {
+   "0.1": 0.0,
+   "0.25": 1.0,
+   "0.5": 2.0,
+   "0.75": 3.0,
+   "0.9": 6.0
+  },
+  "2 mm voxels containing any annotated voxel": {
+   "0.1": 2.0,
+   "0.25": 4.0,
+   "0.5": 4.0,
+   "0.75": 6.0,
+   "0.9": 12.0
+  }
+ },
+ "patients whose annotation would reach 5 grid voxels (descriptive; no rule is chosen here)": {
+  "Sprint 8 nearest neighbour": 14,
+  "linear interpolation > 0.01 (vessel notebook)": 36,
+  "centre-binned volume estimate >= 50% (approximation: native voxel centres binned into 2 mm voxels x native voxel volume; can overestimate near edges)": 13,
+  "2 mm voxels containing any annotated voxel": 41,
+  "2 mm voxels containing any annotated voxel, threshold 1 instead of 5": 95
+ },
+ "agreement of the cached affected side with the vessel-derived reference side (patients with a one-sided reference; the reference is itself uncertain, so this is agreement, not proof)": {
+  "lvo_centroid": {
+   "agree": 13,
+   "patients": 13
+  },
+  "tmax_asymmetry": {
+   "agree": 73,
+   "patients": 78
+  }
+ },
+ "reference side not one-sided (both / unknown)": 8,
+ "Sprint 8 left-right planes minus the vessel midline, |mm| (each plane reported separately)": {
+  "hemisphere boundary, index floor(N/2) - 0.5 (affected-side halves; Tmax asymmetry)": {
+   "0.5": 3.39,
+   "0.75": 6.02,
+   "0.9": 10.94,
+   "1.0": 25.69,
+   "over 5 mm": 33,
+   "over 10 mm": 12
+  },
+  "mirror plane, index (N - 1)/2 (rel_cbf, rel_tmax, rel_hu)": {
+   "0.5": 3.26,
+   "0.75": 5.68,
+   "0.9": 11.74,
+   "1.0": 25.69,
+   "over 5 mm": 33,
+   "over 10 mm": 12
+  },
+  "occlusion-centroid cut-off, index N/2 (which half the centroid rule picks)": {
+   "0.5": 3.09,
+   "0.75": 6.29,
+   "0.9": 11.58,
+   "1.0": 24.69,
+   "over 5 mm": 33,
+   "over 10 mm": 11
+  }
+ },
+ "verdict": "MECHANISM CONFIRMED: the grid, Tmax, distance and affected-side columns are reproduced from the source files within tolerance for every patient, and every constant-distance patient is explained by a missing/duplicate file, an empty annotation, or the 5-voxel rule after nearest-neighbour resampling"
+}

@@ -1,0 +1,10 @@
+{
+ "passed": true,
+ "arms": {
+  "A1_histeq": true
+ },
+ "projection_h": {
+  "A1_histeq": 5.106944444444444
+ },
+ "utc": "2026-10-17T03:45:09.788013"
+}

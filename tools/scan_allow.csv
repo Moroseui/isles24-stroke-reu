@@ -1,0 +1,28 @@
+path,pattern,count,reason
+studies/2026-10-28_fold-transfer/notebook/isles24_fold_transfer_gpu_r2.ipynb,phenotype[-_]test,1,A Drive folder path in the notebook's settings code. It names the folder only; nothing from it is in this repository.
+CLAIMS.csv,phenotype[-_]test,1,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+INVENTORY.csv,phenotype[-_]test,3,sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder
+studies/2026-09-13_sprint4-diagnose-and-target/MANIFEST.csv,phenotype[-_]test,3,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+studies/2026-09-13_sprint4-diagnose-and-target/README.md,phenotype[-_]test,2,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+studies/2026-09-13_sprint4-diagnose-and-target/notebook/isles24_sprint4_diagnose_and_target.ipynb,phenotype[-_]test,1,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+studies/2026-09-13_sprint5-learned-context/notebook/isles24_sprint5_learned_context_r1.ipynb,phenotype[-_]test,1,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+studies/2026-09-13_sprint5-learned-context/outputs/stage_done/S0_repairs.json,phenotype[-_]test,1,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+studies/2026-09-13_sprint5-learned-context/outputs/stage_done/preflight.json,phenotype[-_]test,1,"sprint 4 output file name S3_phenotype_test.json (a reperfusion-grade association test), not the excluded folder"
+studies/2026-10-26_outcome-location/notebook/isles24_outcome_location_r1c_runall.ipynb,phenotype[-_]test,6,names an excluded private folder by path only; nothing from it is in this repository
+studies/2026-10-26_outcome-location/notebook/isles24_outcome_location_r1c_test_outcome_READY.ipynb,phenotype[-_]test,8,names an excluded private folder by path only; nothing from it is in this repository
+studies/2026-10-27_test-case-review/notebook/isles24_test_case_review_r1b.ipynb,phenotype[-_]test,1,names an excluded private folder by path only; nothing from it is in this repository
+studies/2026-10-28_fold-transfer-cpu/notebook/isles24_fold_transfer_cpu_r2.ipynb,phenotype[-_]test,1,names an excluded private folder by path only; nothing from it is in this repository
+studies/2026-12-01_reserve-check/notebook/reserve_check_0_prepare_numpy213_v4.ipynb,phenotype[-_]reserve,9,names an excluded private folder by path only; nothing from it is in this repository
+studies/2026-12-01_reserve-check/notebook/reserve_check_3_outcome.ipynb,phenotype[-_]reserve,4,names an excluded private folder by path only; nothing from it is in this repository
+tools/scan_allow.csv,phenotype[-_]test,8,this file names the sprint 4 output file in its reasons
+
+studies/2026-12-01_reserve-check/outputs/records/prepare_receipt.json,phenotype[-_]reserve,2,Two folder names in the receipt's clinical section (where notebook 0 read the clinical files). They name the folders only; nothing from them is in this repository beyond what this receipt records.
+research-system/ideas/035/keystone_screen.md,drive_id,1,"A third party's model-weights folder, quoted from its published code repository. Private branch only: the public copy replaces the link with a note (tools/build_public_candidate.py)."
+research-system/ideas/036/keystone_screen.md,drive_id,1,"A third party's model-weights folder, quoted from its published code repository. Private branch only: the public copy replaces the link with a note (tools/build_public_candidate.py)."
+notebooks/isles24_repro.py,ct[-_ ]?rate,1,A code comment in the shared notebook module on sampling rows in proportion to infarct voxels: the word infarct followed by the word rate. Not the other dataset.
+notebooks/isles24_repro_1_data_and_tree.ipynb,ct[-_ ]?rate,1,A code comment in the shared notebook module on sampling rows in proportion to infarct voxels: the word infarct followed by the word rate. Not the other dataset.
+notebooks/isles24_repro_2_network_vs_tree.ipynb,ct[-_ ]?rate,1,A code comment in the shared notebook module on sampling rows in proportion to infarct voxels: the word infarct followed by the word rate. Not the other dataset.
+notebooks/isles24_repro_3_six_networks.ipynb,ct[-_ ]?rate,1,A code comment in the shared notebook module on sampling rows in proportion to infarct voxels: the word infarct followed by the word rate. Not the other dataset.
+notebooks/isles24_repro_4_hard_patients.ipynb,ct[-_ ]?rate,1,A code comment in the shared notebook module on sampling rows in proportion to infarct voxels: the word infarct followed by the word rate. Not the other dataset.
+notebooks/isles24_repro_5_outcome.ipynb,ct[-_ ]?rate,1,A code comment in the shared notebook module on sampling rows in proportion to infarct voxels: the word infarct followed by the word rate. Not the other dataset.
+INVENTORY.csv,drive_id_bare,1,The Drive file ID of an earlier notebook copy in the private record. The public copy replaces it with a placeholder (tools/build_public_candidate.py).

@@ -1,0 +1,20 @@
+{
+ "notebook_version": "mri-target-check-r2",
+ "checks": {
+  "startup: Drive folder, the Sprint 8 partition file and the source extract exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size (development patients only; LOCKED folders are never read)": {
+   "passed": 1,
+   "failed": 0
+  }
+ },
+ "warnings_by_category": {},
+ "settings": {
+  "affine_atol": 0.001,
+  "mri_min_finite": 0.95,
+  "z_abnormal": 2.0,
+  "max_control": 300000
+ }
+}

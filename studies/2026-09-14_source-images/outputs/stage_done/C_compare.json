@@ -1,0 +1,26 @@
+{
+  "stage": "C_compare",
+  "fingerprint": "8a1950b2fcae",
+  "utc": "2026-09-15T00:45:43.515575",
+  "session": "20260914T160907Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/meeting-export/development_comparison.csv",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/frozen_final_panel.json",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/meeting-export/frozen_final_panel.json",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/decisions_md_note.txt",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/meeting-export/decisions_md_note.txt"
+  ],
+  "output_hashes": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/meeting-export/development_comparison.csv": "cbd6e3bf682d3db6",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/frozen_final_panel.json": "f739b1a3e6f1861b",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/meeting-export/frozen_final_panel.json": "f739b1a3e6f1861b",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/decisions_md_note.txt": "2535aea67fbd68b2",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/meeting-export/decisions_md_note.txt": "2535aea67fbd68b2"
+  },
+  "inputs": {},
+  "expected_cases": {},
+  "ledger_rows": [],
+  "gates": {},
+  "not_run": {},
+  "records": {}
+}

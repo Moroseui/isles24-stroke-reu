@@ -1,0 +1,5 @@
+ensemble,voxels,n_voxels,ensemble error (per 1000 voxels),average member error,best member error,best member,spread (= average member error - ensemble error),spread as share of average member error
+A1 + A1_repeat,non-infarct,5717459,4.735,5.287,5.181,A1,0.551,0.104
+A1 + A1_repeat,true infarct,135943,649.123,658.516,655.897,A1_repeat,9.393,0.014
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,5717459,3.868,5.052,4.511,A1_pnormct,1.183,0.234
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,135943,600.543,634.143,615.475,A1_multiwin,33.6,0.053

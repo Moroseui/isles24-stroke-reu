@@ -1,0 +1,47 @@
+{
+  "session": "20260913T205846Z",
+  "planned": [
+    "preflight",
+    "S0_repairs",
+    "S1_smoothing_eval",
+    "S2_weighted",
+    "S3_cnn",
+    "summary"
+  ],
+  "completed": [
+    "preflight",
+    "S0_repairs",
+    "S1_smoothing_eval",
+    "S2_weighted",
+    "S3_cnn",
+    "summary"
+  ],
+  "failed": {},
+  "skipped": {},
+  "not_run": {
+    "S2_weighted": "NOT_RUN_GATE_CLOSED (replayed sampling did not meet the declared criterion)"
+  },
+  "fingerprints": {
+    "preflight": "b102b5b8b112",
+    "S0_repairs": "633e0578885b",
+    "S1_smoothing_eval": "1dfa3c204739",
+    "S2_weighted": "d87c5c012809",
+    "S3_cnn": "5557190555fc",
+    "summary": "1c9a3786076a"
+  },
+  "gates": {
+    "S0_repairs.gate_weighted_open": false,
+    "S0_repairs.sampling": {
+      "n_small_lesion_dev_patients": 21,
+      "median_positives_per_fold_small": 102.5,
+      "fraction_small_below_min": 0.47619047619047616,
+      "median_positives_per_fold_all": 523.5
+    }
+  },
+  "notes": [
+    "torch capability: usable",
+    "S0: sprint-4 weighted stage relabelled NOT_RUN_GATE_CLOSED; replayed real training draws; subset zero baseline recorded; ceiling wording corrected"
+  ],
+  "elapsed_min": 11.9,
+  "utc": "2026-09-13T21:10:38.191899"
+}

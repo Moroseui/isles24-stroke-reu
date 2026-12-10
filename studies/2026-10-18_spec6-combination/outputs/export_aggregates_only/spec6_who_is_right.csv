@@ -1,0 +1,67 @@
+m1,m2,descriptor,level,"only m1, ml",m1 right when only m1 marks (share),"only m2, ml",m2 right when only m2 marks (share)
+A1,A1_bigspec,depth,deeper inside the region,187.9,0.172,228.1,0.212
+A1,A1_bigspec,depth,within 6 mm of the region surface,105.0,0.16,64.9,0.151
+A1,A1_bigspec,perfusion state,core-like,37.2,0.274,42.4,0.208
+A1,A1_bigspec,perfusion state,neither rule,118.4,0.123,104.8,0.199
+A1,A1_bigspec,perfusion state,penumbra-like,137.4,0.178,145.9,0.195
+A1,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,34.0,0.439,24.5,0.249
+A1,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,131.4,0.04,118.6,0.129
+A1,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,127.6,0.228,149.9,0.245
+A1,A1_repeat,depth,deeper inside the region,162.6,0.149,177.1,0.203
+A1,A1_repeat,depth,within 6 mm of the region surface,76.3,0.113,61.8,0.191
+A1,A1_repeat,perfusion state,core-like,29.3,0.23,31.8,0.231
+A1,A1_repeat,perfusion state,neither rule,93.6,0.1,104.4,0.18
+A1,A1_repeat,perfusion state,penumbra-like,116.0,0.143,102.7,0.211
+A1,A1_repeat,relation to the consensus mask,inside the strict-majority consensus,21.6,0.376,24.5,0.249
+A1,A1_repeat,relation to the consensus mask,over 8 mm from the consensus,118.8,0.043,100.2,0.085
+A1,A1_repeat,relation to the consensus mask,within 8 mm of the consensus,98.5,0.199,114.2,0.291
+A1,tree,depth,deeper inside the region,302.6,0.279,393.3,0.173
+A1,tree,depth,within 6 mm of the region surface,159.0,0.216,68.3,0.199
+A1,tree,perfusion state,core-like,53.1,0.344,127.5,0.244
+A1,tree,perfusion state,neither rule,207.8,0.248,74.3,0.106
+A1,tree,perfusion state,penumbra-like,200.7,0.244,259.8,0.164
+A1,tree,relation to the consensus mask,inside the strict-majority consensus,175.3,0.463,24.5,0.249
+A1,tree,relation to the consensus mask,over 8 mm from the consensus,143.9,0.045,287.0,0.115
+A1,tree,relation to the consensus mask,within 8 mm of the consensus,142.5,0.219,150.1,0.283
+A1_bigspec,tree,depth,deeper inside the region,331.9,0.295,382.4,0.172
+A1_bigspec,tree,depth,within 6 mm of the region surface,125.2,0.254,74.7,0.241
+A1_bigspec,tree,perfusion state,core-like,56.9,0.338,126.1,0.266
+A1_bigspec,tree,perfusion state,neither rule,192.4,0.299,72.6,0.103
+A1_bigspec,tree,perfusion state,penumbra-like,207.8,0.255,258.4,0.165
+A1_bigspec,tree,relation to the consensus mask,inside the strict-majority consensus,175.3,0.463,34.0,0.439
+A1_bigspec,tree,relation to the consensus mask,over 8 mm from the consensus,129.3,0.117,285.2,0.111
+A1_bigspec,tree,relation to the consensus mask,within 8 mm of the consensus,152.5,0.22,137.8,0.27
+A1_repeat,A1_bigspec,depth,deeper inside the region,201.8,0.212,227.5,0.206
+A1_repeat,A1_bigspec,depth,within 6 mm of the region surface,92.4,0.214,66.6,0.143
+A1_repeat,A1_bigspec,perfusion state,core-like,38.1,0.303,40.9,0.234
+A1_repeat,A1_bigspec,perfusion state,neither rule,130.5,0.171,106.0,0.181
+A1_repeat,A1_bigspec,perfusion state,penumbra-like,125.5,0.228,147.3,0.187
+A1_repeat,A1_bigspec,relation to the consensus mask,inside the strict-majority consensus,34.0,0.439,21.6,0.376
+A1_repeat,A1_bigspec,relation to the consensus mask,over 8 mm from the consensus,125.7,0.071,131.4,0.119
+A1_repeat,A1_bigspec,relation to the consensus mask,within 8 mm of the consensus,134.4,0.287,141.1,0.23
+A1_repeat,tree,depth,deeper inside the region,313.5,0.305,389.6,0.173
+A1_repeat,tree,depth,within 6 mm of the region surface,141.9,0.252,65.7,0.178
+A1_repeat,tree,perfusion state,core-like,54.8,0.327,126.7,0.238
+A1_repeat,tree,perfusion state,neither rule,214.8,0.275,70.5,0.085
+A1_repeat,tree,perfusion state,penumbra-like,185.8,0.292,258.1,0.166
+A1_repeat,tree,relation to the consensus mask,inside the strict-majority consensus,175.3,0.463,21.6,0.376
+A1_repeat,tree,relation to the consensus mask,over 8 mm from the consensus,123.3,0.071,285.0,0.113
+A1_repeat,tree,relation to the consensus mask,within 8 mm of the consensus,156.8,0.264,148.8,0.261
+A1,A1_bigspec,true size group,5 to 50 ml,162.5,0.116,162.5,0.143
+A1,A1_bigspec,true size group,50 ml or more,57.7,0.49,57.7,0.527
+A1,A1_bigspec,true size group,under 5 ml,72.8,0.029,72.8,0.061
+A1,A1_repeat,true size group,5 to 50 ml,133.7,0.092,133.7,0.151
+A1,A1_repeat,true size group,50 ml or more,47.9,0.407,47.9,0.513
+A1,A1_repeat,true size group,under 5 ml,57.3,0.018,57.3,0.052
+A1,tree,true size group,5 to 50 ml,250.3,0.213,250.3,0.104
+A1,tree,true size group,50 ml or more,111.0,0.537,111.0,0.478
+A1,tree,true size group,under 5 ml,100.3,0.06,100.3,0.025
+A1_bigspec,tree,true size group,5 to 50 ml,254.5,0.233,254.5,0.109
+A1_bigspec,tree,true size group,50 ml or more,111.5,0.574,111.5,0.496
+A1_bigspec,tree,true size group,under 5 ml,91.1,0.071,91.1,0.008
+A1_repeat,A1_bigspec,true size group,5 to 50 ml,174.2,0.161,174.2,0.14
+A1_repeat,A1_bigspec,true size group,50 ml or more,52.3,0.61,52.3,0.554
+A1_repeat,A1_bigspec,true size group,under 5 ml,67.6,0.037,67.6,0.042
+A1_repeat,tree,true size group,5 to 50 ml,251.6,0.238,251.6,0.098
+A1_repeat,tree,true size group,50 ml or more,110.8,0.588,110.8,0.483
+A1_repeat,tree,true size group,under 5 ml,92.9,0.068,92.9,0.01

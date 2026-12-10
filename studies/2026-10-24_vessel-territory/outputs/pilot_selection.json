@@ -1,0 +1,20 @@
+{
+ "pilot": [
+  "sub-stroke0154",
+  "sub-stroke0047",
+  "sub-stroke0179",
+  "sub-stroke0026",
+  "sub-stroke0157",
+  "sub-stroke0033"
+ ],
+ "pseudonyms": [
+  "P76",
+  "P22",
+  "P89",
+  "P14",
+  "P79",
+  "P17"
+ ],
+ "seed": 2029,
+ "rule": "2 applicable MCA, 2 applicable ICA, 2 others (seeded draw from the lesion-blind assignment table); shortfalls filled at random"
+}

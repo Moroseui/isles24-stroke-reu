@@ -1,0 +1,2 @@
+2026-09-15: sprint 6 r6 'sprint6-source-images' (DEVELOPMENT). Roster {'dev_train': 69, 'dev_val': 30, 'test': 25, 'reserve': 24}; fresh test labels locked. Arms completed: ['H_tree', 'H1_tree_1mm', 'R0_maps', 'R1_maps_cta']; not run: {}; failed: {}.
+Frozen final panel: ['H_tree_2mm/smoothed_native_grid', 'H1_tree_1mm/smoothed_native_grid', 'R0_maps/argmax_native_grid', 'R1_maps_cta/argmax_native_grid']. Brain masks: {'synthstrip': 124}. nnU-Net smoke: 2.3 h projected per arm on NVIDIA A100-SXM4-80GB.

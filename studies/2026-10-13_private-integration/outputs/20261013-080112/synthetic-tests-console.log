@@ -1,0 +1,11 @@
+test_fallbacks (reviewed_pnorm_v2.synthetic_tests.<locals>.Tests.test_fallbacks) ... ok
+test_lease_and_corruption (reviewed_pnorm_v2.synthetic_tests.<locals>.Tests.test_lease_and_corruption) ... ok
+test_membership (reviewed_pnorm_v2.synthetic_tests.<locals>.Tests.test_membership) ... ok
+test_metrics (reviewed_pnorm_v2.synthetic_tests.<locals>.Tests.test_metrics) ... ok
+test_resume_and_skip (reviewed_pnorm_v2.synthetic_tests.<locals>.Tests.test_resume_and_skip) ... ok
+test_transform (reviewed_pnorm_v2.synthetic_tests.<locals>.Tests.test_transform) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.568s
+
+OK

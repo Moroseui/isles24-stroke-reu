@@ -1,0 +1,8 @@
+arm,double fault (share of infarct missed by both),found by exactly one,shared false-alarm rate with A1
+S8,0.571,0.193,0.172
+T0,0.571,0.193,0.172
+T0p,0.571,0.193,0.172
+T1,0.57,0.194,0.172
+T1s,0.565,0.202,0.172
+T2,0.564,0.207,0.181
+T2w,0.565,0.209,0.183

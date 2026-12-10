@@ -1,0 +1,5 @@
+true group,patients,no seed,median seeds
+no infarct,1,1,0.0
+under 5 ml,28,27,0.0
+5 to 50 ml,50,30,0.0
+50 ml or more,20,2,1.5

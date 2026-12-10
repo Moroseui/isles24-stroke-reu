@@ -1,0 +1,50 @@
+{
+ "cases": [
+  "sub-stroke0013",
+  "sub-stroke0147",
+  "sub-stroke0048",
+  "sub-stroke0088",
+  "sub-stroke0104",
+  "sub-stroke0021",
+  "sub-stroke0153",
+  "sub-stroke0155",
+  "sub-stroke0187",
+  "sub-stroke0015",
+  "sub-stroke0151",
+  "sub-stroke0117",
+  "sub-stroke0080"
+ ],
+ "original_nine": [
+  "sub-stroke0013",
+  "sub-stroke0147",
+  "sub-stroke0048",
+  "sub-stroke0088",
+  "sub-stroke0104",
+  "sub-stroke0021",
+  "sub-stroke0153",
+  "sub-stroke0155",
+  "sub-stroke0187"
+ ],
+ "supplements": [
+  "sub-stroke0015",
+  "sub-stroke0151",
+  "sub-stroke0117",
+  "sub-stroke0080"
+ ],
+ "ensemble_view": [
+  "sub-stroke0048",
+  "sub-stroke0104",
+  "sub-stroke0021",
+  "sub-stroke0153",
+  "sub-stroke0155",
+  "sub-stroke0015",
+  "sub-stroke0151",
+  "sub-stroke0117",
+  "sub-stroke0080"
+ ],
+ "supplement_seed": 2027,
+ "target_per_group": 3,
+ "case_review_run": "20261013-214026",
+ "rule": "Cases 1-9: last week's saved random draw (3 per size group, seed 2026), numbering kept. Cases 10+: random within size group from the fold 0-1 patients not already shown (seed 2027), until the ensemble view has 3 per group. Drawn before any image is opened.",
+ "notebook_version": "meeting-r4-lesionf1"
+}

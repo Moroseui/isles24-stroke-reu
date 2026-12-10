@@ -1,0 +1,9 @@
+{
+  "stage": "preflight",
+  "utc": "2026-09-13T18:56:24.987860",
+  "config_hash": "f1e7873ea717",
+  "session": "20260913T185337Z",
+  "device": "cuda",
+  "n_dev": 69,
+  "n_test": 30
+}

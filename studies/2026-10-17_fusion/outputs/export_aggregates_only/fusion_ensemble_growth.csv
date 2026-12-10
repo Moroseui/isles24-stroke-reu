@@ -1,0 +1,10 @@
+size,fixed order: pooled Dice,random orders: mean pooled Dice,model added (fixed order)
+1,0.3854,0.3812,A1
+2,0.4032,0.3961,A1_repeat
+3,0.4064,0.4047,A1_multiwin
+4,0.4092,0.4087,A1_histeq
+5,0.4122,0.412,A1_L
+6,0.4124,0.4143,A1_pnorm_v2
+7,0.414,0.4158,A1_pnormct
+8,0.4165,0.417,tree
+9,0.4179,0.4179,U-Net

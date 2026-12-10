@@ -1,0 +1,5 @@
+,used in folds,mean |contribution| when used (log-odds),range across folds
+age,10 of 10,0.519791516661644,0.3276–0.6909
+glucose,10 of 10,0.4114395707845688,0.2734–0.5101
+nihss_admission,10 of 10,0.3562511414289474,0.2452–0.4859
+sex,10 of 10,0.14904450699687005,0.0894–0.2577

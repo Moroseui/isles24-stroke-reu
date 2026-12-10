@@ -1,0 +1,249 @@
+{
+ "stage": "analyse",
+ "notebook_version": "vessel-territory-r1e",
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: folders holding train/raw_data, train/derivatives and the brain masks were found (never a LOCKED folder)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: every development patient has its admission CT and brain mask": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: the brain mask is not empty": {
+   "passed": 99,
+   "failed": 0
+  },
+  "atlas: each file matches the pinned SHA-256": {
+   "passed": 3,
+   "failed": 0
+  },
+  "atlas: the expected 182 x 218 x 182 grid with level-1 labels 0-32 and level-2 labels 0-10": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: the lookup table names 32 level-1 territories, left = odd and right = even": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: each level-1 territory lies inside its expected level-2 territory (>= 99% of voxels)": {
+   "passed": 32,
+   "failed": 0
+  },
+  "atlas: with the FSL affine, odd (left) labels lie at x < 0 and even (right) labels at x > 0 (>= 90%)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "template: the same files as every earlier stage (SHA-256 recorded at first use)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "atlas: the atlas's brain coverage matches the template brain mask (Dice >= 0.90): atlas and template share one space": {
+   "passed": 1,
+   "failed": 0
+  },
+  "settings: every RECHECK pseudonym is a development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: pilot_review.json exists (written by Partho after looking at the lesion-blind montage)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: pilot review is complete, for these exact registration parameters": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the pilot review approved proceeding and judged every pilot and recheck patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the pilot review lists exactly the expected patients, once each": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 305,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 305,
+   "failed": 0
+  },
+  "registration: digest matches stored identity, QC and array hashes": {
+   "passed": 206,
+   "failed": 0
+  },
+  "registration: the stored analysis-grid labels match their recorded SHA-256": {
+   "passed": 206,
+   "failed": 0
+  },
+  "review: each pilot-reviewed registration is the one stored now (digest)": {
+   "passed": 8,
+   "failed": 0
+  },
+  "review: the missing input files were checked and are the same ones found now": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the QC thresholds name the three label-blind checks": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: full_review.json exists (written by Partho after looking at the lesion-blind montage)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: full review is complete, for these exact registration parameters": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the full review is complete and kept the pilot's QC thresholds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: the full review lists exactly the expected patients, once each": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: each full-reviewed registration is the one stored now (digest)": {
+   "passed": 99,
+   "failed": 0
+  },
+  "review: every manually failed patient is a known pseudonym": {
+   "passed": 1,
+   "failed": 0
+  },
+  "review: every pilot misalignment is excluded or explicitly re-assessed with a reason": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: result files found": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: every table row matches the run's saved identity": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: one row per development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed growth-front r2 run is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "growth r2: one saved row per patient for the average ranking at S": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: the meeting r4b sweep (40 patients) is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "meeting sweep: the current recipe is recorded for every fold 0-1 patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "two-fold models: the screen arm scored folds 0 and 1": {
+   "passed": 5,
+   "failed": 0
+  },
+  "two-fold models: known image reader in the arm's plans": {
+   "passed": 5,
+   "failed": 0
+  },
+  "two-fold models: each fold receipt belongs to the arm's run and holds exactly that fold's patients": {
+   "passed": 10,
+   "failed": 0
+  },
+  "cache: one finite feature row per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: true infarct volume matches the saved tree table": {
+   "passed": 99,
+   "failed": 0
+  },
+  "identity: tree scores belong to the Sprint 8 run and hold exactly the fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "scores: one finite tree score per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: reused nnU-Net probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 99,
+   "failed": 0
+  },
+  "reproduction: the current recipe at S equals growth r2 for this patient (and alpha = 1 is the identical code path)": {
+   "passed": 99,
+   "failed": 0
+  },
+  "reproduction: the current recipe gives the meeting sweep's true positives and amount at S": {
+   "passed": 40,
+   "failed": 0
+  },
+  "cache: reused two-fold probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 280,
+   "failed": 0
+  },
+  "two-fold models: interim files match the SHA-256 in their run summary": {
+   "passed": 80,
+   "failed": 0
+  },
+  "reproduction: the 8-network ensemble gives the meeting sweep's true positives and amount at S": {
+   "passed": 59,
+   "failed": 0
+  },
+  "analysis: one row per recipe for every development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "privacy: no patient identifier in the aggregate export": {
+   "passed": 3,
+   "failed": 0
+  }
+ },
+ "warnings": {},
+ "all_checks_passed": true,
+ "runs": {
+  "growth_r2": "20261017-054517",
+  "meeting": "20261020-185605"
+ },
+ "reg_hash": "af3cc0c5346fa8a5"
+}

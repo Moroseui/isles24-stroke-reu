@@ -1,0 +1,176 @@
+
+=== 2026-09-14T17:13:59.909198 $ nnUNetv2_plan_and_preprocess -d 599 -pl nnUNetPlannerResEncM -c 3d_fullres --verify_dataset_integrity -np 4
+Fingerprint extraction...
+Dataset599_SMOKE
+Using <class 'nnunetv2.imageio.simpleitk_reader_writer.SimpleITKIO'> as reader/writer
+
+####################
+verify_dataset_integrity Done. 
+If you didn't see any error messages then your dataset is most likely OK!
+####################
+
+Using <class 'nnunetv2.imageio.simpleitk_reader_writer.SimpleITKIO'> as reader/writer
+Extracting dataset fingerprint:   0%|          | 0/4 [00:00<?, ?it/s]Extracting dataset fingerprint:  25%|██▌       | 1/4 [00:09<00:28,  9.49s/it]Extracting dataset fingerprint:  50%|█████     | 2/4 [00:10<00:09,  4.50s/it]Extracting dataset fingerprint:  75%|███████▌  | 3/4 [00:11<00:02,  2.87s/it]Extracting dataset fingerprint: 100%|██████████| 4/4 [00:12<00:00,  2.15s/it]Extracting dataset fingerprint: 100%|██████████| 4/4 [00:12<00:00,  3.14s/it]
+Experiment planning...
+Attempting to find 3d_lowres config. 
+Current spacing: [2.         0.42246094 0.42246094]. 
+Current patch size: (np.int64(28), np.int64(256), np.int64(192)). 
+Current median shape: [ 45.5        383.98058252 332.03883495]
+Attempting to find 3d_lowres config. 
+Current spacing: [2.         0.43513477 0.43513477]. 
+Current patch size: (np.int64(32), np.int64(256), np.int64(192)). 
+Current median shape: [ 45.5        372.79668206 322.36780092]
+Dropping 3d_lowres config because the image size difference to 3d_fullres is too small. 3d_fullres: [ 45.5 395.5 342. ], 3d_lowres: [46, 373, 322]
+2D U-Net configuration:
+{'data_identifier': 'nnUNetPlans_2d', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 19, 'patch_size': (np.int64(448), np.int64(384)), 'median_image_size_in_voxels': array([395.5, 342. ]), 'spacing': array([0.41015625, 0.41015625]), 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 7, 'features_per_stage': (32, 64, 128, 256, 512, 512, 512), 'conv_op': 'torch.nn.modules.conv.Conv2d', 'kernel_sizes': ((3, 3), (3, 3), (3, 3), (3, 3), (3, 3), (3, 3), (3, 3)), 'strides': ((1, 1), (2, 2), (2, 2), (2, 2), (2, 2), (2, 2), (2, 2)), 'n_blocks_per_stage': (1, 3, 4, 6, 6, 6, 6), 'n_conv_per_stage_decoder': (1, 1, 1, 1, 1, 1), 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm2d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ('conv_op', 'norm_op', 'dropout_op', 'nonlin')}, 'batch_dice': True}
+
+Using <class 'nnunetv2.imageio.simpleitk_reader_writer.SimpleITKIO'> as reader/writer
+3D fullres U-Net configuration:
+{'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': (np.int64(28), np.int64(256), np.int64(192)), 'median_image_size_in_voxels': array([ 45.5, 395.5, 342. ]), 'spacing': array([2.        , 0.41015625, 0.41015625]), 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': (32, 64, 128, 256, 320, 320), 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': ((1, 3, 3), (1, 3, 3), (3, 3, 3), (3, 3, 3), (3, 3, 3), (3, 3, 3)), 'strides': ((1, 1, 1), (1, 2, 2), (1, 2, 2), (2, 2, 2), (2, 2, 2), (1, 2, 2)), 'n_blocks_per_stage': (1, 3, 4, 6, 6, 6), 'n_conv_per_stage_decoder': (1, 1, 1, 1, 1), 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ('conv_op', 'norm_op', 'dropout_op', 'nonlin')}, 'batch_dice': False}
+
+Plans were saved to /content/work-sprint6-full/nnunet/preprocessed/Dataset599_SMOKE/nnUNetResEncUNetMPlans.json
+Preprocessing...
+Preprocessing dataset Dataset599_SMOKE
+Configuration: 3d_fullres...
+{'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [28, 256, 192], 'median_image_size_in_voxels': [45.5, 395.5, 342.0], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [1, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False}
+Preprocessing cases:   0%|          | 0/4 [00:00<?, ?it/s]Preprocessing cases:  25%|██▌       | 1/4 [00:06<00:18,  6.12s/it]Preprocessing cases:  50%|█████     | 2/4 [00:06<00:05,  2.58s/it]Preprocessing cases:  75%|███████▌  | 3/4 [00:10<00:03,  3.32s/it]Preprocessing cases: 100%|██████████| 4/4 [00:10<00:00,  2.17s/it]Preprocessing cases: 100%|██████████| 4/4 [00:10<00:00,  2.73s/it]
+
+=== 2026-09-14T17:14:59.918985 $ nnUNetv2_train 599 3d_fullres 0 -p nnUNetResEncUNetMPlans -tr nnUNetTrainer_5epochs_ckpt2
+Using device: cuda:0
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-09-14 17:15:10.149544: Using torch.compile...
+2026-09-14 17:15:13.279663: do_dummy_2d_data_aug: True
+2026-09-14 17:15:13.280062: Using splits from existing split file: /content/work-sprint6-full/nnunet/preprocessed/Dataset599_SMOKE/splits_final.json
+2026-09-14 17:15:13.280273: The split file contains 1 splits.
+2026-09-14 17:15:13.280391: Desired fold for training: 0
+2026-09-14 17:15:13.280469: This split has 3 training and 1 validation cases.
+using pin_memory on device 0
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+using pin_memory on device 0
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [28, 256, 192], 'median_image_size_in_voxels': [45.5, 395.5, 342.0], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [1, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False} 
+
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset599_SMOKE', 'plans_name': 'nnUNetResEncUNetMPlans', 'original_median_spacing_after_transp': [2.0, 0.41015625, 0.41015625], 'original_median_shape_after_transp': [46, 396, 339], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncM', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 1.0, 'mean': 0.33441361784935, 'median': 0.28995534777641296, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.2372463047504425}, '1': {'max': 1.0, 'mean': 0.2616453170776367, 'median': 0.23964843153953552, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.21620263159275055}, '2': {'max': 1.0, 'mean': 0.6058643460273743, 'median': 0.678906261920929, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.32021018862724304}, '3': {'max': 1.0, 'mean': 0.7335416078567505, 'median': 0.90234375, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.3405921161174774}}} 
+
+2026-09-14 17:15:15.554388: Unable to plot network architecture: nnUNet_compile is enabled!
+2026-09-14 17:15:15.597259: 
+2026-09-14 17:15:15.597585: Epoch 0
+2026-09-14 17:15:15.597960: Current learning rate: 0.01
+2026-09-14 17:18:13.310814: train_loss -0.0599
+2026-09-14 17:18:13.311537: val_loss -0.0758
+2026-09-14 17:18:13.312191: Pseudo dice [np.float32(0.5969)]
+2026-09-14 17:18:13.312903: Epoch time: 177.72 s
+2026-09-14 17:18:13.313194: Yayy! New best EMA pseudo Dice: 0.5968999862670898
+2026-09-14 17:18:15.387821: 
+2026-09-14 17:18:15.388281: Epoch 1
+2026-09-14 17:18:15.388465: Current learning rate: 0.00818
+2026-09-14 17:18:48.535966: train_loss -0.316
+2026-09-14 17:18:48.536586: val_loss 0.3127
+2026-09-14 17:18:48.536947: Pseudo dice [np.float32(0.4899)]
+2026-09-14 17:18:48.537219: Epoch time: 33.15 s
+2026-09-14 17:18:50.759014: 
+2026-09-14 17:18:50.759463: Epoch 2
+2026-09-14 17:18:50.759713: Current learning rate: 0.00631
+2026-09-14 17:19:23.856566: train_loss -0.4459
+2026-09-14 17:19:23.856895: val_loss -0.1403
+2026-09-14 17:19:23.857050: Pseudo dice [np.float32(0.7205)]
+2026-09-14 17:19:23.857198: Epoch time: 33.1 s
+2026-09-14 17:19:23.857360: Yayy! New best EMA pseudo Dice: 0.5996000170707703
+2026-09-14 17:19:26.729574: 
+2026-09-14 17:19:26.729951: Epoch 3
+2026-09-14 17:19:26.730205: Current learning rate: 0.00438
+2026-09-14 17:19:59.815871: train_loss -0.4987
+2026-09-14 17:19:59.816737: val_loss -0.0744
+2026-09-14 17:19:59.817132: Pseudo dice [np.float32(0.7015)]
+2026-09-14 17:19:59.817415: Epoch time: 33.09 s
+2026-09-14 17:20:01.272571: Yayy! New best EMA pseudo Dice: 0.6097999811172485
+2026-09-14 17:20:04.066982: 
+2026-09-14 17:20:04.067423: Epoch 4
+2026-09-14 17:20:04.067634: Current learning rate: 0.00235
+2026-09-14 17:20:37.328637: train_loss -0.5487
+2026-09-14 17:20:37.329050: val_loss 0.0322
+2026-09-14 17:20:37.330503: Pseudo dice [np.float32(0.6681)]
+2026-09-14 17:20:37.330745: Epoch time: 33.27 s
+2026-09-14 17:20:37.331525: Yayy! New best EMA pseudo Dice: 0.6155999898910522
+2026-09-14 17:20:41.880738: Training done.
+2026-09-14 17:20:41.893213: Using splits from existing split file: /content/work-sprint6-full/nnunet/preprocessed/Dataset599_SMOKE/splits_final.json
+2026-09-14 17:20:41.893592: The split file contains 1 splits.
+2026-09-14 17:20:41.893763: Desired fold for training: 0
+2026-09-14 17:20:41.893915: This split has 3 training and 1 validation cases.
+2026-09-14 17:20:41.894124: predicting sub-stroke0014
+2026-09-14 17:20:42.016591: sub-stroke0014, shape torch.Size([4, 44, 378, 342]), rank 0
+2026-09-14 17:21:34.225137: Validation complete
+2026-09-14 17:21:34.225389: Mean Validation Dice:  0.626548273244649
+
+=== 2026-09-14T17:22:32.938519 $ nnUNetv2_predict -i /content/work-sprint6-full/nnunet/raw/Dataset599_SMOKE/imagesTr -o /content/work-sprint6-full/nnunet/smoke_pred -d 599 -c 3d_fullres -f 0 -p nnUNetResEncUNetMPlans -tr nnUNetTrainer_5epochs_ckpt2 --save_probabilities
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 4 cases in the source folder
+I am process 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 4 cases that I would like to predict
+
+Predicting sub-stroke0002:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:14<06:28, 14.94s/it]  7%|▋         | 2/27 [00:15<02:36,  6.27s/it] 11%|█         | 3/27 [00:15<01:24,  3.51s/it] 15%|█▍        | 4/27 [00:15<00:51,  2.22s/it] 19%|█▊        | 5/27 [00:15<00:33,  1.50s/it] 22%|██▏       | 6/27 [00:16<00:22,  1.07s/it] 26%|██▌       | 7/27 [00:16<00:15,  1.25it/s] 30%|██▉       | 8/27 [00:16<00:11,  1.62it/s] 33%|███▎      | 9/27 [00:16<00:08,  2.01it/s] 37%|███▋      | 10/27 [00:17<00:07,  2.40it/s] 41%|████      | 11/27 [00:17<00:05,  2.77it/s] 44%|████▍     | 12/27 [00:17<00:04,  3.10it/s] 48%|████▊     | 13/27 [00:17<00:04,  3.38it/s] 52%|█████▏    | 14/27 [00:17<00:03,  3.61it/s] 56%|█████▌    | 15/27 [00:18<00:03,  3.78it/s] 59%|█████▉    | 16/27 [00:18<00:02,  3.92it/s] 63%|██████▎   | 17/27 [00:18<00:02,  4.02it/s] 67%|██████▋   | 18/27 [00:18<00:02,  4.09it/s] 70%|███████   | 19/27 [00:19<00:01,  4.14it/s] 74%|███████▍  | 20/27 [00:19<00:01,  4.18it/s] 78%|███████▊  | 21/27 [00:19<00:01,  4.20it/s] 81%|████████▏ | 22/27 [00:19<00:01,  4.22it/s] 85%|████████▌ | 23/27 [00:20<00:00,  4.24it/s] 89%|████████▉ | 24/27 [00:20<00:00,  4.24it/s] 93%|█████████▎| 25/27 [00:20<00:00,  4.25it/s] 96%|█████████▋| 26/27 [00:20<00:00,  4.26it/s]100%|██████████| 27/27 [00:20<00:00,  4.26it/s]100%|██████████| 27/27 [00:20<00:00,  1.29it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0002
+
+Predicting sub-stroke0005:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.98it/s]  7%|▋         | 2/27 [00:00<00:05,  4.54it/s] 11%|█         | 3/27 [00:00<00:05,  4.41it/s] 15%|█▍        | 4/27 [00:00<00:05,  4.36it/s] 19%|█▊        | 5/27 [00:01<00:05,  4.32it/s] 22%|██▏       | 6/27 [00:01<00:04,  4.31it/s] 26%|██▌       | 7/27 [00:01<00:04,  4.30it/s] 30%|██▉       | 8/27 [00:01<00:04,  4.28it/s] 33%|███▎      | 9/27 [00:02<00:04,  4.28it/s] 37%|███▋      | 10/27 [00:02<00:03,  4.28it/s] 41%|████      | 11/27 [00:02<00:03,  4.27it/s] 44%|████▍     | 12/27 [00:02<00:03,  4.28it/s] 48%|████▊     | 13/27 [00:03<00:03,  4.28it/s] 52%|█████▏    | 14/27 [00:03<00:03,  4.27it/s] 56%|█████▌    | 15/27 [00:03<00:02,  4.27it/s] 59%|█████▉    | 16/27 [00:03<00:02,  4.27it/s] 63%|██████▎   | 17/27 [00:03<00:02,  4.27it/s] 67%|██████▋   | 18/27 [00:04<00:02,  4.27it/s] 70%|███████   | 19/27 [00:04<00:01,  4.27it/s] 74%|███████▍  | 20/27 [00:04<00:01,  4.27it/s] 78%|███████▊  | 21/27 [00:04<00:01,  4.27it/s] 81%|████████▏ | 22/27 [00:05<00:01,  4.27it/s] 85%|████████▌ | 23/27 [00:05<00:00,  4.27it/s] 89%|████████▉ | 24/27 [00:05<00:00,  4.27it/s] 93%|█████████▎| 25/27 [00:05<00:00,  4.27it/s] 96%|█████████▋| 26/27 [00:06<00:00,  4.27it/s]100%|██████████| 27/27 [00:06<00:00,  4.27it/s]100%|██████████| 27/27 [00:06<00:00,  4.29it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0005
+
+Predicting sub-stroke0006:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.98it/s]  7%|▋         | 2/27 [00:00<00:05,  4.54it/s] 11%|█         | 3/27 [00:00<00:05,  4.41it/s] 15%|█▍        | 4/27 [00:00<00:05,  4.36it/s] 19%|█▊        | 5/27 [00:01<00:05,  4.33it/s] 22%|██▏       | 6/27 [00:01<00:04,  4.30it/s] 26%|██▌       | 7/27 [00:01<00:04,  4.30it/s] 30%|██▉       | 8/27 [00:01<00:04,  4.29it/s] 33%|███▎      | 9/27 [00:02<00:04,  4.29it/s] 37%|███▋      | 10/27 [00:02<00:03,  4.28it/s] 41%|████      | 11/27 [00:02<00:03,  4.28it/s] 44%|████▍     | 12/27 [00:02<00:03,  4.28it/s] 48%|████▊     | 13/27 [00:03<00:03,  4.27it/s] 52%|█████▏    | 14/27 [00:03<00:03,  4.27it/s] 56%|█████▌    | 15/27 [00:03<00:02,  4.27it/s] 59%|█████▉    | 16/27 [00:03<00:02,  4.27it/s] 63%|██████▎   | 17/27 [00:03<00:02,  4.27it/s] 67%|██████▋   | 18/27 [00:04<00:02,  4.27it/s] 70%|███████   | 19/27 [00:04<00:01,  4.27it/s] 74%|███████▍  | 20/27 [00:04<00:01,  4.27it/s] 78%|███████▊  | 21/27 [00:04<00:01,  4.27it/s] 81%|████████▏ | 22/27 [00:05<00:01,  4.27it/s] 85%|████████▌ | 23/27 [00:05<00:00,  4.27it/s] 89%|████████▉ | 24/27 [00:05<00:00,  4.27it/s] 93%|█████████▎| 25/27 [00:05<00:00,  4.27it/s] 96%|█████████▋| 26/27 [00:06<00:00,  4.27it/s]100%|██████████| 27/27 [00:06<00:00,  4.27it/s]100%|██████████| 27/27 [00:06<00:00,  4.29it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0006
+
+Predicting sub-stroke0014:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.98it/s] 11%|█         | 2/18 [00:00<00:03,  4.53it/s] 17%|█▋        | 3/18 [00:00<00:03,  4.41it/s] 22%|██▏       | 4/18 [00:00<00:03,  4.36it/s] 28%|██▊       | 5/18 [00:01<00:03,  4.32it/s] 33%|███▎      | 6/18 [00:01<00:02,  4.31it/s] 39%|███▉      | 7/18 [00:01<00:02,  4.29it/s] 44%|████▍     | 8/18 [00:01<00:02,  4.29it/s] 50%|█████     | 9/18 [00:02<00:02,  4.28it/s] 56%|█████▌    | 10/18 [00:02<00:01,  4.28it/s] 61%|██████    | 11/18 [00:02<00:01,  4.28it/s] 67%|██████▋   | 12/18 [00:02<00:01,  4.27it/s] 72%|███████▏  | 13/18 [00:03<00:01,  4.27it/s] 78%|███████▊  | 14/18 [00:03<00:00,  4.27it/s] 83%|████████▎ | 15/18 [00:03<00:00,  4.27it/s] 89%|████████▉ | 16/18 [00:03<00:00,  4.27it/s] 94%|█████████▍| 17/18 [00:03<00:00,  4.27it/s]100%|██████████| 18/18 [00:04<00:00,  4.27it/s]100%|██████████| 18/18 [00:04<00:00,  4.31it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0014
+GPU prediction completed. Waiting for remaining segmentation exports to finish...
+Collecting results:   0%|          | 0/4 [00:00<?, ?it/s]Collecting results: 100%|██████████| 4/4 [00:04<00:00,  1.15s/it]Collecting results: 100%|██████████| 4/4 [00:04<00:00,  1.15s/it]
+Segmentation export complete.

@@ -1,0 +1,9 @@
+mask,true group,patients,mean components,mean zero-overlap components,pooled zero-overlap ml,Dice as marked,"Dice, zero-overlap components removed (oracle)","Dice, best subset of existing components (oracle)","Dice, component decoder (deployable)","Dice, untouched true lesions added with exact shape (unattainable reference)",best-subset gain over as marked
+summed probability,under 5 ml,28,3.43,2.61,167.9,0.062,0.076,0.077,0.062,0.23,0.015
+summed probability,5 to 50 ml,50,2.58,1.44,68.4,0.272,0.277,0.279,0.272,0.462,0.008
+summed probability,50 ml or more,20,1.9,0.15,1.2,0.469,0.469,0.469,0.469,0.489,0.0
+summed probability,all patients,99,2.7,1.54,245.2,0.249,0.266,0.268,0.249,0.397,0.018
+D1,under 5 ml,28,3.5,2.64,193.6,0.056,0.065,0.067,0.056,0.165,0.01
+D1,5 to 50 ml,50,2.84,1.6,95.9,0.271,0.278,0.281,0.271,0.427,0.01
+D1,50 ml or more,20,1.8,0.05,1.8,0.486,0.486,0.486,0.486,0.507,0.0
+D1,all patients,99,2.87,1.65,308.6,0.251,0.267,0.269,0.251,0.365,0.018

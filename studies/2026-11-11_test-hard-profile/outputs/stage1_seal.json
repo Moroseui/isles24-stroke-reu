@@ -1,0 +1,379 @@
+{
+ "approved_runs": {
+  "anatomy": "20261102-054530",
+  "followup": "20261101-233757",
+  "predictability": "20261101-193936"
+ },
+ "bootstrap": {
+  "everything_recomputed_per_resample": true,
+  "generator": "restarted at the seed for every measure and score",
+  "interval": "percentile 2.5 to 97.5",
+  "resamples": 2000,
+  "seed": 0,
+  "unit": "patient"
+ },
+ "code_sha256": "1b7544d70e065941ec8e7428bf56598a13961c6b76b12dc735481f5e000591d5",
+ "development_patients": {
+  "lesion": 98,
+  "measured": 99
+ },
+ "development_reference": {
+  "A1 at S": {
+   "reference__occl_dist_median_mm": {
+    "historical_residual_only": -0.2743001119820829,
+    "historical_residual_only_ci95": [
+     -0.45149961602647914,
+     -0.06615575471043637
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.3739973668907056,
+    "partial_rank_ci95": [
+     -0.546164552707389,
+     -0.16502782080538644
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.4175838837622325,
+     -0.35342686348311925
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.32370654737799776,
+    "raw_spearman_ci95": [
+     -0.4922018537431358,
+     -0.1169257637081312
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__occl_dist_over_40mm_share": {
+    "historical_residual_only": -0.27058958193368576,
+    "historical_residual_only_ci95": [
+     -0.441347466268584,
+     -0.0603001045243521
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.3841285986969626,
+    "partial_rank_ci95": [
+     -0.5437020605818546,
+     -0.19205331865287198
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.4100709069585645,
+     -0.3634042100535535
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.35149026042012843,
+    "raw_spearman_ci95": [
+     -0.5161252094577172,
+     -0.15186281470988225
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__rel_cbf_median": {
+    "historical_residual_only": -0.5526772564695982,
+    "historical_residual_only_ci95": [
+     -0.6703600810575711,
+     -0.40005634303959453
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.5593665756369155,
+    "partial_rank_ci95": [
+     -0.6895605089481326,
+     -0.3918087239557008
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.591354125018596,
+     -0.5426722551301746
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.6308326766815565,
+    "raw_spearman_ci95": [
+     -0.7555650876238988,
+     -0.4693134985467925
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_2_4_share_of_valid": {
+    "historical_residual_only": -0.172483168525142,
+    "historical_residual_only_ci95": [
+     -0.337564492946136,
+     0.02864092550214792
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.16838317166436698,
+    "partial_rank_ci95": [
+     -0.35996427942272474,
+     0.038091739053078895
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.19588450862180024,
+     -0.1393995311216629
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.2875060438919748,
+    "raw_spearman_ci95": [
+     -0.45216118197357585,
+     -0.08628528925071662
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_4_6_share_of_valid": {
+    "historical_residual_only": -0.2697112350094677,
+    "historical_residual_only_ci95": [
+     -0.4355260088694744,
+     -0.06724405735485944
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.21273325440874652,
+    "partial_rank_ci95": [
+     -0.4007810730242985,
+     -0.014248662952296173
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.23515600772742462,
+     -0.181302603707627
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3043584135757023,
+    "raw_spearman_ci95": [
+     -0.49486119695855585,
+     -0.0970196531573249
+    ],
+    "raw_spearman_undefined_resamples": 0
+   }
+  },
+  "five-model mean at S_TD": {
+   "reference__occl_dist_median_mm": {
+    "historical_residual_only": -0.2675531914893617,
+    "historical_residual_only_ci95": [
+     -0.4494016345839184,
+     -0.06932695428029034
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.4274777358675772,
+    "partial_rank_ci95": [
+     -0.5826316413577474,
+     -0.23826728105700626
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.46239753227406627,
+     -0.40640320443539807
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.34988451125112735,
+    "raw_spearman_ci95": [
+     -0.5185206144977594,
+     -0.15381056401079202
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__occl_dist_over_40mm_share": {
+    "historical_residual_only": -0.27380136933133326,
+    "historical_residual_only_ci95": [
+     -0.4508108441893055,
+     -0.07061868568875287
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.4393552318048744,
+    "partial_rank_ci95": [
+     -0.5882579374715248,
+     -0.24724252321128593
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.46607379020949913,
+     -0.4148096639127895
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3797748585537824,
+    "raw_spearman_ci95": [
+     -0.5450399868670583,
+     -0.17884997536869515
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__rel_cbf_median": {
+    "historical_residual_only": -0.6262229118451503,
+    "historical_residual_only_ci95": [
+     -0.7275896135796949,
+     -0.4765708803108008
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.6722629717729031,
+    "partial_rank_ci95": [
+     -0.7775598707827243,
+     -0.5306598635822718
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.6955740694600572,
+     -0.6557571421429379
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.6996584047348767,
+    "raw_spearman_ci95": [
+     -0.8050756929389081,
+     -0.558282501958862
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_2_4_share_of_valid": {
+    "historical_residual_only": -0.23878339995792128,
+    "historical_residual_only_ci95": [
+     -0.40248725454724854,
+     -0.039547939958394146
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.27114913687614006,
+    "partial_rank_ci95": [
+     -0.4513690031788504,
+     -0.06852874900261488
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.3103048462317769,
+     -0.23561531702695904
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.36235234017198875,
+    "raw_spearman_ci95": [
+     -0.5205607767602884,
+     -0.16768005730532443
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_4_6_share_of_valid": {
+    "historical_residual_only": -0.31110614348832316,
+    "historical_residual_only_ci95": [
+     -0.46363766383321964,
+     -0.12196515745044934
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.27406446921670813,
+    "partial_rank_ci95": [
+     -0.45716713199263254,
+     -0.0690148438197474
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.30449975263771717,
+     -0.2393529667987978
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3480702423450088,
+    "raw_spearman_ci95": [
+     -0.5380346965554398,
+     -0.14032674569226994
+    ],
+    "raw_spearman_undefined_resamples": 0
+   }
+  }
+ },
+ "expected_sign": "negative",
+ "leave_one_out": "range of the partial rank correlation with each patient removed in turn",
+ "min_patients": 10,
+ "notebook": "test-hard-profile-cpu-r1b",
+ "primary_measure": "reference__rel_cbf_median",
+ "primary_score": {
+  "development_reference": "A1 at S (predictability r1b rows)",
+  "test": "the frozen A1 final model at S (F3's per-patient row 'A1 alone')"
+ },
+ "reading_rule": {
+  "applies_to": "reference__rel_cbf_median against A1 at S, partial rank correlation given the 2 mm scoring-reference volume; the unrounded 95% interval decides",
+  "interval entirely negative": "Supports the development association in this post hoc test-cohort analysis",
+  "interval entirely positive": "Evidence in the opposite direction",
+  "interval includes zero": "Inconclusive; state the observed direction",
+  "notes": [
+   "a positive estimate with a wide interval is not evidence that the finding is false",
+   "lying inside the development interval is not a formal agreement test",
+   "the sensitivity scores and the secondary measures cannot change the reading"
+  ]
+ },
+ "recorded": {
+  "f3_results_sha256": "d589a26e9d248d38bc9d52bbf09e89aa1d45944e0f7cc36426698f49625e3980",
+  "fold_transfer_code_sha_prefix": "7aaa3473357e2f0d",
+  "fold_transfer_run": "20261028-051150",
+  "manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8"
+ },
+ "secondary_measures": [
+  "reference__tmax_4_6_share_of_valid",
+  "reference__tmax_2_4_share_of_valid",
+  "reference__occl_dist_median_mm",
+  "reference__occl_dist_over_40mm_share"
+ ],
+ "sensitivity_scores": {
+  "1": "E6 at S (F3's per-patient row 'E6')",
+  "2": {
+   "complete_or_absent": "all 5 x 4 rows for every test patient, each exactly once, or the score is reported as unavailable",
+   "folds": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "label": "supporting evidence; it differs from the development definition in fold averaging and in the amount rule",
+   "procedure": "S-own",
+   "rows": [
+    "A1",
+    "A0_ct_maps",
+    "A1_pnorm_v2",
+    "tree",
+    "tree_TD"
+   ],
+   "source": "fold-transfer GPU run 20261028-051150",
+   "weights": "equal across the five families; each family is the mean over its four fold models"
+  }
+ },
+ "statistics": {
+  "historical_residual_only": "anatomy r1b's statistic: Spearman of the measure with the Dice residual after one linear fit on log volume (kept as a historical sensitivity; not a partial correlation)",
+  "partial_rank": "rank the measure, the Dice and the volume (average ranks); regress the first two ranks on the volume rank; Pearson correlation of the residuals (primary)",
+  "patients": "reference volume above 0 and the measure available",
+  "raw_spearman": "Spearman of the measure with the Dice",
+  "volume": "the 2 mm scoring-reference volume (development: the follow-up table's true_ml; test: F3's n_true x 0.008 ml)"
+ },
+ "test_mode": false,
+ "tissue_definitions": {
+  "denominator": "the patient's own reference tissue: inside the brain mask, finite Tmax above 0 and below 4, CT 15 to 60 HU, finite CBF above 0 and finite CBV above 0",
+  "far_mm": [
+   40.0,
+   80.0
+  ],
+  "numerator": "reference-infarct voxels inside the brain mask with finite Tmax above 0 and finite CBF above 0",
+  "reference_min_ml": 20.0,
+  "tissue_hu": [
+   15.0,
+   60.0
+  ],
+  "tmax_bands": [
+   [
+    "0_2",
+    0.0,
+    2.0
+   ],
+   [
+    "2_4",
+    2.0,
+    4.0
+   ],
+   [
+    "4_6",
+    4.0,
+    6.0
+   ],
+   [
+    "6_10",
+    6.0,
+    10.0
+   ],
+   [
+    "over_10",
+    10.0,
+    null
+   ]
+  ]
+ }
+}

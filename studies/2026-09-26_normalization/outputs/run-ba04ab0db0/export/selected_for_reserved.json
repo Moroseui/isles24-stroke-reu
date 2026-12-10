@@ -1,0 +1,17 @@
+{
+ "default": "T_pnorm",
+ "selected": "T_pnorm_mtt",
+ "exploration_selected": true,
+ "qualifying": [
+  "T_pnorm_mtt",
+  "T_prank",
+  "T_pnorm_contra"
+ ],
+ "ready_for_reserved": true,
+ "reproduction_checks_passed": true,
+ "reproduction_failures": [],
+ "rule": "a variant replaces T_pnorm only if its pooled Dice difference over T_pnorm is positive AND positive in all 5 arrangements (seed 1); among qualifying variants: largest pooled gain, then fewer model inputs, then arm name; requires a complete run",
+ "fingerprint": "ba04ab0db0",
+ "complete": true,
+ "utc": "2026-09-26T14:12:07.764655"
+}

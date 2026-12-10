@@ -1,0 +1,4 @@
+amount,AUC not available (no infarct inside the mask),placement AUC at or above median,placement AUC below median
+about right (0.5x to 2x),0,0,4
+over-marked (more than 2x),1,2,8
+under-marked (less than half),0,0,2

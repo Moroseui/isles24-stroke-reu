@@ -1,0 +1,6 @@
+role,comparison,Dice (95% CI),better / worse / tied,lesion F1 (95% CI),false-positive ml (95% CI),"abs. volume error, ml (95% CI)"
+PRIMARY,D1: expected-Dice decoding (PRIMARY) minus summed probability (PRIMARY comparator),+0.001 (-0.004 to +0.007),51 / 36 / 12,+0.006 (-0.000 to +0.014),+4.8 (+3.5 to +6.2),+2.7 (+1.0 to +4.5)
+secondary (continuity with earlier notebooks),D1: expected-Dice decoding (PRIMARY) minus tree's amount (continuity),+0.004 (-0.006 to +0.015),45 / 42 / 12,+0.009 (-0.001 to +0.022),-1.2 (-2.7 to +0.5),-1.6 (-3.5 to +0.2)
+sensitivity (region-only probability total),D1 with the region-only probability total (sensitivity) minus summed probability (PRIMARY comparator),+0.001 (-0.004 to +0.007),51 / 36 / 12,+0.006 (-0.000 to +0.014),+4.7 (+3.3 to +6.0),+2.6 (+0.9 to +4.3)
+secondary (component decoder; read only alongside the 2c ceilings),component decoder on the summed-probability mask (secondary) minus summed probability (PRIMARY comparator),+0.000 (+0.000 to +0.000),3 / 0 / 96,+0.000 (+0.000 to +0.001),-0.0 (-0.0 to -0.0),-0.0 (-0.0 to +0.0)
+context,summed probability (PRIMARY comparator) minus tree's amount (continuity),+0.002 (-0.006 to +0.011),45 / 43 / 11,+0.004 (-0.004 to +0.013),-6.0 (-7.3 to -4.8),-4.3 (-6.2 to -2.4)

@@ -1,0 +1,10 @@
+case_label,patient_id,fold,true_ml,volume_group,whole-patient dice: nnU-Net + CTA (as reported),whole-patient dice: Tree (as reported),"whole-patient dice: Smoothed average, tree's volume",whole-patient predicted ml: nnU-Net + CTA (as reported),whole-patient predicted ml: Tree (as reported),"whole-patient predicted ml: Smoothed average, tree's volume",omitted_predictions,nn_probability_source,geometry_truth_dice,geometry_flag,perfusion_nan_or_allzero_brain_fraction,main_slice,unprompted_levels,slices_page_columns,outside_infarct_slice
+Case 1,sub-stroke0013,4,0.95,under 5 ml,0.0,0.0071,0.0071,1.11,37.12,37.12,,Sprint 13a/14 cache (identity verified),0.816,False,0.0,30,"[23, 35, 47]","[26, 31, 41, 46]",46
+Case 2,sub-stroke0147,3,2.58,under 5 ml,0.0,0.0,0.0,0.01,12.7,12.7,,Sprint 13a/14 cache (identity verified),0.854,False,0.0,11,"[16, 22, 29]","[11, 22, 32, 28]",28
+Case 3,sub-stroke0048,1,1.41,under 5 ml,0.002,0.0027,0.0014,6.61,22.09,22.09,,Sprint 13a/14 cache (identity verified),0.734,False,0.0,27,"[23, 35, 47]","[21, 36, 53, 39]",39
+Case 4,sub-stroke0088,4,11.82,5 to 50 ml,0.0961,0.0401,0.1439,1.17,18.1,18.1,,Sprint 13a/14 cache (identity verified),0.854,False,0.0,47,"[21, 34, 46]","[32, 45, 58, 44]",44
+Case 5,sub-stroke0104,1,14.7,5 to 50 ml,0.1824,0.2129,0.161,29.15,35.88,35.88,,Sprint 13a/14 cache (identity verified),0.857,False,0.0,39,"[21, 34, 46]","[22, 34, 47, 30]",30
+Case 6,sub-stroke0021,0,7.03,5 to 50 ml,0.0663,0.0929,0.0939,1.18,10.18,10.18,,Sprint 13a/14 cache (identity verified),0.799,False,0.0,46,"[25, 37, 49]","[20, 41, 54, 38]",38
+Case 7,sub-stroke0153,0,180.82,50 ml or more,0.0036,0.3077,0.3076,0.66,34.92,34.92,,Sprint 13a/14 cache (identity verified),0.957,False,0.0,24,"[13, 20, 26]","[14, 22, 30, 28]",28
+Case 8,sub-stroke0155,1,67.82,50 ml or more,0.4429,0.574,0.6015,28.34,76.86,76.86,,Sprint 13a/14 cache (identity verified),0.942,False,0.0,20,"[10, 16, 22]","[12, 18, 24, 20]",20
+Case 9,sub-stroke0187,4,98.32,50 ml or more,0.6243,0.6045,0.6474,69.56,69.01,69.01,,Sprint 13a/14 cache (identity verified),0.944,False,0.0043,43,"[26, 40, 53]","[29, 41, 54, 31]",31

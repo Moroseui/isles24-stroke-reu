@@ -1,0 +1,1161 @@
+case,recipe,amount,tp,k,n_true,dice,fp_ml,pred_ml,group
+sub-stroke0006,A1 alone,S,4904,8435,11055,0.5032324268855823,28.248,67.48,50 ml or more
+sub-stroke0006,A1_repeat alone,S,5118,8435,11055,0.5251924063622371,26.536,67.48,50 ml or more
+sub-stroke0006,A1_multiwin alone,S,5051,8435,11055,0.5183170856849666,27.072,67.48,50 ml or more
+sub-stroke0006,A1_histeq alone,S,4884,8435,11055,0.5011800923550539,28.408,67.48,50 ml or more
+sub-stroke0006,A1_L alone,S,5104,8435,11055,0.5237557721908671,26.648,67.48,50 ml or more
+sub-stroke0006,A1_pnorm_v2 alone,S,4928,8435,11055,0.5056952283222165,28.056,67.48,50 ml or more
+sub-stroke0006,A1_pnormct alone,S,5249,8435,11055,0.5386351975371986,25.488,67.48,50 ml or more
+sub-stroke0006,A1_bigspec alone,S,4964,8435,11055,0.5093894304771678,27.768,67.48,50 ml or more
+sub-stroke0006,tree alone,S,3591,8435,11055,0.3684966649563879,38.752,67.48,50 ml or more
+sub-stroke0006,"mean(tree, A1)",S,4750,8435,11055,0.4874294510005131,29.48,67.48,50 ml or more
+sub-stroke0006,ensemble A1 + A1_repeat,S,5084,8435,11055,0.5217034376603387,26.808,67.48,50 ml or more
+sub-stroke0006,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,5057,8435,11055,0.5189327860441252,27.024,67.48,50 ml or more
+sub-stroke0006,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,5089,8435,11055,0.5222165212929708,26.768,67.48,50 ml or more
+sub-stroke0006,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,5095,8435,11055,0.5228322216521293,26.72,67.48,50 ml or more
+sub-stroke0006,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,5108,8435,11055,0.5241662390969728,26.616,67.48,50 ml or more
+sub-stroke0006,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,5101,8435,11055,0.5234479220112879,26.672,67.48,50 ml or more
+sub-stroke0006,ensemble 6 current-pipeline nnU-Nets + tree,S,5041,8435,11055,0.5172909184197024,27.152,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + A1_multiwin,S,5077,8435,11055,0.5209851205746536,26.864,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + A1_histeq,S,5036,8435,11055,0.5167778347870703,27.192,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + A1_L,S,5129,8435,11055,0.5263211903540277,26.448,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + A1_pnorm_v2,S,5065,8435,11055,0.5197537198563366,26.96,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + A1_pnormct,S,5183,8435,11055,0.5318624935864545,26.016000000000002,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + A1_bigspec,S,5071,8435,11055,0.5203694202154951,26.912,67.48,50 ml or more
+sub-stroke0006,A1 + A1_repeat + tree,S,4952,8435,11055,0.5081580297588507,27.864,67.48,50 ml or more
+sub-stroke0006,6 current-pipeline nnU-Nets except A1,S,5096,8435,11055,0.5229348383786557,26.712,67.48,50 ml or more
+sub-stroke0006,6 current-pipeline nnU-Nets except A1_repeat,S,5074,8435,11055,0.5206772703950744,26.888,67.48,50 ml or more
+sub-stroke0006,6 current-pipeline nnU-Nets except A1_multiwin,S,5084,8435,11055,0.5217034376603387,26.808,67.48,50 ml or more
+sub-stroke0006,6 current-pipeline nnU-Nets except A1_histeq,S,5118,8435,11055,0.5251924063622371,26.536,67.48,50 ml or more
+sub-stroke0006,6 current-pipeline nnU-Nets except A1_L,S,5069,8435,11055,0.5201641867624422,26.928,67.48,50 ml or more
+sub-stroke0009,A1 alone,S,773,2570,1399,0.3895187704711514,14.376,20.56,5 to 50 ml
+sub-stroke0009,A1_repeat alone,S,810,2570,1399,0.40816326530612246,14.08,20.56,5 to 50 ml
+sub-stroke0009,A1_multiwin alone,S,894,2570,1399,0.4504913076341648,13.408,20.56,5 to 50 ml
+sub-stroke0009,A1_histeq alone,S,747,2570,1399,0.3764172335600907,14.584,20.56,5 to 50 ml
+sub-stroke0009,A1_L alone,S,800,2570,1399,0.4031242126480222,14.16,20.56,5 to 50 ml
+sub-stroke0009,A1_pnorm_v2 alone,S,791,2570,1399,0.3985890652557319,14.232000000000001,20.56,5 to 50 ml
+sub-stroke0009,A1_pnormct alone,S,759,2570,1399,0.382464096749811,14.488,20.56,5 to 50 ml
+sub-stroke0009,A1_bigspec alone,S,554,2570,1399,0.2791635172587554,16.128,20.56,5 to 50 ml
+sub-stroke0009,tree alone,S,432,2570,1399,0.21768707482993196,17.104,20.56,5 to 50 ml
+sub-stroke0009,"mean(tree, A1)",S,785,2570,1399,0.3955656336608718,14.280000000000001,20.56,5 to 50 ml
+sub-stroke0009,ensemble A1 + A1_repeat,S,822,2570,1399,0.41421012849584277,13.984,20.56,5 to 50 ml
+sub-stroke0009,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,834,2570,1399,0.42025699168556313,13.888,20.56,5 to 50 ml
+sub-stroke0009,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,824,2570,1399,0.41521793902746285,13.968,20.56,5 to 50 ml
+sub-stroke0009,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,813,2570,1399,0.40967498110355255,14.056000000000001,20.56,5 to 50 ml
+sub-stroke0009,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,827,2570,1399,0.41672965482489294,13.944,20.56,5 to 50 ml
+sub-stroke0009,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,821,2570,1399,0.41370622323003275,13.992,20.56,5 to 50 ml
+sub-stroke0009,ensemble 6 current-pipeline nnU-Nets + tree,S,812,2570,1399,0.4091710758377425,14.064,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + A1_multiwin,S,835,2570,1399,0.42076089695137314,13.88,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + A1_histeq,S,820,2570,1399,0.41320231796422274,14.0,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + A1_L,S,813,2570,1399,0.40967498110355255,14.056000000000001,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + A1_pnorm_v2,S,831,2570,1399,0.41874527588813304,13.912,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + A1_pnormct,S,821,2570,1399,0.41370622323003275,13.992,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + A1_bigspec,S,783,2570,1399,0.3945578231292517,14.296000000000001,20.56,5 to 50 ml
+sub-stroke0009,A1 + A1_repeat + tree,S,831,2570,1399,0.41874527588813304,13.912,20.56,5 to 50 ml
+sub-stroke0009,6 current-pipeline nnU-Nets except A1,S,807,2570,1399,0.40665154950869237,14.104000000000001,20.56,5 to 50 ml
+sub-stroke0009,6 current-pipeline nnU-Nets except A1_repeat,S,789,2570,1399,0.3975812547241119,14.248000000000001,20.56,5 to 50 ml
+sub-stroke0009,6 current-pipeline nnU-Nets except A1_multiwin,S,802,2570,1399,0.40413202317964225,14.144,20.56,5 to 50 ml
+sub-stroke0009,6 current-pipeline nnU-Nets except A1_histeq,S,812,2570,1399,0.4091710758377425,14.064,20.56,5 to 50 ml
+sub-stroke0009,6 current-pipeline nnU-Nets except A1_L,S,804,2570,1399,0.4051398337112623,14.128,20.56,5 to 50 ml
+sub-stroke0015,A1 alone,S,6,3467,455,0.0030596634370219276,27.688,27.736,under 5 ml
+sub-stroke0015,A1_repeat alone,S,195,3467,455,0.09943906170321265,26.176000000000002,27.736,under 5 ml
+sub-stroke0015,A1_multiwin alone,S,0,3467,455,0.0,27.736,27.736,under 5 ml
+sub-stroke0015,A1_histeq alone,S,20,3467,455,0.010198878123406425,27.576,27.736,under 5 ml
+sub-stroke0015,A1_L alone,S,90,3467,455,0.04589495155532891,27.016000000000002,27.736,under 5 ml
+sub-stroke0015,A1_pnorm_v2 alone,S,390,3467,455,0.1988781234064253,24.616,27.736,under 5 ml
+sub-stroke0015,A1_pnormct alone,S,143,3467,455,0.07292197858235594,26.592000000000002,27.736,under 5 ml
+sub-stroke0015,A1_bigspec alone,S,276,3467,455,0.14074451810300867,25.528000000000002,27.736,under 5 ml
+sub-stroke0015,tree alone,S,199,3467,455,0.10147883732789394,26.144000000000002,27.736,under 5 ml
+sub-stroke0015,"mean(tree, A1)",S,199,3467,455,0.10147883732789394,26.144000000000002,27.736,under 5 ml
+sub-stroke0015,ensemble A1 + A1_repeat,S,165,3467,455,0.08414074451810301,26.416,27.736,under 5 ml
+sub-stroke0015,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,116,3467,455,0.059153493115757266,26.808,27.736,under 5 ml
+sub-stroke0015,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,114,3467,455,0.05813360530341662,26.824,27.736,under 5 ml
+sub-stroke0015,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,116,3467,455,0.059153493115757266,26.808,27.736,under 5 ml
+sub-stroke0015,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,224,3467,455,0.11422743498215196,25.944,27.736,under 5 ml
+sub-stroke0015,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,220,3467,455,0.11218765935747067,25.976,27.736,under 5 ml
+sub-stroke0015,ensemble 6 current-pipeline nnU-Nets + tree,S,200,3467,455,0.10198878123406425,26.136,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + A1_multiwin,S,122,3467,455,0.062213156552779196,26.76,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + A1_histeq,S,153,3467,455,0.07802141764405915,26.512,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + A1_L,S,164,3467,455,0.08363080061193269,26.424,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + A1_pnorm_v2,S,271,3467,455,0.13819479857215705,25.568,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + A1_pnormct,S,151,3467,455,0.07700152983171851,26.528000000000002,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + A1_bigspec,S,161,3467,455,0.08210096889342172,26.448,27.736,under 5 ml
+sub-stroke0015,A1 + A1_repeat + tree,S,216,3467,455,0.11014788373278939,26.008,27.736,under 5 ml
+sub-stroke0015,6 current-pipeline nnU-Nets except A1,S,125,3467,455,0.06374298827129016,26.736,27.736,under 5 ml
+sub-stroke0015,6 current-pipeline nnU-Nets except A1_repeat,S,31,3467,455,0.01580826109127996,27.488,27.736,under 5 ml
+sub-stroke0015,6 current-pipeline nnU-Nets except A1_multiwin,S,146,3467,455,0.07445181030086691,26.568,27.736,under 5 ml
+sub-stroke0015,6 current-pipeline nnU-Nets except A1_histeq,S,120,3467,455,0.06119326874043855,26.776,27.736,under 5 ml
+sub-stroke0015,6 current-pipeline nnU-Nets except A1_L,S,120,3467,455,0.06119326874043855,26.776,27.736,under 5 ml
+sub-stroke0021,A1 alone,S,59,718,879,0.07388854101440201,5.272,5.744,5 to 50 ml
+sub-stroke0021,A1_repeat alone,S,60,718,879,0.07514088916718847,5.264,5.744,5 to 50 ml
+sub-stroke0021,A1_multiwin alone,S,62,718,879,0.07764558547276143,5.248,5.744,5 to 50 ml
+sub-stroke0021,A1_histeq alone,S,92,718,879,0.11521603005635567,5.008,5.744,5 to 50 ml
+sub-stroke0021,A1_L alone,S,69,718,879,0.08641202254226675,5.192,5.744,5 to 50 ml
+sub-stroke0021,A1_pnorm_v2 alone,S,64,718,879,0.08015028177833437,5.232,5.744,5 to 50 ml
+sub-stroke0021,A1_pnormct alone,S,61,718,879,0.07639323731997495,5.256,5.744,5 to 50 ml
+sub-stroke0021,A1_bigspec alone,S,66,718,879,0.08265497808390733,5.216,5.744,5 to 50 ml
+sub-stroke0021,tree alone,S,57,718,879,0.07138384470882905,5.288,5.744,5 to 50 ml
+sub-stroke0021,"mean(tree, A1)",S,69,718,879,0.08641202254226675,5.192,5.744,5 to 50 ml
+sub-stroke0021,ensemble A1 + A1_repeat,S,61,718,879,0.07639323731997495,5.256,5.744,5 to 50 ml
+sub-stroke0021,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,61,718,879,0.07639323731997495,5.256,5.744,5 to 50 ml
+sub-stroke0021,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,64,718,879,0.08015028177833437,5.232,5.744,5 to 50 ml
+sub-stroke0021,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,65,718,879,0.08140262993112085,5.224,5.744,5 to 50 ml
+sub-stroke0021,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,65,718,879,0.08140262993112085,5.224,5.744,5 to 50 ml
+sub-stroke0021,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,66,718,879,0.08265497808390733,5.216,5.744,5 to 50 ml
+sub-stroke0021,ensemble 6 current-pipeline nnU-Nets + tree,S,70,718,879,0.08766437069505323,5.184,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + A1_multiwin,S,60,718,879,0.07514088916718847,5.264,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + A1_histeq,S,62,718,879,0.07764558547276143,5.248,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + A1_L,S,62,718,879,0.07764558547276143,5.248,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + A1_pnorm_v2,S,63,718,879,0.07889793362554791,5.24,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + A1_pnormct,S,61,718,879,0.07639323731997495,5.256,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + A1_bigspec,S,63,718,879,0.07889793362554791,5.24,5.744,5 to 50 ml
+sub-stroke0021,A1 + A1_repeat + tree,S,70,718,879,0.08766437069505323,5.184,5.744,5 to 50 ml
+sub-stroke0021,6 current-pipeline nnU-Nets except A1,S,66,718,879,0.08265497808390733,5.216,5.744,5 to 50 ml
+sub-stroke0021,6 current-pipeline nnU-Nets except A1_repeat,S,65,718,879,0.08140262993112085,5.224,5.744,5 to 50 ml
+sub-stroke0021,6 current-pipeline nnU-Nets except A1_multiwin,S,67,718,879,0.08390732623669381,5.208,5.744,5 to 50 ml
+sub-stroke0021,6 current-pipeline nnU-Nets except A1_histeq,S,64,718,879,0.08015028177833437,5.232,5.744,5 to 50 ml
+sub-stroke0021,6 current-pipeline nnU-Nets except A1_L,S,64,718,879,0.08015028177833437,5.232,5.744,5 to 50 ml
+sub-stroke0028,A1 alone,S,885,1588,1826,0.5184534270650264,5.6240000000000006,12.704,5 to 50 ml
+sub-stroke0028,A1_repeat alone,S,945,1588,1826,0.5536028119507909,5.144,12.704,5 to 50 ml
+sub-stroke0028,A1_multiwin alone,S,932,1588,1826,0.5459871118922085,5.248,12.704,5 to 50 ml
+sub-stroke0028,A1_histeq alone,S,841,1588,1826,0.4926772114821324,5.976,12.704,5 to 50 ml
+sub-stroke0028,A1_L alone,S,666,1588,1826,0.39015817223198596,7.376,12.704,5 to 50 ml
+sub-stroke0028,A1_pnorm_v2 alone,S,915,1588,1826,0.5360281195079086,5.384,12.704,5 to 50 ml
+sub-stroke0028,A1_pnormct alone,S,953,1588,1826,0.5582893966022261,5.08,12.704,5 to 50 ml
+sub-stroke0028,A1_bigspec alone,S,915,1588,1826,0.5360281195079086,5.384,12.704,5 to 50 ml
+sub-stroke0028,tree alone,S,487,1588,1826,0.28529584065612185,8.808,12.704,5 to 50 ml
+sub-stroke0028,"mean(tree, A1)",S,865,1588,1826,0.5067369654364382,5.784,12.704,5 to 50 ml
+sub-stroke0028,ensemble A1 + A1_repeat,S,914,1588,1826,0.5354422964264792,5.392,12.704,5 to 50 ml
+sub-stroke0028,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,931,1588,1826,0.5454012888107791,5.256,12.704,5 to 50 ml
+sub-stroke0028,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,911,1588,1826,0.533684827182191,5.416,12.704,5 to 50 ml
+sub-stroke0028,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,921,1588,1826,0.539543057996485,5.336,12.704,5 to 50 ml
+sub-stroke0028,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,922,1588,1826,0.5401288810779145,5.328,12.704,5 to 50 ml
+sub-stroke0028,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,928,1588,1826,0.5436438195664909,5.28,12.704,5 to 50 ml
+sub-stroke0028,ensemble 6 current-pipeline nnU-Nets + tree,S,912,1588,1826,0.5342706502636204,5.408,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + A1_multiwin,S,924,1588,1826,0.5413005272407733,5.312,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + A1_histeq,S,932,1588,1826,0.5459871118922085,5.248,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + A1_L,S,892,1588,1826,0.5225541886350322,5.5680000000000005,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + A1_pnorm_v2,S,923,1588,1826,0.5407147041593439,5.32,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + A1_pnormct,S,936,1588,1826,0.5483304042179262,5.216,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + A1_bigspec,S,922,1588,1826,0.5401288810779145,5.328,12.704,5 to 50 ml
+sub-stroke0028,A1 + A1_repeat + tree,S,910,1588,1826,0.5330990041007616,5.424,12.704,5 to 50 ml
+sub-stroke0028,6 current-pipeline nnU-Nets except A1,S,924,1588,1826,0.5413005272407733,5.312,12.704,5 to 50 ml
+sub-stroke0028,6 current-pipeline nnU-Nets except A1_repeat,S,905,1588,1826,0.5301698886936145,5.464,12.704,5 to 50 ml
+sub-stroke0028,6 current-pipeline nnU-Nets except A1_multiwin,S,917,1588,1826,0.5371997656707674,5.368,12.704,5 to 50 ml
+sub-stroke0028,6 current-pipeline nnU-Nets except A1_histeq,S,909,1588,1826,0.5325131810193322,5.432,12.704,5 to 50 ml
+sub-stroke0028,6 current-pipeline nnU-Nets except A1_L,S,943,1588,1826,0.552431165787932,5.16,12.704,5 to 50 ml
+sub-stroke0030,A1 alone,S,1455,2551,1747,0.677059097254537,8.768,20.408,5 to 50 ml
+sub-stroke0030,A1_repeat alone,S,1423,2551,1747,0.6621684504420661,9.024000000000001,20.408,5 to 50 ml
+sub-stroke0030,A1_multiwin alone,S,1408,2551,1747,0.6551884597487203,9.144,20.408,5 to 50 ml
+sub-stroke0030,A1_histeq alone,S,1390,2551,1747,0.6468124709167055,9.288,20.408,5 to 50 ml
+sub-stroke0030,A1_L alone,S,1396,2551,1747,0.6496044671940437,9.24,20.408,5 to 50 ml
+sub-stroke0030,A1_pnorm_v2 alone,S,1377,2551,1747,0.6407631456491392,9.392,20.408,5 to 50 ml
+sub-stroke0030,A1_pnormct alone,S,1308,2551,1747,0.6086551884597488,9.944,20.408,5 to 50 ml
+sub-stroke0030,A1_bigspec alone,S,1371,2551,1747,0.6379711493718009,9.44,20.408,5 to 50 ml
+sub-stroke0030,tree alone,S,939,2551,1747,0.43694741740344345,12.896,20.408,5 to 50 ml
+sub-stroke0030,"mean(tree, A1)",S,1425,2551,1747,0.6630991158678455,9.008000000000001,20.408,5 to 50 ml
+sub-stroke0030,ensemble A1 + A1_repeat,S,1447,2551,1747,0.6733364355514193,8.832,20.408,5 to 50 ml
+sub-stroke0030,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,1433,2551,1747,0.6668217775709633,8.944,20.408,5 to 50 ml
+sub-stroke0030,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,1426,2551,1747,0.6635644485807353,9.0,20.408,5 to 50 ml
+sub-stroke0030,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,1417,2551,1747,0.6593764541647278,9.072000000000001,20.408,5 to 50 ml
+sub-stroke0030,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,1409,2551,1747,0.65565379246161,9.136000000000001,20.408,5 to 50 ml
+sub-stroke0030,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,1407,2551,1747,0.6547231270358306,9.152000000000001,20.408,5 to 50 ml
+sub-stroke0030,ensemble 6 current-pipeline nnU-Nets + tree,S,1418,2551,1747,0.6598417868776175,9.064,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + A1_multiwin,S,1441,2551,1747,0.6705444392740809,8.88,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + A1_histeq,S,1438,2551,1747,0.6691484411354118,8.904,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + A1_L,S,1437,2551,1747,0.6686831084225221,8.912,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + A1_pnorm_v2,S,1432,2551,1747,0.6663564448580735,8.952,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + A1_pnormct,S,1413,2551,1747,0.657515123313169,9.104000000000001,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + A1_bigspec,S,1429,2551,1747,0.6649604467194044,8.976,20.408,5 to 50 ml
+sub-stroke0030,A1 + A1_repeat + tree,S,1439,2551,1747,0.6696137738483016,8.896,20.408,5 to 50 ml
+sub-stroke0030,6 current-pipeline nnU-Nets except A1,S,1408,2551,1747,0.6551884597487203,9.144,20.408,5 to 50 ml
+sub-stroke0030,6 current-pipeline nnU-Nets except A1_repeat,S,1417,2551,1747,0.6593764541647278,9.072000000000001,20.408,5 to 50 ml
+sub-stroke0030,6 current-pipeline nnU-Nets except A1_multiwin,S,1419,2551,1747,0.6603071195905073,9.056000000000001,20.408,5 to 50 ml
+sub-stroke0030,6 current-pipeline nnU-Nets except A1_histeq,S,1423,2551,1747,0.6621684504420661,9.024000000000001,20.408,5 to 50 ml
+sub-stroke0030,6 current-pipeline nnU-Nets except A1_L,S,1421,2551,1747,0.6612377850162866,9.040000000000001,20.408,5 to 50 ml
+sub-stroke0036,A1 alone,S,60,1706,787,0.048134777376654635,13.168000000000001,13.648,5 to 50 ml
+sub-stroke0036,A1_repeat alone,S,41,1706,787,0.03289209787404733,13.32,13.648,5 to 50 ml
+sub-stroke0036,A1_multiwin alone,S,59,1706,787,0.047332531087043724,13.176,13.648,5 to 50 ml
+sub-stroke0036,A1_histeq alone,S,45,1706,787,0.036101083032490974,13.288,13.648,5 to 50 ml
+sub-stroke0036,A1_L alone,S,89,1706,787,0.07139991977537104,12.936,13.648,5 to 50 ml
+sub-stroke0036,A1_pnorm_v2 alone,S,37,1706,787,0.029683112715603692,13.352,13.648,5 to 50 ml
+sub-stroke0036,A1_pnormct alone,S,37,1706,787,0.029683112715603692,13.352,13.648,5 to 50 ml
+sub-stroke0036,A1_bigspec alone,S,99,1706,787,0.07942238267148015,12.856,13.648,5 to 50 ml
+sub-stroke0036,tree alone,S,35,1706,787,0.02807862013638187,13.368,13.648,5 to 50 ml
+sub-stroke0036,"mean(tree, A1)",S,26,1706,787,0.020858403529883673,13.44,13.648,5 to 50 ml
+sub-stroke0036,ensemble A1 + A1_repeat,S,40,1706,787,0.032089851584436425,13.328,13.648,5 to 50 ml
+sub-stroke0036,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,45,1706,787,0.036101083032490974,13.288,13.648,5 to 50 ml
+sub-stroke0036,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,58,1706,787,0.04653028479743281,13.184000000000001,13.648,5 to 50 ml
+sub-stroke0036,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,64,1706,787,0.05134376253509827,13.136000000000001,13.648,5 to 50 ml
+sub-stroke0036,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,53,1706,787,0.04251905334937826,13.224,13.648,5 to 50 ml
+sub-stroke0036,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,59,1706,787,0.047332531087043724,13.176,13.648,5 to 50 ml
+sub-stroke0036,ensemble 6 current-pipeline nnU-Nets + tree,S,58,1706,787,0.04653028479743281,13.184000000000001,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + A1_multiwin,S,43,1706,787,0.03449659045326915,13.304,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + A1_histeq,S,43,1706,787,0.03449659045326915,13.304,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + A1_L,S,55,1706,787,0.04412354592860008,13.208,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + A1_pnorm_v2,S,39,1706,787,0.031287605294825514,13.336,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + A1_pnormct,S,38,1706,787,0.0304853590052146,13.344,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + A1_bigspec,S,49,1706,787,0.03931006819093462,13.256,13.648,5 to 50 ml
+sub-stroke0036,A1 + A1_repeat + tree,S,33,1706,787,0.026474127557160047,13.384,13.648,5 to 50 ml
+sub-stroke0036,6 current-pipeline nnU-Nets except A1,S,70,1706,787,0.05615724027276374,13.088000000000001,13.648,5 to 50 ml
+sub-stroke0036,6 current-pipeline nnU-Nets except A1_repeat,S,82,1706,787,0.06578419574809466,12.992,13.648,5 to 50 ml
+sub-stroke0036,6 current-pipeline nnU-Nets except A1_multiwin,S,70,1706,787,0.05615724027276374,13.088000000000001,13.648,5 to 50 ml
+sub-stroke0036,6 current-pipeline nnU-Nets except A1_histeq,S,66,1706,787,0.052948255114320095,13.120000000000001,13.648,5 to 50 ml
+sub-stroke0036,6 current-pipeline nnU-Nets except A1_L,S,48,1706,787,0.03850782190132371,13.264000000000001,13.648,5 to 50 ml
+sub-stroke0038,A1 alone,S,60,550,186,0.16304347826086957,3.92,4.4,under 5 ml
+sub-stroke0038,A1_repeat alone,S,53,550,186,0.14402173913043478,3.976,4.4,under 5 ml
+sub-stroke0038,A1_multiwin alone,S,56,550,186,0.15217391304347827,3.952,4.4,under 5 ml
+sub-stroke0038,A1_histeq alone,S,0,550,186,0.0,4.4,4.4,under 5 ml
+sub-stroke0038,A1_L alone,S,0,550,186,0.0,4.4,4.4,under 5 ml
+sub-stroke0038,A1_pnorm_v2 alone,S,23,550,186,0.0625,4.216,4.4,under 5 ml
+sub-stroke0038,A1_pnormct alone,S,59,550,186,0.16032608695652173,3.928,4.4,under 5 ml
+sub-stroke0038,A1_bigspec alone,S,0,550,186,0.0,4.4,4.4,under 5 ml
+sub-stroke0038,tree alone,S,0,550,186,0.0,4.4,4.4,under 5 ml
+sub-stroke0038,"mean(tree, A1)",S,44,550,186,0.11956521739130435,4.048,4.4,under 5 ml
+sub-stroke0038,ensemble A1 + A1_repeat,S,57,550,186,0.15489130434782608,3.944,4.4,under 5 ml
+sub-stroke0038,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,52,550,186,0.14130434782608695,3.984,4.4,under 5 ml
+sub-stroke0038,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,23,550,186,0.0625,4.216,4.4,under 5 ml
+sub-stroke0038,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,12,550,186,0.03260869565217391,4.304,4.4,under 5 ml
+sub-stroke0038,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,30,550,186,0.08152173913043478,4.16,4.4,under 5 ml
+sub-stroke0038,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,19,550,186,0.051630434782608696,4.248,4.4,under 5 ml
+sub-stroke0038,ensemble 6 current-pipeline nnU-Nets + tree,S,11,550,186,0.029891304347826088,4.312,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + A1_multiwin,S,61,550,186,0.16576086956521738,3.912,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + A1_histeq,S,47,550,186,0.12771739130434784,4.024,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + A1_L,S,21,550,186,0.057065217391304345,4.232,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + A1_pnorm_v2,S,52,550,186,0.14130434782608695,3.984,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + A1_pnormct,S,60,550,186,0.16304347826086957,3.92,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + A1_bigspec,S,39,550,186,0.10597826086956522,4.088,4.4,under 5 ml
+sub-stroke0038,A1 + A1_repeat + tree,S,54,550,186,0.14673913043478262,3.968,4.4,under 5 ml
+sub-stroke0038,6 current-pipeline nnU-Nets except A1,S,0,550,186,0.0,4.4,4.4,under 5 ml
+sub-stroke0038,6 current-pipeline nnU-Nets except A1_repeat,S,0,550,186,0.0,4.4,4.4,under 5 ml
+sub-stroke0038,6 current-pipeline nnU-Nets except A1_multiwin,S,4,550,186,0.010869565217391304,4.368,4.4,under 5 ml
+sub-stroke0038,6 current-pipeline nnU-Nets except A1_histeq,S,14,550,186,0.03804347826086957,4.288,4.4,under 5 ml
+sub-stroke0038,6 current-pipeline nnU-Nets except A1_L,S,35,550,186,0.09510869565217392,4.12,4.4,under 5 ml
+sub-stroke0048,A1 alone,S,1,1864,176,0.000980392156862745,14.904,14.912,under 5 ml
+sub-stroke0048,A1_repeat alone,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1_multiwin alone,S,31,1864,176,0.030392156862745098,14.664,14.912,under 5 ml
+sub-stroke0048,A1_histeq alone,S,1,1864,176,0.000980392156862745,14.904,14.912,under 5 ml
+sub-stroke0048,A1_L alone,S,2,1864,176,0.00196078431372549,14.896,14.912,under 5 ml
+sub-stroke0048,A1_pnorm_v2 alone,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1_pnormct alone,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1_bigspec alone,S,20,1864,176,0.0196078431372549,14.752,14.912,under 5 ml
+sub-stroke0048,tree alone,S,2,1864,176,0.00196078431372549,14.896,14.912,under 5 ml
+sub-stroke0048,"mean(tree, A1)",S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,ensemble A1 + A1_repeat,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,3,1864,176,0.0029411764705882353,14.888,14.912,under 5 ml
+sub-stroke0048,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,2,1864,176,0.00196078431372549,14.896,14.912,under 5 ml
+sub-stroke0048,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,ensemble 6 current-pipeline nnU-Nets + tree,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + A1_multiwin,S,8,1864,176,0.00784313725490196,14.848,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + A1_histeq,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + A1_L,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + A1_pnorm_v2,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + A1_pnormct,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + A1_bigspec,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,A1 + A1_repeat + tree,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,6 current-pipeline nnU-Nets except A1,S,7,1864,176,0.006862745098039216,14.856,14.912,under 5 ml
+sub-stroke0048,6 current-pipeline nnU-Nets except A1_repeat,S,1,1864,176,0.000980392156862745,14.904,14.912,under 5 ml
+sub-stroke0048,6 current-pipeline nnU-Nets except A1_multiwin,S,0,1864,176,0.0,14.912,14.912,under 5 ml
+sub-stroke0048,6 current-pipeline nnU-Nets except A1_histeq,S,2,1864,176,0.00196078431372549,14.896,14.912,under 5 ml
+sub-stroke0048,6 current-pipeline nnU-Nets except A1_L,S,1,1864,176,0.000980392156862745,14.904,14.912,under 5 ml
+sub-stroke0074,A1 alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1_repeat alone,S,10,708,378,0.01841620626151013,5.5840000000000005,5.664,under 5 ml
+sub-stroke0074,A1_multiwin alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1_histeq alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1_L alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1_pnorm_v2 alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1_pnormct alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1_bigspec alone,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,tree alone,S,1,708,378,0.001841620626151013,5.656,5.664,under 5 ml
+sub-stroke0074,"mean(tree, A1)",S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,ensemble A1 + A1_repeat,S,7,708,378,0.01289134438305709,5.6080000000000005,5.664,under 5 ml
+sub-stroke0074,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,ensemble 6 current-pipeline nnU-Nets + tree,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + A1_multiwin,S,2,708,378,0.003683241252302026,5.648,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + A1_histeq,S,4,708,378,0.007366482504604052,5.632,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + A1_L,S,7,708,378,0.01289134438305709,5.6080000000000005,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + A1_pnorm_v2,S,7,708,378,0.01289134438305709,5.6080000000000005,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + A1_pnormct,S,6,708,378,0.011049723756906077,5.6160000000000005,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + A1_bigspec,S,6,708,378,0.011049723756906077,5.6160000000000005,5.664,under 5 ml
+sub-stroke0074,A1 + A1_repeat + tree,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,6 current-pipeline nnU-Nets except A1,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,6 current-pipeline nnU-Nets except A1_repeat,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0074,6 current-pipeline nnU-Nets except A1_multiwin,S,3,708,378,0.0055248618784530384,5.64,5.664,under 5 ml
+sub-stroke0074,6 current-pipeline nnU-Nets except A1_histeq,S,2,708,378,0.003683241252302026,5.648,5.664,under 5 ml
+sub-stroke0074,6 current-pipeline nnU-Nets except A1_L,S,0,708,378,0.0,5.664,5.664,under 5 ml
+sub-stroke0075,A1 alone,S,164,1968,340,0.14211438474870017,14.432,15.744,under 5 ml
+sub-stroke0075,A1_repeat alone,S,73,1968,340,0.0632582322357019,15.16,15.744,under 5 ml
+sub-stroke0075,A1_multiwin alone,S,135,1968,340,0.1169844020797227,14.664,15.744,under 5 ml
+sub-stroke0075,A1_histeq alone,S,76,1968,340,0.0658578856152513,15.136000000000001,15.744,under 5 ml
+sub-stroke0075,A1_L alone,S,175,1968,340,0.15164644714038128,14.344,15.744,under 5 ml
+sub-stroke0075,A1_pnorm_v2 alone,S,68,1968,340,0.058925476603119586,15.200000000000001,15.744,under 5 ml
+sub-stroke0075,A1_pnormct alone,S,193,1968,340,0.16724436741767765,14.200000000000001,15.744,under 5 ml
+sub-stroke0075,A1_bigspec alone,S,165,1968,340,0.14298093587521662,14.424,15.744,under 5 ml
+sub-stroke0075,tree alone,S,17,1968,340,0.014731369150779897,15.608,15.744,under 5 ml
+sub-stroke0075,"mean(tree, A1)",S,162,1968,340,0.14038128249566725,14.448,15.744,under 5 ml
+sub-stroke0075,ensemble A1 + A1_repeat,S,122,1968,340,0.10571923743500866,14.768,15.744,under 5 ml
+sub-stroke0075,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,130,1968,340,0.11265164644714037,14.704,15.744,under 5 ml
+sub-stroke0075,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,155,1968,340,0.134315424610052,14.504,15.744,under 5 ml
+sub-stroke0075,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,162,1968,340,0.14038128249566725,14.448,15.744,under 5 ml
+sub-stroke0075,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,172,1968,340,0.14904679376083188,14.368,15.744,under 5 ml
+sub-stroke0075,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,175,1968,340,0.15164644714038128,14.344,15.744,under 5 ml
+sub-stroke0075,ensemble 6 current-pipeline nnU-Nets + tree,S,163,1968,340,0.1412478336221837,14.44,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + A1_multiwin,S,138,1968,340,0.1195840554592721,14.64,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + A1_histeq,S,118,1968,340,0.1022530329289428,14.8,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + A1_L,S,155,1968,340,0.134315424610052,14.504,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + A1_pnorm_v2,S,147,1968,340,0.12738301559792028,14.568,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + A1_pnormct,S,176,1968,340,0.15251299826689774,14.336,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + A1_bigspec,S,145,1968,340,0.12564991334488734,14.584,15.744,under 5 ml
+sub-stroke0075,A1 + A1_repeat + tree,S,124,1968,340,0.10745233968804159,14.752,15.744,under 5 ml
+sub-stroke0075,6 current-pipeline nnU-Nets except A1,S,159,1968,340,0.13778162911611785,14.472,15.744,under 5 ml
+sub-stroke0075,6 current-pipeline nnU-Nets except A1_repeat,S,174,1968,340,0.15077989601386482,14.352,15.744,under 5 ml
+sub-stroke0075,6 current-pipeline nnU-Nets except A1_multiwin,S,158,1968,340,0.1369150779896014,14.48,15.744,under 5 ml
+sub-stroke0075,6 current-pipeline nnU-Nets except A1_histeq,S,167,1968,340,0.14471403812824957,14.408,15.744,under 5 ml
+sub-stroke0075,6 current-pipeline nnU-Nets except A1_L,S,150,1968,340,0.12998266897746968,14.544,15.744,under 5 ml
+sub-stroke0077,A1 alone,S,13,1135,672,0.014388489208633094,8.976,9.08,5 to 50 ml
+sub-stroke0077,A1_repeat alone,S,48,1135,672,0.053126729385722195,8.696,9.08,5 to 50 ml
+sub-stroke0077,A1_multiwin alone,S,27,1135,672,0.029883785279468732,8.864,9.08,5 to 50 ml
+sub-stroke0077,A1_histeq alone,S,12,1135,672,0.013281682346430549,8.984,9.08,5 to 50 ml
+sub-stroke0077,A1_L alone,S,2,1135,672,0.002213613724405091,9.064,9.08,5 to 50 ml
+sub-stroke0077,A1_pnorm_v2 alone,S,10,1135,672,0.011068068622025456,9.0,9.08,5 to 50 ml
+sub-stroke0077,A1_pnormct alone,S,47,1135,672,0.05201992252351965,8.704,9.08,5 to 50 ml
+sub-stroke0077,A1_bigspec alone,S,41,1135,672,0.04537908135030437,8.752,9.08,5 to 50 ml
+sub-stroke0077,tree alone,S,32,1135,672,0.03541781959048146,8.824,9.08,5 to 50 ml
+sub-stroke0077,"mean(tree, A1)",S,12,1135,672,0.013281682346430549,8.984,9.08,5 to 50 ml
+sub-stroke0077,ensemble A1 + A1_repeat,S,13,1135,672,0.014388489208633094,8.976,9.08,5 to 50 ml
+sub-stroke0077,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,10,1135,672,0.011068068622025456,9.0,9.08,5 to 50 ml
+sub-stroke0077,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,9,1135,672,0.00996126175982291,9.008000000000001,9.08,5 to 50 ml
+sub-stroke0077,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,9,1135,672,0.00996126175982291,9.008000000000001,9.08,5 to 50 ml
+sub-stroke0077,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,9,1135,672,0.00996126175982291,9.008000000000001,9.08,5 to 50 ml
+sub-stroke0077,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,9,1135,672,0.00996126175982291,9.008000000000001,9.08,5 to 50 ml
+sub-stroke0077,ensemble 6 current-pipeline nnU-Nets + tree,S,15,1135,672,0.016602102933038185,8.96,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + A1_multiwin,S,13,1135,672,0.014388489208633094,8.976,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + A1_histeq,S,11,1135,672,0.012174875484228001,8.992,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + A1_L,S,13,1135,672,0.014388489208633094,8.976,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + A1_pnorm_v2,S,11,1135,672,0.012174875484228001,8.992,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + A1_pnormct,S,12,1135,672,0.013281682346430549,8.984,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + A1_bigspec,S,13,1135,672,0.014388489208633094,8.976,9.08,5 to 50 ml
+sub-stroke0077,A1 + A1_repeat + tree,S,12,1135,672,0.013281682346430549,8.984,9.08,5 to 50 ml
+sub-stroke0077,6 current-pipeline nnU-Nets except A1,S,22,1135,672,0.024349750968456003,8.904,9.08,5 to 50 ml
+sub-stroke0077,6 current-pipeline nnU-Nets except A1_repeat,S,10,1135,672,0.011068068622025456,9.0,9.08,5 to 50 ml
+sub-stroke0077,6 current-pipeline nnU-Nets except A1_multiwin,S,11,1135,672,0.012174875484228001,8.992,9.08,5 to 50 ml
+sub-stroke0077,6 current-pipeline nnU-Nets except A1_histeq,S,12,1135,672,0.013281682346430549,8.984,9.08,5 to 50 ml
+sub-stroke0077,6 current-pipeline nnU-Nets except A1_L,S,11,1135,672,0.012174875484228001,8.992,9.08,5 to 50 ml
+sub-stroke0080,A1 alone,S,13175,22158,17028,0.6724340325626499,71.864,177.264,50 ml or more
+sub-stroke0080,A1_repeat alone,S,13131,22158,17028,0.6701883325677538,72.21600000000001,177.264,50 ml or more
+sub-stroke0080,A1_multiwin alone,S,13481,22158,17028,0.6880518552544276,69.416,177.264,50 ml or more
+sub-stroke0080,A1_histeq alone,S,13484,22158,17028,0.6882049711631705,69.392,177.264,50 ml or more
+sub-stroke0080,A1_L alone,S,13019,22158,17028,0.6644720053080182,73.112,177.264,50 ml or more
+sub-stroke0080,A1_pnorm_v2 alone,S,13038,22158,17028,0.6654417393967234,72.96000000000001,177.264,50 ml or more
+sub-stroke0080,A1_pnormct alone,S,13092,22158,17028,0.6681978257540958,72.528,177.264,50 ml or more
+sub-stroke0080,A1_bigspec alone,S,12954,22158,17028,0.6611544939519216,73.632,177.264,50 ml or more
+sub-stroke0080,tree alone,S,12659,22158,17028,0.6460980962588679,75.992,177.264,50 ml or more
+sub-stroke0080,"mean(tree, A1)",S,13104,22158,17028,0.6688102893890675,72.432,177.264,50 ml or more
+sub-stroke0080,ensemble A1 + A1_repeat,S,13181,22158,17028,0.6727402643801358,71.816,177.264,50 ml or more
+sub-stroke0080,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,13345,22158,17028,0.6811106007247486,70.504,177.264,50 ml or more
+sub-stroke0080,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,13321,22158,17028,0.6798856734548053,70.696,177.264,50 ml or more
+sub-stroke0080,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,13263,22158,17028,0.6769254325524422,71.16,177.264,50 ml or more
+sub-stroke0080,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,13281,22158,17028,0.6778441280048997,71.016,177.264,50 ml or more
+sub-stroke0080,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,13239,22158,17028,0.6757005052824988,71.352,177.264,50 ml or more
+sub-stroke0080,ensemble 6 current-pipeline nnU-Nets + tree,S,13250,22158,17028,0.6762619302812228,71.264,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + A1_multiwin,S,13268,22158,17028,0.6771806257336804,71.12,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + A1_histeq,S,13313,22158,17028,0.6794773643648242,70.76,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + A1_L,S,13163,22158,17028,0.6718215689276783,71.96000000000001,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + A1_pnorm_v2,S,13146,22158,17028,0.6709539121114684,72.096,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + A1_pnormct,S,13180,22158,17028,0.6726892257438881,71.824,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + A1_bigspec,S,13125,22158,17028,0.669882100750268,72.264,177.264,50 ml or more
+sub-stroke0080,A1 + A1_repeat + tree,S,13115,22158,17028,0.6693717143877915,72.34400000000001,177.264,50 ml or more
+sub-stroke0080,6 current-pipeline nnU-Nets except A1,S,13271,22158,17028,0.6773337416424233,71.096,177.264,50 ml or more
+sub-stroke0080,6 current-pipeline nnU-Nets except A1_repeat,S,13285,22158,17028,0.6780482825498902,70.984,177.264,50 ml or more
+sub-stroke0080,6 current-pipeline nnU-Nets except A1_multiwin,S,13218,22158,17028,0.6746286939212984,71.52,177.264,50 ml or more
+sub-stroke0080,6 current-pipeline nnU-Nets except A1_histeq,S,13201,22158,17028,0.6737610371050885,71.656,177.264,50 ml or more
+sub-stroke0080,6 current-pipeline nnU-Nets except A1_L,S,13287,22158,17028,0.6781503598223856,70.968,177.264,50 ml or more
+sub-stroke0095,A1 alone,S,4971,5479,14681,0.49315476190476193,4.064,43.832,50 ml or more
+sub-stroke0095,A1_repeat alone,S,5001,5479,14681,0.4961309523809524,3.8240000000000003,43.832,50 ml or more
+sub-stroke0095,A1_multiwin alone,S,4893,5479,14681,0.48541666666666666,4.688,43.832,50 ml or more
+sub-stroke0095,A1_histeq alone,S,4946,5479,14681,0.49067460317460315,4.264,43.832,50 ml or more
+sub-stroke0095,A1_L alone,S,4827,5479,14681,0.47886904761904764,5.216,43.832,50 ml or more
+sub-stroke0095,A1_pnorm_v2 alone,S,5064,5479,14681,0.5023809523809524,3.3200000000000003,43.832,50 ml or more
+sub-stroke0095,A1_pnormct alone,S,4936,5479,14681,0.48968253968253966,4.344,43.832,50 ml or more
+sub-stroke0095,A1_bigspec alone,S,4845,5479,14681,0.4806547619047619,5.072,43.832,50 ml or more
+sub-stroke0095,tree alone,S,5219,5479,14681,0.5177579365079366,2.08,43.832,50 ml or more
+sub-stroke0095,"mean(tree, A1)",S,5115,5479,14681,0.5074404761904762,2.912,43.832,50 ml or more
+sub-stroke0095,ensemble A1 + A1_repeat,S,4987,5479,14681,0.4947420634920635,3.936,43.832,50 ml or more
+sub-stroke0095,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,4966,5479,14681,0.4926587301587302,4.104,43.832,50 ml or more
+sub-stroke0095,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,4951,5479,14681,0.4911706349206349,4.224,43.832,50 ml or more
+sub-stroke0095,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,4954,5479,14681,0.49146825396825394,4.2,43.832,50 ml or more
+sub-stroke0095,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,4972,5479,14681,0.4932539682539683,4.056,43.832,50 ml or more
+sub-stroke0095,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,4970,5479,14681,0.4930555555555556,4.072,43.832,50 ml or more
+sub-stroke0095,ensemble 6 current-pipeline nnU-Nets + tree,S,4997,5479,14681,0.495734126984127,3.856,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + A1_multiwin,S,4978,5479,14681,0.49384920634920637,4.008,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + A1_histeq,S,4982,5479,14681,0.49424603174603177,3.976,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + A1_L,S,4963,5479,14681,0.49236111111111114,4.128,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + A1_pnorm_v2,S,5034,5479,14681,0.4994047619047619,3.56,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + A1_pnormct,S,4979,5479,14681,0.4939484126984127,4.0,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + A1_bigspec,S,4957,5479,14681,0.491765873015873,4.176,43.832,50 ml or more
+sub-stroke0095,A1 + A1_repeat + tree,S,5078,5479,14681,0.5037698412698413,3.208,43.832,50 ml or more
+sub-stroke0095,6 current-pipeline nnU-Nets except A1,S,4937,5479,14681,0.489781746031746,4.336,43.832,50 ml or more
+sub-stroke0095,6 current-pipeline nnU-Nets except A1_repeat,S,4931,5479,14681,0.4891865079365079,4.384,43.832,50 ml or more
+sub-stroke0095,6 current-pipeline nnU-Nets except A1_multiwin,S,4954,5479,14681,0.49146825396825394,4.2,43.832,50 ml or more
+sub-stroke0095,6 current-pipeline nnU-Nets except A1_histeq,S,4957,5479,14681,0.491765873015873,4.176,43.832,50 ml or more
+sub-stroke0095,6 current-pipeline nnU-Nets except A1_L,S,4960,5479,14681,0.49206349206349204,4.152,43.832,50 ml or more
+sub-stroke0098,A1 alone,S,1278,1487,12662,0.18064880910311681,1.672,11.896,50 ml or more
+sub-stroke0098,A1_repeat alone,S,1334,1487,12662,0.18856456286663367,1.224,11.896,50 ml or more
+sub-stroke0098,A1_multiwin alone,S,1364,1487,12662,0.1928051452399463,0.984,11.896,50 ml or more
+sub-stroke0098,A1_histeq alone,S,914,1487,12662,0.12919640964025725,4.5840000000000005,11.896,50 ml or more
+sub-stroke0098,A1_L alone,S,1341,1487,12662,0.1895540320870733,1.168,11.896,50 ml or more
+sub-stroke0098,A1_pnorm_v2 alone,S,1307,1487,12662,0.18474803873065235,1.44,11.896,50 ml or more
+sub-stroke0098,A1_pnormct alone,S,1345,1487,12662,0.19011944307018164,1.1360000000000001,11.896,50 ml or more
+sub-stroke0098,A1_bigspec alone,S,1382,1487,12662,0.19534949466393384,0.84,11.896,50 ml or more
+sub-stroke0098,tree alone,S,1217,1487,12662,0.17202629161071453,2.16,11.896,50 ml or more
+sub-stroke0098,"mean(tree, A1)",S,1306,1487,12662,0.18460668598487526,1.448,11.896,50 ml or more
+sub-stroke0098,ensemble A1 + A1_repeat,S,1340,1487,12662,0.18941267934129621,1.176,11.896,50 ml or more
+sub-stroke0098,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,1341,1487,12662,0.1895540320870733,1.168,11.896,50 ml or more
+sub-stroke0098,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,1340,1487,12662,0.18941267934129621,1.176,11.896,50 ml or more
+sub-stroke0098,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,1346,1487,12662,0.19026079581595873,1.1280000000000001,11.896,50 ml or more
+sub-stroke0098,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,1336,1487,12662,0.18884726835818785,1.208,11.896,50 ml or more
+sub-stroke0098,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,1339,1487,12662,0.18927132659551912,1.184,11.896,50 ml or more
+sub-stroke0098,ensemble 6 current-pipeline nnU-Nets + tree,S,1347,1487,12662,0.19040214856173582,1.12,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + A1_multiwin,S,1352,1487,12662,0.19110891229062124,1.08,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + A1_histeq,S,1324,1487,12662,0.18715103540886283,1.304,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + A1_L,S,1346,1487,12662,0.19026079581595873,1.1280000000000001,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + A1_pnorm_v2,S,1335,1487,12662,0.18870591561241076,1.216,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + A1_pnormct,S,1349,1487,12662,0.19068485405329,1.104,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + A1_bigspec,S,1353,1487,12662,0.19125026503639833,1.072,11.896,50 ml or more
+sub-stroke0098,A1 + A1_repeat + tree,S,1350,1487,12662,0.19082620679906706,1.096,11.896,50 ml or more
+sub-stroke0098,6 current-pipeline nnU-Nets except A1,S,1341,1487,12662,0.1895540320870733,1.168,11.896,50 ml or more
+sub-stroke0098,6 current-pipeline nnU-Nets except A1_repeat,S,1350,1487,12662,0.19082620679906706,1.096,11.896,50 ml or more
+sub-stroke0098,6 current-pipeline nnU-Nets except A1_multiwin,S,1340,1487,12662,0.18941267934129621,1.176,11.896,50 ml or more
+sub-stroke0098,6 current-pipeline nnU-Nets except A1_histeq,S,1354,1487,12662,0.19139161778217542,1.064,11.896,50 ml or more
+sub-stroke0098,6 current-pipeline nnU-Nets except A1_L,S,1347,1487,12662,0.19040214856173582,1.12,11.896,50 ml or more
+sub-stroke0102,A1 alone,S,342,859,534,0.4910265613783202,4.136,6.872,under 5 ml
+sub-stroke0102,A1_repeat alone,S,391,859,534,0.5613783201722901,3.744,6.872,under 5 ml
+sub-stroke0102,A1_multiwin alone,S,325,859,534,0.46661880832735103,4.272,6.872,under 5 ml
+sub-stroke0102,A1_histeq alone,S,309,859,534,0.44364680545585067,4.4,6.872,under 5 ml
+sub-stroke0102,A1_L alone,S,348,859,534,0.4996410624551328,4.088,6.872,under 5 ml
+sub-stroke0102,A1_pnorm_v2 alone,S,361,859,534,0.5183058147882269,3.984,6.872,under 5 ml
+sub-stroke0102,A1_pnormct alone,S,151,859,534,0.21679827709978464,5.664,6.872,under 5 ml
+sub-stroke0102,A1_bigspec alone,S,371,859,534,0.5326633165829145,3.904,6.872,under 5 ml
+sub-stroke0102,tree alone,S,76,859,534,0.10911701363962671,6.264,6.872,under 5 ml
+sub-stroke0102,"mean(tree, A1)",S,370,859,534,0.5312275664034458,3.912,6.872,under 5 ml
+sub-stroke0102,ensemble A1 + A1_repeat,S,362,859,534,0.5197415649676956,3.976,6.872,under 5 ml
+sub-stroke0102,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,354,859,534,0.5082555635319455,4.04,6.872,under 5 ml
+sub-stroke0102,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,357,859,534,0.5125628140703518,4.016,6.872,under 5 ml
+sub-stroke0102,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,363,859,534,0.5211773151471644,3.968,6.872,under 5 ml
+sub-stroke0102,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,355,859,534,0.5096913137114142,4.032,6.872,under 5 ml
+sub-stroke0102,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,362,859,534,0.5197415649676956,3.976,6.872,under 5 ml
+sub-stroke0102,ensemble 6 current-pipeline nnU-Nets + tree,S,390,859,534,0.5599425699928212,3.7520000000000002,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + A1_multiwin,S,361,859,534,0.5183058147882269,3.984,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + A1_histeq,S,361,859,534,0.5183058147882269,3.984,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + A1_L,S,366,859,534,0.5254845656855707,3.944,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + A1_pnorm_v2,S,364,859,534,0.5226130653266332,3.96,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + A1_pnormct,S,358,859,534,0.5139985642498205,4.008,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + A1_bigspec,S,370,859,534,0.5312275664034458,3.912,6.872,under 5 ml
+sub-stroke0102,A1 + A1_repeat + tree,S,387,859,534,0.5556353194544149,3.7760000000000002,6.872,under 5 ml
+sub-stroke0102,6 current-pipeline nnU-Nets except A1,S,359,859,534,0.5154343144292893,4.0,6.872,under 5 ml
+sub-stroke0102,6 current-pipeline nnU-Nets except A1_repeat,S,354,859,534,0.5082555635319455,4.04,6.872,under 5 ml
+sub-stroke0102,6 current-pipeline nnU-Nets except A1_multiwin,S,370,859,534,0.5312275664034458,3.912,6.872,under 5 ml
+sub-stroke0102,6 current-pipeline nnU-Nets except A1_histeq,S,370,859,534,0.5312275664034458,3.912,6.872,under 5 ml
+sub-stroke0102,6 current-pipeline nnU-Nets except A1_L,S,369,859,534,0.529791816223977,3.92,6.872,under 5 ml
+sub-stroke0104,A1 alone,S,510,4157,1837,0.17017017017017017,29.176000000000002,33.256,5 to 50 ml
+sub-stroke0104,A1_repeat alone,S,586,4157,1837,0.19552886219552887,28.568,33.256,5 to 50 ml
+sub-stroke0104,A1_multiwin alone,S,605,4157,1837,0.20186853520186854,28.416,33.256,5 to 50 ml
+sub-stroke0104,A1_histeq alone,S,517,4157,1837,0.17250583917250584,29.12,33.256,5 to 50 ml
+sub-stroke0104,A1_L alone,S,446,4157,1837,0.1488154821488155,29.688000000000002,33.256,5 to 50 ml
+sub-stroke0104,A1_pnorm_v2 alone,S,590,4157,1837,0.19686353019686353,28.536,33.256,5 to 50 ml
+sub-stroke0104,A1_pnormct alone,S,681,4157,1837,0.22722722722722724,27.808,33.256,5 to 50 ml
+sub-stroke0104,A1_bigspec alone,S,462,4157,1837,0.15415415415415415,29.560000000000002,33.256,5 to 50 ml
+sub-stroke0104,tree alone,S,655,4157,1837,0.21855188521855187,28.016000000000002,33.256,5 to 50 ml
+sub-stroke0104,"mean(tree, A1)",S,485,4157,1837,0.16182849516182848,29.376,33.256,5 to 50 ml
+sub-stroke0104,ensemble A1 + A1_repeat,S,549,4157,1837,0.1831831831831832,28.864,33.256,5 to 50 ml
+sub-stroke0104,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,555,4157,1837,0.18518518518518517,28.816,33.256,5 to 50 ml
+sub-stroke0104,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,537,4157,1837,0.17917917917917917,28.96,33.256,5 to 50 ml
+sub-stroke0104,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,531,4157,1837,0.17717717717717718,29.008,33.256,5 to 50 ml
+sub-stroke0104,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,568,4157,1837,0.18952285618952286,28.712,33.256,5 to 50 ml
+sub-stroke0104,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,566,4157,1837,0.1888555221888555,28.728,33.256,5 to 50 ml
+sub-stroke0104,ensemble 6 current-pipeline nnU-Nets + tree,S,530,4157,1837,0.17684351017684352,29.016000000000002,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + A1_multiwin,S,565,4157,1837,0.18852185518852185,28.736,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + A1_histeq,S,548,4157,1837,0.1828495161828495,28.872,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + A1_L,S,529,4157,1837,0.17650984317650983,29.024,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + A1_pnorm_v2,S,567,4157,1837,0.1891891891891892,28.72,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + A1_pnormct,S,594,4157,1837,0.1981981981981982,28.504,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + A1_bigspec,S,541,4157,1837,0.18051384718051386,28.928,33.256,5 to 50 ml
+sub-stroke0104,A1 + A1_repeat + tree,S,542,4157,1837,0.18084751418084752,28.92,33.256,5 to 50 ml
+sub-stroke0104,6 current-pipeline nnU-Nets except A1,S,531,4157,1837,0.17717717717717718,29.008,33.256,5 to 50 ml
+sub-stroke0104,6 current-pipeline nnU-Nets except A1_repeat,S,514,4157,1837,0.17150483817150483,29.144000000000002,33.256,5 to 50 ml
+sub-stroke0104,6 current-pipeline nnU-Nets except A1_multiwin,S,525,4157,1837,0.17517517517517517,29.056,33.256,5 to 50 ml
+sub-stroke0104,6 current-pipeline nnU-Nets except A1_histeq,S,536,4157,1837,0.1788455121788455,28.968,33.256,5 to 50 ml
+sub-stroke0104,6 current-pipeline nnU-Nets except A1_L,S,544,4157,1837,0.18151484818151484,28.904,33.256,5 to 50 ml
+sub-stroke0105,A1 alone,S,0,1020,1710,0.0,8.16,8.16,5 to 50 ml
+sub-stroke0105,A1_repeat alone,S,477,1020,1710,0.34945054945054943,4.344,8.16,5 to 50 ml
+sub-stroke0105,A1_multiwin alone,S,101,1020,1710,0.073992673992674,7.352,8.16,5 to 50 ml
+sub-stroke0105,A1_histeq alone,S,232,1020,1710,0.16996336996336997,6.304,8.16,5 to 50 ml
+sub-stroke0105,A1_L alone,S,0,1020,1710,0.0,8.16,8.16,5 to 50 ml
+sub-stroke0105,A1_pnorm_v2 alone,S,0,1020,1710,0.0,8.16,8.16,5 to 50 ml
+sub-stroke0105,A1_pnormct alone,S,125,1020,1710,0.09157509157509157,7.16,8.16,5 to 50 ml
+sub-stroke0105,A1_bigspec alone,S,231,1020,1710,0.16923076923076924,6.312,8.16,5 to 50 ml
+sub-stroke0105,tree alone,S,4,1020,1710,0.0029304029304029304,8.128,8.16,5 to 50 ml
+sub-stroke0105,"mean(tree, A1)",S,2,1020,1710,0.0014652014652014652,8.144,8.16,5 to 50 ml
+sub-stroke0105,ensemble A1 + A1_repeat,S,425,1020,1710,0.31135531135531136,4.76,8.16,5 to 50 ml
+sub-stroke0105,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,368,1020,1710,0.2695970695970696,5.216,8.16,5 to 50 ml
+sub-stroke0105,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,357,1020,1710,0.26153846153846155,5.304,8.16,5 to 50 ml
+sub-stroke0105,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,352,1020,1710,0.2578754578754579,5.344,8.16,5 to 50 ml
+sub-stroke0105,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,202,1020,1710,0.147985347985348,6.5440000000000005,8.16,5 to 50 ml
+sub-stroke0105,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,213,1020,1710,0.15604395604395604,6.456,8.16,5 to 50 ml
+sub-stroke0105,ensemble 6 current-pipeline nnU-Nets + tree,S,235,1020,1710,0.17216117216117216,6.28,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + A1_multiwin,S,408,1020,1710,0.2989010989010989,4.896,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + A1_histeq,S,367,1020,1710,0.26886446886446885,5.224,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + A1_L,S,406,1020,1710,0.29743589743589743,4.912,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + A1_pnorm_v2,S,231,1020,1710,0.16923076923076924,6.312,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + A1_pnormct,S,264,1020,1710,0.1934065934065934,6.048,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + A1_bigspec,S,375,1020,1710,0.27472527472527475,5.16,8.16,5 to 50 ml
+sub-stroke0105,A1 + A1_repeat + tree,S,184,1020,1710,0.1347985347985348,6.688,8.16,5 to 50 ml
+sub-stroke0105,6 current-pipeline nnU-Nets except A1,S,367,1020,1710,0.26886446886446885,5.224,8.16,5 to 50 ml
+sub-stroke0105,6 current-pipeline nnU-Nets except A1_repeat,S,217,1020,1710,0.15897435897435896,6.424,8.16,5 to 50 ml
+sub-stroke0105,6 current-pipeline nnU-Nets except A1_multiwin,S,351,1020,1710,0.2571428571428571,5.352,8.16,5 to 50 ml
+sub-stroke0105,6 current-pipeline nnU-Nets except A1_histeq,S,369,1020,1710,0.2703296703296703,5.208,8.16,5 to 50 ml
+sub-stroke0105,6 current-pipeline nnU-Nets except A1_L,S,355,1020,1710,0.2600732600732601,5.32,8.16,5 to 50 ml
+sub-stroke0111,A1 alone,S,733,5197,2614,0.18768403533478428,35.712,41.576,5 to 50 ml
+sub-stroke0111,A1_repeat alone,S,779,5197,2614,0.1994622967609781,35.344,41.576,5 to 50 ml
+sub-stroke0111,A1_multiwin alone,S,799,5197,2614,0.20458327998975803,35.184,41.576,5 to 50 ml
+sub-stroke0111,A1_histeq alone,S,901,5197,2614,0.23070029445653564,34.368,41.576,5 to 50 ml
+sub-stroke0111,A1_L alone,S,582,5197,2614,0.14902061195749583,36.92,41.576,5 to 50 ml
+sub-stroke0111,A1_pnorm_v2 alone,S,787,5197,2614,0.2015106900524901,35.28,41.576,5 to 50 ml
+sub-stroke0111,A1_pnormct alone,S,761,5197,2614,0.19485341185507618,35.488,41.576,5 to 50 ml
+sub-stroke0111,A1_bigspec alone,S,812,5197,2614,0.20791191908846499,35.08,41.576,5 to 50 ml
+sub-stroke0111,tree alone,S,506,5197,2614,0.12956087568813213,37.528,41.576,5 to 50 ml
+sub-stroke0111,"mean(tree, A1)",S,671,5197,2614,0.17180898732556651,36.208,41.576,5 to 50 ml
+sub-stroke0111,ensemble A1 + A1_repeat,S,744,5197,2614,0.19050057611061325,35.624,41.576,5 to 50 ml
+sub-stroke0111,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,803,5197,2614,0.205607476635514,35.152,41.576,5 to 50 ml
+sub-stroke0111,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,791,5197,2614,0.20253488669824607,35.248,41.576,5 to 50 ml
+sub-stroke0111,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,795,5197,2614,0.20355908334400205,35.216,41.576,5 to 50 ml
+sub-stroke0111,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,794,5197,2614,0.20330303418256304,35.224000000000004,41.576,5 to 50 ml
+sub-stroke0111,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,797,5197,2614,0.20407118166688004,35.2,41.576,5 to 50 ml
+sub-stroke0111,ensemble 6 current-pipeline nnU-Nets + tree,S,770,5197,2614,0.19715785430802715,35.416000000000004,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + A1_multiwin,S,773,5197,2614,0.19792600179234413,35.392,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + A1_histeq,S,802,5197,2614,0.20535142747407503,35.160000000000004,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + A1_L,S,734,5197,2614,0.18794008449622326,35.704,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + A1_pnorm_v2,S,762,5197,2614,0.19510946101651516,35.480000000000004,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + A1_pnormct,S,764,5197,2614,0.19562155933939315,35.464,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + A1_bigspec,S,756,5197,2614,0.1935731660478812,35.528,41.576,5 to 50 ml
+sub-stroke0111,A1 + A1_repeat + tree,S,714,5197,2614,0.18281910126744336,35.864,41.576,5 to 50 ml
+sub-stroke0111,6 current-pipeline nnU-Nets except A1,S,815,5197,2614,0.20868006657278199,35.056,41.576,5 to 50 ml
+sub-stroke0111,6 current-pipeline nnU-Nets except A1_repeat,S,798,5197,2614,0.20432723082831905,35.192,41.576,5 to 50 ml
+sub-stroke0111,6 current-pipeline nnU-Nets except A1_multiwin,S,795,5197,2614,0.20355908334400205,35.216,41.576,5 to 50 ml
+sub-stroke0111,6 current-pipeline nnU-Nets except A1_histeq,S,761,5197,2614,0.19485341185507618,35.488,41.576,5 to 50 ml
+sub-stroke0111,6 current-pipeline nnU-Nets except A1_L,S,805,5197,2614,0.206119574958392,35.136,41.576,5 to 50 ml
+sub-stroke0113,A1 alone,S,3751,8973,4177,0.5704942965779468,41.776,71.784,5 to 50 ml
+sub-stroke0113,A1_repeat alone,S,3833,8973,4177,0.5829657794676806,41.12,71.784,5 to 50 ml
+sub-stroke0113,A1_multiwin alone,S,3492,8973,4177,0.5311026615969582,43.848,71.784,5 to 50 ml
+sub-stroke0113,A1_histeq alone,S,3552,8973,4177,0.5402281368821292,43.368,71.784,5 to 50 ml
+sub-stroke0113,A1_L alone,S,3416,8973,4177,0.5195437262357414,44.456,71.784,5 to 50 ml
+sub-stroke0113,A1_pnorm_v2 alone,S,3663,8973,4177,0.5571102661596958,42.480000000000004,71.784,5 to 50 ml
+sub-stroke0113,A1_pnormct alone,S,3492,8973,4177,0.5311026615969582,43.848,71.784,5 to 50 ml
+sub-stroke0113,A1_bigspec alone,S,3328,8973,4177,0.5061596958174905,45.160000000000004,71.784,5 to 50 ml
+sub-stroke0113,tree alone,S,3076,8973,4177,0.46783269961977186,47.176,71.784,5 to 50 ml
+sub-stroke0113,"mean(tree, A1)",S,3695,8973,4177,0.5619771863117871,42.224000000000004,71.784,5 to 50 ml
+sub-stroke0113,ensemble A1 + A1_repeat,S,3869,8973,4177,0.5884410646387833,40.832,71.784,5 to 50 ml
+sub-stroke0113,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,3831,8973,4177,0.5826615969581749,41.136,71.784,5 to 50 ml
+sub-stroke0113,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,3823,8973,4177,0.5814448669201521,41.2,71.784,5 to 50 ml
+sub-stroke0113,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,3813,8973,4177,0.5799239543726236,41.28,71.784,5 to 50 ml
+sub-stroke0113,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,3807,8973,4177,0.5790114068441065,41.328,71.784,5 to 50 ml
+sub-stroke0113,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,3802,8973,4177,0.5782509505703423,41.368,71.784,5 to 50 ml
+sub-stroke0113,ensemble 6 current-pipeline nnU-Nets + tree,S,3830,8973,4177,0.5825095057034221,41.144,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + A1_multiwin,S,3840,8973,4177,0.5840304182509506,41.064,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + A1_histeq,S,3873,8973,4177,0.5890494296577947,40.800000000000004,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + A1_L,S,3869,8973,4177,0.5884410646387833,40.832,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + A1_pnorm_v2,S,3862,8973,4177,0.5873764258555133,40.888,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + A1_pnormct,S,3845,8973,4177,0.5847908745247148,41.024,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + A1_bigspec,S,3861,8973,4177,0.5872243346007605,40.896,71.784,5 to 50 ml
+sub-stroke0113,A1 + A1_repeat + tree,S,3841,8973,4177,0.5841825095057034,41.056,71.784,5 to 50 ml
+sub-stroke0113,6 current-pipeline nnU-Nets except A1,S,3751,8973,4177,0.5704942965779468,41.776,71.784,5 to 50 ml
+sub-stroke0113,6 current-pipeline nnU-Nets except A1_repeat,S,3752,8973,4177,0.5706463878326996,41.768,71.784,5 to 50 ml
+sub-stroke0113,6 current-pipeline nnU-Nets except A1_multiwin,S,3860,8973,4177,0.5870722433460076,40.904,71.784,5 to 50 ml
+sub-stroke0113,6 current-pipeline nnU-Nets except A1_histeq,S,3817,8973,4177,0.580532319391635,41.248,71.784,5 to 50 ml
+sub-stroke0113,6 current-pipeline nnU-Nets except A1_L,S,3819,8973,4177,0.5808365019011407,41.232,71.784,5 to 50 ml
+sub-stroke0117,A1 alone,S,72,1158,798,0.0736196319018405,8.688,9.264,5 to 50 ml
+sub-stroke0117,A1_repeat alone,S,0,1158,798,0.0,9.264,9.264,5 to 50 ml
+sub-stroke0117,A1_multiwin alone,S,0,1158,798,0.0,9.264,9.264,5 to 50 ml
+sub-stroke0117,A1_histeq alone,S,53,1158,798,0.0541922290388548,8.84,9.264,5 to 50 ml
+sub-stroke0117,A1_L alone,S,0,1158,798,0.0,9.264,9.264,5 to 50 ml
+sub-stroke0117,A1_pnorm_v2 alone,S,0,1158,798,0.0,9.264,9.264,5 to 50 ml
+sub-stroke0117,A1_pnormct alone,S,122,1158,798,0.12474437627811862,8.288,9.264,5 to 50 ml
+sub-stroke0117,A1_bigspec alone,S,21,1158,798,0.02147239263803681,9.096,9.264,5 to 50 ml
+sub-stroke0117,tree alone,S,279,1158,798,0.2852760736196319,7.032,9.264,5 to 50 ml
+sub-stroke0117,"mean(tree, A1)",S,264,1158,798,0.26993865030674846,7.152,9.264,5 to 50 ml
+sub-stroke0117,ensemble A1 + A1_repeat,S,55,1158,798,0.05623721881390593,8.824,9.264,5 to 50 ml
+sub-stroke0117,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,43,1158,798,0.04396728016359918,8.92,9.264,5 to 50 ml
+sub-stroke0117,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,43,1158,798,0.04396728016359918,8.92,9.264,5 to 50 ml
+sub-stroke0117,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,43,1158,798,0.04396728016359918,8.92,9.264,5 to 50 ml
+sub-stroke0117,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,85,1158,798,0.0869120654396728,8.584,9.264,5 to 50 ml
+sub-stroke0117,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,85,1158,798,0.0869120654396728,8.584,9.264,5 to 50 ml
+sub-stroke0117,ensemble 6 current-pipeline nnU-Nets + tree,S,262,1158,798,0.26789366053169733,7.168,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + A1_multiwin,S,54,1158,798,0.05521472392638037,8.832,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + A1_histeq,S,43,1158,798,0.04396728016359918,8.92,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + A1_L,S,55,1158,798,0.05623721881390593,8.824,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + A1_pnorm_v2,S,31,1158,798,0.03169734151329243,9.016,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + A1_pnormct,S,102,1158,798,0.10429447852760736,8.448,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + A1_bigspec,S,53,1158,798,0.0541922290388548,8.84,9.264,5 to 50 ml
+sub-stroke0117,A1 + A1_repeat + tree,S,262,1158,798,0.26789366053169733,7.168,9.264,5 to 50 ml
+sub-stroke0117,6 current-pipeline nnU-Nets except A1,S,0,1158,798,0.0,9.264,9.264,5 to 50 ml
+sub-stroke0117,6 current-pipeline nnU-Nets except A1_repeat,S,54,1158,798,0.05521472392638037,8.832,9.264,5 to 50 ml
+sub-stroke0117,6 current-pipeline nnU-Nets except A1_multiwin,S,43,1158,798,0.04396728016359918,8.92,9.264,5 to 50 ml
+sub-stroke0117,6 current-pipeline nnU-Nets except A1_histeq,S,52,1158,798,0.053169734151329244,8.848,9.264,5 to 50 ml
+sub-stroke0117,6 current-pipeline nnU-Nets except A1_L,S,43,1158,798,0.04396728016359918,8.92,9.264,5 to 50 ml
+sub-stroke0133,A1 alone,S,225,715,2511,0.13949163050216987,3.92,5.72,5 to 50 ml
+sub-stroke0133,A1_repeat alone,S,298,715,2511,0.18474891506509608,3.336,5.72,5 to 50 ml
+sub-stroke0133,A1_multiwin alone,S,200,715,2511,0.12399256044637322,4.12,5.72,5 to 50 ml
+sub-stroke0133,A1_histeq alone,S,175,715,2511,0.10849349039057657,4.32,5.72,5 to 50 ml
+sub-stroke0133,A1_L alone,S,48,715,2511,0.029758214507129573,5.336,5.72,5 to 50 ml
+sub-stroke0133,A1_pnorm_v2 alone,S,193,715,2511,0.11965282083075016,4.176,5.72,5 to 50 ml
+sub-stroke0133,A1_pnormct alone,S,201,715,2511,0.12461252324860508,4.112,5.72,5 to 50 ml
+sub-stroke0133,A1_bigspec alone,S,170,715,2511,0.10539367637941724,4.36,5.72,5 to 50 ml
+sub-stroke0133,tree alone,S,76,715,2511,0.047117172969621826,5.112,5.72,5 to 50 ml
+sub-stroke0133,"mean(tree, A1)",S,230,715,2511,0.1425914445133292,3.88,5.72,5 to 50 ml
+sub-stroke0133,ensemble A1 + A1_repeat,S,272,715,2511,0.16862988220706757,3.544,5.72,5 to 50 ml
+sub-stroke0133,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,251,715,2511,0.15561066336019838,3.712,5.72,5 to 50 ml
+sub-stroke0133,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,246,715,2511,0.15251084934903905,3.7520000000000002,5.72,5 to 50 ml
+sub-stroke0133,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,231,715,2511,0.14321140731556106,3.872,5.72,5 to 50 ml
+sub-stroke0133,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,230,715,2511,0.1425914445133292,3.88,5.72,5 to 50 ml
+sub-stroke0133,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,219,715,2511,0.13577185368877867,3.968,5.72,5 to 50 ml
+sub-stroke0133,ensemble 6 current-pipeline nnU-Nets + tree,S,233,715,2511,0.1444513329200248,3.856,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + A1_multiwin,S,255,715,2511,0.15809051456912585,3.68,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + A1_histeq,S,256,715,2511,0.1587104773713577,3.672,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + A1_L,S,262,715,2511,0.1624302541847489,3.624,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + A1_pnorm_v2,S,254,715,2511,0.15747055176689398,3.688,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + A1_pnormct,S,253,715,2511,0.1568505889646621,3.696,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + A1_bigspec,S,248,715,2511,0.15375077495350278,3.736,5.72,5 to 50 ml
+sub-stroke0133,A1 + A1_repeat + tree,S,275,715,2511,0.17048977061376316,3.52,5.72,5 to 50 ml
+sub-stroke0133,6 current-pipeline nnU-Nets except A1,S,238,715,2511,0.14755114693118412,3.8160000000000003,5.72,5 to 50 ml
+sub-stroke0133,6 current-pipeline nnU-Nets except A1_repeat,S,200,715,2511,0.12399256044637322,4.12,5.72,5 to 50 ml
+sub-stroke0133,6 current-pipeline nnU-Nets except A1_multiwin,S,233,715,2511,0.1444513329200248,3.856,5.72,5 to 50 ml
+sub-stroke0133,6 current-pipeline nnU-Nets except A1_histeq,S,238,715,2511,0.14755114693118412,3.8160000000000003,5.72,5 to 50 ml
+sub-stroke0133,6 current-pipeline nnU-Nets except A1_L,S,236,715,2511,0.1463112213267204,3.8320000000000003,5.72,5 to 50 ml
+sub-stroke0134,A1 alone,S,0,1121,1022,0.0,8.968,8.968,5 to 50 ml
+sub-stroke0134,A1_repeat alone,S,0,1121,1022,0.0,8.968,8.968,5 to 50 ml
+sub-stroke0134,A1_multiwin alone,S,16,1121,1022,0.014932337844143724,8.84,8.968,5 to 50 ml
+sub-stroke0134,A1_histeq alone,S,32,1121,1022,0.029864675688287448,8.712,8.968,5 to 50 ml
+sub-stroke0134,A1_L alone,S,16,1121,1022,0.014932337844143724,8.84,8.968,5 to 50 ml
+sub-stroke0134,A1_pnorm_v2 alone,S,23,1121,1022,0.021465235650956604,8.784,8.968,5 to 50 ml
+sub-stroke0134,A1_pnormct alone,S,1,1121,1022,0.0009332711152589828,8.96,8.968,5 to 50 ml
+sub-stroke0134,A1_bigspec alone,S,83,1121,1022,0.07746150256649556,8.304,8.968,5 to 50 ml
+sub-stroke0134,tree alone,S,107,1121,1022,0.09986000933271115,8.112,8.968,5 to 50 ml
+sub-stroke0134,"mean(tree, A1)",S,105,1121,1022,0.09799346710219319,8.128,8.968,5 to 50 ml
+sub-stroke0134,ensemble A1 + A1_repeat,S,0,1121,1022,0.0,8.968,8.968,5 to 50 ml
+sub-stroke0134,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,15,1121,1022,0.013999066728884742,8.848,8.968,5 to 50 ml
+sub-stroke0134,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,15,1121,1022,0.013999066728884742,8.848,8.968,5 to 50 ml
+sub-stroke0134,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,33,1121,1022,0.03079794680354643,8.704,8.968,5 to 50 ml
+sub-stroke0134,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,13,1121,1022,0.012132524498366775,8.864,8.968,5 to 50 ml
+sub-stroke0134,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,30,1121,1022,0.027998133457769483,8.728,8.968,5 to 50 ml
+sub-stroke0134,ensemble 6 current-pipeline nnU-Nets + tree,S,61,1121,1022,0.05692953803079795,8.48,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + A1_multiwin,S,16,1121,1022,0.014932337844143724,8.84,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + A1_histeq,S,18,1121,1022,0.01679888007466169,8.824,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + A1_L,S,14,1121,1022,0.013065795613625758,8.856,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + A1_pnorm_v2,S,1,1121,1022,0.0009332711152589828,8.96,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + A1_pnormct,S,0,1121,1022,0.0,8.968,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + A1_bigspec,S,76,1121,1022,0.07092860475968268,8.36,8.968,5 to 50 ml
+sub-stroke0134,A1 + A1_repeat + tree,S,105,1121,1022,0.09799346710219319,8.128,8.968,5 to 50 ml
+sub-stroke0134,6 current-pipeline nnU-Nets except A1,S,34,1121,1022,0.03173121791880541,8.696,8.968,5 to 50 ml
+sub-stroke0134,6 current-pipeline nnU-Nets except A1_repeat,S,35,1121,1022,0.032664489034064395,8.688,8.968,5 to 50 ml
+sub-stroke0134,6 current-pipeline nnU-Nets except A1_multiwin,S,44,1121,1022,0.04106392907139524,8.616,8.968,5 to 50 ml
+sub-stroke0134,6 current-pipeline nnU-Nets except A1_histeq,S,37,1121,1022,0.03453103126458236,8.672,8.968,5 to 50 ml
+sub-stroke0134,6 current-pipeline nnU-Nets except A1_L,S,40,1121,1022,0.03733084461035931,8.648,8.968,5 to 50 ml
+sub-stroke0139,A1 alone,S,1640,4614,1807,0.5108238592119607,23.792,36.912,5 to 50 ml
+sub-stroke0139,A1_repeat alone,S,1596,4614,1807,0.49711882884285935,24.144000000000002,36.912,5 to 50 ml
+sub-stroke0139,A1_multiwin alone,S,1733,4614,1807,0.5397913097648341,23.048000000000002,36.912,5 to 50 ml
+sub-stroke0139,A1_histeq alone,S,1700,4614,1807,0.5295125369880082,23.312,36.912,5 to 50 ml
+sub-stroke0139,A1_L alone,S,1782,4614,1807,0.5550537299486061,22.656,36.912,5 to 50 ml
+sub-stroke0139,A1_pnorm_v2 alone,S,1219,4614,1807,0.3796916368166952,27.16,36.912,5 to 50 ml
+sub-stroke0139,A1_pnormct alone,S,1411,4614,1807,0.43949540570004675,25.624,36.912,5 to 50 ml
+sub-stroke0139,A1_bigspec alone,S,1787,4614,1807,0.5566111197632767,22.616,36.912,5 to 50 ml
+sub-stroke0139,tree alone,S,1328,4614,1807,0.4136427347765146,26.288,36.912,5 to 50 ml
+sub-stroke0139,"mean(tree, A1)",S,1699,4614,1807,0.529201059025074,23.32,36.912,5 to 50 ml
+sub-stroke0139,ensemble A1 + A1_repeat,S,1645,4614,1807,0.5123812490266314,23.752,36.912,5 to 50 ml
+sub-stroke0139,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,1707,4614,1807,0.531692882728547,23.256,36.912,5 to 50 ml
+sub-stroke0139,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,1732,4614,1807,0.5394798318019001,23.056,36.912,5 to 50 ml
+sub-stroke0139,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,1751,4614,1807,0.5453979130976483,22.904,36.912,5 to 50 ml
+sub-stroke0139,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,1711,4614,1807,0.5329387945802835,23.224,36.912,5 to 50 ml
+sub-stroke0139,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,1727,4614,1807,0.5379224419872294,23.096,36.912,5 to 50 ml
+sub-stroke0139,ensemble 6 current-pipeline nnU-Nets + tree,S,1769,4614,1807,0.5510045164304626,22.76,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + A1_multiwin,S,1688,4614,1807,0.5257748014327986,23.408,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + A1_histeq,S,1692,4614,1807,0.5270207132845351,23.376,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + A1_L,S,1730,4614,1807,0.5388568758760318,23.072,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + A1_pnorm_v2,S,1607,4614,1807,0.5005450864351347,24.056,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + A1_pnormct,S,1641,4614,1807,0.5111353371748949,23.784,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + A1_bigspec,S,1715,4614,1807,0.53418470643202,23.192,36.912,5 to 50 ml
+sub-stroke0139,A1 + A1_repeat + tree,S,1724,4614,1807,0.5369880080984271,23.12,36.912,5 to 50 ml
+sub-stroke0139,6 current-pipeline nnU-Nets except A1,S,1769,4614,1807,0.5510045164304626,22.76,36.912,5 to 50 ml
+sub-stroke0139,6 current-pipeline nnU-Nets except A1_repeat,S,1755,4614,1807,0.5466438249493848,22.872,36.912,5 to 50 ml
+sub-stroke0139,6 current-pipeline nnU-Nets except A1_multiwin,S,1747,4614,1807,0.5441520012459119,22.936,36.912,5 to 50 ml
+sub-stroke0139,6 current-pipeline nnU-Nets except A1_histeq,S,1754,4614,1807,0.5463323469864507,22.88,36.912,5 to 50 ml
+sub-stroke0139,6 current-pipeline nnU-Nets except A1_L,S,1729,4614,1807,0.5385453979130976,23.080000000000002,36.912,5 to 50 ml
+sub-stroke0140,A1 alone,S,3335,5387,5549,0.609912216532553,16.416,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_repeat alone,S,3575,5387,5549,0.6538039502560351,14.496,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_multiwin alone,S,3476,5387,5549,0.6356986100950988,15.288,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_histeq alone,S,3407,5387,5549,0.6230797366495977,15.84,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_L alone,S,3779,5387,5549,0.6911119239209949,12.864,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_pnorm_v2 alone,S,3623,5387,5549,0.6625822970007316,14.112,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_pnormct alone,S,3190,5387,5549,0.583394294074616,17.576,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1_bigspec alone,S,3316,5387,5549,0.6064374542794441,16.568,43.096000000000004,5 to 50 ml
+sub-stroke0140,tree alone,S,2990,5387,5549,0.5468178493050475,19.176000000000002,43.096000000000004,5 to 50 ml
+sub-stroke0140,"mean(tree, A1)",S,3390,5387,5549,0.6199707388441843,15.976,43.096000000000004,5 to 50 ml
+sub-stroke0140,ensemble A1 + A1_repeat,S,3512,5387,5549,0.6422823701536211,15.0,43.096000000000004,5 to 50 ml
+sub-stroke0140,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,3546,5387,5549,0.6485003657644477,14.728,43.096000000000004,5 to 50 ml
+sub-stroke0140,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,3629,5387,5549,0.6636795903438186,14.064,43.096000000000004,5 to 50 ml
+sub-stroke0140,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,3616,5387,5549,0.6613021214337966,14.168000000000001,43.096000000000004,5 to 50 ml
+sub-stroke0140,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,3618,5387,5549,0.6616678858814923,14.152000000000001,43.096000000000004,5 to 50 ml
+sub-stroke0140,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,3591,5387,5549,0.6567300658376006,14.368,43.096000000000004,5 to 50 ml
+sub-stroke0140,ensemble 6 current-pipeline nnU-Nets + tree,S,3603,5387,5549,0.6589246525237746,14.272,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + A1_multiwin,S,3548,5387,5549,0.6488661302121433,14.712,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + A1_histeq,S,3521,5387,5549,0.6439283101682517,14.928,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + A1_L,S,3668,5387,5549,0.6708119970738844,13.752,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + A1_pnorm_v2,S,3576,5387,5549,0.653986832479883,14.488,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + A1_pnormct,S,3427,5387,5549,0.6267373811265545,15.68,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + A1_bigspec,S,3477,5387,5549,0.6358814923189466,15.280000000000001,43.096000000000004,5 to 50 ml
+sub-stroke0140,A1 + A1_repeat + tree,S,3513,5387,5549,0.6424652523774689,14.992,43.096000000000004,5 to 50 ml
+sub-stroke0140,6 current-pipeline nnU-Nets except A1,S,3621,5387,5549,0.6622165325530358,14.128,43.096000000000004,5 to 50 ml
+sub-stroke0140,6 current-pipeline nnU-Nets except A1_repeat,S,3615,5387,5549,0.6611192392099488,14.176,43.096000000000004,5 to 50 ml
+sub-stroke0140,6 current-pipeline nnU-Nets except A1_multiwin,S,3614,5387,5549,0.660936356986101,14.184000000000001,43.096000000000004,5 to 50 ml
+sub-stroke0140,6 current-pipeline nnU-Nets except A1_histeq,S,3615,5387,5549,0.6611192392099488,14.176,43.096000000000004,5 to 50 ml
+sub-stroke0140,6 current-pipeline nnU-Nets except A1_L,S,3533,5387,5549,0.6461228968544257,14.832,43.096000000000004,5 to 50 ml
+sub-stroke0148,A1 alone,S,575,2451,1381,0.3001043841336117,15.008000000000001,19.608,5 to 50 ml
+sub-stroke0148,A1_repeat alone,S,757,2451,1381,0.39509394572025053,13.552,19.608,5 to 50 ml
+sub-stroke0148,A1_multiwin alone,S,102,2451,1381,0.05323590814196242,18.792,19.608,5 to 50 ml
+sub-stroke0148,A1_histeq alone,S,297,2451,1381,0.15501043841336118,17.232,19.608,5 to 50 ml
+sub-stroke0148,A1_L alone,S,846,2451,1381,0.44154488517745305,12.84,19.608,5 to 50 ml
+sub-stroke0148,A1_pnorm_v2 alone,S,9,2451,1381,0.004697286012526096,19.536,19.608,5 to 50 ml
+sub-stroke0148,A1_pnormct alone,S,50,2451,1381,0.026096033402922755,19.208000000000002,19.608,5 to 50 ml
+sub-stroke0148,A1_bigspec alone,S,431,2451,1381,0.22494780793319416,16.16,19.608,5 to 50 ml
+sub-stroke0148,tree alone,S,502,2451,1381,0.2620041753653445,15.592,19.608,5 to 50 ml
+sub-stroke0148,"mean(tree, A1)",S,595,2451,1381,0.3105427974947808,14.848,19.608,5 to 50 ml
+sub-stroke0148,ensemble A1 + A1_repeat,S,926,2451,1381,0.48329853862212946,12.200000000000001,19.608,5 to 50 ml
+sub-stroke0148,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,505,2451,1381,0.26356993736951984,15.568,19.608,5 to 50 ml
+sub-stroke0148,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,767,2451,1381,0.4003131524008351,13.472,19.608,5 to 50 ml
+sub-stroke0148,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,772,2451,1381,0.40292275574112735,13.432,19.608,5 to 50 ml
+sub-stroke0148,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,746,2451,1381,0.3893528183716075,13.64,19.608,5 to 50 ml
+sub-stroke0148,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,753,2451,1381,0.3930062630480167,13.584,19.608,5 to 50 ml
+sub-stroke0148,ensemble 6 current-pipeline nnU-Nets + tree,S,814,2451,1381,0.42484342379958245,13.096,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + A1_multiwin,S,543,2451,1381,0.28340292275574114,15.264000000000001,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + A1_histeq,S,813,2451,1381,0.424321503131524,13.104000000000001,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + A1_L,S,877,2451,1381,0.45772442588726514,12.592,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + A1_pnorm_v2,S,904,2451,1381,0.4718162839248434,12.376,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + A1_pnormct,S,773,2451,1381,0.4034446764091858,13.424,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + A1_bigspec,S,915,2451,1381,0.47755741127348644,12.288,19.608,5 to 50 ml
+sub-stroke0148,A1 + A1_repeat + tree,S,653,2451,1381,0.3408141962421712,14.384,19.608,5 to 50 ml
+sub-stroke0148,6 current-pipeline nnU-Nets except A1,S,755,2451,1381,0.3940501043841336,13.568,19.608,5 to 50 ml
+sub-stroke0148,6 current-pipeline nnU-Nets except A1_repeat,S,719,2451,1381,0.3752609603340292,13.856,19.608,5 to 50 ml
+sub-stroke0148,6 current-pipeline nnU-Nets except A1_multiwin,S,865,2451,1381,0.4514613778705637,12.688,19.608,5 to 50 ml
+sub-stroke0148,6 current-pipeline nnU-Nets except A1_histeq,S,780,2451,1381,0.407098121085595,13.368,19.608,5 to 50 ml
+sub-stroke0148,6 current-pipeline nnU-Nets except A1_L,S,537,2451,1381,0.2802713987473904,15.312000000000001,19.608,5 to 50 ml
+sub-stroke0151,A1 alone,S,0,1812,176,0.0,14.496,14.496,under 5 ml
+sub-stroke0151,A1_repeat alone,S,72,1812,176,0.07243460764587525,13.92,14.496,under 5 ml
+sub-stroke0151,A1_multiwin alone,S,114,1812,176,0.11468812877263582,13.584,14.496,under 5 ml
+sub-stroke0151,A1_histeq alone,S,92,1812,176,0.0925553319919517,13.76,14.496,under 5 ml
+sub-stroke0151,A1_L alone,S,92,1812,176,0.0925553319919517,13.76,14.496,under 5 ml
+sub-stroke0151,A1_pnorm_v2 alone,S,118,1812,176,0.11871227364185111,13.552,14.496,under 5 ml
+sub-stroke0151,A1_pnormct alone,S,85,1812,176,0.08551307847082495,13.816,14.496,under 5 ml
+sub-stroke0151,A1_bigspec alone,S,113,1812,176,0.11368209255533199,13.592,14.496,under 5 ml
+sub-stroke0151,tree alone,S,60,1812,176,0.060362173038229376,14.016,14.496,under 5 ml
+sub-stroke0151,"mean(tree, A1)",S,28,1812,176,0.028169014084507043,14.272,14.496,under 5 ml
+sub-stroke0151,ensemble A1 + A1_repeat,S,59,1812,176,0.059356136820925554,14.024000000000001,14.496,under 5 ml
+sub-stroke0151,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,82,1812,176,0.08249496981891348,13.84,14.496,under 5 ml
+sub-stroke0151,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,83,1812,176,0.08350100603621731,13.832,14.496,under 5 ml
+sub-stroke0151,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,88,1812,176,0.08853118712273642,13.792,14.496,under 5 ml
+sub-stroke0151,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,88,1812,176,0.08853118712273642,13.792,14.496,under 5 ml
+sub-stroke0151,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,89,1812,176,0.08953722334004025,13.784,14.496,under 5 ml
+sub-stroke0151,ensemble 6 current-pipeline nnU-Nets + tree,S,87,1812,176,0.0875251509054326,13.8,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + A1_multiwin,S,81,1812,176,0.08148893360160966,13.848,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + A1_histeq,S,71,1812,176,0.07142857142857142,13.928,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + A1_L,S,66,1812,176,0.06639839034205232,13.968,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + A1_pnorm_v2,S,73,1812,176,0.07344064386317907,13.912,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + A1_pnormct,S,68,1812,176,0.06841046277665996,13.952,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + A1_bigspec,S,74,1812,176,0.0744466800804829,13.904,14.496,under 5 ml
+sub-stroke0151,A1 + A1_repeat + tree,S,59,1812,176,0.059356136820925554,14.024000000000001,14.496,under 5 ml
+sub-stroke0151,6 current-pipeline nnU-Nets except A1,S,93,1812,176,0.09356136820925554,13.752,14.496,under 5 ml
+sub-stroke0151,6 current-pipeline nnU-Nets except A1_repeat,S,93,1812,176,0.09356136820925554,13.752,14.496,under 5 ml
+sub-stroke0151,6 current-pipeline nnU-Nets except A1_multiwin,S,78,1812,176,0.07847082494969819,13.872,14.496,under 5 ml
+sub-stroke0151,6 current-pipeline nnU-Nets except A1_histeq,S,86,1812,176,0.08651911468812877,13.808,14.496,under 5 ml
+sub-stroke0151,6 current-pipeline nnU-Nets except A1_L,S,87,1812,176,0.0875251509054326,13.8,14.496,under 5 ml
+sub-stroke0153,A1 alone,S,1181,2230,22602,0.09511920103092783,8.392,17.84,50 ml or more
+sub-stroke0153,A1_repeat alone,S,1926,2230,22602,0.15512242268041238,2.432,17.84,50 ml or more
+sub-stroke0153,A1_multiwin alone,S,2162,2230,22602,0.17413015463917525,0.544,17.84,50 ml or more
+sub-stroke0153,A1_histeq alone,S,2124,2230,22602,0.17106958762886598,0.848,17.84,50 ml or more
+sub-stroke0153,A1_L alone,S,2142,2230,22602,0.17251932989690721,0.704,17.84,50 ml or more
+sub-stroke0153,A1_pnorm_v2 alone,S,2112,2230,22602,0.17010309278350516,0.9440000000000001,17.84,50 ml or more
+sub-stroke0153,A1_pnormct alone,S,2157,2230,22602,0.17372744845360824,0.584,17.84,50 ml or more
+sub-stroke0153,A1_bigspec alone,S,2125,2230,22602,0.17115012886597938,0.84,17.84,50 ml or more
+sub-stroke0153,tree alone,S,2129,2230,22602,0.171472293814433,0.808,17.84,50 ml or more
+sub-stroke0153,"mean(tree, A1)",S,2126,2230,22602,0.17123067010309279,0.8320000000000001,17.84,50 ml or more
+sub-stroke0153,ensemble A1 + A1_repeat,S,1921,2230,22602,0.15471971649484537,2.472,17.84,50 ml or more
+sub-stroke0153,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,2137,2230,22602,0.1721166237113402,0.744,17.84,50 ml or more
+sub-stroke0153,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,2143,2230,22602,0.17259987113402062,0.6960000000000001,17.84,50 ml or more
+sub-stroke0153,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,2154,2230,22602,0.17348582474226804,0.608,17.84,50 ml or more
+sub-stroke0153,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,2151,2230,22602,0.17324420103092783,0.632,17.84,50 ml or more
+sub-stroke0153,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,2155,2230,22602,0.17356636597938144,0.6,17.84,50 ml or more
+sub-stroke0153,ensemble 6 current-pipeline nnU-Nets + tree,S,2153,2230,22602,0.17340528350515463,0.616,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + A1_multiwin,S,2162,2230,22602,0.17413015463917525,0.544,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + A1_histeq,S,2103,2230,22602,0.16937822164948454,1.016,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + A1_L,S,2130,2230,22602,0.1715528350515464,0.8,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + A1_pnorm_v2,S,2126,2230,22602,0.17123067010309279,0.8320000000000001,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + A1_pnormct,S,2161,2230,22602,0.17404961340206185,0.552,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + A1_bigspec,S,2132,2230,22602,0.1717139175257732,0.784,17.84,50 ml or more
+sub-stroke0153,A1 + A1_repeat + tree,S,2128,2230,22602,0.1713917525773196,0.8160000000000001,17.84,50 ml or more
+sub-stroke0153,6 current-pipeline nnU-Nets except A1,S,2155,2230,22602,0.17356636597938144,0.6,17.84,50 ml or more
+sub-stroke0153,6 current-pipeline nnU-Nets except A1_repeat,S,2144,2230,22602,0.17268041237113402,0.6880000000000001,17.84,50 ml or more
+sub-stroke0153,6 current-pipeline nnU-Nets except A1_multiwin,S,2145,2230,22602,0.17276095360824742,0.68,17.84,50 ml or more
+sub-stroke0153,6 current-pipeline nnU-Nets except A1_histeq,S,2162,2230,22602,0.17413015463917525,0.544,17.84,50 ml or more
+sub-stroke0153,6 current-pipeline nnU-Nets except A1_L,S,2136,2230,22602,0.1720360824742268,0.752,17.84,50 ml or more
+sub-stroke0154,A1 alone,S,28,975,1717,0.020802377414561663,7.5760000000000005,7.8,5 to 50 ml
+sub-stroke0154,A1_repeat alone,S,18,975,1717,0.01337295690936107,7.656000000000001,7.8,5 to 50 ml
+sub-stroke0154,A1_multiwin alone,S,26,975,1717,0.019316493313521546,7.5920000000000005,7.8,5 to 50 ml
+sub-stroke0154,A1_histeq alone,S,57,975,1717,0.04234769687964339,7.344,7.8,5 to 50 ml
+sub-stroke0154,A1_L alone,S,9,975,1717,0.006686478454680535,7.728,7.8,5 to 50 ml
+sub-stroke0154,A1_pnorm_v2 alone,S,44,975,1717,0.03268945022288262,7.448,7.8,5 to 50 ml
+sub-stroke0154,A1_pnormct alone,S,542,975,1717,0.4026745913818722,3.464,7.8,5 to 50 ml
+sub-stroke0154,A1_bigspec alone,S,445,975,1717,0.33060921248142644,4.24,7.8,5 to 50 ml
+sub-stroke0154,tree alone,S,184,975,1717,0.13670133729569092,6.328,7.8,5 to 50 ml
+sub-stroke0154,"mean(tree, A1)",S,153,975,1717,0.11367013372956909,6.5760000000000005,7.8,5 to 50 ml
+sub-stroke0154,ensemble A1 + A1_repeat,S,20,975,1717,0.014858841010401188,7.640000000000001,7.8,5 to 50 ml
+sub-stroke0154,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,25,975,1717,0.018573551263001486,7.6000000000000005,7.8,5 to 50 ml
+sub-stroke0154,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,25,975,1717,0.018573551263001486,7.6000000000000005,7.8,5 to 50 ml
+sub-stroke0154,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,272,975,1717,0.20208023774145617,5.6240000000000006,7.8,5 to 50 ml
+sub-stroke0154,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,297,975,1717,0.22065378900445765,5.424,7.8,5 to 50 ml
+sub-stroke0154,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,378,975,1717,0.28083209509658247,4.776,7.8,5 to 50 ml
+sub-stroke0154,ensemble 6 current-pipeline nnU-Nets + tree,S,293,975,1717,0.21768202080237742,5.456,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + A1_multiwin,S,25,975,1717,0.018573551263001486,7.6000000000000005,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + A1_histeq,S,22,975,1717,0.01634472511144131,7.6240000000000006,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + A1_L,S,19,975,1717,0.01411589895988113,7.648000000000001,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + A1_pnorm_v2,S,20,975,1717,0.014858841010401188,7.640000000000001,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + A1_pnormct,S,353,975,1717,0.262258543833581,4.976,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + A1_bigspec,S,293,975,1717,0.21768202080237742,5.456,7.8,5 to 50 ml
+sub-stroke0154,A1 + A1_repeat + tree,S,141,975,1717,0.10475482912332838,6.672,7.8,5 to 50 ml
+sub-stroke0154,6 current-pipeline nnU-Nets except A1,S,328,975,1717,0.2436849925705795,5.176,7.8,5 to 50 ml
+sub-stroke0154,6 current-pipeline nnU-Nets except A1_repeat,S,285,975,1717,0.21173848439821694,5.5200000000000005,7.8,5 to 50 ml
+sub-stroke0154,6 current-pipeline nnU-Nets except A1_multiwin,S,283,975,1717,0.21025260029717682,5.5360000000000005,7.8,5 to 50 ml
+sub-stroke0154,6 current-pipeline nnU-Nets except A1_histeq,S,276,975,1717,0.2050520059435364,5.5920000000000005,7.8,5 to 50 ml
+sub-stroke0154,6 current-pipeline nnU-Nets except A1_L,S,272,975,1717,0.20208023774145617,5.6240000000000006,7.8,5 to 50 ml
+sub-stroke0155,A1 alone,S,3932,6617,8478,0.5209672076846638,21.48,52.936,50 ml or more
+sub-stroke0155,A1_repeat alone,S,3565,6617,8478,0.4723418350447168,24.416,52.936,50 ml or more
+sub-stroke0155,A1_multiwin alone,S,3937,6617,8478,0.5216296787015569,21.44,52.936,50 ml or more
+sub-stroke0155,A1_histeq alone,S,3855,6617,8478,0.5107651540245114,22.096,52.936,50 ml or more
+sub-stroke0155,A1_L alone,S,3422,6617,8478,0.4533951639615767,25.560000000000002,52.936,50 ml or more
+sub-stroke0155,A1_pnorm_v2 alone,S,3586,6617,8478,0.47512421331566745,24.248,52.936,50 ml or more
+sub-stroke0155,A1_pnormct alone,S,3484,6617,8478,0.46160980457105,25.064,52.936,50 ml or more
+sub-stroke0155,A1_bigspec alone,S,3438,6617,8478,0.45551507121563434,25.432000000000002,52.936,50 ml or more
+sub-stroke0155,tree alone,S,3808,6617,8478,0.5045379264657172,22.472,52.936,50 ml or more
+sub-stroke0155,"mean(tree, A1)",S,4141,6617,8478,0.5486584961907917,19.808,52.936,50 ml or more
+sub-stroke0155,ensemble A1 + A1_repeat,S,3802,6617,8478,0.5037429612454455,22.52,52.936,50 ml or more
+sub-stroke0155,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,4067,6617,8478,0.5388539251407751,20.400000000000002,52.936,50 ml or more
+sub-stroke0155,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,4060,6617,8478,0.5379264657171249,20.456,52.936,50 ml or more
+sub-stroke0155,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,3978,6617,8478,0.5270619410400795,21.112000000000002,52.936,50 ml or more
+sub-stroke0155,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,4014,6617,8478,0.5318317323617092,20.824,52.936,50 ml or more
+sub-stroke0155,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,3940,6617,8478,0.5220271613116926,21.416,52.936,50 ml or more
+sub-stroke0155,ensemble 6 current-pipeline nnU-Nets + tree,S,4070,6617,8478,0.5392514077509108,20.376,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + A1_multiwin,S,4042,6617,8478,0.5355415700563101,20.6,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + A1_histeq,S,3851,6617,8478,0.510235177210997,22.128,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + A1_L,S,3791,6617,8478,0.5022855250082809,22.608,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + A1_pnorm_v2,S,3757,6617,8478,0.4977807220934084,22.88,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + A1_pnormct,S,3790,6617,8478,0.5021530308049023,22.616,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + A1_bigspec,S,3721,6617,8478,0.4930109307717787,23.168,52.936,50 ml or more
+sub-stroke0155,A1 + A1_repeat + tree,S,4063,6617,8478,0.5383239483272607,20.432000000000002,52.936,50 ml or more
+sub-stroke0155,6 current-pipeline nnU-Nets except A1,S,3919,6617,8478,0.519244783040742,21.584,52.936,50 ml or more
+sub-stroke0155,6 current-pipeline nnU-Nets except A1_repeat,S,4042,6617,8478,0.5355415700563101,20.6,52.936,50 ml or more
+sub-stroke0155,6 current-pipeline nnU-Nets except A1_multiwin,S,3772,6617,8478,0.49976813514408747,22.76,52.936,50 ml or more
+sub-stroke0155,6 current-pipeline nnU-Nets except A1_histeq,S,3945,6617,8478,0.5226896323285857,21.376,52.936,50 ml or more
+sub-stroke0155,6 current-pipeline nnU-Nets except A1_L,S,3993,6617,8478,0.5290493540907585,20.992,52.936,50 ml or more
+sub-stroke0157,A1 alone,S,2739,3237,5553,0.6232081911262799,3.984,25.896,5 to 50 ml
+sub-stroke0157,A1_repeat alone,S,2670,3237,5553,0.6075085324232082,4.5360000000000005,25.896,5 to 50 ml
+sub-stroke0157,A1_multiwin alone,S,2773,3237,5553,0.6309442548350398,3.712,25.896,5 to 50 ml
+sub-stroke0157,A1_histeq alone,S,2701,3237,5553,0.6145620022753129,4.288,25.896,5 to 50 ml
+sub-stroke0157,A1_L alone,S,2680,3237,5553,0.6097838452787259,4.456,25.896,5 to 50 ml
+sub-stroke0157,A1_pnorm_v2 alone,S,2624,3237,5553,0.5970420932878271,4.904,25.896,5 to 50 ml
+sub-stroke0157,A1_pnormct alone,S,2735,3237,5553,0.6222980659840728,4.016,25.896,5 to 50 ml
+sub-stroke0157,A1_bigspec alone,S,2721,3237,5553,0.6191126279863481,4.128,25.896,5 to 50 ml
+sub-stroke0157,tree alone,S,2009,3237,5553,0.4571103526734926,9.824,25.896,5 to 50 ml
+sub-stroke0157,"mean(tree, A1)",S,2813,3237,5553,0.6400455062571103,3.392,25.896,5 to 50 ml
+sub-stroke0157,ensemble A1 + A1_repeat,S,2718,3237,5553,0.6184300341296929,4.152,25.896,5 to 50 ml
+sub-stroke0157,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,2736,3237,5553,0.6225255972696245,4.008,25.896,5 to 50 ml
+sub-stroke0157,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,2734,3237,5553,0.622070534698521,4.024,25.896,5 to 50 ml
+sub-stroke0157,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,2738,3237,5553,0.6229806598407281,3.992,25.896,5 to 50 ml
+sub-stroke0157,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,2727,3237,5553,0.6204778156996587,4.08,25.896,5 to 50 ml
+sub-stroke0157,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,2726,3237,5553,0.6202502844141069,4.088,25.896,5 to 50 ml
+sub-stroke0157,ensemble 6 current-pipeline nnU-Nets + tree,S,2757,3237,5553,0.6273037542662117,3.84,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + A1_multiwin,S,2741,3237,5553,0.6236632536973834,3.968,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + A1_histeq,S,2717,3237,5553,0.618202502844141,4.16,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + A1_L,S,2719,3237,5553,0.6186575654152446,4.144,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + A1_pnorm_v2,S,2698,3237,5553,0.6138794084186575,4.312,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + A1_pnormct,S,2724,3237,5553,0.6197952218430034,4.104,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + A1_bigspec,S,2722,3237,5553,0.6193401592718999,4.12,25.896,5 to 50 ml
+sub-stroke0157,A1 + A1_repeat + tree,S,2762,3237,5553,0.6284414106939704,3.8000000000000003,25.896,5 to 50 ml
+sub-stroke0157,6 current-pipeline nnU-Nets except A1,S,2729,3237,5553,0.6209328782707623,4.064,25.896,5 to 50 ml
+sub-stroke0157,6 current-pipeline nnU-Nets except A1_repeat,S,2751,3237,5553,0.625938566552901,3.888,25.896,5 to 50 ml
+sub-stroke0157,6 current-pipeline nnU-Nets except A1_multiwin,S,2725,3237,5553,0.6200227531285551,4.096,25.896,5 to 50 ml
+sub-stroke0157,6 current-pipeline nnU-Nets except A1_histeq,S,2738,3237,5553,0.6229806598407281,3.992,25.896,5 to 50 ml
+sub-stroke0157,6 current-pipeline nnU-Nets except A1_L,S,2733,3237,5553,0.6218430034129693,4.032,25.896,5 to 50 ml
+sub-stroke0161,A1 alone,S,2361,3172,6044,0.5123697916666666,6.488,25.376,5 to 50 ml
+sub-stroke0161,A1_repeat alone,S,2316,3172,6044,0.5026041666666666,6.848,25.376,5 to 50 ml
+sub-stroke0161,A1_multiwin alone,S,2407,3172,6044,0.5223524305555556,6.12,25.376,5 to 50 ml
+sub-stroke0161,A1_histeq alone,S,2209,3172,6044,0.4793836805555556,7.704,25.376,5 to 50 ml
+sub-stroke0161,A1_L alone,S,2726,3172,6044,0.5915798611111112,3.568,25.376,5 to 50 ml
+sub-stroke0161,A1_pnorm_v2 alone,S,2432,3172,6044,0.5277777777777778,5.92,25.376,5 to 50 ml
+sub-stroke0161,A1_pnormct alone,S,2404,3172,6044,0.5217013888888888,6.144,25.376,5 to 50 ml
+sub-stroke0161,A1_bigspec alone,S,2345,3172,6044,0.5088975694444444,6.6160000000000005,25.376,5 to 50 ml
+sub-stroke0161,tree alone,S,2290,3172,6044,0.4969618055555556,7.056,25.376,5 to 50 ml
+sub-stroke0161,"mean(tree, A1)",S,2591,3172,6044,0.5622829861111112,4.648,25.376,5 to 50 ml
+sub-stroke0161,ensemble A1 + A1_repeat,S,2351,3172,6044,0.5101996527777778,6.5680000000000005,25.376,5 to 50 ml
+sub-stroke0161,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,2416,3172,6044,0.5243055555555556,6.048,25.376,5 to 50 ml
+sub-stroke0161,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,2567,3172,6044,0.5570746527777778,4.84,25.376,5 to 50 ml
+sub-stroke0161,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,2531,3172,6044,0.5492621527777778,5.128,25.376,5 to 50 ml
+sub-stroke0161,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,2540,3172,6044,0.5512152777777778,5.056,25.376,5 to 50 ml
+sub-stroke0161,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,2500,3172,6044,0.5425347222222222,5.376,25.376,5 to 50 ml
+sub-stroke0161,ensemble 6 current-pipeline nnU-Nets + tree,S,2577,3172,6044,0.5592447916666666,4.76,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + A1_multiwin,S,2445,3172,6044,0.5305989583333334,5.816,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + A1_histeq,S,2327,3172,6044,0.5049913194444444,6.76,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + A1_L,S,2574,3172,6044,0.55859375,4.784,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + A1_pnorm_v2,S,2393,3172,6044,0.5193142361111112,6.232,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + A1_pnormct,S,2399,3172,6044,0.5206163194444444,6.184,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + A1_bigspec,S,2376,3172,6044,0.515625,6.368,25.376,5 to 50 ml
+sub-stroke0161,A1 + A1_repeat + tree,S,2539,3172,6044,0.5509982638888888,5.064,25.376,5 to 50 ml
+sub-stroke0161,6 current-pipeline nnU-Nets except A1,S,2553,3172,6044,0.5540364583333334,4.952,25.376,5 to 50 ml
+sub-stroke0161,6 current-pipeline nnU-Nets except A1_repeat,S,2556,3172,6044,0.5546875,4.928,25.376,5 to 50 ml
+sub-stroke0161,6 current-pipeline nnU-Nets except A1_multiwin,S,2460,3172,6044,0.5338541666666666,5.696,25.376,5 to 50 ml
+sub-stroke0161,6 current-pipeline nnU-Nets except A1_histeq,S,2561,3172,6044,0.5557725694444444,4.888,25.376,5 to 50 ml
+sub-stroke0161,6 current-pipeline nnU-Nets except A1_L,S,2427,3172,6044,0.5266927083333334,5.96,25.376,5 to 50 ml
+sub-stroke0163,A1 alone,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,A1_repeat alone,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,A1_multiwin alone,S,68,451,1671,0.0640904806786051,3.064,3.608,5 to 50 ml
+sub-stroke0163,A1_histeq alone,S,397,451,1671,0.37417530631479734,0.432,3.608,5 to 50 ml
+sub-stroke0163,A1_L alone,S,391,451,1671,0.3685202639019793,0.48,3.608,5 to 50 ml
+sub-stroke0163,A1_pnorm_v2 alone,S,79,451,1671,0.07445805843543826,2.976,3.608,5 to 50 ml
+sub-stroke0163,A1_pnormct alone,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,A1_bigspec alone,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,tree alone,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,"mean(tree, A1)",S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,ensemble A1 + A1_repeat,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,397,451,1671,0.37417530631479734,0.432,3.608,5 to 50 ml
+sub-stroke0163,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,407,451,1671,0.3836003770028275,0.352,3.608,5 to 50 ml
+sub-stroke0163,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,407,451,1671,0.3836003770028275,0.352,3.608,5 to 50 ml
+sub-stroke0163,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,408,451,1671,0.38454288407163056,0.34400000000000003,3.608,5 to 50 ml
+sub-stroke0163,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,408,451,1671,0.38454288407163056,0.34400000000000003,3.608,5 to 50 ml
+sub-stroke0163,ensemble 6 current-pipeline nnU-Nets + tree,S,407,451,1671,0.3836003770028275,0.352,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + A1_multiwin,S,2,451,1671,0.001885014137606032,3.592,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + A1_histeq,S,397,451,1671,0.37417530631479734,0.432,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + A1_L,S,391,451,1671,0.3685202639019793,0.48,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + A1_pnorm_v2,S,3,451,1671,0.002827521206409048,3.584,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + A1_pnormct,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + A1_bigspec,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,A1 + A1_repeat + tree,S,0,451,1671,0.0,3.608,3.608,5 to 50 ml
+sub-stroke0163,6 current-pipeline nnU-Nets except A1,S,407,451,1671,0.3836003770028275,0.352,3.608,5 to 50 ml
+sub-stroke0163,6 current-pipeline nnU-Nets except A1_repeat,S,407,451,1671,0.3836003770028275,0.352,3.608,5 to 50 ml
+sub-stroke0163,6 current-pipeline nnU-Nets except A1_multiwin,S,406,451,1671,0.3826578699340245,0.36,3.608,5 to 50 ml
+sub-stroke0163,6 current-pipeline nnU-Nets except A1_histeq,S,391,451,1671,0.3685202639019793,0.48,3.608,5 to 50 ml
+sub-stroke0163,6 current-pipeline nnU-Nets except A1_L,S,397,451,1671,0.37417530631479734,0.432,3.608,5 to 50 ml
+sub-stroke0166,A1 alone,S,114,538,4684,0.043661432401378784,3.392,4.304,5 to 50 ml
+sub-stroke0166,A1_repeat alone,S,12,538,4684,0.004595940252776714,4.208,4.304,5 to 50 ml
+sub-stroke0166,A1_multiwin alone,S,20,538,4684,0.0076599004212945234,4.144,4.304,5 to 50 ml
+sub-stroke0166,A1_histeq alone,S,253,538,4684,0.09689774032937572,2.2800000000000002,4.304,5 to 50 ml
+sub-stroke0166,A1_L alone,S,78,538,4684,0.02987361164304864,3.68,4.304,5 to 50 ml
+sub-stroke0166,A1_pnorm_v2 alone,S,12,538,4684,0.004595940252776714,4.208,4.304,5 to 50 ml
+sub-stroke0166,A1_pnormct alone,S,62,538,4684,0.023745691306013023,3.8080000000000003,4.304,5 to 50 ml
+sub-stroke0166,A1_bigspec alone,S,170,538,4684,0.06510915358100344,2.944,4.304,5 to 50 ml
+sub-stroke0166,tree alone,S,0,538,4684,0.0,4.304,4.304,5 to 50 ml
+sub-stroke0166,"mean(tree, A1)",S,112,538,4684,0.04289544235924933,3.408,4.304,5 to 50 ml
+sub-stroke0166,ensemble A1 + A1_repeat,S,103,538,4684,0.03944848716966679,3.48,4.304,5 to 50 ml
+sub-stroke0166,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,86,538,4684,0.03293757181156645,3.616,4.304,5 to 50 ml
+sub-stroke0166,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,81,538,4684,0.031022596706242817,3.656,4.304,5 to 50 ml
+sub-stroke0166,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,93,538,4684,0.03561853695901953,3.56,4.304,5 to 50 ml
+sub-stroke0166,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,90,538,4684,0.03446955189582535,3.584,4.304,5 to 50 ml
+sub-stroke0166,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,97,538,4684,0.03715051704327844,3.528,4.304,5 to 50 ml
+sub-stroke0166,ensemble 6 current-pipeline nnU-Nets + tree,S,93,538,4684,0.03561853695901953,3.56,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + A1_multiwin,S,86,538,4684,0.03293757181156645,3.616,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + A1_histeq,S,104,538,4684,0.03983148219073152,3.472,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + A1_L,S,97,538,4684,0.03715051704327844,3.528,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + A1_pnorm_v2,S,103,538,4684,0.03944848716966679,3.48,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + A1_pnormct,S,110,538,4684,0.04212945231711988,3.424,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + A1_bigspec,S,115,538,4684,0.04404442742244351,3.384,4.304,5 to 50 ml
+sub-stroke0166,A1 + A1_repeat + tree,S,104,538,4684,0.03983148219073152,3.472,4.304,5 to 50 ml
+sub-stroke0166,6 current-pipeline nnU-Nets except A1,S,28,538,4684,0.010723860589812333,4.08,4.304,5 to 50 ml
+sub-stroke0166,6 current-pipeline nnU-Nets except A1_repeat,S,116,538,4684,0.04442742244350823,3.376,4.304,5 to 50 ml
+sub-stroke0166,6 current-pipeline nnU-Nets except A1_multiwin,S,109,538,4684,0.04174645729605515,3.432,4.304,5 to 50 ml
+sub-stroke0166,6 current-pipeline nnU-Nets except A1_histeq,S,93,538,4684,0.03561853695901953,3.56,4.304,5 to 50 ml
+sub-stroke0166,6 current-pipeline nnU-Nets except A1_L,S,96,538,4684,0.036767522022213714,3.536,4.304,5 to 50 ml
+sub-stroke0175,A1 alone,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,A1_repeat alone,S,51,527,705,0.08279220779220779,3.8080000000000003,4.216,5 to 50 ml
+sub-stroke0175,A1_multiwin alone,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,A1_histeq alone,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,A1_L alone,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,A1_pnorm_v2 alone,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,A1_pnormct alone,S,18,527,705,0.02922077922077922,4.072,4.216,5 to 50 ml
+sub-stroke0175,A1_bigspec alone,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,tree alone,S,5,527,705,0.008116883116883116,4.176,4.216,5 to 50 ml
+sub-stroke0175,"mean(tree, A1)",S,6,527,705,0.00974025974025974,4.168,4.216,5 to 50 ml
+sub-stroke0175,ensemble A1 + A1_repeat,S,50,527,705,0.08116883116883117,3.8160000000000003,4.216,5 to 50 ml
+sub-stroke0175,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,36,527,705,0.05844155844155844,3.928,4.216,5 to 50 ml
+sub-stroke0175,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,3,527,705,0.00487012987012987,4.192,4.216,5 to 50 ml
+sub-stroke0175,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,3,527,705,0.00487012987012987,4.192,4.216,5 to 50 ml
+sub-stroke0175,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,3,527,705,0.00487012987012987,4.192,4.216,5 to 50 ml
+sub-stroke0175,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,3,527,705,0.00487012987012987,4.192,4.216,5 to 50 ml
+sub-stroke0175,ensemble 6 current-pipeline nnU-Nets + tree,S,3,527,705,0.00487012987012987,4.192,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + A1_multiwin,S,37,527,705,0.060064935064935064,3.92,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + A1_histeq,S,50,527,705,0.08116883116883117,3.8160000000000003,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + A1_L,S,5,527,705,0.008116883116883116,4.176,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + A1_pnorm_v2,S,50,527,705,0.08116883116883117,3.8160000000000003,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + A1_pnormct,S,50,527,705,0.08116883116883117,3.8160000000000003,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + A1_bigspec,S,50,527,705,0.08116883116883117,3.8160000000000003,4.216,5 to 50 ml
+sub-stroke0175,A1 + A1_repeat + tree,S,5,527,705,0.008116883116883116,4.176,4.216,5 to 50 ml
+sub-stroke0175,6 current-pipeline nnU-Nets except A1,S,4,527,705,0.006493506493506494,4.184,4.216,5 to 50 ml
+sub-stroke0175,6 current-pipeline nnU-Nets except A1_repeat,S,0,527,705,0.0,4.216,4.216,5 to 50 ml
+sub-stroke0175,6 current-pipeline nnU-Nets except A1_multiwin,S,5,527,705,0.008116883116883116,4.176,4.216,5 to 50 ml
+sub-stroke0175,6 current-pipeline nnU-Nets except A1_histeq,S,3,527,705,0.00487012987012987,4.192,4.216,5 to 50 ml
+sub-stroke0175,6 current-pipeline nnU-Nets except A1_L,S,36,527,705,0.05844155844155844,3.928,4.216,5 to 50 ml
+sub-stroke0179,A1 alone,S,135,605,419,0.263671875,3.7600000000000002,4.84,under 5 ml
+sub-stroke0179,A1_repeat alone,S,142,605,419,0.27734375,3.704,4.84,under 5 ml
+sub-stroke0179,A1_multiwin alone,S,117,605,419,0.228515625,3.904,4.84,under 5 ml
+sub-stroke0179,A1_histeq alone,S,192,605,419,0.375,3.3040000000000003,4.84,under 5 ml
+sub-stroke0179,A1_L alone,S,23,605,419,0.044921875,4.656,4.84,under 5 ml
+sub-stroke0179,A1_pnorm_v2 alone,S,108,605,419,0.2109375,3.976,4.84,under 5 ml
+sub-stroke0179,A1_pnormct alone,S,37,605,419,0.072265625,4.5440000000000005,4.84,under 5 ml
+sub-stroke0179,A1_bigspec alone,S,57,605,419,0.111328125,4.384,4.84,under 5 ml
+sub-stroke0179,tree alone,S,0,605,419,0.0,4.84,4.84,under 5 ml
+sub-stroke0179,"mean(tree, A1)",S,33,605,419,0.064453125,4.5760000000000005,4.84,under 5 ml
+sub-stroke0179,ensemble A1 + A1_repeat,S,140,605,419,0.2734375,3.72,4.84,under 5 ml
+sub-stroke0179,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,191,605,419,0.373046875,3.3120000000000003,4.84,under 5 ml
+sub-stroke0179,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,184,605,419,0.359375,3.368,4.84,under 5 ml
+sub-stroke0179,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,183,605,419,0.357421875,3.376,4.84,under 5 ml
+sub-stroke0179,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,177,605,419,0.345703125,3.424,4.84,under 5 ml
+sub-stroke0179,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,176,605,419,0.34375,3.432,4.84,under 5 ml
+sub-stroke0179,ensemble 6 current-pipeline nnU-Nets + tree,S,182,605,419,0.35546875,3.384,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + A1_multiwin,S,134,605,419,0.26171875,3.7680000000000002,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + A1_histeq,S,187,605,419,0.365234375,3.344,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + A1_L,S,68,605,419,0.1328125,4.296,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + A1_pnorm_v2,S,126,605,419,0.24609375,3.8320000000000003,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + A1_pnormct,S,119,605,419,0.232421875,3.888,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + A1_bigspec,S,145,605,419,0.283203125,3.68,4.84,under 5 ml
+sub-stroke0179,A1 + A1_repeat + tree,S,74,605,419,0.14453125,4.248,4.84,under 5 ml
+sub-stroke0179,6 current-pipeline nnU-Nets except A1,S,185,605,419,0.361328125,3.36,4.84,under 5 ml
+sub-stroke0179,6 current-pipeline nnU-Nets except A1_repeat,S,186,605,419,0.36328125,3.352,4.84,under 5 ml
+sub-stroke0179,6 current-pipeline nnU-Nets except A1_multiwin,S,184,605,419,0.359375,3.368,4.84,under 5 ml
+sub-stroke0179,6 current-pipeline nnU-Nets except A1_histeq,S,85,605,419,0.166015625,4.16,4.84,under 5 ml
+sub-stroke0179,6 current-pipeline nnU-Nets except A1_L,S,191,605,419,0.373046875,3.3120000000000003,4.84,under 5 ml
+sub-stroke0180,A1 alone,S,55,975,555,0.0718954248366013,7.36,7.8,under 5 ml
+sub-stroke0180,A1_repeat alone,S,71,975,555,0.09281045751633987,7.232,7.8,under 5 ml
+sub-stroke0180,A1_multiwin alone,S,126,975,555,0.16470588235294117,6.792,7.8,under 5 ml
+sub-stroke0180,A1_histeq alone,S,110,975,555,0.1437908496732026,6.92,7.8,under 5 ml
+sub-stroke0180,A1_L alone,S,39,975,555,0.050980392156862744,7.488,7.8,under 5 ml
+sub-stroke0180,A1_pnorm_v2 alone,S,270,975,555,0.35294117647058826,5.64,7.8,under 5 ml
+sub-stroke0180,A1_pnormct alone,S,152,975,555,0.19869281045751633,6.5840000000000005,7.8,under 5 ml
+sub-stroke0180,A1_bigspec alone,S,57,975,555,0.07450980392156863,7.344,7.8,under 5 ml
+sub-stroke0180,tree alone,S,38,975,555,0.04967320261437908,7.496,7.8,under 5 ml
+sub-stroke0180,"mean(tree, A1)",S,38,975,555,0.04967320261437908,7.496,7.8,under 5 ml
+sub-stroke0180,ensemble A1 + A1_repeat,S,66,975,555,0.08627450980392157,7.272,7.8,under 5 ml
+sub-stroke0180,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,110,975,555,0.1437908496732026,6.92,7.8,under 5 ml
+sub-stroke0180,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,81,975,555,0.10588235294117647,7.152,7.8,under 5 ml
+sub-stroke0180,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,80,975,555,0.10457516339869281,7.16,7.8,under 5 ml
+sub-stroke0180,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,188,975,555,0.2457516339869281,6.296,7.8,under 5 ml
+sub-stroke0180,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,185,975,555,0.24183006535947713,6.32,7.8,under 5 ml
+sub-stroke0180,ensemble 6 current-pipeline nnU-Nets + tree,S,88,975,555,0.11503267973856209,7.096,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + A1_multiwin,S,115,975,555,0.1503267973856209,6.88,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + A1_histeq,S,91,975,555,0.11895424836601307,7.072,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + A1_L,S,72,975,555,0.09411764705882353,7.224,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + A1_pnorm_v2,S,262,975,555,0.34248366013071896,5.704,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + A1_pnormct,S,153,975,555,0.2,6.5760000000000005,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + A1_bigspec,S,60,975,555,0.0784313725490196,7.32,7.8,under 5 ml
+sub-stroke0180,A1 + A1_repeat + tree,S,57,975,555,0.07450980392156863,7.344,7.8,under 5 ml
+sub-stroke0180,6 current-pipeline nnU-Nets except A1,S,80,975,555,0.10457516339869281,7.16,7.8,under 5 ml
+sub-stroke0180,6 current-pipeline nnU-Nets except A1_repeat,S,75,975,555,0.09803921568627451,7.2,7.8,under 5 ml
+sub-stroke0180,6 current-pipeline nnU-Nets except A1_multiwin,S,70,975,555,0.0915032679738562,7.24,7.8,under 5 ml
+sub-stroke0180,6 current-pipeline nnU-Nets except A1_histeq,S,84,975,555,0.10980392156862745,7.128,7.8,under 5 ml
+sub-stroke0180,6 current-pipeline nnU-Nets except A1_L,S,104,975,555,0.13594771241830064,6.968,7.8,under 5 ml
+sub-stroke0184,A1 alone,S,58,1030,417,0.0801658604008293,7.776,8.24,under 5 ml
+sub-stroke0184,A1_repeat alone,S,59,1030,417,0.08154803040774015,7.768,8.24,under 5 ml
+sub-stroke0184,A1_multiwin alone,S,70,1030,417,0.0967519004837595,7.68,8.24,under 5 ml
+sub-stroke0184,A1_histeq alone,S,20,1030,417,0.027643400138217002,8.08,8.24,under 5 ml
+sub-stroke0184,A1_L alone,S,69,1030,417,0.09536973047684866,7.688,8.24,under 5 ml
+sub-stroke0184,A1_pnorm_v2 alone,S,0,1030,417,0.0,8.24,8.24,under 5 ml
+sub-stroke0184,A1_pnormct alone,S,0,1030,417,0.0,8.24,8.24,under 5 ml
+sub-stroke0184,A1_bigspec alone,S,48,1030,417,0.0663441603317208,7.856,8.24,under 5 ml
+sub-stroke0184,tree alone,S,0,1030,417,0.0,8.24,8.24,under 5 ml
+sub-stroke0184,"mean(tree, A1)",S,27,1030,417,0.03731859018659295,8.024000000000001,8.24,under 5 ml
+sub-stroke0184,ensemble A1 + A1_repeat,S,57,1030,417,0.07878369039391846,7.784,8.24,under 5 ml
+sub-stroke0184,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,56,1030,417,0.07740152038700761,7.792,8.24,under 5 ml
+sub-stroke0184,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,58,1030,417,0.0801658604008293,7.776,8.24,under 5 ml
+sub-stroke0184,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,58,1030,417,0.0801658604008293,7.776,8.24,under 5 ml
+sub-stroke0184,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,54,1030,417,0.0746371803731859,7.808,8.24,under 5 ml
+sub-stroke0184,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,53,1030,417,0.07325501036627505,7.816,8.24,under 5 ml
+sub-stroke0184,ensemble 6 current-pipeline nnU-Nets + tree,S,52,1030,417,0.0718728403593642,7.824,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + A1_multiwin,S,63,1030,417,0.08707671043538355,7.736,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + A1_histeq,S,52,1030,417,0.0718728403593642,7.824,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + A1_L,S,70,1030,417,0.0967519004837595,7.68,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + A1_pnorm_v2,S,57,1030,417,0.07878369039391846,7.784,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + A1_pnormct,S,54,1030,417,0.0746371803731859,7.808,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + A1_bigspec,S,57,1030,417,0.07878369039391846,7.784,8.24,under 5 ml
+sub-stroke0184,A1 + A1_repeat + tree,S,40,1030,417,0.055286800276434005,7.92,8.24,under 5 ml
+sub-stroke0184,6 current-pipeline nnU-Nets except A1,S,59,1030,417,0.08154803040774015,7.768,8.24,under 5 ml
+sub-stroke0184,6 current-pipeline nnU-Nets except A1_repeat,S,60,1030,417,0.082930200414651,7.76,8.24,under 5 ml
+sub-stroke0184,6 current-pipeline nnU-Nets except A1_multiwin,S,55,1030,417,0.07601935038009675,7.8,8.24,under 5 ml
+sub-stroke0184,6 current-pipeline nnU-Nets except A1_histeq,S,68,1030,417,0.09398756046993781,7.696,8.24,under 5 ml
+sub-stroke0184,6 current-pipeline nnU-Nets except A1_L,S,56,1030,417,0.07740152038700761,7.792,8.24,under 5 ml
+sub-stroke0185,A1 alone,S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,A1_repeat alone,S,6,881,1123,0.005988023952095809,7.0,7.048,5 to 50 ml
+sub-stroke0185,A1_multiwin alone,S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,A1_histeq alone,S,331,881,1123,0.33033932135728544,4.4,7.048,5 to 50 ml
+sub-stroke0185,A1_L alone,S,45,881,1123,0.04491017964071856,6.688,7.048,5 to 50 ml
+sub-stroke0185,A1_pnorm_v2 alone,S,28,881,1123,0.027944111776447105,6.824,7.048,5 to 50 ml
+sub-stroke0185,A1_pnormct alone,S,18,881,1123,0.017964071856287425,6.904,7.048,5 to 50 ml
+sub-stroke0185,A1_bigspec alone,S,460,881,1123,0.4590818363273453,3.368,7.048,5 to 50 ml
+sub-stroke0185,tree alone,S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,"mean(tree, A1)",S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,ensemble A1 + A1_repeat,S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,7,881,1123,0.006986027944111776,6.992,7.048,5 to 50 ml
+sub-stroke0185,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,30,881,1123,0.029940119760479042,6.808,7.048,5 to 50 ml
+sub-stroke0185,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,372,881,1123,0.3712574850299401,4.072,7.048,5 to 50 ml
+sub-stroke0185,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,30,881,1123,0.029940119760479042,6.808,7.048,5 to 50 ml
+sub-stroke0185,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,318,881,1123,0.31736526946107785,4.5040000000000004,7.048,5 to 50 ml
+sub-stroke0185,ensemble 6 current-pipeline nnU-Nets + tree,S,24,881,1123,0.023952095808383235,6.856,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + A1_multiwin,S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + A1_histeq,S,9,881,1123,0.008982035928143712,6.976,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + A1_L,S,29,881,1123,0.028942115768463075,6.816,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + A1_pnorm_v2,S,23,881,1123,0.022954091816367265,6.864,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + A1_pnormct,S,3,881,1123,0.0029940119760479044,7.024,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + A1_bigspec,S,378,881,1123,0.3772455089820359,4.024,7.048,5 to 50 ml
+sub-stroke0185,A1 + A1_repeat + tree,S,0,881,1123,0.0,7.048,7.048,5 to 50 ml
+sub-stroke0185,6 current-pipeline nnU-Nets except A1,S,421,881,1123,0.42015968063872255,3.68,7.048,5 to 50 ml
+sub-stroke0185,6 current-pipeline nnU-Nets except A1_repeat,S,373,881,1123,0.3722554890219561,4.064,7.048,5 to 50 ml
+sub-stroke0185,6 current-pipeline nnU-Nets except A1_multiwin,S,373,881,1123,0.3722554890219561,4.064,7.048,5 to 50 ml
+sub-stroke0185,6 current-pipeline nnU-Nets except A1_histeq,S,368,881,1123,0.36726546906187624,4.104,7.048,5 to 50 ml
+sub-stroke0185,6 current-pipeline nnU-Nets except A1_L,S,380,881,1123,0.37924151696606784,4.008,7.048,5 to 50 ml
+sub-stroke0186,A1 alone,S,564,1750,1073,0.3995749202975558,9.488,14.0,5 to 50 ml
+sub-stroke0186,A1_repeat alone,S,588,1750,1073,0.4165781083953241,9.296,14.0,5 to 50 ml
+sub-stroke0186,A1_multiwin alone,S,577,1750,1073,0.4087849805171803,9.384,14.0,5 to 50 ml
+sub-stroke0186,A1_histeq alone,S,630,1750,1073,0.4463336875664187,8.96,14.0,5 to 50 ml
+sub-stroke0186,A1_L alone,S,609,1750,1073,0.4314558979808714,9.128,14.0,5 to 50 ml
+sub-stroke0186,A1_pnorm_v2 alone,S,552,1750,1073,0.39107332624867164,9.584,14.0,5 to 50 ml
+sub-stroke0186,A1_pnormct alone,S,505,1750,1073,0.3577754162238753,9.96,14.0,5 to 50 ml
+sub-stroke0186,A1_bigspec alone,S,616,1750,1073,0.43641516117605383,9.072000000000001,14.0,5 to 50 ml
+sub-stroke0186,tree alone,S,494,1750,1073,0.3499822883457315,10.048,14.0,5 to 50 ml
+sub-stroke0186,"mean(tree, A1)",S,580,1750,1073,0.41091037902940136,9.36,14.0,5 to 50 ml
+sub-stroke0186,ensemble A1 + A1_repeat,S,578,1750,1073,0.40949344668792065,9.376,14.0,5 to 50 ml
+sub-stroke0186,"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",S,598,1750,1073,0.42366277010272757,9.216000000000001,14.0,5 to 50 ml
+sub-stroke0186,"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",S,600,1750,1073,0.4250797024442083,9.200000000000001,14.0,5 to 50 ml
+sub-stroke0186,ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),S,605,1750,1073,0.42862203329791004,9.16,14.0,5 to 50 ml
+sub-stroke0186,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",S,577,1750,1073,0.4087849805171803,9.384,14.0,5 to 50 ml
+sub-stroke0186,ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),S,588,1750,1073,0.4165781083953241,9.296,14.0,5 to 50 ml
+sub-stroke0186,ensemble 6 current-pipeline nnU-Nets + tree,S,608,1750,1073,0.4307474318101311,9.136000000000001,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + A1_multiwin,S,581,1750,1073,0.4116188452001417,9.352,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + A1_histeq,S,599,1750,1073,0.42437123627346796,9.208,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + A1_L,S,585,1750,1073,0.41445270988310307,9.32,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + A1_pnorm_v2,S,571,1750,1073,0.40453418349273823,9.432,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + A1_pnormct,S,552,1750,1073,0.39107332624867164,9.584,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + A1_bigspec,S,593,1750,1073,0.42012043924902587,9.256,14.0,5 to 50 ml
+sub-stroke0186,A1 + A1_repeat + tree,S,581,1750,1073,0.4116188452001417,9.352,14.0,5 to 50 ml
+sub-stroke0186,6 current-pipeline nnU-Nets except A1,S,620,1750,1073,0.4392490258590152,9.040000000000001,14.0,5 to 50 ml
+sub-stroke0186,6 current-pipeline nnU-Nets except A1_repeat,S,617,1750,1073,0.43712362734679416,9.064,14.0,5 to 50 ml
+sub-stroke0186,6 current-pipeline nnU-Nets except A1_multiwin,S,606,1750,1073,0.4293304994686504,9.152000000000001,14.0,5 to 50 ml
+sub-stroke0186,6 current-pipeline nnU-Nets except A1_histeq,S,598,1750,1073,0.42366277010272757,9.216000000000001,14.0,5 to 50 ml
+sub-stroke0186,6 current-pipeline nnU-Nets except A1_L,S,608,1750,1073,0.4307474318101311,9.136000000000001,14.0,5 to 50 ml

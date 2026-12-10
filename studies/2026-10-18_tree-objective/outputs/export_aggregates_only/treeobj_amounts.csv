@@ -1,0 +1,6 @@
+arm,"median signed volume error, under 5 ml (ml)","median signed volume error, 5 to 50 ml (ml)","median signed volume error, 50 ml or more (ml)",Spearman with true volume,median S' / S
+S8,17.1,5.6,-38.9,0.442,1.0
+T0,17.1,5.6,-38.9,0.442,1.0
+T0p,16.8,5.5,-40.3,0.44,0.999
+T1,16.9,5.2,-38.4,0.435,0.997
+T1s (not calibrated),19.4,7.5,-47.9,0.426,1.046

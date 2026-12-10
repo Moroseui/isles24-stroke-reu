@@ -1,0 +1,30 @@
+Licences for material other than code
+
+1. Material adapted from the ISLES'24 dataset (for example processed maps, or
+   per-case tables built from the data) is licensed under the Creative Commons
+   Attribution-NonCommercial-ShareAlike 4.0 International License
+   (CC BY-NC-SA 4.0), as the dataset's licence requires. Credit, citations and
+   a note of what was changed are in data/NOTICE.md.
+
+2. The report text and the project's own figures are licensed under
+   CC BY-NC-SA 4.0 by the author's choice. Any figure or item that
+   comes from a third party says so in its caption, with its source and terms.
+
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode
+Summary: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+These licences cover copyright and database rights only. They give no rights
+concerning the patients whose scans make up the dataset.
+
+Which licence covers what
+
+- MIT (LICENSE): source code. That is the .py files, tools/, research-system/code/,
+  and the code cells of the notebooks.
+- CC BY-NC-SA 4.0, as the dataset requires (item 1 above): anything computed from
+  ISLES'24. That is the saved run outputs under studies/*/outputs/, the tables
+  under data/tables/, the printed outputs and pictures inside the notebooks, and
+  figures drawn from the data.
+- CC BY-NC-SA 4.0 by the author's choice (item 2 above): the report, the project's
+  own figures, and the other written pages (READMEs, FIND.md, docs/, the idea
+  records in research-system/).
+- Third-party material keeps its own terms, which its page or caption gives.

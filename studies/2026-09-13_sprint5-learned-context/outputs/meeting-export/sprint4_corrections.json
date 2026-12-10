@@ -1,0 +1,8 @@
+{
+  "sprint4_S2A_weighted": "NOT_RUN_GATE_CLOSED (gate computed from proxy draws; superseded by this replay)",
+  "true_volume_diagnostic_wording": "answer-informed prefix results bound a given score ordering only; they are not a ceiling for the feature set or for other models",
+  "sprint4_S3_association_zero_baseline": {
+    "n": 22,
+    "zero_prediction_median_abs_vol_err_ml": 13.024000000000001
+  }
+}

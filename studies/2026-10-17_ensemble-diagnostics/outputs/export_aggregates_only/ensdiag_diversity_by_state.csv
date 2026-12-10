@@ -1,0 +1,13 @@
+ensemble,voxels,perfusion state,n_voxels,ensemble error (per 1000 voxels),average member error,best member error,best member,spread (= average member error - ensemble error),spread as share of average member error
+A1 + A1_repeat,non-infarct,core-like,367518,30.836,32.529,31.151,A1,1.693,0.052
+A1 + A1_repeat,non-infarct,neither rule,4795493,0.877,1.028,1.002,A1_repeat,0.151,0.147
+A1 + A1_repeat,non-infarct,penumbra-like,554448,20.807,24.062,23.666,A1,3.255,0.135
+A1 + A1_repeat,true infarct,core-like,32022,260.958,270.738,266.559,A1,9.78,0.036
+A1 + A1_repeat,true infarct,neither rule,57962,856.402,863.609,861.598,A1_repeat,7.207,0.008
+A1 + A1_repeat,true infarct,penumbra-like,45959,658.165,670.046,661.923,A1_repeat,11.881,0.018
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,core-like,367518,28.475,32.411,30.527,A1_L,3.936,0.121
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,neither rule,4795493,0.658,0.984,0.795,A1_pnormct,0.326,0.331
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",non-infarct,penumbra-like,554448,15.325,22.097,18.623,A1_pnormct,6.773,0.306
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,core-like,32022,246.108,276.136,262.593,A1_multiwin,30.028,0.109
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,neither rule,57962,809.701,835.17,810.4,A1_pnormct,25.468,0.03
+"all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",true infarct,penumbra-like,45959,583.711,630.055,594.494,A1_multiwin,46.344,0.074

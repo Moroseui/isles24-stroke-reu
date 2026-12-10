@@ -1,0 +1,8 @@
+{
+  "m1_cutoff_retuned": 0.18,
+  "m1_dev_dice_all_at_cutoff": 0.17494827822055667,
+  "m2_offset_retuned_mm": 12,
+  "m2_dev_dice_all_at_offset": 0.1877884611313203,
+  "m2_offset_volume_tuned_mm": 1,
+  "m2_dev_median_abs_vol_err_at_offset": 7.711999999999998
+}

@@ -1,0 +1,209 @@
+{
+ "notebook_version": "distrepair-r1",
+ "run_hash": "fd8732c9f3ba",
+ "run_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c",
+ "all_checks_passed": true,
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: every patient held out exactly once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: run fingerprints present": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: Sprint 12 run reference lists all five folds": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: each nnU-Net fold bundle belongs to the run and holds exactly that fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "nnU-Net: known image reader (sets the probability axis order)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: a completed growth-front r2 run is available for the reproduction check": {
+   "passed": 1,
+   "failed": 0
+  },
+  "startup: every required saved file exists": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: result files found": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: every table row matches the run's saved identity": {
+   "passed": 1,
+   "failed": 0
+  },
+  "tables: one row per development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "folds: each patient's table fold matches the saved partition": {
+   "passed": 1,
+   "failed": 0
+  },
+  "Sprint 14: one saved primary row per patient for each reproduced ranking": {
+   "passed": 3,
+   "failed": 0
+  },
+  "growth r2: one saved row per patient for the average ranking at this amount": {
+   "passed": 2,
+   "failed": 0
+  },
+  "XGBoost: the pinned version is loaded (restart the runtime if an older one was already imported)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "distance: a single annotated point gives the exact Euclidean distance (0, 10 and 10 mm)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "distance: world coordinates honour a flipped, anisotropic native affine": {
+   "passed": 1,
+   "failed": 0
+  },
+  "distance: the nearest of several annotated points is used": {
+   "passed": 1,
+   "failed": 0
+  },
+  "distance: an empty annotation gives the constant 150 mm": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: a train folder with derivatives was found (never a LOCKED folder)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "distance: every development patient has exactly one occlusion annotation file (missing or duplicated files are flagged, never turned into 150 mm)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, Sprint 8 feature configuration hash, patient and feature list": {
+   "passed": 198,
+   "failed": 0
+  },
+  "distance: the written side file reads back with its binding and content hash": {
+   "passed": 99,
+   "failed": 0
+  },
+  "distance: finite, non-negative, one value per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "distance: every non-empty annotation gives a spatially varying column; every empty one the constant 150 mm": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: one finite feature row per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: one training label and one healthy-side flag per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: isotropic 2 mm grid": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: true infarct volume matches the saved tree table": {
+   "passed": 99,
+   "failed": 0
+  },
+  "distance: the side file is bound to this cache's tissue mask and row count": {
+   "passed": 99,
+   "failed": 0
+  },
+  "folds: training and held-out patients are disjoint and cover the cohort": {
+   "passed": 5,
+   "failed": 0
+  },
+  "samples: each training patient contributes min(60,000, its tissue voxels) rows": {
+   "passed": 5,
+   "failed": 0
+  },
+  "arms: the two training tables differ only in the distance column": {
+   "passed": 5,
+   "failed": 0
+  },
+  "XGBoost: each arm ran with the log-loss objective": {
+   "passed": 10,
+   "failed": 0
+  },
+  "scores: both arms have held-out scores for every patient, from its own fold": {
+   "passed": 1,
+   "failed": 0
+  },
+  "identity: tree scores belong to the Sprint 8 run and hold exactly the fold's patients": {
+   "passed": 5,
+   "failed": 0
+  },
+  "scores: one finite tree score per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: reused nnU-Net probabilities have the target grid, are finite and lie in [0, 1]": {
+   "passed": 99,
+   "failed": 0
+  },
+  "smoothing: the unclipped operator with the saved width rebuilds Sprint 8's saved smoothed scores (within 1e-6)": {
+   "passed": 99,
+   "failed": 0
+  },
+  "masks: identity, fold and grid match": {
+   "passed": 99,
+   "failed": 0
+  },
+  "tree: the saved mask reproduces the saved Dice and volume": {
+   "passed": 99,
+   "failed": 0
+  },
+  "scores: every tree's held-out scores are finite probabilities, one per tissue voxel": {
+   "passed": 297,
+   "failed": 0
+  },
+  "reproduction: mean(Sprint 8 tree, A1) equals Sprint 14 (tree's amount) and growth r2 (S and true amounts)": {
+   "passed": 297,
+   "failed": 0
+  },
+  "amount: the saved tree's own amount equals the historical S": {
+   "passed": 99,
+   "failed": 0
+  },
+  "tables: one row per patient for every recipe": {
+   "passed": 14,
+   "failed": 0
+  },
+  "privacy: no patient ID in any shareable file (including the validation summary)": {
+   "passed": 1,
+   "failed": 0
+  }
+ },
+ "note": "every check stops the notebook on its first failure, so a saved summary means every listed check passed",
+ "t0_role": "T0 reproduces the saved Sprint 8 tree exactly (max |diff| <= 1e-5 for every patient)",
+ "a1_probability_cache": {
+  "reused (Sprint 13a cache)": 99,
+  "reused (Sprint 14 cache)": 0,
+  "rebuilt from source": 0
+ },
+ "warnings_by_category": {},
+ "n_trees": 400
+}

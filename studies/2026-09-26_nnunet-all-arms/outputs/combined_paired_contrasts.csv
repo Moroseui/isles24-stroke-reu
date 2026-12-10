@@ -1,0 +1,8 @@
+comparison,role,patients,Dice,better / worse / tied,lesion F1,"median per-patient change in abs. volume error, ml"
+N_ct_maps_cta − N_ct_maps (angiogram effect),PRIMARY: Dice (angiogram),99,0.005 (-0.007 to 0.016),40 / 36 / 23,0.004 (-0.012 to 0.022),-0.1 (-0.2 to 0.1)
+N_ct_maps_cta_pnorm − N_ct_maps_cta (per-patient normalization effect),PRIMARY: Dice (per-patient normalization),99,0.003 (-0.015 to 0.020),38 / 35 / 26,0.007 (-0.006 to 0.021),0.1 (-0.1 to 0.5)
+"N_ct_maps_cta_pnorm − reference tree (Sprint 8, seed 1)",exploratory,99,-0.006 (-0.031 to 0.020),39 / 54 / 6,-0.020 (-0.060 to 0.018),-4.6 (-7.6 to 2.9)
+"N_ct_maps_cta − reference tree (Sprint 8, seed 1)",exploratory,99,-0.008 (-0.032 to 0.014),39 / 53 / 7,-0.028 (-0.058 to 0.002),-5.2 (-7.2 to 1.9)
+"N_ct_maps_cta − image-only U-Net (Sprint 9, seed 1)",exploratory,99,0.006 (-0.026 to 0.037),36 / 49 / 14,-0.007 (-0.031 to 0.016),-9.1 (-15.3 to -3.5)
+"N_ct_maps − reference tree (Sprint 8, seed 1)",exploratory,99,-0.013 (-0.037 to 0.010),38 / 54 / 7,-0.031 (-0.068 to 0.006),-5.0 (-7.6 to 0.7)
+N_mri_ceiling − N_ct_maps_cta (benchmark gap),exploratory,99,0.560 (0.512 to 0.607),99 / 0 / 0,0.569 (0.522 to 0.613),-6.0 (-8.7 to -3.6)

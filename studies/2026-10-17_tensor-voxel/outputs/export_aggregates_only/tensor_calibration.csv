@@ -1,0 +1,12 @@
+model,mean Brier (patient average),mean log loss,mean Brier on infarct voxels,"Spearman, summed probability vs true volume in region",median summed probability ml,median true ml in region
+B0@100%,0.02476,0.1089,0.826,0.244,31.0,11.8
+B1@100%,0.0242,0.103,0.782,0.316,29.6,11.8
+B1@25%,0.0278,0.1213,0.753,0.277,32.1,11.8
+B1@50%,0.0256,0.1093,0.769,0.317,29.6,11.8
+Sprint 14 average (unsmoothed),0.01957,0.0847,0.746,0.526,14.6,11.8
+T1@100%,0.02396,0.1016,0.787,0.307,28.4,11.8
+T1@25%,0.02534,0.1105,0.772,0.271,25.6,11.8
+T1@50%,0.0248,0.1054,0.779,0.32,27.6,11.8
+T2@100%,0.02369,0.103,0.792,0.325,21.7,11.8
+nnU-Net (saved),0.02139,0.1528,0.784,0.599,3.5,11.8
+tree raw scores (saved),0.02215,0.0922,0.755,0.441,25.5,11.8

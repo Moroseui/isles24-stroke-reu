@@ -1,0 +1,55 @@
+{
+ "notebook_version": "spec6-r1c",
+ "plan": "specialist_ensemble_plan_r3 (approved by Astra with bounded edits), sections 6 and 7",
+ "pool": "40 development patients of folds 0-1 (split 101, seed 1); A1 (Sprint 12), A1_repeat and A1_bigspec (13B screen); every prediction out of fold; the 25 final-evaluation and 24 reserve (LOCKED) patients are never read",
+ "models": {
+  "A1_repeat": {
+   "fingerprint": "07714c1bc3",
+   "plans_digest": "1595f2163a48",
+   "batch_dice": false
+  },
+  "A1_bigspec": {
+   "fingerprint": "41905a1ad3",
+   "plans_digest": "6f2b8c021a85",
+   "batch_dice": true
+  }
+ },
+ "reference": "every model, including A1_bigspec (trained with components under 1 ml set to ignore), is scored against the same untouched reference: the scoring cache's full lesion mask on the 2 mm grid",
+ "recipes": {
+  "E_plain = mean(A1, A1_repeat)": [
+   "A1",
+   "A1_repeat"
+  ],
+  "E_spec = mean(A1, A1_bigspec)": [
+   "A1",
+   "A1_bigspec"
+  ],
+  "E_3 = mean(A1, A1_repeat, A1_bigspec)": [
+   "A1",
+   "A1_repeat",
+   "A1_bigspec"
+  ],
+  "Router (25 ml; primary)": "E_spec if S >= 25 ml, else E_plain",
+  "Router at 10 ml (exploratory)": "as above at 10 ml",
+  "Soft router (exploratory)": "(1 - w) E_plain + w E_spec, w = clip((S - 10) / 30, 0, 1)",
+  "Oracle router (true volume >= 25 ml; diagnostic)": "E_spec if the TRUE volume >= 25 ml (diagnostic)"
+ },
+ "placement": "member probabilities averaged (probability fusion), smoothed once inside the tissue region with the tree's fold width, ranked (score descending, voxel index ascending), top-k; the tree alone keeps its saved smoothed scores",
+ "amounts": "primary S = round of the whole-grid sum of 0.5 tree + 0.5 A1, for every recipe; secondary = each recipe's own E (section 3 kept S); a router's secondary is its chosen branch's; the soft router's blends the two before rounding",
+ "endpoint": "pooled Dice = 2 sum TP / (sum predicted + sum true); chosen after earlier results; per-patient mean Dice is the guardrail; size-group rows and a paired pooled Dice for 50 ml or more on every row",
+ "reading rule": {
+  "min_pooled_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "guardrail_mean_dice": -0.01
+ },
+ "section 7 rule": "A if Router - E_plain is PROMISING at S; A' if not A but E_spec - E_plain is; if both, A only if Router - E_spec > 0; else B with the ensemble-diagnostics r2 case-B candidate; else C or C' (Partho's choice)",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "pooled": "paired patient resamples, ratio recomputed in every resample; the 50 ml or more interval resamples those patients (seed + 1)"
+ },
+ "limits": "6 patients of 50 ml or more; these patients informed earlier choices; intervals are conditional on the trained models and the selection; the 25 final-evaluation patients remain the only independent test",
+ "reproduced": "Sprint 14 (A1 at the tree's amount; mean(tree, A1) at the tree's amount), growth r2 (mean(tree, A1) at S and the true amount) and ensemble diagnostics r2 (A1, A1_repeat and E_plain at S and E: identical true positives and amounts)",
+ "threshold sweep": "DESCRIPTIVE ONLY: thresholds [0.5, 0.45, 0.4, 0.35, 0.3, 0.25, 0.2, 0.15, 0.1, 0.05] on each recipe's smoothed map (the same map that is ranked; a router uses its chosen branch's map); a voxel is marked if its score >= t; nothing is chosen, read or carried forward; the 0.5 row is therefore NOT the nnU-Net's own raw/native 0.5 segmentation",
+ "ensemble diagnostics run": "20261017-235052"
+}

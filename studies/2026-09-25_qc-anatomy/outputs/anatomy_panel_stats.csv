@@ -1,0 +1,7 @@
+case,role,candidate_vessel_ml,share_of_candidates_within_3mm_of_bone_guard,median_subtraction_in_region_HU,negative_rim_share
+sub-stroke0028,flagged,7.504,0.457,16.0,0.135
+sub-stroke0094,flagged,6.087,0.328,16.0,0.041
+sub-stroke0142,flagged,16.193,0.66,14.0,0.094
+sub-stroke0006,control,5.402,0.455,16.0,0.214
+sub-stroke0166,control,15.404,0.632,21.0,0.087
+sub-stroke0037,control,33.703,0.481,20.0,0.058

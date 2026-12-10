@@ -1,0 +1,26 @@
+variable,key,time,missing_total,missing_centre_1,missing_centre_2,missing_centre_not recorded,fisher_p_missing_vs_centre,fisher_centres,good_share_missing,good_share_observed,good_centre_1,good_centre_2,good_centre_not recorded
+NIHSS at admission,nihss,admission,1,1/57,0/27,0/1,1.0,"['1', '2']",1.0,0.6071428571428571,"missing 1/1, observed 28/56","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+Age,age,admission,0,0/57,0/27,0/1,,,,,,,
+mRS before stroke,mrs_pre,admission,32,5/57,27/27,0/1,2.681329106795216e-17,"['1', '2']",0.75,0.5283018867924528,"missing 1/5, observed 28/52","missing 23/27, observed 0/0","missing 0/0, observed 0/1"
+Glucose (mg/dl),glucose,admission,9,4/57,5/27,0/1,0.13879460416534928,"['1', '2']",0.7777777777777778,0.5921052631578947,"missing 2/4, observed 27/53","missing 5/5, observed 18/22","missing 0/0, observed 0/1"
+Hypertension,htn,admission,0,0/57,0/27,0/1,,,,,,,
+Diabetes,dm,admission,1,1/57,0/27,0/1,1.0,"['1', '2']",0.0,0.6190476190476191,"missing 0/1, observed 29/56","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+High lipids,hld,admission,1,1/57,0/27,0/1,1.0,"['1', '2']",0.0,0.6190476190476191,"missing 0/1, observed 29/56","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+Anticoagulant,anticoag,admission,2,2/57,0/27,0/1,1.0,"['1', '2']",0.5,0.6144578313253012,"missing 1/2, observed 28/55","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+Lipid-lowering drug,lipid_drugs,admission,4,4/57,0/27,0/1,0.30022529140954063,"['1', '2']",0.25,0.6296296296296297,"missing 1/4, observed 28/53","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+Antiplatelet drug,antiplatelet,admission,3,3/57,0/27,0/1,0.5477519835439317,"['1', '2']",0.3333333333333333,0.6219512195121951,"missing 1/3, observed 28/54","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+CRP,crp,admission,33,6/57,27/27,0/1,1.4747310087373686e-16,"['1', '2']",0.7272727272727273,0.5384615384615384,"missing 1/6, observed 28/51","missing 23/27, observed 0/0","missing 0/0, observed 0/1"
+Leucocytes,leucocytes,admission,32,5/57,27/27,0/1,2.681329106795216e-17,"['1', '2']",0.75,0.5283018867924528,"missing 1/5, observed 28/52","missing 23/27, observed 0/0","missing 0/0, observed 0/1"
+INR,inr,admission,33,6/57,27/27,0/1,1.4747310087373686e-16,"['1', '2']",0.7272727272727273,0.5384615384615384,"missing 1/6, observed 28/51","missing 23/27, observed 0/0","missing 0/0, observed 0/1"
+Wake-up stroke,wake_up,admission,1,1/57,0/27,0/1,1.0,"['1', '2']",0.0,0.6190476190476191,"missing 0/1, observed 29/56","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+log onset-to-door,log_onset_to_door,admission,85,57/57,27/27,1/1,,,,,,,
+Atrial fibrillation,af,admission (may be identified after admission),1,1/57,0/27,0/1,1.0,"['1', '2']",1.0,0.6071428571428571,"missing 1/1, observed 28/56","missing 0/0, observed 23/27","missing 0/0, observed 0/1"
+log predicted volume (tree),log_pred_vol_tree,admission (exploratory imaging),0,0/57,0/27,0/1,,,,,,,
+log predicted volume (nnU-Net),log_pred_vol_nn,admission (exploratory imaging),0,0/57,0/27,0/1,,,,,,,
+Occlusion marked,occlusion_present,admission (exploratory imaging),0,0/57,0/27,0/1,,,,,,,
+Predicted infarct mostly left,pred_left,admission (exploratory imaging),0,0/57,0/27,0/1,,,,,,,
+NIHSS at 24 h,nihss_24h,24 hours,37,9/57,27/27,1/1,1.2535213574267633e-14,"['1', '2']",0.7027027027027027,0.5416666666666666,"missing 3/9, observed 26/48","missing 23/27, observed 0/0","missing 0/1, observed 0/0"
+mRS at discharge,mrs_discharge,discharge,30,3/57,27/27,0/1,5.40590545724842e-19,"['1', '2']",0.8,0.509090909090909,"missing 1/3, observed 28/54","missing 23/27, observed 0/0","missing 0/0, observed 0/1"
+NIHSS at discharge,nihss_discharge,discharge,32,5/57,27/27,0/1,2.681329106795216e-17,"['1', '2']",0.71875,0.5471698113207547,"missing 0/5, observed 29/52","missing 23/27, observed 0/0","missing 0/0, observed 0/1"
+log TRUE infarct volume,log_true_vol,true-infarct reference,0,0/57,0/27,0/1,,,,,,,
+TRUE infarct mostly left,true_left,true-infarct reference,0,0/57,0/27,0/1,,,,,,,

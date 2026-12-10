@@ -1,0 +1,248 @@
+[05:30:21 +  0.0m] start | profile full | config 415f1f08956c | feature config 6e63b7e4349d | deadline enforcement: False
+[05:30:38 +  0.3m] versions: {'python': '3.13.15', 'numpy': '2.1.3', 'pandas': '2.2.3', 'nibabel': '5.4.2', 'xgboost': '3.4.1', 'sklearn': '1.6.1', 'scipy': '1.16.3', 'repo_commit': 'c17281a11dd2ed15e59cc38bbb526fb6c466b145'}
+[05:30:38 +  0.3m] local disk free: 202 GB
+[05:30:38 +  0.3m] frozen manifests: {'census': 100, 'reserved': 49} | 2981 archive members
+[05:30:39 +  0.3m] XGBoost 3.4.1 preflight fit OK on cuda (0.6s)
+[05:30:39 +  0.3m] Drive cache write/validate/read round-trip OK
+[05:30:39 +  0.3m] ===== COHORT: 69 development / 30 pseudo-test census cases, 5 folds, seed 20260908 =====
+[05:30:39 +  0.3m] split identical to the baseline sprint notebook
+[05:30:40 +  0.3m] stage complete: preflight
+[05:30:40 +  0.3m] cases needing feature cache: 99 | needing phenotype copy: 99 | archive needed: True
+[05:30:40 +  0.3m] Zenodo download attempt 1/2 (aria2c 16-way, resumable, no timeout)
+[05:55:25 + 25.1m] verifying md5 (~5-10 min)...
+[05:59:19 + 29.0m] stage complete: acquisition
+[05:59:19 + 29.0m] selective 7z extraction in background (solid archive; count printed every minute)
+[06:00:19 + 30.0m]   extracting... 7/990 files (1 min)
+[06:01:19 + 31.0m]   extracting... 12/990 files (2 min)
+[06:02:19 + 32.0m]   extracting... 19/990 files (3 min)
+[06:03:19 + 33.0m]   extracting... 23/990 files (4 min)
+[06:04:19 + 34.0m]   extracting... 33/990 files (5 min)
+[06:05:19 + 35.0m]   extracting... 35/990 files (6 min)
+[06:06:19 + 36.0m]   extracting... 40/990 files (7 min)
+[06:07:19 + 37.0m]   extracting... 54/990 files (8 min)
+[06:08:19 + 38.0m]   extracting... 61/990 files (9 min)
+[06:09:19 + 39.0m]   extracting... 63/990 files (10 min)
+[06:10:19 + 40.0m]   extracting... 70/990 files (11 min)
+[06:11:19 + 41.0m]   extracting... 75/990 files (12 min)
+[06:12:19 + 42.0m]   extracting... 89/990 files (13 min)
+[06:13:19 + 43.0m]   extracting... 98/990 files (14 min)
+[06:14:19 + 44.0m]   extracting... 103/990 files (15 min)
+[06:15:19 + 45.0m]   extracting... 117/990 files (16 min)
+[06:16:19 + 46.0m]   extracting... 131/990 files (17 min)
+[06:17:19 + 47.0m]   extracting... 140/990 files (18 min)
+[06:18:19 + 48.0m]   extracting... 152/990 files (19 min)
+[06:19:19 + 49.0m]   extracting... 161/990 files (20 min)
+[06:20:19 + 50.0m]   extracting... 166/990 files (21 min)
+[06:21:19 + 51.0m]   extracting... 175/990 files (22 min)
+[06:22:19 + 52.0m]   extracting... 180/990 files (23 min)
+[06:23:19 + 53.0m]   extracting... 188/990 files (24 min)
+[06:24:19 + 54.0m]   extracting... 196/990 files (25 min)
+[06:25:19 + 55.0m]   extracting... 208/990 files (26 min)
+[06:26:19 + 56.0m]   extracting... 215/990 files (27 min)
+[06:27:19 + 57.0m]   extracting... 222/990 files (28 min)
+[06:28:19 + 58.0m]   extracting... 236/990 files (29 min)
+[06:29:19 + 59.0m]   extracting... 243/990 files (30 min)
+[06:30:19 + 60.0m]   extracting... 257/990 files (31 min)
+[06:31:19 + 61.0m]   extracting... 264/990 files (32 min)
+[06:32:19 + 62.0m]   extracting... 273/990 files (33 min)
+[06:33:19 + 63.0m]   extracting... 278/990 files (34 min)
+[06:34:19 + 64.0m]   extracting... 286/990 files (35 min)
+[06:35:19 + 65.0m]   extracting... 294/990 files (36 min)
+[06:36:19 + 66.0m]   extracting... 299/990 files (37 min)
+[06:37:19 + 67.0m]   extracting... 313/990 files (38 min)
+[06:38:19 + 68.0m]   extracting... 327/990 files (39 min)
+[06:39:19 + 69.0m]   extracting... 329/990 files (40 min)
+[06:40:19 + 70.0m]   extracting... 335/990 files (41 min)
+[06:41:19 + 71.0m]   extracting... 341/990 files (42 min)
+[06:42:19 + 72.0m]   extracting... 346/990 files (43 min)
+[06:43:19 + 73.0m]   extracting... 350/990 files (44 min)
+[06:44:19 + 74.0m]   extracting... 355/990 files (45 min)
+[06:45:19 + 75.0m]   extracting... 369/990 files (46 min)
+[06:46:19 + 76.0m]   extracting... 376/990 files (47 min)
+[06:47:19 + 77.0m]   extracting... 383/990 files (48 min)
+[06:48:19 + 78.0m]   extracting... 385/990 files (49 min)
+[06:49:20 + 79.0m]   extracting... 397/990 files (50 min)
+[06:50:20 + 80.0m]   extracting... 404/990 files (51 min)
+[06:51:20 + 81.0m]   extracting... 411/990 files (52 min)
+[06:52:20 + 82.0m]   extracting... 413/990 files (53 min)
+[06:53:20 + 83.0m]   extracting... 418/990 files (54 min)
+[06:54:20 + 84.0m]   extracting... 425/990 files (55 min)
+[06:55:20 + 85.0m]   extracting... 439/990 files (56 min)
+[06:56:20 + 86.0m]   extracting... 441/990 files (57 min)
+[06:57:20 + 87.0m]   extracting... 453/990 files (58 min)
+[06:58:20 + 88.0m]   extracting... 467/990 files (59 min)
+[06:59:20 + 89.0m]   extracting... 481/990 files (60 min)
+[07:00:20 + 90.0m]   extracting... 490/990 files (61 min)
+[07:01:20 + 91.0m]   extracting... 495/990 files (62 min)
+[07:02:20 + 92.0m]   extracting... 502/990 files (63 min)
+[07:03:20 + 93.0m]   extracting... 511/990 files (64 min)
+[07:04:20 + 94.0m]   extracting... 516/990 files (65 min)
+[07:05:20 + 95.0m]   extracting... 523/990 files (66 min)
+[07:06:20 + 96.0m]   extracting... 537/990 files (67 min)
+[07:07:20 + 97.0m]   extracting... 551/990 files (68 min)
+[07:08:20 + 98.0m]   extracting... 553/990 files (69 min)
+[07:09:20 + 99.0m]   extracting... 560/990 files (70 min)
+[07:10:20 +100.0m]   extracting... 572/990 files (71 min)
+[07:11:20 +101.0m]   extracting... 580/990 files (72 min)
+[07:12:20 +102.0m]   extracting... 591/990 files (73 min)
+[07:13:20 +103.0m]   extracting... 600/990 files (74 min)
+[07:14:20 +104.0m]   extracting... 602/990 files (75 min)
+[07:15:20 +105.0m]   extracting... 607/990 files (76 min)
+[07:16:20 +106.0m]   extracting... 616/990 files (77 min)
+[07:17:20 +107.0m]   extracting... 621/990 files (78 min)
+[07:18:20 +108.0m]   extracting... 629/990 files (79 min)
+[07:19:20 +109.0m]   extracting... 642/990 files (80 min)
+[07:20:20 +110.0m]   extracting... 656/990 files (81 min)
+[07:21:20 +111.0m]   extracting... 663/990 files (82 min)
+[07:22:20 +112.0m]   extracting... 677/990 files (83 min)
+[07:23:20 +113.0m]   extracting... 684/990 files (84 min)
+[07:24:20 +114.0m]   extracting... 891/990 files (85 min)
+[07:25:20 +115.0m]   extracting... 896/990 files (86 min)
+[07:26:20 +116.0m]   extracting... 900/990 files (87 min)
+[07:27:20 +117.0m]   extracting... 909/990 files (88 min)
+[07:28:20 +118.0m]   extracting... 914/990 files (89 min)
+[07:29:20 +119.0m]   extracting... 921/990 files (90 min)
+[07:30:20 +120.0m]   extracting... 928/990 files (91 min)
+[07:31:20 +121.0m]   extracting... 933/990 files (92 min)
+[07:32:20 +122.0m]   extracting... 940/990 files (93 min)
+[07:33:20 +123.0m]   extracting... 945/990 files (94 min)
+[07:34:20 +124.0m]   extracting... 950/990 files (95 min)
+[07:35:20 +125.0m]   extracting... 956/990 files (96 min)
+[07:36:20 +126.0m]   extracting... 962/990 files (97 min)
+[07:37:20 +127.0m]   extracting... 967/990 files (98 min)
+[07:38:20 +128.0m]   extracting... 973/990 files (99 min)
+[07:39:20 +129.0m]   extracting... 977/990 files (100 min)
+[07:40:20 +130.0m]   extracting... 982/990 files (101 min)
+[07:41:20 +131.0m]   extracting... 990/990 files (102 min)
+[07:45:14 +134.9m] integrity sweep: 0 truncated member(s)
+[07:45:14 +134.9m] stage complete: extraction
+[07:45:18 +134.9m] phenotype CSVs copied to PRIVATE for 99 cases
+[07:45:18 +134.9m] ===== OUTCOME SCHEMA BANNER =====
+[07:45:18 +134.9m] columns available: ['ses-01_demographic_baseline::Age', 'ses-01_demographic_baseline::Alert to door', 'ses-01_demographic_baseline::Anticoagulation', 'ses-01_demographic_baseline::Atrial fibrillation', 'ses-01_demographic_baseline::CRP', 'ses-01_demographic_baseline::Center', 'ses-01_demographic_baseline::Diabetes', 'ses-01_demographic_baseline::Door to first series', 'ses-01_demographic_baseline::Door to groin', 'ses-01_demographic_baseline::Door to imaging', 'ses-01_demographic_baseline::Door to recanalization', 'ses-01_demographic_baseline::Glucose', 'ses-01_demographic_baseline::Hyperlipidemia', 'ses-01_demographic_baseline::Hypertension', 'ses-01_demographic_baseline::INR', 'ses-01_demographic_baseline::In-House', 'ses-01_demographic_baseline::Leucocytes', 'ses-01_demographic_baseline::Lipid lowering drugs', 'ses-01_demographic_baseline::NIHSS at admission', 'ses-01_demographic_baseline::Onset to door', 'ses-01_demographic_baseline::PAIs', 'ses-01_demographic_baseline::Referral', 'ses-01_demographic_baseline::Sex', 'ses-01_demographic_baseline::Time of intervention', 'ses-01_demographic_baseline::Wake-up', 'ses-01_demographic_baseline::mRS at admission', 'ses-01_demographic_baseline::mRS premorbid', 'ses-02_outcome::NIHSS 24h', 'ses-02_outcome::NIHSS discharge', 'ses-02_outcome::TICI postinterventional', 'ses-02_outcome::mRS 24h', 'ses-02_outcome::mRS 3 months', 'ses-02_outcome::mRS discharge']
+[07:45:18 +134.9m] bound: {'mrs': 'ses-02_outcome::mRS 3 months', 'nihss': 'ses-01_demographic_baseline::NIHSS at admission', 'age': 'ses-01_demographic_baseline::Age'}
+[07:45:26 +135.1m] cached sub-stroke0002: 141,186 tissue voxels, lesion 184.4 ml (91% inside mask) in 8s | remaining 98 | ETA 13 min
+[07:45:26 +135.1m] PROJECTION: cache build ~13 min at this pace
+[07:45:31 +135.2m] cached sub-stroke0005: 134,461 tissue voxels, lesion 55.9 ml (81% inside mask) in 5s | remaining 97 | ETA 8 min
+[07:45:35 +135.2m] cached sub-stroke0006: 139,423 tissue voxels, lesion 88.4 ml (87% inside mask) in 5s | remaining 96 | ETA 7 min
+[07:45:41 +135.3m] cached sub-stroke0014: 120,795 tissue voxels, lesion 222.6 ml (89% inside mask) in 5s | remaining 95 | ETA 8 min
+[07:45:47 +135.4m] cached sub-stroke0015: 123,087 tissue voxels, lesion 3.6 ml (100% inside mask) in 6s | remaining 94 | ETA 10 min
+[07:45:52 +135.5m] cached sub-stroke0021: 124,088 tissue voxels, lesion 7.0 ml (93% inside mask) in 5s | remaining 93 | ETA 8 min
+[07:45:58 +135.6m] cached sub-stroke0022: 119,592 tissue voxels, lesion 28.7 ml (100% inside mask) in 6s | remaining 92 | ETA 9 min
+[07:46:06 +135.7m] cached sub-stroke0028: 143,182 tissue voxels, lesion 14.6 ml (100% inside mask) in 8s | remaining 91 | ETA 12 min
+[07:46:12 +135.8m] cached sub-stroke0033: 155,565 tissue voxels, lesion 5.7 ml (93% inside mask) in 6s | remaining 90 | ETA 9 min
+[07:46:17 +135.9m] cached sub-stroke0037: 106,597 tissue voxels, lesion 22.0 ml (92% inside mask) in 5s | remaining 89 | ETA 7 min
+[07:46:23 +136.0m] cached sub-stroke0045: 127,968 tissue voxels, lesion 14.4 ml (99% inside mask) in 6s | remaining 88 | ETA 9 min
+[07:46:29 +136.1m] cached sub-stroke0047: 134,538 tissue voxels, lesion 5.7 ml (100% inside mask) in 5s | remaining 87 | ETA 8 min
+[07:46:34 +136.2m] cached sub-stroke0048: 143,700 tissue voxels, lesion 1.4 ml (91% inside mask) in 6s | remaining 86 | ETA 8 min
+[07:46:40 +136.3m] cached sub-stroke0057: 132,928 tissue voxels, lesion 0.8 ml (93% inside mask) in 6s | remaining 85 | ETA 8 min
+[07:46:45 +136.4m] cached sub-stroke0068: 149,508 tissue voxels, lesion 6.9 ml (99% inside mask) in 5s | remaining 84 | ETA 7 min
+[07:46:51 +136.5m] cached sub-stroke0070: 129,668 tissue voxels, lesion 211.4 ml (94% inside mask) in 6s | remaining 83 | ETA 8 min
+[07:46:56 +136.6m] cached sub-stroke0074: 160,672 tissue voxels, lesion 3.0 ml (76% inside mask) in 5s | remaining 82 | ETA 7 min
+[07:47:02 +136.7m] cached sub-stroke0075: 147,215 tissue voxels, lesion 2.7 ml (95% inside mask) in 6s | remaining 81 | ETA 8 min
+[07:47:07 +136.8m] cached sub-stroke0077: 163,023 tissue voxels, lesion 5.4 ml (98% inside mask) in 5s | remaining 80 | ETA 6 min
+[07:47:12 +136.8m] cached sub-stroke0078: 159,647 tissue voxels, lesion 110.2 ml (90% inside mask) in 5s | remaining 79 | ETA 7 min
+[07:47:17 +136.9m] cached sub-stroke0079: 128,653 tissue voxels, lesion 4.6 ml (100% inside mask) in 5s | remaining 78 | ETA 6 min
+[07:47:22 +137.0m] cached sub-stroke0080: 143,161 tissue voxels, lesion 136.2 ml (91% inside mask) in 5s | remaining 77 | ETA 7 min
+[07:47:27 +137.1m] cached sub-stroke0081: 151,586 tissue voxels, lesion 25.0 ml (96% inside mask) in 6s | remaining 76 | ETA 7 min
+[07:47:32 +137.2m] cached sub-stroke0083: 131,923 tissue voxels, lesion 10.5 ml (98% inside mask) in 5s | remaining 75 | ETA 6 min
+[07:47:37 +137.3m] cached sub-stroke0084: 136,919 tissue voxels, lesion 1.3 ml (100% inside mask) in 5s | remaining 74 | ETA 6 min
+[07:47:41 +137.3m] cached sub-stroke0086: 129,775 tissue voxels, lesion 0.3 ml (100% inside mask) in 5s | remaining 73 | ETA 6 min
+[07:47:45 +137.4m] cached sub-stroke0089: 110,123 tissue voxels, lesion 20.0 ml (96% inside mask) in 4s | remaining 72 | ETA 5 min
+[07:47:51 +137.5m] cached sub-stroke0092: 132,870 tissue voxels, lesion 1.4 ml (99% inside mask) in 5s | remaining 71 | ETA 6 min
+[07:47:57 +137.6m] cached sub-stroke0093: 145,788 tissue voxels, lesion 19.4 ml (89% inside mask) in 6s | remaining 70 | ETA 7 min
+[07:48:05 +137.7m] cached sub-stroke0094: 159,033 tissue voxels, lesion 0.1 ml (0% inside mask) in 8s | remaining 69 | ETA 9 min
+[07:48:10 +137.8m] cached sub-stroke0096: 131,900 tissue voxels, lesion 76.3 ml (88% inside mask) in 5s | remaining 68 | ETA 6 min
+[07:48:16 +137.9m] cached sub-stroke0098: 152,088 tissue voxels, lesion 101.3 ml (95% inside mask) in 6s | remaining 67 | ETA 7 min
+[07:48:20 +138.0m] cached sub-stroke0102: 129,574 tissue voxels, lesion 4.3 ml (100% inside mask) in 4s | remaining 66 | ETA 5 min
+[07:48:25 +138.1m] cached sub-stroke0104: 141,969 tissue voxels, lesion 14.7 ml (98% inside mask) in 4s | remaining 65 | ETA 5 min
+[07:48:30 +138.1m] cached sub-stroke0105: 136,461 tissue voxels, lesion 13.7 ml (99% inside mask) in 5s | remaining 64 | ETA 5 min
+[07:48:34 +138.2m] cached sub-stroke0106: 158,610 tissue voxels, lesion 3.6 ml (100% inside mask) in 4s | remaining 63 | ETA 5 min
+[07:48:40 +138.3m] cached sub-stroke0107: 152,509 tissue voxels, lesion 100.0 ml (97% inside mask) in 6s | remaining 62 | ETA 6 min
+[07:48:44 +138.4m] cached sub-stroke0111: 145,265 tissue voxels, lesion 20.9 ml (99% inside mask) in 4s | remaining 61 | ETA 4 min
+[07:48:49 +138.5m] cached sub-stroke0112: 140,412 tissue voxels, lesion 4.2 ml (100% inside mask) in 5s | remaining 60 | ETA 5 min
+[07:48:54 +138.6m] cached sub-stroke0113: 131,882 tissue voxels, lesion 33.4 ml (100% inside mask) in 6s | remaining 59 | ETA 6 min
+[07:48:59 +138.6m] cached sub-stroke0117: 133,516 tissue voxels, lesion 6.4 ml (100% inside mask) in 4s | remaining 58 | ETA 4 min
+[07:49:03 +138.7m] cached sub-stroke0119: 139,342 tissue voxels, lesion 0.4 ml (100% inside mask) in 5s | remaining 57 | ETA 4 min
+[07:49:08 +138.8m] cached sub-stroke0133: 171,662 tissue voxels, lesion 20.1 ml (99% inside mask) in 5s | remaining 56 | ETA 5 min
+[07:49:12 +138.9m] cached sub-stroke0134: 151,660 tissue voxels, lesion 8.2 ml (100% inside mask) in 4s | remaining 55 | ETA 4 min
+[07:49:17 +138.9m] cached sub-stroke0136: 138,231 tissue voxels, lesion 5.0 ml (100% inside mask) in 4s | remaining 54 | ETA 4 min
+[07:49:22 +139.0m] cached sub-stroke0137: 153,685 tissue voxels, lesion 151.0 ml (98% inside mask) in 5s | remaining 53 | ETA 5 min
+[07:49:26 +139.1m] cached sub-stroke0138: 162,447 tissue voxels, lesion 40.0 ml (95% inside mask) in 4s | remaining 52 | ETA 4 min
+[07:49:31 +139.2m] cached sub-stroke0139: 172,234 tissue voxels, lesion 14.5 ml (99% inside mask) in 5s | remaining 51 | ETA 4 min
+[07:49:34 +139.2m] cached sub-stroke0140: 143,248 tissue voxels, lesion 44.4 ml (84% inside mask) in 3s | remaining 50 | ETA 3 min
+[07:49:38 +139.3m] cached sub-stroke0141: 166,242 tissue voxels, lesion 0.0 ml (0% inside mask) in 3s | remaining 49 | ETA 3 min
+[07:49:42 +139.3m] cached sub-stroke0145: 170,376 tissue voxels, lesion 1.0 ml (100% inside mask) in 4s | remaining 48 | ETA 3 min
+[07:49:48 +139.4m] cached sub-stroke0148: 158,109 tissue voxels, lesion 11.0 ml (100% inside mask) in 6s | remaining 47 | ETA 5 min
+[07:49:52 +139.5m] cached sub-stroke0151: 148,423 tissue voxels, lesion 1.4 ml (95% inside mask) in 4s | remaining 46 | ETA 3 min
+[07:49:56 +139.6m] cached sub-stroke0155: 148,150 tissue voxels, lesion 67.8 ml (98% inside mask) in 4s | remaining 45 | ETA 3 min
+[07:50:01 +139.7m] cached sub-stroke0156: 138,994 tissue voxels, lesion 36.7 ml (100% inside mask) in 4s | remaining 44 | ETA 3 min
+[07:50:06 +139.7m] cached sub-stroke0161: 158,010 tissue voxels, lesion 48.4 ml (99% inside mask) in 5s | remaining 43 | ETA 4 min
+[07:50:09 +139.8m] cached sub-stroke0163: 170,761 tissue voxels, lesion 13.4 ml (89% inside mask) in 4s | remaining 42 | ETA 3 min
+[07:50:13 +139.9m] cached sub-stroke0164: 149,549 tissue voxels, lesion 63.2 ml (93% inside mask) in 4s | remaining 41 | ETA 3 min
+[07:50:17 +139.9m] cached sub-stroke0166: 146,731 tissue voxels, lesion 37.5 ml (98% inside mask) in 4s | remaining 40 | ETA 3 min
+[07:50:21 +140.0m] cached sub-stroke0167: 146,524 tissue voxels, lesion 54.8 ml (93% inside mask) in 4s | remaining 39 | ETA 2 min
+[07:50:26 +140.1m] cached sub-stroke0170: 184,372 tissue voxels, lesion 8.5 ml (100% inside mask) in 6s | remaining 38 | ETA 3 min
+[07:50:30 +140.2m] cached sub-stroke0175: 148,735 tissue voxels, lesion 5.6 ml (100% inside mask) in 4s | remaining 37 | ETA 2 min
+[07:50:34 +140.2m] cached sub-stroke0179: 157,107 tissue voxels, lesion 3.4 ml (100% inside mask) in 4s | remaining 36 | ETA 2 min
+[07:50:37 +140.3m] cached sub-stroke0180: 136,637 tissue voxels, lesion 4.4 ml (94% inside mask) in 3s | remaining 35 | ETA 2 min
+[07:50:41 +140.3m] cached sub-stroke0181: 189,130 tissue voxels, lesion 129.8 ml (97% inside mask) in 4s | remaining 34 | ETA 2 min
+[07:50:46 +140.4m] cached sub-stroke0182: 170,456 tissue voxels, lesion 2.5 ml (100% inside mask) in 5s | remaining 33 | ETA 2 min
+[07:50:51 +140.5m] cached sub-stroke0184: 139,034 tissue voxels, lesion 3.3 ml (97% inside mask) in 5s | remaining 32 | ETA 3 min
+[07:50:56 +140.6m] cached sub-stroke0185: 145,771 tissue voxels, lesion 9.0 ml (100% inside mask) in 5s | remaining 31 | ETA 2 min
+[07:51:01 +140.7m] cached sub-stroke0186: 172,141 tissue voxels, lesion 8.6 ml (96% inside mask) in 5s | remaining 30 | ETA 3 min
+[07:51:07 +140.8m] cached sub-stroke0008: 155,869 tissue voxels, lesion 15.8 ml (42% inside mask) in 5s | remaining 29 | ETA 3 min
+[07:51:12 +140.8m] cached sub-stroke0009: 146,033 tissue voxels, lesion 11.2 ml (97% inside mask) in 5s | remaining 28 | ETA 2 min
+[07:51:18 +140.9m] cached sub-stroke0012: 92,742 tissue voxels, lesion 18.4 ml (69% inside mask) in 6s | remaining 27 | ETA 3 min
+[07:51:24 +141.0m] cached sub-stroke0013: 146,219 tissue voxels, lesion 1.0 ml (100% inside mask) in 6s | remaining 26 | ETA 3 min
+[07:51:30 +141.1m] cached sub-stroke0019: 165,661 tissue voxels, lesion 4.4 ml (97% inside mask) in 6s | remaining 25 | ETA 2 min
+[07:51:35 +141.2m] cached sub-stroke0025: 161,101 tissue voxels, lesion 76.5 ml (97% inside mask) in 6s | remaining 24 | ETA 2 min
+[07:51:43 +141.4m] cached sub-stroke0026: 150,423 tissue voxels, lesion 29.5 ml (98% inside mask) in 7s | remaining 23 | ETA 3 min
+[07:51:48 +141.4m] cached sub-stroke0030: 92,333 tissue voxels, lesion 14.0 ml (86% inside mask) in 5s | remaining 22 | ETA 2 min
+[07:51:53 +141.5m] cached sub-stroke0036: 143,752 tissue voxels, lesion 6.3 ml (80% inside mask) in 5s | remaining 21 | ETA 2 min
+[07:51:58 +141.6m] cached sub-stroke0038: 126,416 tissue voxels, lesion 1.5 ml (94% inside mask) in 5s | remaining 20 | ETA 2 min
+[07:52:03 +141.7m] cached sub-stroke0055: 156,617 tissue voxels, lesion 3.2 ml (100% inside mask) in 5s | remaining 19 | ETA 2 min
+[07:52:09 +141.8m] cached sub-stroke0071: 135,926 tissue voxels, lesion 7.3 ml (100% inside mask) in 6s | remaining 18 | ETA 2 min
+[07:52:14 +141.9m] cached sub-stroke0082: 146,961 tissue voxels, lesion 118.2 ml (96% inside mask) in 5s | remaining 17 | ETA 2 min
+[07:52:18 +142.0m] cached sub-stroke0088: 126,311 tissue voxels, lesion 11.8 ml (94% inside mask) in 4s | remaining 16 | ETA 1 min
+[07:52:23 +142.0m] cached sub-stroke0090: 168,010 tissue voxels, lesion 45.4 ml (98% inside mask) in 5s | remaining 15 | ETA 1 min
+[07:52:28 +142.1m] cached sub-stroke0095: 135,261 tissue voxels, lesion 117.4 ml (97% inside mask) in 4s | remaining 14 | ETA 1 min
+[07:52:32 +142.2m] cached sub-stroke0100: 137,427 tissue voxels, lesion 0.5 ml (69% inside mask) in 4s | remaining 13 | ETA 1 min
+[07:52:37 +142.3m] cached sub-stroke0109: 156,948 tissue voxels, lesion 1.2 ml (100% inside mask) in 5s | remaining 12 | ETA 1 min
+[07:52:41 +142.3m] cached sub-stroke0114: 123,768 tissue voxels, lesion 45.8 ml (98% inside mask) in 4s | remaining 11 | ETA 1 min
+[07:52:45 +142.4m] cached sub-stroke0142: 170,372 tissue voxels, lesion 0.4 ml (100% inside mask) in 4s | remaining 10 | ETA 1 min
+[07:52:50 +142.5m] cached sub-stroke0147: 141,648 tissue voxels, lesion 2.6 ml (51% inside mask) in 5s | remaining 9 | ETA 1 min
+[07:52:54 +142.6m] cached sub-stroke0153: 178,993 tissue voxels, lesion 180.8 ml (97% inside mask) in 4s | remaining 8 | ETA 1 min
+[07:53:00 +142.6m] cached sub-stroke0154: 152,638 tissue voxels, lesion 13.7 ml (97% inside mask) in 5s | remaining 7 | ETA 1 min
+[07:53:04 +142.7m] cached sub-stroke0157: 151,257 tissue voxels, lesion 44.4 ml (90% inside mask) in 4s | remaining 6 | ETA 0 min
+[07:53:09 +142.8m] cached sub-stroke0169: 163,385 tissue voxels, lesion 12.5 ml (99% inside mask) in 6s | remaining 5 | ETA 0 min
+[07:53:13 +142.9m] cached sub-stroke0174: 134,330 tissue voxels, lesion 28.4 ml (94% inside mask) in 4s | remaining 4 | ETA 0 min
+[07:53:19 +143.0m] cached sub-stroke0183: 146,627 tissue voxels, lesion 29.0 ml (79% inside mask) in 5s | remaining 3 | ETA 0 min
+[07:53:24 +143.1m] cached sub-stroke0187: 143,190 tissue voxels, lesion 98.3 ml (94% inside mask) in 6s | remaining 2 | ETA 0 min
+[07:53:30 +143.1m] cached sub-stroke0188: 147,270 tissue voxels, lesion 12.1 ml (96% inside mask) in 5s | remaining 1 | ETA 0 min
+[07:53:36 +143.3m] cached sub-stroke0189: 158,669 tissue voxels, lesion 20.7 ml (98% inside mask) in 7s | remaining 0 | ETA 0 min
+[07:53:44 +143.4m] feature cache: 99/99 planned cases usable | failures 0
+[07:53:44 +143.4m] stage complete: feature_cache
+[07:54:02 +143.7m]   fold 1/5: 55 train cases (3,106,136 voxels) -> 14 held-out saved (+M2) in 18s
+[07:54:19 +144.0m]   fold 2/5: 55 train cases (3,105,550 voxels) -> 14 held-out saved (+M2) in 17s
+[07:54:37 +144.3m]   fold 3/5: 55 train cases (3,126,212 voxels) -> 14 held-out saved (+M2) in 18s
+[07:54:54 +144.6m]   fold 4/5: 55 train cases (3,102,819 voxels) -> 14 held-out saved (+M2) in 17s
+[07:55:12 +144.8m]   fold 5/5: 56 train cases (3,181,119 voxels) -> 13 held-out saved (+M2) in 17s
+[07:56:29 +146.1m] stage complete: cross_validation
+[07:56:29 +146.1m] decision settings: M1 cutoff 0.2 | M2 offset 4.0 mm | OOF rows 69
+[07:56:29 +146.1m]   dev OOF-TUNED m1_dice: mean 0.173 (95% CI 0.129-0.220), n=69
+[07:56:29 +146.1m]   dev OOF-TUNED m2_dice: mean 0.136 (95% CI 0.097-0.179), n=69
+[07:56:37 +146.3m] final training table: 3,905,459 voxels x 21 features from 69 dev cases
+[07:56:42 +146.3m] Model 1 trained + saved in 5s
+[07:56:48 +146.5m] stage complete: final_m1
+[07:56:49 +146.5m] ===== PSEUDO-TEST Model 1 Dice: mean 0.173 (95% CI 0.109-0.245), median 0.119, n=30/30 planned =====
+[07:56:49 +146.5m]       lesion fraction inside feature mask (median): 0.97 | abs volume error median 32.5 ml
+[07:56:53 +146.5m] Model 2 trained + saved in 5s
+[07:57:02 +146.7m] stage complete: final_m2
+[07:57:02 +146.7m] ===== PSEUDO-TEST Model 2 Dice: mean 0.147 (95% CI 0.084-0.217), n=30 =====
+[07:57:05 +146.7m] stage complete: analysis
+[07:57:45 +147.4m] outcome model: dev n=59 (good 63%) | pseudo-test n=26 (good 58%); mRS column ses-02_outcome::mRS 3 months
+[07:57:47 +147.4m]   image_only: dev CV AUC 0.5528255528255528 | pseudo-test AUC 0.5515151515151515 CI [0.3194270833333333, 0.7812753036437246] | Spearman -0.12691440637661372
+[07:57:49 +147.5m]   clinical_only: dev CV AUC 0.7083333333333334 | pseudo-test AUC 0.7636363636363637 CI [0.5620915032679739, 0.9290331196581196] | Spearman -0.4438439211766408
+[07:57:51 +147.5m]   image_plus_clinical: dev CV AUC 0.6906565656565656 | pseudo-test AUC 0.7272727272727272 CI [0.4820173902894491, 0.9347120098039216] | Spearman -0.4481219348747288
+[07:57:51 +147.5m] stage complete: outcome_model
+[07:57:51 +147.5m] stage complete: summary

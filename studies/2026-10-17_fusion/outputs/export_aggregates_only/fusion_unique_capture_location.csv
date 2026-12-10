@@ -1,0 +1,12 @@
+model / set,perfusion state | core-like,perfusion state | neither rule,perfusion state | penumbra-like,depth | deeper inside the region,depth | within 6 mm of the region surface,anterior-posterior third (of the region) | anterior,anterior-posterior third (of the region) | middle,anterior-posterior third (of the region) | posterior,inferior-superior third (of the region) | middle,inferior-superior third (of the region) | superior,relation to the consensus mask | over 8 mm from the consensus,relation to the consensus mask | within 8 mm of the consensus,inferior-superior third (of the region) | inferior,perfusion state | outside the region,depth | outside the tissue region,relation to the consensus mask | inside the strict-majority consensus mask,ml
+A1: found only by it,0.045,0.499,0.456,0.718,0.282,0.103,0.684,0.213,0.755,0.15,0.371,0.629,0.095,0.0,0.0,0.0,3.9
+A1_repeat: found only by it,0.035,0.681,0.284,0.747,0.253,0.055,0.687,0.258,0.704,0.037,0.348,0.652,0.259,0.0,0.0,0.0,7.6
+A1_multiwin: found only by it,0.075,0.309,0.617,0.809,0.191,0.011,0.779,0.209,0.58,0.109,0.482,0.518,0.311,0.0,0.0,0.0,7.7
+A1_histeq: found only by it,0.047,0.566,0.387,0.686,0.314,0.081,0.554,0.365,0.849,0.08,0.651,0.349,0.071,0.0,0.0,0.0,15.8
+A1_L: found only by it,0.086,0.537,0.377,0.744,0.256,0.061,0.684,0.255,0.605,0.214,0.434,0.566,0.181,0.0,0.0,0.0,8.6
+A1_pnorm_v2: found only by it,0.076,0.407,0.517,0.793,0.207,0.094,0.487,0.419,0.552,0.39,0.334,0.666,0.058,0.0,0.0,0.0,6.9
+A1_pnormct: found only by it,0.068,0.31,0.622,0.743,0.257,0.0,0.437,0.563,0.703,0.066,0.57,0.43,0.231,0.0,0.0,0.0,5.6
+tree: found only by it,0.305,0.145,0.55,0.953,0.047,0.019,0.758,0.222,0.647,0.174,0.602,0.398,0.179,0.0,0.0,0.0,16.5
+U-Net: found only by it,0.158,0.09,0.751,0.818,0.182,0.051,0.76,0.19,0.822,0.087,0.647,0.353,0.091,0.0,0.0,0.0,26.3
+(all true infarct),0.223,0.404,0.32,0.709,0.239,0.089,0.629,0.282,0.631,0.202,0.442,0.215,0.167,0.052,0.052,0.343,1147.4
+(found by no model),0.03,0.625,0.232,0.645,0.241,0.084,0.576,0.34,0.589,0.23,0.793,0.207,0.181,0.114,0.114,0.0,527.1

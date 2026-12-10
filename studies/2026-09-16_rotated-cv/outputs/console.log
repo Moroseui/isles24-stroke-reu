@@ -1,0 +1,23 @@
+[+  0.0 min] 99 development patients; reserved and final-evaluation patients untouched
+[+  0.6 min]   loaded 20/99 caches
+[+  1.2 min]   loaded 40/99 caches
+[+  1.9 min]   loaded 60/99 caches
+[+  2.5 min]   loaded 80/99 caches
+[+  3.1 min] XGBoost 3.4.1 preflight fit OK on cuda (0.7s)
+[+  3.1 min] caches ready in memory; device cuda
+[+  4.0 min] seed 101 fold 1/5 (20 held out) in 1.0 min | cutoff 0.3 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.121, B_natural_scoresum=0.147, C_noslice_scoresum=0.160, D_noslice_smoothed=0.170
+[+  5.0 min] seed 101 fold 2/5 (20 held out) in 0.9 min | cutoff 0.3 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.187, B_natural_scoresum=0.185, C_noslice_scoresum=0.189, D_noslice_smoothed=0.210
+[+  5.9 min] seed 101 fold 3/5 (20 held out) in 0.9 min | cutoff 0.15 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.221, B_natural_scoresum=0.224, C_noslice_scoresum=0.235, D_noslice_smoothed=0.254
+[+  6.8 min] seed 101 fold 4/5 (20 held out) in 0.9 min | cutoff 0.4 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.118, B_natural_scoresum=0.145, C_noslice_scoresum=0.147, D_noslice_smoothed=0.161
+[+  7.7 min] seed 101 fold 5/5 (19 held out) in 0.9 min | cutoff 0.25 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.183, B_natural_scoresum=0.187, C_noslice_scoresum=0.192, D_noslice_smoothed=0.208
+[+  8.6 min] seed 202 fold 1/5 (20 held out) in 0.9 min | cutoff 0.05 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.081, B_natural_scoresum=0.120, C_noslice_scoresum=0.120, D_noslice_smoothed=0.131
+[+  9.5 min] seed 202 fold 2/5 (20 held out) in 0.9 min | cutoff 0.4 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.109, B_natural_scoresum=0.145, C_noslice_scoresum=0.150, D_noslice_smoothed=0.164
+[+ 10.5 min] seed 202 fold 3/5 (20 held out) in 0.9 min | cutoff 0.1 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.260, B_natural_scoresum=0.233, C_noslice_scoresum=0.241, D_noslice_smoothed=0.256
+[+ 11.4 min] seed 202 fold 4/5 (20 held out) in 0.9 min | cutoff 0.3 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.216, B_natural_scoresum=0.223, C_noslice_scoresum=0.221, D_noslice_smoothed=0.243
+[+ 12.4 min] seed 202 fold 5/5 (19 held out) in 0.9 min | cutoff 0.15 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.152, B_natural_scoresum=0.161, C_noslice_scoresum=0.170, D_noslice_smoothed=0.180
+[+ 13.3 min] seed 303 fold 1/5 (20 held out) in 0.9 min | cutoff 0.15 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.178, B_natural_scoresum=0.179, C_noslice_scoresum=0.180, D_noslice_smoothed=0.195
+[+ 14.2 min] seed 303 fold 2/5 (20 held out) in 0.9 min | cutoff 0.2 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.185, B_natural_scoresum=0.183, C_noslice_scoresum=0.192, D_noslice_smoothed=0.205
+[+ 15.2 min] seed 303 fold 3/5 (20 held out) in 0.9 min | cutoff 0.25 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.143, B_natural_scoresum=0.133, C_noslice_scoresum=0.144, D_noslice_smoothed=0.161
+[+ 16.1 min] seed 303 fold 4/5 (20 held out) in 0.9 min | cutoff 0.3 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.192, B_natural_scoresum=0.209, C_noslice_scoresum=0.211, D_noslice_smoothed=0.231
+[+ 17.0 min] seed 303 fold 5/5 (19 held out) in 0.9 min | cutoff 0.2 | smoothing 2.0 mm | fold Dice A_start_cutoff=0.188, B_natural_scoresum=0.187, C_noslice_scoresum=0.190, D_noslice_smoothed=0.212
+[+ 17.0 min] all shuffles complete

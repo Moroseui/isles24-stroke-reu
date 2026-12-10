@@ -1,0 +1,50 @@
+{
+  "session": "20260914T160907Z",
+  "planned": [
+    "preflight",
+    "P_roster",
+    "D_data",
+    "Q_qc",
+    "H_tree",
+    "H1_tree_1mm",
+    "R0_maps",
+    "R1_maps_cta",
+    "C_compare",
+    "F_final"
+  ],
+  "completed": [
+    "preflight",
+    "P_roster",
+    "D_data",
+    "Q_qc",
+    "H_tree",
+    "H1_tree_1mm",
+    "R0_maps",
+    "R1_maps_cta",
+    "C_compare",
+    "F_final"
+  ],
+  "failed": {},
+  "skipped": {},
+  "not_run": {
+    "F_final": "MODE is not FINAL_EVAL (test labels stay locked)"
+  },
+  "fingerprints": {
+    "preflight": "90c91342a631",
+    "P_roster": "bbf1768efe95",
+    "D_data": "449f4b87a932",
+    "Q_qc": "2bc6d4a90f06",
+    "H_tree": "c2c550f8ba1d",
+    "H1_tree_1mm": "0fa3fdeb17ba",
+    "R0_maps": "f673a676d91b",
+    "R1_maps_cta": "f673a676d91b",
+    "C_compare": "8a1950b2fcae",
+    "F_final": "e280d2b37ee9"
+  },
+  "gates": {},
+  "notes": [
+    "config changed from e41eaa3acd9a to fde97c7f7335 in session 20260914T160907Z"
+  ],
+  "elapsed_min": 516.6,
+  "utc": "2026-09-15T00:45:43.619922"
+}

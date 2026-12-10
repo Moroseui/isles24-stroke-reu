@@ -1,0 +1,27 @@
+{
+ "export_version": "sprint12-stats-v2",
+ "cohort": "99 development patients; reserved patients not read",
+ "split": 101,
+ "training_seed": 1,
+ "bootstrap": {
+  "resamples": 2000,
+  "rng": "numpy default_rng",
+  "seed": 0,
+  "interval": "percentile 95% of the mean over patients"
+ },
+ "statistics": "patient-level values averaged over patients (not pooled voxel counts); computed exactly as in export v1",
+ "size_groups_ml": [
+  "0 < v < 5",
+  "5 <= v < 50",
+  "v >= 50"
+ ],
+ "run_identity": {
+  "small U-Net": "Sprint 9 run_manifest.json",
+  "tree": "Sprint 8 run_manifest.json",
+  "nnU-Net no CTA": "Sprint 12 export/run_reference.json",
+  "nnU-Net + CTA": "Sprint 12 export/run_reference.json",
+  "nnU-Net + CTA + norm.": "Sprint 12 export/run_reference.json",
+  "follow-up MRI (positive control)": "Sprint 12 export/run_reference.json"
+ },
+ "use_in_presentation": "precision, recall, spread, size-group and map values come from this export; Dice, volume-error and lesion-F1 intervals come from the Sprint 12 notebook"
+}

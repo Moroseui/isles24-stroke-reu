@@ -1,0 +1,59 @@
+{
+ "arm": "U_bc_baseclin",
+ "fields": [
+  "age",
+  "sex",
+  "nihss_admission"
+ ],
+ "fusion": "broadcast",
+ "in_channels": 27,
+ "n_cond": 0,
+ "clinical_stats": {
+  "mean": {
+   "age": 71.36500780291139,
+   "sex": 0.569620253164557,
+   "nihss_admission": 11.025974025974026
+  },
+  "std": {
+   "age": 14.650497586897442,
+   "sex": 0.4982930942624819,
+   "nihss_admission": 6.1064547944950185
+  }
+ },
+ "inner_curve": [
+  {
+   "epoch": 1,
+   "train_loss": 1.251390941143036,
+   "train_seconds": 6.558452606201172,
+   "val_dice_own_unsmoothed": 0.15320645078083855,
+   "epoch_seconds_total": 29.921578407287598
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.081477129459381,
+   "train_seconds": 5.658871412277222,
+   "val_dice_own_unsmoothed": 0.20138457549229877,
+   "epoch_seconds_total": 28.879499912261963
+  }
+ ],
+ "final_curve": [
+  {
+   "epoch": 1,
+   "train_loss": 1.2794752502441407,
+   "train_seconds": 5.714488744735718,
+   "epoch_seconds_total": 5.714490652084351
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.0787644493579864,
+   "train_seconds": 5.640925884246826,
+   "epoch_seconds_total": 5.64092755317688
+  }
+ ],
+ "best_epoch": 2,
+ "best_inner_val": 0.20138457549229877,
+ "width": 4.0,
+ "minutes": 2.61606281598409,
+ "peak_gpu_gb": 0.534557184,
+ "host_ram_free_gb": 167.226281984
+}

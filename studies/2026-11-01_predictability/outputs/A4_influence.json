@@ -1,0 +1,132 @@
+{
+ "A1 fold 0 mean at S_TD": {
+  "ci95": [
+   0.10879694405252695,
+   0.30053817159167184
+  ],
+  "max_abs_loo_change": 0.024953770232302747,
+  "max_change_over_ci_halfwidth": 0.26028591297308046,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.1981778253501826
+ },
+ "A1 fold 1 mean at S_TD": {
+  "ci95": [
+   0.17909038515118,
+   0.3785190523927594
+  ],
+  "max_abs_loo_change": 0.021834245141218067,
+  "max_change_over_ci_halfwidth": 0.2189679692816579,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.27870948812487634
+ },
+ "A1 fold 2 mean at S_TD": {
+  "ci95": [
+   0.2160241512478771,
+   0.4505825600151981
+  ],
+  "max_abs_loo_change": 0.022422992256993735,
+  "max_change_over_ci_halfwidth": 0.1911932501148323,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.3288935015509907
+ },
+ "A1 fold 3 mean at S_TD": {
+  "ci95": [
+   0.09582624098753056,
+   0.2706125887336595
+  ],
+  "max_abs_loo_change": 0.022063065076777827,
+  "max_change_over_ci_halfwidth": 0.25245753299706974,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.17910661278396084
+ },
+ "A1 fold 4 mean at S_TD": {
+  "ci95": [
+   0.12229768382305828,
+   0.3146488712363463
+  ],
+  "max_abs_loo_change": 0.023154043596343543,
+  "max_change_over_ci_halfwidth": 0.24074760242154883,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.21439188170573645
+ },
+ "E6 minus A1 at S (40)": {
+  "ci95": [
+   0.018248985631158062,
+   0.07667893186364885
+  ],
+  "max_abs_loo_change": 0.008684045512645261,
+  "max_change_over_ci_halfwidth": 0.297246397526766,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.04492260200966243
+ },
+ "E6 minus A1 at S_TD (40)": {
+  "ci95": [
+   0.01686323958583567,
+   0.06588054200731022
+  ],
+  "max_abs_loo_change": 0.008522674150208603,
+  "max_change_over_ci_halfwidth": 0.34774145981867854,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.03875998674882975
+ },
+ "mean(TD, A1) at S_TD minus mean(tree, A1) at S (99)": {
+  "ci95": [
+   -0.00047645242004015217,
+   0.011596520005207686
+  ],
+  "max_abs_loo_change": 0.0011063585945984026,
+  "max_change_over_ci_halfwidth": 0.1832785755866896,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.005153716739900967
+ },
+ "mean(tree_TD, A1) fold 0 mean at S_TD": {
+  "ci95": [
+   0.12844088248876467,
+   0.32150326365903453
+  ],
+  "max_abs_loo_change": 0.023872760216511274,
+  "max_change_over_ci_halfwidth": 0.24730618230028853,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.21943391658987274
+ },
+ "mean(tree_TD, A1) fold 1 mean at S_TD": {
+  "ci95": [
+   0.18847282985481,
+   0.4045404293675118
+  ],
+  "max_abs_loo_change": 0.020118133084666034,
+  "max_change_over_ci_halfwidth": 0.1862207302718089,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.2972208419867276
+ },
+ "mean(tree_TD, A1) fold 2 mean at S_TD": {
+  "ci95": [
+   0.23023156176223927,
+   0.45745254551855297
+  ],
+  "max_abs_loo_change": 0.02090189046130797,
+  "max_change_over_ci_halfwidth": 0.18397852272063475,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.3393142260427611
+ },
+ "mean(tree_TD, A1) fold 3 mean at S_TD": {
+  "ci95": [
+   0.10564280409075981,
+   0.29373833801255794
+  ],
+  "max_abs_loo_change": 0.023391810136754038,
+  "max_change_over_ci_halfwidth": 0.24872265331381369,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.19554449165900262
+ },
+ "mean(tree_TD, A1) fold 4 mean at S_TD": {
+  "ci95": [
+   0.12278852562222875,
+   0.3296067841988998
+  ],
+  "max_abs_loo_change": 0.023561228319551653,
+  "max_change_over_ci_halfwidth": 0.22784476072567936,
+  "patients_moving_it_more_than_half_the_ci_halfwidth": 0,
+  "value": 0.21998709874134095
+ }
+}

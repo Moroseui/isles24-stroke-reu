@@ -1,0 +1,2 @@
+
+$ /usr/bin/python3 -m pip -q install 'nnunetv2==2.8.1' 'nibabel>=5.2,<6' 'xgboost>=2.0'

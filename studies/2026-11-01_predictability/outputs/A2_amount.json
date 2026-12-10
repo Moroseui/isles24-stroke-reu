@@ -1,0 +1,37 @@
+{
+ "S": {
+  "by_size_group_median_signed_ml": {
+   "5 to 50 ml": -1.2919999999999998,
+   "50 ml or more": -39.980000000000004,
+   "under 5 ml": 9.376
+  },
+  "median_abs_error_ml": 9.76,
+  "median_signed_error_ml": 1.488,
+  "spearman_K_vs_N": 0.5256776563572608
+ },
+ "S_TD": {
+  "by_size_group_median_signed_ml": {
+   "5 to 50 ml": -0.011999999999999122,
+   "50 ml or more": -41.008,
+   "under 5 ml": 8.936
+  },
+  "median_abs_error_ml": 10.896,
+  "median_signed_error_ml": 1.536,
+  "spearman_K_vs_N": 0.5298704993360366
+ },
+ "S_TD_minus_S_ml": {
+  "median": -0.13600000000000279,
+  "p10_p90": [
+   -3.3264,
+   2.4592
+  ]
+ },
+ "efficiency_undefined": {
+  "empty lesion (N = 0)": 1,
+  "no infarct inside the mask (N_M = 0)": 1
+ },
+ "outside_mask_fraction": {
+  "median": 0.027654516656233717,
+  "patients_over_10pct": 17
+ }
+}

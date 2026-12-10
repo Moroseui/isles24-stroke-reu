@@ -1,0 +1,346 @@
+{
+    "foreground_mean": {
+        "Dice": 0.19890670187882528,
+        "FN": 50735.7,
+        "FP": 25219.8,
+        "IoU": 0.128468320263224,
+        "TN": 16841303.8,
+        "TP": 30427.1,
+        "n_pred": 55646.9,
+        "n_ref": 81162.8
+    },
+    "mean": {
+        "1": {
+            "Dice": 0.19890670187882528,
+            "FN": 50735.7,
+            "FP": 25219.8,
+            "IoU": 0.128468320263224,
+            "TN": 16841303.8,
+            "TP": 30427.1,
+            "n_pred": 55646.9,
+            "n_ref": 81162.8
+        }
+    },
+    "metric_per_case": [
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.32037945345766183,
+                    "FN": 19084,
+                    "FP": 6134,
+                    "IoU": 0.1907451383094795,
+                    "TN": 19045958,
+                    "TP": 5944,
+                    "n_pred": 12078,
+                    "n_ref": 25028
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0009.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0009.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 12173,
+                    "FP": 2147,
+                    "IoU": 0.0,
+                    "TN": 18860048,
+                    "TP": 0,
+                    "n_pred": 2147,
+                    "n_ref": 12173
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0015.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0015.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0824016563146998,
+                    "FN": 15578,
+                    "FP": 2150,
+                    "IoU": 0.04297128050097171,
+                    "TN": 20100004,
+                    "TP": 796,
+                    "n_pred": 2946,
+                    "n_ref": 16374
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0021.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0021.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.07357859531772576,
+                    "FN": 3037,
+                    "FP": 287,
+                    "IoU": 0.03819444444444445,
+                    "TN": 18566784,
+                    "TP": 132,
+                    "n_pred": 419,
+                    "n_ref": 3169
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0038.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0038.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 6402,
+                    "FP": 200,
+                    "IoU": 0.0,
+                    "TN": 18881078,
+                    "TP": 0,
+                    "n_pred": 200,
+                    "n_ref": 6402
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0074.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0074.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.16309098132697655,
+                    "FN": 3938,
+                    "FP": 38192,
+                    "IoU": 0.08878555207094192,
+                    "TN": 21966693,
+                    "TP": 4105,
+                    "n_pred": 42297,
+                    "n_ref": 8043
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0075.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0075.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.6757715350710679,
+                    "FN": 67918,
+                    "FP": 251484,
+                    "IoU": 0.5103134035918302,
+                    "TN": 20224030,
+                    "TP": 332856,
+                    "n_pred": 584340,
+                    "n_ref": 400774
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0080.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0080.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.17129328808990926,
+                    "FN": 271707,
+                    "FP": 3775,
+                    "IoU": 0.09366908699700283,
+                    "TN": 23148719,
+                    "TP": 28471,
+                    "n_pred": 32246,
+                    "n_ref": 300178
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0098.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0098.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.19438253784097348,
+                    "FN": 44094,
+                    "FP": 105199,
+                    "IoU": 0.10765432984268158,
+                    "TN": 17920632,
+                    "TP": 18011,
+                    "n_pred": 123210,
+                    "n_ref": 62105
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0111.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0111.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5092575887420504,
+                    "FN": 53523,
+                    "FP": 33519,
+                    "IoU": 0.3416134034264967,
+                    "TN": 23093139,
+                    "TP": 45163,
+                    "n_pred": 78682,
+                    "n_ref": 98686
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0113.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0113.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.04328669374771638,
+                    "FN": 41968,
+                    "FP": 2545,
+                    "IoU": 0.02212214411247803,
+                    "TN": 15759920,
+                    "TP": 1007,
+                    "n_pred": 3552,
+                    "n_ref": 42975
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0133.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0133.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 17696,
+                    "FP": 1316,
+                    "IoU": 0.0,
+                    "TN": 13829564,
+                    "TP": 0,
+                    "n_pred": 1316,
+                    "n_ref": 17696
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0134.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0134.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.5507025547445256,
+                    "FN": 57807,
+                    "FP": 40679,
+                    "IoU": 0.37997897294813116,
+                    "TN": 12480901,
+                    "TP": 60357,
+                    "n_pred": 101036,
+                    "n_ref": 118164
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0140.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0140.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.47178702747311957,
+                    "FN": 196100,
+                    "FP": 4875,
+                    "IoU": 0.3087181145262926,
+                    "TN": 12324952,
+                    "TP": 89753,
+                    "n_pred": 94628,
+                    "n_ref": 285853
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0153.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0153.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.06981137240945054,
+                    "FN": 33488,
+                    "FP": 489,
+                    "IoU": 0.036168160671734936,
+                    "TN": 21984844,
+                    "TP": 1275,
+                    "n_pred": 1764,
+                    "n_ref": 34763
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0154.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0154.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.47367556986803055,
+                    "FN": 39502,
+                    "FP": 2175,
+                    "IoU": 0.3103374096076517,
+                    "TN": 10212337,
+                    "TP": 18754,
+                    "n_pred": 20929,
+                    "n_ref": 58256
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0157.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0157.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 28741,
+                    "FP": 499,
+                    "IoU": 0.0,
+                    "TN": 12251080,
+                    "TP": 0,
+                    "n_pred": 499,
+                    "n_ref": 28741
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0163.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0163.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.00030088007421708496,
+                    "FN": 79484,
+                    "FP": 258,
+                    "IoU": 0.00015046267271860974,
+                    "TN": 12392566,
+                    "TP": 12,
+                    "n_pred": 270,
+                    "n_ref": 79496
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0166.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0166.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.0,
+                    "FN": 13393,
+                    "FP": 0,
+                    "IoU": 0.0,
+                    "TN": 12626351,
+                    "TP": 0,
+                    "n_pred": 0,
+                    "n_ref": 13393
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0175.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0175.nii.gz"
+        },
+        {
+            "metrics": {
+                "1": {
+                    "Dice": 0.1784143030983806,
+                    "FN": 9081,
+                    "FP": 8473,
+                    "IoU": 0.09794450154162385,
+                    "TN": 11156476,
+                    "TP": 1906,
+                    "n_pred": 10379,
+                    "n_ref": 10987
+                }
+            },
+            "prediction_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-results/Dataset734_ISLES24_A1_pnormct/OperationalTrainer__nnUNetResEncUNetMPlans__3d_fullres/fold_0/validation/sub-stroke0180.nii.gz",
+            "reference_file": "/content/drive/MyDrive/isles-pilot/colab-arm-22cf228b71bc3d1441ef2031-PRIVATE/A1_pnormct/fold0/attempts/1e16b5ae071d4484bd5ba80a7aec6613/work/native-inputs/gt_segmentations/sub-stroke0180.nii.gz"
+        }
+    ]
+}

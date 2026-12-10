@@ -1,0 +1,91 @@
+{
+  "ran": true,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "nnunet_version": "2.8.1",
+  "cases": [
+    "sub-stroke0002",
+    "sub-stroke0005",
+    "sub-stroke0006",
+    "sub-stroke0014"
+  ],
+  "shapes": {
+    "sub-stroke0002": [
+      512,
+      605,
+      75
+    ],
+    "sub-stroke0005": [
+      512,
+      536,
+      69
+    ],
+    "sub-stroke0006": [
+      512,
+      544,
+      64
+    ],
+    "sub-stroke0014": [
+      512,
+      586,
+      74
+    ]
+  },
+  "reader": "SimpleITKIO",
+  "checkpoint_epochs": {
+    "checkpoint_final.pth": 5,
+    "checkpoint_best.pth": 5
+  },
+  "production_trainer_contract": {
+    "ok": true,
+    "epoch": 1,
+    "loss": 0.5717359781265259,
+    "save_every": 10
+  },
+  "plan_preprocess_min": 1.0,
+  "epochs_timed": 5,
+  "median_epoch_s": 33.15,
+  "projection_250_epochs_h": 2.3,
+  "predict_min": 4.1,
+  "probability_layout": [
+    "transpose_210",
+    "transpose_210",
+    "transpose_210",
+    "transpose_210"
+  ],
+  "scores": [
+    {
+      "case": "sub-stroke0002",
+      "layout": "transpose_210",
+      "agreement": 1.0,
+      "raw_dice": 0.8737083716848963,
+      "smoothed_dice": 0.8754093159560168
+    },
+    {
+      "case": "sub-stroke0005",
+      "layout": "transpose_210",
+      "agreement": 1.0,
+      "raw_dice": 0.6772671375868676,
+      "smoothed_dice": 0.667067679058607
+    },
+    {
+      "case": "sub-stroke0006",
+      "layout": "transpose_210",
+      "agreement": 1.0,
+      "raw_dice": 0.6995278052693441,
+      "smoothed_dice": 0.6915378107046011
+    },
+    {
+      "case": "sub-stroke0014",
+      "layout": "transpose_210",
+      "agreement": 1.0,
+      "raw_dice": 0.6265477253389277,
+      "smoothed_dice": 0.6184855413251049
+    }
+  ],
+  "patch_size": [
+    28,
+    256,
+    192
+  ],
+  "utc": "2026-09-14T17:26:04.014035"
+}

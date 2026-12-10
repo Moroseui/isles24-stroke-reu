@@ -1,0 +1,6 @@
+true group,patients,median share of the region with unavailable perfusion,"true infarct inside the region with unavailable perfusion, ml (pooled)",as a share of all true infarct (pooled),patients with any infarct in unavailable perfusion
+no infarct,1,0.0,0.0,,0
+under 5 ml,28,0.0,0.0,0.0,0
+5 to 50 ml,50,0.0,0.0,0.0,0
+50 ml or more,20,0.0,0.0,0.0,0
+all patients,99,0.0,0.0,0.0,0

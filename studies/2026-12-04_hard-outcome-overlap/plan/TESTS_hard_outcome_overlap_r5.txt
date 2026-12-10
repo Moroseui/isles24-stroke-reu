@@ -1,0 +1,264 @@
+# Tests for overlap check r5 (made-up data only; no real data read)
+
+Code SHA-256: 74d73f48c0f55ddd20cb4f2210fbf476c83bea16f655f0f670662585fa6cc455
+Prespec v5 SHA-256: deade1f05ff73c92dcb2d9c89a0efbfac651cd71ef703f2f59a19e0bb025a59b
+
+## Full run, with both notebooks (N checks)
+
+PASS T1 happy path: finishes, every check passed, nothing stopped
+PASS T1 the private receipt names the runs, prespec v5 (and the v1 to v4 it amends) by SHA-256, and this code's SHA-256
+PASS T1 the receipt records the approved preflight note it started from: its file, its SHA-256 and its contents as reviewed
+PASS T1 the Drive API is called only with files.get (asking for exactly the anchor fields) and revisions.list, and the receipt lists those two methods
+PASS T1 every input's Drive record is checked before any file is opened, and the roster is opened first
+PASS T1 every input was bound (seven files, each with its SHA-256 and Drive revision)
+PASS T1 primary difference and interval equal an independent computation (display rounding)
+PASS T1 the class is decided on the unrounded interval and the reading follows the rule
+PASS T1 the private receipt keeps the unrounded primary
+PASS T1 cohort counts are availability counts that add up
+PASS T1 outcome-mix blocks and within-outcome results are shown only when all four group-by-outcome cells reach 5
+PASS T1 the small-infarct result is shown exactly when all four size-by-group cells reach 5
+PASS T1 the 0 to 6 error difference equals an independent computation
+PASS T1 within-group AUC equals an independent computation
+PASS T1 the shuffle sensitivity equals an independent computation
+PASS T1 no input changed and nothing was written in an input folder
+PASS T1 the attempt folder holds exactly COMPLETE.json and the three private files: no results/, staging or export folder, no leftover temporary file
+PASS T1 COMPLETE.json, checked independently, has exactly its four fields, names this attempt and notebook, and lists exactly the three private files with their digests
+PASS T1 the receipt records the digests of the joined table and the provisional file as read back, and a run that did not stop
+PASS T1 with no earlier attempt, the receipt lists none
+PASS T1 the provisional file and the console show no patient ID or pseudonym, and no banned word
+PASS T1 every number in the provisional file is a whole-number count or a display string
+PASS T1 the private joined table exists, in private/ only
+PASS T1 the provisional file says how many checks passed before writing, that it is private and awaiting review, that nothing is prepared for release, and that the attempt counts only with COMPLETE.json
+PASS T1 the console says everything is private and awaiting review and prints no result: no class, difference, interval, mean or count
+PASS T1 the console reports that COMPLETE.json verified before it reports success
+PASS T2 a second run gets its own attempt folder and leaves the first untouched
+PASS T2 a failed rerun leaves the earlier complete attempt untouched
+PASS T2 the same approved note can start a later run (the note is a record of the metadata, not a one-time ticket)
+PASS T2 that later run's receipt records the same note's SHA-256, its own attempt, and the earlier attempts by name only
+PASS B1 same-size byte change in the outcome table: stops at 'MD5', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B2 Drive lists a second stored version: stops at 'exactly one stored version', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B3 the pinned file is in the bin: stops at 'not in the bin', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B4 the pinned file moved to another folder: stops at 'in its run folder', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B5 Drive's head version differs from the pin: stops at 'exactly one stored version', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B6 a different file name under the pinned ID: stops at 'with its name', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B7 the file grew by one byte: stops at 'the pinned size', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B8 Drive does not answer: stops at 'Drive answered', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B9 an input file is missing: stops at 'expected place', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B10 receipt bytes differ from the pre-review SHA-256 while Drive agrees with them: stops at 'SHA-256 of the copy', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B11 two outcome rows swap patients (every aggregate kept) after the pin: stops at 'MD5', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B12 Drive's file modification time differs from the pin: stops at 'file's pinned modification time', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B13 Drive's one stored version has another revision ID: stops at 'exactly one stored version', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B14 Drive's revision time equal to the file's modification time (as ChatGPT's reader showed it) does not stop the run, and is recorded as such
+PASS B14 with the pinned revision time, the receipt records that it matches the pin
+PASS B15 Drive's record of the last input listed has another size: stops at 'pinned size', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B15 a metadata failure on the last input listed stops before any input file is opened
+PASS B16 Drive gives no MD5 checksum: stops at 'Drive gives an MD5 checksum', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B17 Drive's record has no bin field (v4: a missing field stops): stops at 'every requested field is present', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B18 Drive answers null for the bin field (v4: only an explicit false passes): stops at 'not in the bin', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B19 Drive's record has no parents field: stops at 'every requested field is present', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B20 Drive's record has no modification time: stops at 'every requested field is present', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B21 Drive's stored version has no time: stops at 'every requested field is present', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B22 Drive answers the string false for the bin field: stops at 'not in the bin', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B23 a second stored version that Drive returns on a second page: stops at 'exactly one stored version', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS B23 with one stored version and answers one per page, the run completes
+PASS C1 setup: the swap keeps the shared-hard count and size groups
+PASS C1 a not-hard patient in another fold, with the same truth count, replaces a shared-hard member: stops at 'per-fold mean Dice', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C2 setup: the swap keeps the shared-hard count, the size groups and every fold mean
+PASS C2 a not-hard patient in the same fold, with the same truth count, replaces a shared-hard member: stops at 'factor medians', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS L1 a full exchange of two same-fold patients' values after the pin is stopped by the file binding
+PASS C3 two factor rows exchange patient keys: stops at 'factors and rows agree', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C4 two patients exchange pseudonyms in both tables: stops at 'pseudonym is the one', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C5 a patient outside the roster in the outcome table: stops at 'well-formed roster ID', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C6 a malformed patient ID in the rows table: stops at 'well-formed roster ID', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C7 a three-month mRS of 7: stops at 'whole numbers 0 to 6', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C8 a probability above 1: stops at 'probabilities finite in [0, 1]', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C9 a probability written as nan: stops at 'numbers as written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C10 a Dice that its counts do not give: stops at 'equal to the Dice its counts give', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C11 a negative true-positive count: stops at 'counts are whole numbers', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C12 a repeated column name in the outcome table: stops at 'no repeated column names', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C13 two spellings of a good outcome: stops at 'one spelling', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C14 good outcome not equal to mRS 0 to 2: stops at 'good outcome = mRS 0 to 2', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C15 the roster no longer reproduces its fingerprint: stops at 'reproduces its recorded fingerprint', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C16 a repeated roster patient (fingerprint recomputed to match): stops at 'well-formed, unique ID', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C17 the predictability receipt records a failed check: stops at '0 failed checks', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C18 the rows table's columns in another order: stops at 'exact column list', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C19 one patient missing from one model's rows: stops at 'covers exactly its expected patients', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C20 an empty reference volume: stops at 'factors: numbers as written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C21 the follow-up record's shared-hard count differs: stops at 'recomputed count', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C22 the outcome summary's AUC differs: stops at 'reproduces O3's recorded AUC', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C23 O3's recorded table of true against predicted mRS differs: stops at 'O3's table of true against predicted mRS', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C24 an unknown model row: stops at 'known rows', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C25 a repeated row: stops at 'one per (row, amount, patient)', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C26 a recorded fold mean differs: stops at 'per-fold mean Dice', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C27 in-mask truth larger than truth: stops at 'in-mask truth <= truth', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C28 the follow-up receipt is from another run: stops at 'follow-up receipt', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C29 factors and rows disagree on a fold: stops at 'factors and rows agree', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C30 a fractional fold in the factors table that would truncate to the rows table's fold: stops at 'fold a whole number 0 to 4', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C31 a share outside the mask above 1: stops at 'share outside the mask', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C32 a negative core-rule volume: stops at 'core-rule and Tmax', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS C33 a negative Tmax > 6 s volume: stops at 'core-rule and Tmax', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS S1 three poor outcomes among shared-hard: finishes with a complete private attempt
+PASS S1 fewer than 5 poor outcomes among shared-hard: both outcome-mix blocks and both within-outcome results are hidden, the primary is shown
+PASS S1 the private receipt still holds the hidden values
+PASS S2 four shared-hard patients with an mRS: finishes with a complete private attempt
+PASS S2 four shared-hard patients analysed: the primary and every group statistic are hidden, with no class
+PASS S2 the console prints no result either way
+PASS S3 two shared-hard patients without an mRS: finishes with a complete private attempt
+PASS S3 two shared-hard patients without an mRS: the private provisional file keeps the exact counts, and the attempt holds only the three private files and COMPLETE.json
+PASS F export_extra_key: stops at 'only allowlisted keys', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F export_small_cell: stops at 'at least 5 patients', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F export_id: stops at 'no patient identifier', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F export_float: stops at 'at least 5 patients', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F export_hidden_values: stops at 'hidden blocks carry no values', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F marker_mismatch: stops at 'COMPLETE.json verifies', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F marker_mismatch: the private receipt names why the completion check failed
+PASS F leftover_file: stops at 'COMPLETE.json verifies', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F leftover_file: the private receipt names why the completion check failed
+PASS F receipt_other_digest: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F receipt_other_digest: COMPLETE.json was never written (the check before it stopped the run)
+PASS F receipt_other_digest: the private receipt names why the completion check failed
+PASS F leftover_before_marker: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F leftover_before_marker: COMPLETE.json was never written (the check before it stopped the run)
+PASS F leftover_before_marker: the private receipt names why the completion check failed
+PASS F changed_before_marker: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS F changed_before_marker: COMPLETE.json was never written (the check before it stopped the run)
+PASS F changed_before_marker: the private receipt names why the completion check failed
+PASS D1 classify uses the unrounded limits and counts a limit of exactly 0 as including 0
+PASS D2 display keeps the sign of values near 0
+PASS D3 no folder is made when only the definitions load
+PASS D4 the real pins name seven files, each with one stored version, and the three receipts carry a SHA-256
+PASS D5 the real recorded numbers match the prespec
+PASS D6 the code pins prespec v5 by its SHA-256, and v1 to v4 as the versions it amends
+PASS D7 the Drive API is asked for read-only metadata access, and only files.get and revisions.list are named
+PASS D8 the release check is gone: no share candidate, release check, cell bounds or results files are defined
+PASS D9 without an approved SHA-256, the definitions load but the approval setting is empty
+PASS H1 runtime lost after the joined table was written: it is there, but no provisional file, no receipt and no COMPLETE.json, so the attempt reads as incomplete
+PASS H2 runtime lost after the receipt but before COMPLETE.json: the attempt reads as incomplete
+PASS H3 the next run lists both earlier attempts by name, with no COMPLETE.json, opens nothing in them, leaves them as they were, and completes in its own folder
+PASS H4 a complete attempt reads as incomplete, for the stated reason, when: a listed file changes; private/ gains a file; a leftover temporary file at the top; an extra folder; a listed file is missing; COMPLETE.json names another attempt; COMPLETE.json names another notebook; COMPLETE.json has an extra field; COMPLETE.json lists a fourth file; COMPLETE.json lists only two files; COMPLETE.json is not JSON; the receipt records other digests (COMPLETE.json rewritten to match the receipt); the receipt records a run that stopped (COMPLETE.json rewritten); the receipt has no stopped field (COMPLETE.json rewritten); the receipt names another attempt (COMPLETE.json rewritten); the provisional file names another attempt (receipt and COMPLETE.json rewritten to match)
+PASS H5 the untouched copy reads as complete, with and without the captured digests, and as incomplete when a captured digest differs
+PASS H6 a fully consistent rewrite of every file and both records still reads as complete (documented limit: COMPLETE.json is the notebook's own record, not independent evidence)
+PASS H7 the check before COMPLETE.json is written passes on the untouched files and fails, for the stated reason, on a COMPLETE.json already there, a stray file, a changed file and a receipt that records a stop
+PASS A1 no approved SHA-256: refuses before any folder is made or any file is opened
+PASS A2 an approved SHA-256 that is not 64 hex characters: refuses before any folder is made or any file is opened
+PASS A3 an approved SHA-256 that no note has: refuses before any folder is made or any file is opened
+PASS A4 two notes with the approved SHA-256: refuses before any folder is made or any file is opened
+PASS A5 the approved note records a file opened: refuses before any folder is made or any file is opened
+PASS A6 the approved note is from another build of the code: refuses before any folder is made or any file is opened
+PASS A7 the approved note is a stopped preflight: refuses before any folder is made or any file is opened
+PASS A8 the approved note lacks an input: refuses before any folder is made or any file is opened
+PASS A9 the approved note is not from test mode while this run is: refuses before any folder is made or any file is opened
+PASS A10 the approved note names another notebook: refuses before any folder is made or any file is opened
+PASS A11 the approved note records another API method: refuses before any folder is made or any file is opened
+PASS A12 the approved note is for another prespec: refuses before any folder is made or any file is opened
+PASS A13 the approved note's file name is not its own id: refuses before any folder is made or any file is opened
+PASS A16 the approved note records only files.get: refuses before any folder is made or any file is opened
+PASS A17 the approved note records no Drive API method: refuses before any folder is made or any file is opened
+PASS A18 the approved note records the two methods out of order: refuses before any folder is made or any file is opened
+PASS A19 the approved note's revision-time record names an unknown match: refuses before any folder is made or any file is opened
+PASS A20 the approved note's revision-time value is a number: refuses before any folder is made or any file is opened
+PASS A21 the approved note's revision-time record has an extra field: refuses before any folder is made or any file is opened
+PASS A22 the approved note's revision-time record is missing: refuses before any folder is made or any file is opened
+PASS A23 an input's record in the approved note has an extra field: refuses before any folder is made or any file is opened
+PASS A24 the approved note records no code SHA-256: refuses before any folder is made or any file is opened
+PASS A25 a well-formed revision-time record with another value is accepted (its form is checked, not its value), and the receipt records that it differs
+PASS A26 when the code cannot work out its own SHA-256 (run without its file), the full check refuses before any folder is made or any file is opened
+PASS A27 the preflight refuses too: it asks Drive for nothing and writes no note
+PASS A28 a note with no code SHA-256 does not match a run whose own SHA-256 is unknown (two unknowns are not a match): it refuses before any folder is made or any file is opened
+PASS A14 Drive's checksum for an input changed between the approved preflight and the full check (every pinned anchor still matches): stops at 'matches the approved preflight note', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS A14 it stops before any input file is opened
+PASS A15 the approved note's SHA-256 is accepted in capitals too
+PASS E0 setup: one complete earlier attempt (with its joined patient table) and one stopped earlier attempt
+PASS E1 a fresh metadata rejection with earlier attempts present: stops at 'matches the approved preflight note', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier
+PASS E1 nothing inside the earlier attempts is opened (zero reads of their files), and no input file is opened
+PASS E1 the console and the receipt list both earlier attempts by name, as marker present (not verified) or marker absent
+PASS E2 a complete run with earlier attempts present opens nothing inside them, and reads each of the seven inputs
+PASS E3 the earlier attempts are unchanged
+PASS K1 the real branch authenticates once, asks Google for read-only Drive metadata access only, and builds the Drive v3 client with those credentials
+PASS K2 through the real branch, the preflight calls only files.get and revisions.list, once per input each, and its note says so
+PASS P1 the preflight passes with every input file absent (it opens none), makes no attempt folder, and writes a note naming no opened file
+PASS P1 the preflight records, for every input, Drive's MD5 and which reader's revision time Drive's answer matches
+PASS P1 the preflight note and console show no patient ID and say it passed for all seven
+PASS P3 the note says which access did what, lists only files.get and revisions.list, says it is awaiting review, and names its own id
+PASS P4 the console prints the note's SHA-256 as read back, says the note is awaiting review, and asks for nothing to be sent
+PASS P5 the printed SHA-256 starts the full check: it gets past the approval, makes its folder, and here stops at the first missing input file
+PASS P2 a failing preflight names the check, makes no attempt folder and opens no file
+PASS P6 a failing preflight's note cannot start the full check
+PASS N1 full: the notebook's code cell is the code file byte for byte
+PASS N2 full: no outputs or execution counts
+PASS N3 full: the run cell passes only what it must, so the notebook cannot switch on test mode
+PASS N4 full: names prespec v5, has no banned word and no patient ID
+PASS N5 full: names no person with he, she, his, her or him
+PASS N6 full: no code line ends with spaces (Colab trims them, which would change the code cell)
+PASS N7 full: the text says awaiting review, and never publish, send back, share candidate or release check
+PASS N1 preflight: the notebook's code cell is the code file byte for byte
+PASS N2 preflight: no outputs or execution counts
+PASS N3 preflight: the run cell passes only what it must, so the notebook cannot switch on test mode
+PASS N4 preflight: names prespec v5, has no banned word and no patient ID
+PASS N5 preflight: names no person with he, she, his, her or him
+PASS N6 preflight: no code line ends with spaces (Colab trims them, which would change the code cell)
+PASS N7 preflight: the text says awaiting review, and never publish, send back, share candidate or release check
+PASS N8 full: the approval setting is empty in the built notebook, so it cannot run until the reviewed SHA-256 is entered
+
+194 passed, 0 failed
+NOTE replacement cases use seeds 3 (different folds) and 3 (same fold)
+NOTE L1 (documented limit): with Drive records that also describe the exchanged files, the run completes; every recorded aggregate is unchanged, so only the file binding can catch a full exchange.
+NOTE S2 uses seed 5
+EXIT 0
+
+## Mutation check: m1_earlier_attempts_verified (a deliberately broken copy; failures here are the expected result)
+
+PASS T1 happy path: finishes, every check passed, nothing stopped
+FAIL E1 nothing inside the earlier attempts is opened (zero reads of their files), and no input file is opened  [([('<work>', 'rb'), ('<work>', 'rb'), ('<work>
+FAIL E2 a complete run with earlier attempts present opens nothing inside them, and reads each of the seven inputs  [([('<work>', 'rb'), ('<work>', 'rb'), ('<work>
+177 passed, 2 failed
+FAILED: ['E1 nothing inside the earlier attempts is opened (zero reads of their files), and no input file is opened', 'E2 a complete run with earlier attempts present opens nothing inside them, and reads each of the seven inputs']
+EXIT 1
+
+## Mutation check: m2_api_methods_subset (a deliberately broken copy; failures here are the expected result)
+
+PASS T1 happy path: finishes, every check passed, nothing stopped
+FAIL A16 the approved note records only files.get: refuses before any folder is made or any file is opened  [(None, ['20261204-094922-82ab17'], 14)]
+FAIL A17 the approved note records no Drive API method: refuses before any folder is made or any file is opened  [(None, ['20261204-094922-541f7b'], 14)]
+FAIL A18 the approved note records the two methods out of order: refuses before any folder is made or any file is opened  [(None, ['20261204-094922-bce0dc'], 14)]
+176 passed, 3 failed
+FAILED: ['A16 the approved note records only files.get: refuses before any folder is made or any file is opened', 'A17 the approved note records no Drive API method: refuses before any folder is made or any file is opened', 'A18 the approved note records the two methods out of order: refuses before any folder is made or any file is opened']
+EXIT 1
+
+## Mutation check: m3_code_digest_may_be_unknown (a deliberately broken copy; failures here are the expected result)
+
+PASS T1 happy path: finishes, every check passed, nothing stopped
+FAIL A26 when the code cannot work out its own SHA-256 (run without its file), the full check refuses before any folder is made or any file is opened  [The approved preflight note preflight-20261204-094939-3faec4.json does not show this build and mode, all seven inputs, no file opened and every anchor passed. Nothing was opened and no folder was made.]
+FAIL A27 the preflight refuses too: it asks Drive for nothing and writes no note  [(None, ['preflight-20261204-094940-d48de3.json'])]
+FAIL A28 a note with no code SHA-256 does not match a run whose own SHA-256 is unknown (two unknowns are not a match): it refuses before any folder is made or any file is opened  [(None, ['20261204-094940-3dee60'])]
+176 passed, 3 failed
+FAILED: ['A26 when the code cannot work out its own SHA-256 (run without its file), the full check refuses before any folder is made or any file is opened', 'A27 the preflight refuses too: it asks Drive for nothing and writes no note', 'A28 a note with no code SHA-256 does not match a run whose own SHA-256 is unknown (two unknowns are not a match): it refuses before any folder is made or any file is opened']
+EXIT 1
+
+## Mutation check: m4_revision_time_form_unchecked (a deliberately broken copy; failures here are the expected result)
+
+PASS T1 happy path: finishes, every check passed, nothing stopped
+FAIL A19 the approved note's revision-time record names an unknown match: refuses before any folder is made or any file is opened  [(None, ['20261204-094957-b0b135'], 14)]
+FAIL A20 the approved note's revision-time value is a number: refuses before any folder is made or any file is opened  [(None, ['20261204-094957-c2b21f'], 14)]
+FAIL A21 the approved note's revision-time record has an extra field: refuses before any folder is made or any file is opened  [(None, ['20261204-094957-65abc6'], 14)]
+FAIL A22 the approved note's revision-time record is missing: refuses before any folder is made or any file is opened  [(None, ['20261204-094957-edf690'], 14)]
+FAIL A23 an input's record in the approved note has an extra field: refuses before any folder is made or any file is opened  [(None, ['20261204-094957-df118e'], 14)]
+174 passed, 5 failed
+FAILED: ["A19 the approved note's revision-time record names an unknown match: refuses before any folder is made or any file is opened", "A20 the approved note's revision-time value is a number: refuses before any folder is made or any file is opened", "A21 the approved note's revision-time record has an extra field: refuses before any folder is made or any file is opened", "A22 the approved note's revision-time record is missing: refuses before any folder is made or any file is opened", "A23 an input's record in the approved note has an extra field: refuses before any folder is made or any file is opened"]
+EXIT 1
+
+## Mutation check: m5_no_check_before_marker (a deliberately broken copy; failures here are the expected result)
+
+PASS T1 happy path: finishes, every check passed, nothing stopped
+FAIL F receipt_other_digest: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier  [('stopped at a check: completion: COMPLETE.json verifies against exactly the three private files and the digests captured when each was read back', 'stopped (see above)', True, True)]
+FAIL F receipt_other_digest: COMPLETE.json was never written (the check before it stopped the run)  [['w']]
+FAIL F leftover_before_marker: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier  [('stopped at a check: completion: COMPLETE.json verifies against exactly the three private files and the digests captured when each was read back', 'stopped (see above)', True, True)]
+FAIL F leftover_before_marker: COMPLETE.json was never written (the check before it stopped the run)  [['w']]
+FAIL F changed_before_marker: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier  [('stopped at a check: completion: COMPLETE.json verifies against exactly the three private files and the digests captured when each was read back', 'stopped (see above)', True, True)]
+FAIL F changed_before_marker: COMPLETE.json was never written (the check before it stopped the run)  [['w']]
+FAIL F changed_before_marker: the private receipt names why the completion check failed  [[{'check': 'completion: COMPLETE.json verifies against exactly the three private files and the digests captured when each was read back', 'detail': 'incomplete: a listed file differs from COMPLETE.json'}]]
+172 passed, 7 failed
+FAILED: ["F receipt_other_digest: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier", 'F receipt_other_digest: COMPLETE.json was never written (the check before it stopped the run)', "F leftover_before_marker: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier", 'F leftover_before_marker: COMPLETE.json was never written (the check before it stopped the run)', "F changed_before_marker: stops at 'before COMPLETE.json is written', removes the joined table and provisional file, writes no completion marker, keeps only its receipt and a stop note, shows no identifier", 'F changed_before_marker: COMPLETE.json was never written (the check before it stopped the run)', 'F changed_before_marker: the private receipt names why the completion check failed']
+EXIT 1
+
+Mutations: m1 puts back r4's full check of every earlier attempt; m2 puts back r4's 'any subset of the two methods'; m3 removes the requirement that the code's own SHA-256 be known; m4 puts back r4's input-record check without the revision-time form; m5 removes the completion check made before COMPLETE.json is written.

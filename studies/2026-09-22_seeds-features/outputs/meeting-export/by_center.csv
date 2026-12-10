@@ -1,0 +1,13 @@
+,n,n,mean_dice,mean_dice,median_abs_vol,median_abs_vol
+stratum,1,2,1,2,1,2
+recipe,,,,,,
+B_natural_scoresum,67,31,0.166,0.206,15.834,9.756
+C_noslice_scoresum,67,31,0.169,0.218,16.976,10.71
+D_noslice_smoothed,67,31,0.189,0.25,16.976,10.71
+E_allvoxels_smoothed,67,31,0.189,0.251,18.092,11.204
+F_baseclin_broadcast,67,31,0.178,0.216,14.416,10.94
+G_postint_broadcast,67,31,0.185,0.253,13.756,9.764
+H_both_broadcast,67,31,0.185,0.22,9.578,13.968
+I_D_amount_baseclin,67,31,0.168,0.196,10.684,10.434
+J_D_amount_both,67,31,0.16,0.206,9.1,12.568
+K_D_amount_volonly,67,31,0.166,0.208,9.204,12.546

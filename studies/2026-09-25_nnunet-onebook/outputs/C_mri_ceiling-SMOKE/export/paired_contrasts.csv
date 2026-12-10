@@ -1,0 +1,5 @@
+comparison,patients,Dice,better / worse / tied,lesion F1,"median per-patient change in abs. volume error, ml"
+"N_mri_ceiling − reference tree (Sprint 8, seed 1)",4,0.151 (0.130 to 0.164),4 / 0 / 0,-0.039 (-0.514 to 0.437),12.6 (-5.4 to 18.7)
+"N_mri_ceiling − image-only U-Net (Sprint 9, seed 1)",4,0.222 (0.135 to 0.327),4 / 0 / 0,0.045 (-0.500 to 0.437),-45.1 (-86.0 to -36.9)
+N_mri_ceiling − N_ct_maps_cta (this sprint),4,0.286 (0.184 to 0.388),4 / 0 / 0,0.270 (0.103 to 0.455),-34.9 (-50.4 to -6.6)
+N_mri_ceiling − N_ct_maps (this sprint),4,0.244 (0.157 to 0.330),4 / 0 / 0,0.206 (-0.025 to 0.437),-74.2 (-131.5 to -7.5)

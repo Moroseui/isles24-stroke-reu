@@ -1,0 +1,10 @@
+router,true size group,patients,to the specialist branch (E_spec),to the plain branch (E_plain),share to the specialist
+Router (25 ml; primary),under 5 ml,10,1,9,0.1
+Router (25 ml; primary),5 to 50 ml,24,7,17,0.292
+Router (25 ml; primary),50 ml or more,6,4,2,0.667
+Router at 10 ml (exploratory),under 5 ml,10,4,6,0.4
+Router at 10 ml (exploratory),5 to 50 ml,24,13,11,0.542
+Router at 10 ml (exploratory),50 ml or more,6,6,0,1.0
+Oracle router (true volume >= 25 ml; diagnostic),under 5 ml,10,0,10,0.0
+Oracle router (true volume >= 25 ml; diagnostic),5 to 50 ml,24,5,19,0.208
+Oracle router (true volume >= 25 ml; diagnostic),50 ml or more,6,6,0,1.0

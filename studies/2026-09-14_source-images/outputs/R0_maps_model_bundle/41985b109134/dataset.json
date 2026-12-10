@@ -1,0 +1,21 @@
+{
+    "channel_names": {
+        "0": "noNorm",
+        "1": "noNorm",
+        "2": "noNorm",
+        "3": "noNorm"
+    },
+    "channel_descriptions": {
+        "0": "cbf",
+        "1": "cbv",
+        "2": "mtt",
+        "3": "tmax"
+    },
+    "labels": {
+        "background": 0,
+        "infarct": 1
+    },
+    "numTraining": 99,
+    "file_ending": ".nii.gz",
+    "note": "channels pre-windowed to [0,1] and brain-masked; nnU-Net normalization disabled (noNorm)"
+}

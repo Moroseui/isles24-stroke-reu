@@ -1,0 +1,190 @@
+{
+ "folds 0-1 lesion patients, six E6 members | Dice at S_TD (reference)": {
+  "model_means": {
+   "A1": 0.2384,
+   "A1_L": 0.2344,
+   "A1_bigspec": 0.2591,
+   "A1_histeq": 0.2514,
+   "A1_multiwin": 0.2449,
+   "A1b": 0.261
+  },
+  "model_share": 0.002,
+  "not_available": 0,
+  "patient_share": 0.94,
+  "patient_share_95": [
+   0.8828269724813916,
+   0.9738983736821082
+  ],
+  "patients": 40,
+  "residual_share": 0.058,
+  "spearman_between_models_min_median_max": [
+   0.771,
+   0.863,
+   0.92
+  ]
+ },
+ "folds 0-1 lesion patients, six E6 members | Dice at the true volume (diagnostic)": {
+  "model_means": {
+   "A1": 0.2796,
+   "A1_L": 0.2867,
+   "A1_bigspec": 0.2954,
+   "A1_histeq": 0.3127,
+   "A1_multiwin": 0.289,
+   "A1b": 0.2944
+  },
+  "model_share": 0.002,
+  "not_available": 0,
+  "patient_share": 0.903,
+  "patient_share_95": [
+   0.8283494306333068,
+   0.9506979128649508
+  ],
+  "patients": 40,
+  "residual_share": 0.095,
+  "spearman_between_models_min_median_max": [
+   0.753,
+   0.849,
+   0.899
+  ]
+ },
+ "folds 0-1 lesion patients, six E6 members | placement efficiency at S_TD (Dice / maximum possible Dice; still depends on the amount)": {
+  "model_means": {
+   "A1": 0.3789,
+   "A1_L": 0.4112,
+   "A1_bigspec": 0.4314,
+   "A1_histeq": 0.4257,
+   "A1_multiwin": 0.4065,
+   "A1b": 0.4213
+  },
+  "model_share": 0.003,
+  "not_available": 0,
+  "patient_share": 0.865,
+  "patient_share_95": [
+   0.7567177698727677,
+   0.9400267295953487
+  ],
+  "patients": 40,
+  "residual_share": 0.132,
+  "spearman_between_models_min_median_max": [
+   0.698,
+   0.778,
+   0.886
+  ]
+ },
+ "folds 0-1 lesion patients, six E6 members | voxel AUC (amount-free ranking)": {
+  "model_means": {
+   "A1": 0.8999,
+   "A1_L": 0.9029,
+   "A1_bigspec": 0.8903,
+   "A1_histeq": 0.8952,
+   "A1_multiwin": 0.8981,
+   "A1b": 0.8958
+  },
+  "model_share": 0.002,
+  "not_available": 0,
+  "patient_share": 0.792,
+  "patient_share_95": [
+   0.6330037005654973,
+   0.8939548119354066
+  ],
+  "patients": 40,
+  "residual_share": 0.206,
+  "spearman_between_models_min_median_max": [
+   0.726,
+   0.831,
+   0.883
+  ]
+ },
+ "lesion patients, five single models | Dice at S_TD (reference)": {
+  "model_means": {
+   "A0_ct_maps": 0.2523,
+   "A1": 0.2426,
+   "A1_pnorm_v2": 0.2564,
+   "tree": 0.2082,
+   "tree_TD": 0.222
+  },
+  "model_share": 0.007,
+  "not_available": 0,
+  "patient_share": 0.927,
+  "patient_share_95": [
+   0.8950808758771636,
+   0.9496128091012366
+  ],
+  "patients": 98,
+  "residual_share": 0.067,
+  "spearman_between_models_min_median_max": [
+   0.834,
+   0.876,
+   0.953
+  ]
+ },
+ "lesion patients, five single models | Dice at the true volume (diagnostic)": {
+  "model_means": {
+   "A0_ct_maps": 0.2987,
+   "A1": 0.2883,
+   "A1_pnorm_v2": 0.3046,
+   "tree": 0.247,
+   "tree_TD": 0.2654
+  },
+  "model_share": 0.007,
+  "not_available": 0,
+  "patient_share": 0.917,
+  "patient_share_95": [
+   0.8833630835966462,
+   0.9415799126429611
+  ],
+  "patients": 98,
+  "residual_share": 0.076,
+  "spearman_between_models_min_median_max": [
+   0.847,
+   0.88,
+   0.958
+  ]
+ },
+ "lesion patients, five single models | placement efficiency at S_TD (Dice / maximum possible Dice; still depends on the amount)": {
+  "model_means": {
+   "A0_ct_maps": 0.4214,
+   "A1": 0.3918,
+   "A1_pnorm_v2": 0.4214,
+   "tree": 0.3474,
+   "tree_TD": 0.3681
+  },
+  "model_share": 0.008,
+  "not_available": 1,
+  "patient_share": 0.881,
+  "patient_share_95": [
+   0.8189602213311731,
+   0.9233017407325064
+  ],
+  "patients": 97,
+  "residual_share": 0.111,
+  "spearman_between_models_min_median_max": [
+   0.783,
+   0.825,
+   0.942
+  ]
+ },
+ "lesion patients, five single models | voxel AUC (amount-free ranking)": {
+  "model_means": {
+   "A0_ct_maps": 0.8836,
+   "A1": 0.8842,
+   "A1_pnorm_v2": 0.8894,
+   "tree": 0.8659,
+   "tree_TD": 0.8704
+  },
+  "model_share": 0.005,
+  "not_available": 1,
+  "patient_share": 0.771,
+  "patient_share_95": [
+   0.6427788095216789,
+   0.8653642289739094
+  ],
+  "patients": 97,
+  "residual_share": 0.224,
+  "spearman_between_models_min_median_max": [
+   0.626,
+   0.722,
+   0.932
+  ]
+ }
+}

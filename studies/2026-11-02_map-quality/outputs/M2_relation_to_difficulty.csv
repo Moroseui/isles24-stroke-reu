@@ -1,0 +1,10 @@
+measure,n,spearman_with_difficulty,ci95
+blank_slice_share,98,,
+infarct_share_in_zero_or_missing_tmax,98,0.167,"[-0.074, 0.378]"
+tmax6_rim_enrichment,98,-0.216,"[-0.413, -0.015]"
+tmax6_csf_enrichment,98,-0.423,"[-0.582, -0.251]"
+core_rule_share_in_tmax6,98,0.399,"[0.205, 0.555]"
+core_rule_share_outside_brainmask,98,-0.235,"[-0.426, -0.026]"
+inbrain_core_rule_share_in_rim,98,-0.216,"[-0.401, -0.015]"
+cache_vs_native_tmax6_dice_shared_region,98,0.429,"[0.266, 0.569]"
+tmax_exact_zero_share,98,-0.044,"[-0.235, 0.157]"

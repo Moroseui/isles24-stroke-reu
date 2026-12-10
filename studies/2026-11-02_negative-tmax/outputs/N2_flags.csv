@@ -1,0 +1,6 @@
+flag,all_measured,measured,shared_hard,others,share_difference_hard_minus_others,ci95
+negative values are mostly one repeated value (at least 90% share one value),0,99,0/17,0/81,0.0,"[0.0, 0.0]"
+at least one brain slice is at least 95% negative,99,99,17/17,81/81,0.0,"[0.0, 0.0]"
+an infarct-bearing slice is at least 95% negative,50,99,6/17,44/81,-0.19,"[-0.419, 0.057]"
+at least 10% of the infarct in negative Tmax,32,99,7/17,25/81,0.103,"[-0.157, 0.36]"
+at least half the in-mask 'outside both regions' infarct is native-negative tissue,5,99,0/17,5/81,-0.062,"[-0.123, -0.012]"

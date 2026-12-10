@@ -1,0 +1,166 @@
+{
+ "checks": {
+  "clinical files: each file has one distinct data row (exact duplicate rows allowed)": {
+   "failed": 0,
+   "passed": 25
+  },
+  "clinical: the outcome file is the extracted one (SHA-256)": {
+   "failed": 0,
+   "passed": 25
+  },
+  "cohort: Sprint 8's development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "lesions: each follow-up lesion is the file F3 scored (F3 receipt SHA-256)": {
+   "failed": 0,
+   "passed": 25
+  },
+  "models: each model file matches its receipt (fitted before any test outcome was read)": {
+   "failed": 0,
+   "passed": 4
+  },
+  "order: F3 has been run (its results and receipt exist)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order: F3 ran on this seal under this frozen outcome/location plan": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order: F3 scored exactly the predicted patients' lesions": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order: the blinded review was saved before F3 exposed any test infarct (file time vs F3 receipt time)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order: the test_admission stage has run (its receipt exists)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "privacy: the results have no patient identifier": {
+   "failed": 0,
+   "passed": 1
+  },
+  "receipts: the admission stage ran on this seal with this code and models": {
+   "failed": 0,
+   "passed": 1
+  },
+  "receipts: the location features and admission fields are the hashed ones": {
+   "failed": 0,
+   "passed": 1
+  },
+  "registration: its identity is the reviewed settings hash, F2's sealed CT and brain mask, and the sealed grid": {
+   "failed": 0,
+   "passed": 25
+  },
+  "registration: the location features recompute exactly from the stored registration and the sealed masks": {
+   "failed": 0,
+   "passed": 50
+  },
+  "registration: the stored arrays match their recorded hashes and the digest recomputes exactly": {
+   "failed": 0,
+   "passed": 25
+  },
+  "registration: the stored registration file is the one hashed at test_admission": {
+   "failed": 0,
+   "passed": 25
+  },
+  "review: every registered patient appears exactly once in the review": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: exactly one non-empty reason per exclusion, and none for a patient not excluded": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: territory_unavailable is a list of distinct registered pseudonyms (a mistyped entry stops the stage)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: the blinded review file reviews/test_review.json exists": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: the blinded test registration review is complete": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: the pseudonym key covers exactly the predicted patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: the review lists each patient with its stored digest": {
+   "failed": 0,
+   "passed": 1
+  },
+  "review: the reviewed digest, QC values and QC flags are those of the stored registration": {
+   "failed": 0,
+   "passed": 25
+  },
+  "roster: no test patient is a development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: the test patients are the frozen roster (SHA-256 in the freeze record)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: each mask and feature file matches the manifest": {
+   "failed": 0,
+   "passed": 25
+  },
+  "seal: predicted patients are test patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: the F2 manifest is the recorded one (MANIFEST_SHA256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: the manifest belongs to the segmentation freeze and the roster": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: the mask file is on the feature file's grid": {
+   "failed": 0,
+   "passed": 25
+  }
+ },
+ "code_sha256": "15e74cd3de402d4e04c386f2e84a7ee996e17854c9f1abfafd0d1cc057e10b59",
+ "lesions_scored_sha256": {
+  "sub-stroke0003": "37cce40bff714ea2147d8fee02ce93062bba7aed4b87054594c2c8fdc83769f0",
+  "sub-stroke0007": "ed3bae1e1479c4ad4e228fa2de51537e925ad65e1a09feaf6f4811b2c1078f45",
+  "sub-stroke0011": "8b92ca24fa005e1be0c5ab7ac82e07cc034ec9afd42ba6e66647fa93929365e3",
+  "sub-stroke0016": "a49aa87b67b0dd6548b78068f846b2de1c358e6e1dd70d69ef2be9703c692666",
+  "sub-stroke0017": "952b16b7b5776801ae135d7276603e0a923ced5abe0a0b00c91a47083cbbb56e",
+  "sub-stroke0020": "20b7f178b928945cd3bef303eb594028e3919427585dd9fbc008adfd982668bf",
+  "sub-stroke0054": "e18f6eb6b963e978773522396daaac8ae0cb4d4f6a018b8e628ffd8167834997",
+  "sub-stroke0062": "dede89953e8847da730702069f56e61574cb3638d188292fd58eef1b81fe41fe",
+  "sub-stroke0097": "7f780249e685387db4a926116db6077dd9a78d61bdca3c94f1421f22bda9c2da",
+  "sub-stroke0099": "5f36068a1511a449e7b203a1f04b57f1f7a977bac2652dcc4a5eded833ae0353",
+  "sub-stroke0101": "e6c42e8445c50222562e2cdd9d25fd3334d2f540fa6e74cb2d0a6c49d4f2ac9c",
+  "sub-stroke0103": "b2f0ff6b8fbd0a81b9b60d4b66785f4dafb186574f603a6bb97770b31641cdef",
+  "sub-stroke0108": "251e8e2f3a725dce3a7e50fd7423f60cd2a1ca6dd1ded49d43f02daade710e1a",
+  "sub-stroke0110": "98592fcf7e7dc35682cd1833d07459efe0a589b0c77c1b368076a42c5e55a5f8",
+  "sub-stroke0115": "69d9079d6ff532efce70477ec375c14e06e9c95c26b2599cbe721ae3ca5c9422",
+  "sub-stroke0116": "3d720e51378a1cb903c93472e7cc06e4bf9fae2a05b8d0c67840457251f3855b",
+  "sub-stroke0135": "99696504616987bb51d98726a3a47ef73c15fcf5ed91b444cd437670dec514ec",
+  "sub-stroke0144": "813b31155daa4cc0646f0028bcf3820e4ebc0295df4ee1674fc217c52b856c15",
+  "sub-stroke0150": "3f53564467d9f37aa47b411a9dc0d9496105d108c3e5c0d0571c402023ede50c",
+  "sub-stroke0158": "cd6c403a9a7f233237ae6195a740515583857ec5cc7d9ee2a1aede55c65776c9",
+  "sub-stroke0165": "69aa602f6d4a5344ad8d9137f8472f04439a8a51a50a485df0874e953b326a4d",
+  "sub-stroke0168": "d9d698c0e6ad2bdf0de1bb2f088acb55633926e9825f595201e00156080d7fb2",
+  "sub-stroke0171": "3f8d65bf50ad7a18467d09137e2b9f4a337abb04f370f3fd9a120b3de1475dad",
+  "sub-stroke0172": "f37bd75cfc40917ac1750272af44f009f7bffc00b7c6cccb5cf72e83804ebd2e",
+  "sub-stroke0176": "e5b2bf0e7b382cb82f3ccf757626a2dd9c860a4580effc470ba62a618e0b6bdf"
+ },
+ "manifest_sha256": "7b4fd39096632426ab90de880114ed09aec49ff03031d69f3f49f44d6e12ebb8",
+ "models_receipt_sha256": "1f2747d260e8ef27114b8fef2c3396745e7718773031577fc52a5f14d6abd049",
+ "outcome_plan_sha256": "557481b1b04b6f73cb9c6d4fc933a54831e9724a0949cc03fb0db880bee99351",
+ "results_sha256": "566699bacda11e5850cc15c7b5b49e2b161b2c75405857974ab8c430f2a1e0db",
+ "review_sha256": "89ce223cb0447bc06f21d6f0fdea2a40b3b922edc7dda3c4ee912787136d28f5",
+ "utc": "2026-10-27T01:43:37.423990+00:00"
+}

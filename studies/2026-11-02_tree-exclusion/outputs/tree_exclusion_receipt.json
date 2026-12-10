@@ -1,0 +1,492 @@
+{
+ "checks": {
+  "A1 has all five folds": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 5
+  },
+  "XGBoost device: cuda, as the saved trees were trained (exact reproduction needs the same backend; choose a GPU runtime, A100 as in fold transfer)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "XGBoost: the pinned version is loaded (restart the runtime if an older one was already imported)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "a completed follow-up r1b run exists (0 failed checks, all six sections completed, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache: schema, Sprint 8 feature configuration hash, patient and feature list": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 198
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "control: decoded tree_TD and mean(tree_TD, A1) at S_TD equal the predictability rows exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "control: the refitted tree_TD reproduces the saved held-out scores (saved precision)": {
+   "failed": 0,
+   "passed": 5
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance-repaired saved scores for every fold": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every arm scores all 99 development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every arm's held-out scores: one finite probability per eligible-mask voxel": {
+   "failed": 0,
+   "passed": 5
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "module byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 198
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 198
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 198
+  },
+  "random draws drop the same number per size group as X1": {
+   "failed": 0,
+   "passed": 5
+  },
+  "repaired distance: annotation and saved side file exist for every development patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "repaired distance: the rebuilt builder reproduces every saved side file exactly": {
+   "failed": 0,
+   "passed": 99
+  },
+  "shared-hard count equals the follow-up run's (17)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "size-matched random draw: enough eligible patients in the size group": {
+   "failed": 0,
+   "passed": 75
+  },
+  "the follow-up's predictability run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "8c1ef011a90a14b591b728d59518b68813554014ff6b8d8a81fd6a3cf48c6cec",
+ "fixed_settings": {
+  "exclusion_fraction": 0.25,
+  "random_seeds": [
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "rounding": "floor",
+  "rule": {
+   "max_group_loss": 0.01,
+   "min_gain": 0.01,
+   "min_group_n": 10
+  },
+  "size_groups": [
+   [
+    "under 5 ml",
+    0.0,
+    5.0
+   ],
+   [
+    "5 to 50 ml",
+    5.0,
+    50.0
+   ],
+   [
+    "50 ml or more",
+    50.0,
+    null
+   ]
+  ],
+  "ties": "by pseudonym"
+ },
+ "notebook": "tree-exclusion-gpu-r1b",
+ "results": {
+  "T3": {
+   "decision_values_unrounded": {
+    "size_groups": {
+     "5 to 50 ml": -0.0034208212847936558,
+     "50 ml or more": -0.004536977448579577,
+     "under 5 ml": 0.0012419140502567306
+    },
+    "x1_minus_c": -0.0022930002000412716,
+    "x1_minus_c_ci_low": -0.006106598741967645,
+    "x1_minus_rmean_ci_low": -0.0030832879335966914
+   },
+   "means": {
+    "C": {
+     "combo_dice_mean": 0.2546,
+     "tree_auc_mean": 0.8704,
+     "tree_dice_mean": 0.2197,
+     "tree_pooled_dice": 0.3829
+    },
+    "R11": {
+     "combo_dice_mean": 0.2545,
+     "tree_auc_mean": 0.8709,
+     "tree_dice_mean": 0.2184,
+     "tree_pooled_dice": 0.3806
+    },
+    "R12": {
+     "combo_dice_mean": 0.2541,
+     "tree_auc_mean": 0.8737,
+     "tree_dice_mean": 0.2144,
+     "tree_pooled_dice": 0.3772
+    },
+    "R13": {
+     "combo_dice_mean": 0.2535,
+     "tree_auc_mean": 0.8679,
+     "tree_dice_mean": 0.2147,
+     "tree_pooled_dice": 0.378
+    },
+    "R14": {
+     "combo_dice_mean": 0.2558,
+     "tree_auc_mean": 0.8684,
+     "tree_dice_mean": 0.2179,
+     "tree_pooled_dice": 0.3786
+    },
+    "R15": {
+     "combo_dice_mean": 0.2548,
+     "tree_auc_mean": 0.8715,
+     "tree_dice_mean": 0.2186,
+     "tree_pooled_dice": 0.3817
+    },
+    "Rmean": {
+     "combo_dice_mean": 0.2545,
+     "tree_auc_mean": 0.8705,
+     "tree_dice_mean": 0.2168,
+     "tree_pooled_dice": null
+    },
+    "X1": {
+     "combo_dice_mean": 0.2551,
+     "tree_auc_mean": 0.8741,
+     "tree_dice_mean": 0.2174,
+     "tree_pooled_dice": 0.3797
+    }
+   },
+   "primary": {
+    "ci95": [
+     -0.0061,
+     0.002
+    ],
+    "comparison": "X1 - C",
+    "mean_difference": -0.0023,
+    "measure": "tree_dice",
+    "n": 99,
+    "patients": "all 99"
+   },
+   "reading": "DID NOT MEET THE PRE-SET SCREENING RULE (this does not mean the exclusion has no effect)",
+   "rule": {
+    "max_group_loss": 0.01,
+    "min_gain": 0.01,
+    "min_group_n": 10
+   },
+   "size_group_x1_minus_c": {
+    "5 to 50 ml": -0.0034,
+    "50 ml or more": -0.0045,
+    "under 5 ml": 0.0012
+   },
+   "x1_vs_random": {
+    "ci95": [
+     -0.0031,
+     0.0045
+    ],
+    "comparison": "X1 - Rmean",
+    "mean_difference": 0.0006,
+    "measure": "tree_dice",
+    "n": 99,
+    "patients": "all 99"
+   }
+  },
+  "cache_id": "354e64c84e267fdd81648b54804ea486006888414500100955107cfa87978a02",
+  "folds": {
+   "0": {
+    "X1_dropped_by_size_group": {
+     "5 to 50 ml": 5,
+     "50 ml or more": 2,
+     "under 5 ml": 12
+    },
+    "control_max_abs_diff": 0.0,
+    "control_reproduced": true,
+    "dropped_per_arm": {
+     "C": 0,
+     "R11": 19,
+     "R12": 19,
+     "R13": 19,
+     "R14": 19,
+     "R15": 19,
+     "X1": 19
+    },
+    "eligible": 77,
+    "gate_skipped_in_test": false,
+    "random_dropped_by_size_group": {
+     "R11": {
+      "5 to 50 ml": 5,
+      "50 ml or more": 2,
+      "under 5 ml": 12
+     },
+     "R12": {
+      "5 to 50 ml": 5,
+      "50 ml or more": 2,
+      "under 5 ml": 12
+     },
+     "R13": {
+      "5 to 50 ml": 5,
+      "50 ml or more": 2,
+      "under 5 ml": 12
+     },
+     "R14": {
+      "5 to 50 ml": 5,
+      "50 ml or more": 2,
+      "under 5 ml": 12
+     },
+     "R15": {
+      "5 to 50 ml": 5,
+      "50 ml or more": 2,
+      "under 5 ml": 12
+     }
+    },
+    "training_patients": 79
+   },
+   "1": {
+    "X1_dropped_by_size_group": {
+     "5 to 50 ml": 6,
+     "50 ml or more": 2,
+     "under 5 ml": 11
+    },
+    "control_max_abs_diff": 0.0,
+    "control_reproduced": true,
+    "dropped_per_arm": {
+     "C": 0,
+     "R11": 19,
+     "R12": 19,
+     "R13": 19,
+     "R14": 19,
+     "R15": 19,
+     "X1": 19
+    },
+    "eligible": 77,
+    "gate_skipped_in_test": false,
+    "random_dropped_by_size_group": {
+     "R11": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R12": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R13": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R14": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R15": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     }
+    },
+    "training_patients": 79
+   },
+   "2": {
+    "X1_dropped_by_size_group": {
+     "5 to 50 ml": 6,
+     "50 ml or more": 2,
+     "under 5 ml": 11
+    },
+    "control_max_abs_diff": 0.0,
+    "control_reproduced": true,
+    "dropped_per_arm": {
+     "C": 0,
+     "R11": 19,
+     "R12": 19,
+     "R13": 19,
+     "R14": 19,
+     "R15": 19,
+     "X1": 19
+    },
+    "eligible": 77,
+    "gate_skipped_in_test": false,
+    "random_dropped_by_size_group": {
+     "R11": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R12": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R13": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R14": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     },
+     "R15": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 2,
+      "under 5 ml": 11
+     }
+    },
+    "training_patients": 79
+   },
+   "3": {
+    "X1_dropped_by_size_group": {
+     "5 to 50 ml": 7,
+     "50 ml or more": 3,
+     "under 5 ml": 9
+    },
+    "control_max_abs_diff": 0.0,
+    "control_reproduced": true,
+    "dropped_per_arm": {
+     "C": 0,
+     "R11": 19,
+     "R12": 19,
+     "R13": 19,
+     "R14": 19,
+     "R15": 19,
+     "X1": 19
+    },
+    "eligible": 79,
+    "gate_skipped_in_test": false,
+    "random_dropped_by_size_group": {
+     "R11": {
+      "5 to 50 ml": 7,
+      "50 ml or more": 3,
+      "under 5 ml": 9
+     },
+     "R12": {
+      "5 to 50 ml": 7,
+      "50 ml or more": 3,
+      "under 5 ml": 9
+     },
+     "R13": {
+      "5 to 50 ml": 7,
+      "50 ml or more": 3,
+      "under 5 ml": 9
+     },
+     "R14": {
+      "5 to 50 ml": 7,
+      "50 ml or more": 3,
+      "under 5 ml": 9
+     },
+     "R15": {
+      "5 to 50 ml": 7,
+      "50 ml or more": 3,
+      "under 5 ml": 9
+     }
+    },
+    "training_patients": 79
+   },
+   "4": {
+    "X1_dropped_by_size_group": {
+     "5 to 50 ml": 6,
+     "50 ml or more": 1,
+     "under 5 ml": 12
+    },
+    "control_max_abs_diff": 0.0,
+    "control_reproduced": true,
+    "dropped_per_arm": {
+     "C": 0,
+     "R11": 19,
+     "R12": 19,
+     "R13": 19,
+     "R14": 19,
+     "R15": 19,
+     "X1": 19
+    },
+    "eligible": 78,
+    "gate_skipped_in_test": false,
+    "random_dropped_by_size_group": {
+     "R11": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 1,
+      "under 5 ml": 12
+     },
+     "R12": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 1,
+      "under 5 ml": 12
+     },
+     "R13": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 1,
+      "under 5 ml": 12
+     },
+     "R14": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 1,
+      "under 5 ml": 12
+     },
+     "R15": {
+      "5 to 50 ml": 6,
+      "50 ml or more": 1,
+      "under 5 ml": 12
+     }
+    },
+    "training_patients": 80
+   }
+  },
+  "followup_run": "20261101-233757",
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "predictability_run": "20261101-193936",
+  "sections": {
+   "T0 inputs, caches, repaired distance and device": "completed",
+   "T1 fold fits (control, exclusion, size-matched random drops)": "completed",
+   "T2 scoring every patient out of fold": "completed",
+   "T3 comparisons and reading rule": "completed"
+  }
+ },
+ "stamp": "20261102-054633",
+ "test_mode": false,
+ "warnings": []
+}

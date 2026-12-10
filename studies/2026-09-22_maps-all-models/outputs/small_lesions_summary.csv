@@ -1,0 +1,7 @@
+label,patients,lesion_touched,median_true_ml,median_painted_ml,mean_dice,mean_recall
+D  tree reference,28,22 of 28,1.976,18.38,0.028,0.138
+"E  tree, every voxel",28,19 of 28,1.976,18.38,0.029,0.139
+G  tree + post-intervention,28,23 of 28,1.976,14.376,0.035,0.138
+U-Net (smoothed),28,17 of 28,1.976,29.716,0.031,0.195
+U-Net + FiLM baseline,28,15 of 28,1.976,13.472,0.035,0.119
+U-Net + post-intervention,28,18 of 28,1.976,22.056,0.02,0.188

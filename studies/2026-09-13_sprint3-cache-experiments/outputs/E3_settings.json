@@ -1,0 +1,5 @@
+{
+  "cutoff_tuned": 0.08,
+  "dev_dice_ge5_at_cutoff": 0.2587535167249085,
+  "median_lesion_fraction_inside_territory_dev": 0.62176
+}

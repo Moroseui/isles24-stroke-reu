@@ -1,0 +1,394 @@
+{
+ "40-patient E6 panel (six members) | S | all patients": {
+  "bottom_quarter_counts_per_model": {
+   "A1": 10,
+   "A1_L": 10,
+   "A1_bigspec": 10,
+   "A1_histeq": 10,
+   "A1_multiwin": 10,
+   "A1b": 10
+  },
+  "models": [
+   "A1",
+   "A1b",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 40,
+  "permutation_illustration_mean_and_95": [
+   0.004849999999999999,
+   0.0,
+   0.025
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.125,
+  "spearman_min_max_median": [
+   0.7865665498951486,
+   0.9150832193822526,
+   0.8412740379012149
+  ],
+  "variance_shares": {
+   "model": 0.0014483695418230564,
+   "patient": 0.9258798853159835,
+   "residual": 0.07267174514219336
+  },
+  "variance_shares_95": {
+   "model": [
+    0.0005586935238058939,
+    0.010089346354184769
+   ],
+   "patient": [
+    0.8556481179130865,
+    0.9676123654650964
+   ],
+   "residual": [
+    0.030718994743332857,
+    0.13691289429523434
+   ]
+  }
+ },
+ "40-patient E6 panel (six members) | S | lesion patients only": {
+  "bottom_quarter_counts_per_model": {
+   "A1": 10,
+   "A1_L": 10,
+   "A1_bigspec": 10,
+   "A1_histeq": 10,
+   "A1_multiwin": 10,
+   "A1b": 10
+  },
+  "models": [
+   "A1",
+   "A1b",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 40,
+  "permutation_illustration_mean_and_95": [
+   0.004775000000000001,
+   0.0,
+   0.025
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.125,
+  "spearman_min_max_median": [
+   0.7865665498951486,
+   0.9150832193822526,
+   0.8412740379012149
+  ],
+  "variance_shares": {
+   "model": 0.0014483695418230531,
+   "patient": 0.9258798853159838,
+   "residual": 0.07267174514219324
+  },
+  "variance_shares_95": {
+   "model": [
+    0.0005052956142300281,
+    0.01031294517951748
+   ],
+   "patient": [
+    0.852702086965704,
+    0.9665663886385517
+   ],
+   "residual": [
+    0.032134940229291156,
+    0.1385013289001624
+   ]
+  }
+ },
+ "40-patient E6 panel (six members) | S_TD | all patients": {
+  "bottom_quarter_counts_per_model": {
+   "A1": 10,
+   "A1_L": 10,
+   "A1_bigspec": 10,
+   "A1_histeq": 10,
+   "A1_multiwin": 10,
+   "A1b": 10
+  },
+  "models": [
+   "A1",
+   "A1b",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 40,
+  "permutation_illustration_mean_and_95": [
+   0.004975,
+   0.0,
+   0.025
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.15,
+  "spearman_min_max_median": [
+   0.7705763252029417,
+   0.920291787853133,
+   0.8627638533057671
+  ],
+  "variance_shares": {
+   "model": 0.0018911931030692378,
+   "patient": 0.9398427163002476,
+   "residual": 0.05826609059668316
+  },
+  "variance_shares_95": {
+   "model": [
+    0.0006248843480258655,
+    0.009567983739841456
+   ],
+   "patient": [
+    0.8848454359323269,
+    0.9744611322755723
+   ],
+   "residual": [
+    0.02402392225201632,
+    0.10699548906821466
+   ]
+  }
+ },
+ "40-patient E6 panel (six members) | S_TD | lesion patients only": {
+  "bottom_quarter_counts_per_model": {
+   "A1": 10,
+   "A1_L": 10,
+   "A1_bigspec": 10,
+   "A1_histeq": 10,
+   "A1_multiwin": 10,
+   "A1b": 10
+  },
+  "models": [
+   "A1",
+   "A1b",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 40,
+  "permutation_illustration_mean_and_95": [
+   0.004425,
+   0.0,
+   0.025
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.15,
+  "spearman_min_max_median": [
+   0.7705763252029417,
+   0.920291787853133,
+   0.8627638533057671
+  ],
+  "variance_shares": {
+   "model": 0.0018911931030692443,
+   "patient": 0.9398427163002477,
+   "residual": 0.058266090596683036
+  },
+  "variance_shares_95": {
+   "model": [
+    0.00058062999703224,
+    0.009710351010040032
+   ],
+   "patient": [
+    0.8819948097910967,
+    0.973481035930263
+   ],
+   "residual": [
+    0.025060377845030107,
+    0.11094238354511053
+   ]
+  }
+ },
+ "99-patient panel (single models) | S | all patients": {
+  "bottom_quarter_counts_per_model": {
+   "A0_ct_maps": 25,
+   "A1": 25,
+   "A1_pnorm_v2": 25,
+   "tree": 25,
+   "tree_TD": 25
+  },
+  "models": [
+   "A1",
+   "A0_ct_maps",
+   "A1_pnorm_v2",
+   "tree",
+   "tree_TD"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 99,
+  "permutation_illustration_mean_and_95": [
+   0.016040404040404042,
+   0.0,
+   0.04040404040404041
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.16161616161616163,
+  "spearman_min_max_median": [
+   0.8249844816099211,
+   0.9544079709259067,
+   0.8619987945352359
+  ],
+  "variance_shares": {
+   "model": 0.0069789472318731016,
+   "patient": 0.9219583275292688,
+   "residual": 0.07106272523885816
+  },
+  "variance_shares_95": {
+   "model": [
+    0.002238006103852387,
+    0.016362986464346793
+   ],
+   "patient": [
+    0.8886283343033786,
+    0.9477923403310885
+   ],
+   "residual": [
+    0.048212184867180125,
+    0.0987998306239884
+   ]
+  }
+ },
+ "99-patient panel (single models) | S | lesion patients only": {
+  "bottom_quarter_counts_per_model": {
+   "A0_ct_maps": 25,
+   "A1": 25,
+   "A1_pnorm_v2": 25,
+   "tree": 25,
+   "tree_TD": 25
+  },
+  "models": [
+   "A1",
+   "A0_ct_maps",
+   "A1_pnorm_v2",
+   "tree",
+   "tree_TD"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 98,
+  "permutation_illustration_mean_and_95": [
+   0.016877551020408162,
+   0.0,
+   0.04081632653061224
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.15306122448979592,
+  "spearman_min_max_median": [
+   0.822147233513085,
+   0.9539002677352452,
+   0.8600257418075581
+  ],
+  "variance_shares": {
+   "model": 0.007127519357953124,
+   "patient": 0.9211020098820134,
+   "residual": 0.07177047076003346
+  },
+  "variance_shares_95": {
+   "model": [
+    0.002227204746953333,
+    0.016396261549200493
+   ],
+   "patient": [
+    0.8862578625191396,
+    0.947655043293382
+   ],
+   "residual": [
+    0.048194306181051444,
+    0.10167092417999489
+   ]
+  }
+ },
+ "99-patient panel (single models) | S_TD | all patients": {
+  "bottom_quarter_counts_per_model": {
+   "A0_ct_maps": 25,
+   "A1": 25,
+   "A1_pnorm_v2": 25,
+   "tree": 25,
+   "tree_TD": 25
+  },
+  "models": [
+   "A1",
+   "A0_ct_maps",
+   "A1_pnorm_v2",
+   "tree",
+   "tree_TD"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 99,
+  "permutation_illustration_mean_and_95": [
+   0.016595959595959598,
+   0.0,
+   0.04040404040404041
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.1717171717171717,
+  "spearman_min_max_median": [
+   0.8371558268289189,
+   0.9538797654209823,
+   0.8775597197984877
+  ],
+  "variance_shares": {
+   "model": 0.0064300754942557764,
+   "patient": 0.927609875862482,
+   "residual": 0.06596004864326217
+  },
+  "variance_shares_95": {
+   "model": [
+    0.0019157496710950988,
+    0.015227215383986152
+   ],
+   "patient": [
+    0.8950079009864326,
+    0.9513222913818845
+   ],
+   "residual": [
+    0.04499470791178059,
+    0.09381184459661777
+   ]
+  }
+ },
+ "99-patient panel (single models) | S_TD | lesion patients only": {
+  "bottom_quarter_counts_per_model": {
+   "A0_ct_maps": 25,
+   "A1": 25,
+   "A1_pnorm_v2": 25,
+   "tree": 25,
+   "tree_TD": 25
+  },
+  "models": [
+   "A1",
+   "A0_ct_maps",
+   "A1_pnorm_v2",
+   "tree",
+   "tree_TD"
+  ],
+  "note": "descriptive; the permutation shows what independent rankings would give and is not a significance test (shared S, folds and related members make rankings dependent)",
+  "patients": 98,
+  "permutation_illustration_mean_and_95": [
+   0.016673469387755106,
+   0.0,
+   0.04081632653061224
+  ],
+  "share_in_bottom_quarter_for_at_least_all_but_one_model": 0.17346938775510204,
+  "spearman_min_max_median": [
+   0.8344180251939942,
+   0.9534500785621166,
+   0.8756898008744829
+  ],
+  "variance_shares": {
+   "model": 0.006566594768824147,
+   "patient": 0.9268196728059693,
+   "residual": 0.0666137324252065
+  },
+  "variance_shares_95": {
+   "model": [
+    0.002049223036873853,
+    0.015138466552260255
+   ],
+   "patient": [
+    0.8938814430080677,
+    0.9498863682880295
+   ],
+   "residual": [
+    0.04552433162593593,
+    0.09434927016049764
+   ]
+  }
+ }
+}

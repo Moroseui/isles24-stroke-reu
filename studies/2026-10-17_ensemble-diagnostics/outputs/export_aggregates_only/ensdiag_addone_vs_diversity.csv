@@ -1,0 +1,8 @@
+model added,add-one gain (pooled),double fault with A1,double fault with A1_repeat,shared false-alarm rate with A1
+A1_multiwin,0.0033,0.6,0.592,0.411
+A1_histeq,0.0053,0.597,0.591,0.366
+A1_L,0.0068,0.598,0.589,0.396
+A1_pnorm_v2,0.0024,0.607,0.602,0.371
+A1_pnormct,0.0035,0.604,0.597,0.369
+tree,0.0036,0.579,0.568,0.209
+U-Net,0.0018,0.569,0.557,0.191

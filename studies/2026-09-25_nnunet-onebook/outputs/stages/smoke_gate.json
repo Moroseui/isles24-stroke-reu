@@ -1,0 +1,14 @@
+{
+ "passed": true,
+ "arms": {
+  "A1_ct_maps_cta": true,
+  "A0_ct_maps": true,
+  "C_mri_ceiling": true
+ },
+ "projection_h": {
+  "A1_ct_maps_cta": 12.381944444444445,
+  "A0_ct_maps": 11.777777777777779,
+  "C_mri_ceiling": 10.864583333333334
+ },
+ "utc": "2026-09-25T20:39:59.409850"
+}

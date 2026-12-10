@@ -1,0 +1,150 @@
+{
+ "checks": {
+  "clinical files: each file has one distinct data row (exact duplicate rows allowed)": {
+   "failed": 0,
+   "passed": 24
+  },
+  "evaluate (R1, batch 3): no Q4 output exists without a record that the outcome read started (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate (R1, batch 3): the outcome test's 22-patient table is the one pinned at step 6 (SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate (R1, batch 4): every earlier outcome-read start was made with this manifest, freeze record and code (otherwise stop and ask Partho; nothing is logged or read)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate (R1, batch 4): the outcome-read log is readable and every entry is complete": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate (R1, batch 5, batch 6): the outcome-read log, its start records and the commit marker form a history this notebook could have written (otherwise stop and ask Partho; nothing is deleted)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: Q4_MANIFEST_SHA256 is a SHA-256": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: each reserve outcome file is the sealed one (SHA-256), checked before any value is read": {
+   "failed": 0,
+   "passed": 24
+  },
+  "evaluate: the manifest belongs to this freeze, plan and code": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest lists exactly the reserve patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the sealed manifest is the one entered (SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "freeze: it is the reserve check's freeze record, with an approved plan's SHA-256": {
+   "failed": 0,
+   "passed": 1
+  },
+  "freeze: notebook 1's freeze record exists (run notebook 1's freeze step first)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 5): every start in notebook 1's read log names its manifest, this freeze record and its code": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 5): notebook 1's commit marker exists and names this freeze record and notebook 1's frozen code": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 5): notebook 1's commit marker lists exactly its outputs, each present and unchanged (SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 5): notebook 1's manifest is the one its commit marker and receipt name, and it belongs to this freeze record": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 5): notebook 1's saved results are the ones its commit marker, receipt and pending record name": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 5, batch 6): notebook 1's read log is a history notebook 1 could have written and matches its commit marker and start records (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order (R1, batch 6): notebook 1's pending record names a read start before its commit that is still in its read log (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "order: notebook 1's single evaluation has run under this freeze (outcomes are opened after the infarcts)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "privacy: the Q4 results have no patient identifier": {
+   "failed": 0,
+   "passed": 1
+  },
+  "read log (R1, batch 5): the read log is unchanged since this run's start, so nothing is committed over another session's read (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "read log (R1, batch 5): the saved read log is the earlier log plus this run's start (one session at a time; otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "read log (R1, batch 6): this run's start record is saved next to the log, before anything is read": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: the reserve list is the one the plan names (SHA-256 of the sorted list), and the one notebook 1 froze": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "f4299450e089df30110b890ee2854aad61874067c94d4965a0897487d3ef43dd",
+ "freeze_record_sha256": "ddd4b5de6033ec6e4fa15f315182e548ed71e1b097b547835f85e8ebc620b289",
+ "manifest_sha256": "856c1047d7934844be7fb4edae259bc9e169c69c0545fecd0fc8b02a4507230b",
+ "outcome_files_read_sha256": {
+  "sub-stroke0001": "54751f4a741ebd736917a0e3d0bb285c2dc931c49de51bdaf8bde3bf3d194717",
+  "sub-stroke0004": "0de5efcabb05071c25df907f3b536b25e305f19fb78db98b4f328ec008f9b00c",
+  "sub-stroke0010": "3be0702b23fce117b50e6aa19ab495e3909c9c8e75ccaa96aeca3d92f9bcdf9e",
+  "sub-stroke0027": "455acb07bfcb911443314d8a0fe19990ce7ad97e0dd8e96bd0b77a6b24e0d438",
+  "sub-stroke0040": "2605855eda75fb10990c54593b8857472de4831f54612e609dce77fd784eb880",
+  "sub-stroke0049": "6792a1c0ff9df49bfc2b6d92e8747722f817bd029909b7645b47b0fb20f17add",
+  "sub-stroke0052": "add4528ad10266e6a908c8a0e016e222b8a244ccaaa7073a92679bd18ac23ee5",
+  "sub-stroke0053": "7467f881ac7b214490a7bca99e18491a7a7cbef30895663e9e2d7b12ebf9790d",
+  "sub-stroke0066": "0c3bc2d18b513e8645455e4f2c64b93c4f25d61bf8b5ebccae22c06f049651e8",
+  "sub-stroke0073": "c3bb6fcde917c932e60fa290a7e25ae074cd494e0fd381cf6a9a145e94a26911",
+  "sub-stroke0076": "aceb8de22718407b1d382cd054955a925cf24916acef12df8d77f123080f6fc2",
+  "sub-stroke0085": "ade6da4e2c134a71bb3b0d003ecd74ae1f9906d6234f19992507183b827639c3",
+  "sub-stroke0087": "478567d8b185de994ff06d044a87981065fd8babe1ed2776732bde4021a73617",
+  "sub-stroke0091": "7626f7cf805cf98bd33c6520ff6152afb4e92738e7dff5f6c16868b7a7a75ecf",
+  "sub-stroke0118": "5de882706574902f4b2fb5e14448d5d9ed73d611ea38f8cba56001ef9fcbabf6",
+  "sub-stroke0143": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+  "sub-stroke0146": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+  "sub-stroke0149": "cc46866041282619efb5c5d9037d1714ddb32fd9f80201c016e7519ebcc75517",
+  "sub-stroke0152": "cc46866041282619efb5c5d9037d1714ddb32fd9f80201c016e7519ebcc75517",
+  "sub-stroke0159": "53e3583d3bf0b5f0f8d0b7997e666652d6ce97a653873d69a5a3cffb619bcb6d",
+  "sub-stroke0162": "cc46866041282619efb5c5d9037d1714ddb32fd9f80201c016e7519ebcc75517",
+  "sub-stroke0173": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+  "sub-stroke0177": "04e5cb87bf7cfc647e85a73082cdd25fb21d193c0057c3612925d1a1f153106d",
+  "sub-stroke0178": "53e3583d3bf0b5f0f8d0b7997e666652d6ce97a653873d69a5a3cffb619bcb6d"
+ },
+ "outcome_read_starts": 1,
+ "read_counts": {
+  "committed_drop": 0,
+  "committed_evaluations": 1,
+  "note": "a read start records that reading began, not that it finished; recoveries repeat the same read with the same code and inputs; later reproductions are logged in q4_unblinding_log.json, not counted here",
+  "of_which_recoveries": 0,
+  "outcome_read_starts": 1
+ },
+ "recovered_interrupted_run": false,
+ "results_sha256": "e7ebc002e284034b87b945bd85d5160bc27e1967c50790571f171138ce74bfc9",
+ "test_mode": false,
+ "utc": "2026-12-03T20:45:37.825309+00:00",
+ "warnings": []
+}

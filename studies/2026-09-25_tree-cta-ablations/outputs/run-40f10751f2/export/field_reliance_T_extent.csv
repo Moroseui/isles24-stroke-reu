@@ -1,0 +1,5 @@
+,used in folds,mean |contribution| when used (log-odds),range across folds
+ext_delayed_ml,10 of 10,0.3790950357913971,0.2974–0.5225
+ext_delayed_low_cbf_ml,10 of 10,0.33636876195669174,0.2408–0.4856
+ext_delayed_ratio,10 of 10,0.30176299065351486,0.1522–0.5347
+ext_tissue_ml,10 of 10,0.3005272150039673,0.1878–0.3490

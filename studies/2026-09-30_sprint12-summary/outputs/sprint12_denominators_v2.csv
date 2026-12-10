@@ -1,0 +1,51 @@
+model,metric,patients used,patients left out,why a patient can be left out
+small U-Net,dice,99,0,defined for every patient
+small U-Net,precision,99,0,undefined when the model predicts nothing
+small U-Net,recall,98,1,undefined when the true infarct is empty
+small U-Net,lesion_f1,99,0,defined for every patient
+small U-Net,abs_vol_err_ml,99,0,defined for every patient
+tree,dice,99,0,defined for every patient
+tree,precision,99,0,undefined when the model predicts nothing
+tree,recall,98,1,undefined when the true infarct is empty
+tree,lesion_f1,99,0,defined for every patient
+tree,abs_vol_err_ml,99,0,defined for every patient
+nnU-Net no CTA,dice,99,0,defined for every patient
+nnU-Net no CTA,precision,98,1,undefined when the model predicts nothing
+nnU-Net no CTA,recall,98,1,undefined when the true infarct is empty
+nnU-Net no CTA,lesion_f1,99,0,defined for every patient
+nnU-Net no CTA,abs_vol_err_ml,99,0,defined for every patient
+nnU-Net + CTA,dice,99,0,defined for every patient
+nnU-Net + CTA,precision,99,0,undefined when the model predicts nothing
+nnU-Net + CTA,recall,98,1,undefined when the true infarct is empty
+nnU-Net + CTA,lesion_f1,99,0,defined for every patient
+nnU-Net + CTA,abs_vol_err_ml,99,0,defined for every patient
+nnU-Net + CTA + norm.,dice,99,0,defined for every patient
+nnU-Net + CTA + norm.,precision,99,0,undefined when the model predicts nothing
+nnU-Net + CTA + norm.,recall,98,1,undefined when the true infarct is empty
+nnU-Net + CTA + norm.,lesion_f1,99,0,defined for every patient
+nnU-Net + CTA + norm.,abs_vol_err_ml,99,0,defined for every patient
+follow-up MRI (positive control),dice,99,0,defined for every patient
+follow-up MRI (positive control),precision,98,1,undefined when the model predicts nothing
+follow-up MRI (positive control),recall,98,1,undefined when the true infarct is empty
+follow-up MRI (positive control),lesion_f1,99,0,defined for every patient
+follow-up MRI (positive control),abs_vol_err_ml,99,0,defined for every patient
+nnU-Net + CTA minus nnU-Net no CTA,paired dice,99,0,none expected
+nnU-Net + CTA minus nnU-Net no CTA,paired precision,98,1,the metric is undefined for either model
+nnU-Net + CTA minus nnU-Net no CTA,paired recall,98,1,the metric is undefined for either model
+nnU-Net + CTA minus nnU-Net no CTA,paired lesion_f1,99,0,none expected
+nnU-Net + CTA minus tree,paired dice,99,0,none expected
+nnU-Net + CTA minus tree,paired precision,99,0,the metric is undefined for either model
+nnU-Net + CTA minus tree,paired recall,98,1,the metric is undefined for either model
+nnU-Net + CTA minus tree,paired lesion_f1,99,0,none expected
+nnU-Net + CTA minus small U-Net,paired dice,99,0,none expected
+nnU-Net + CTA minus small U-Net,paired precision,99,0,the metric is undefined for either model
+nnU-Net + CTA minus small U-Net,paired recall,98,1,the metric is undefined for either model
+nnU-Net + CTA minus small U-Net,paired lesion_f1,99,0,none expected
+nnU-Net + CTA + norm. minus nnU-Net + CTA,paired dice,99,0,none expected
+nnU-Net + CTA + norm. minus nnU-Net + CTA,paired precision,99,0,the metric is undefined for either model
+nnU-Net + CTA + norm. minus nnU-Net + CTA,paired recall,98,1,the metric is undefined for either model
+nnU-Net + CTA + norm. minus nnU-Net + CTA,paired lesion_f1,99,0,none expected
+follow-up MRI (positive control) minus nnU-Net + CTA,paired dice,99,0,none expected
+follow-up MRI (positive control) minus nnU-Net + CTA,paired precision,98,1,the metric is undefined for either model
+follow-up MRI (positive control) minus nnU-Net + CTA,paired recall,98,1,the metric is undefined for either model
+follow-up MRI (positive control) minus nnU-Net + CTA,paired lesion_f1,99,0,none expected

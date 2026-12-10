@@ -1,0 +1,25 @@
+patient,model,whole-volume Dice,predicted ml,true ml,displayed slice
+Patient A,small U-Net,0.0,7.9,0.5,54
+Patient A,tree,0.0,10.6,0.5,54
+Patient A,nnU-Net no CTA,0.0,1.1,0.5,54
+Patient A,nnU-Net + CTA,0.0,1.1,0.5,54
+Patient A,nnU-Net + CTA + norm.,0.0,0.4,0.5,54
+Patient A,follow-up MRI (positive control),0.082,8.2,0.5,54
+Patient G,small U-Net,0.084,21.4,5.4,45
+Patient G,tree,0.055,15.7,5.4,45
+Patient G,nnU-Net no CTA,0.006,0.3,5.4,45
+Patient G,nnU-Net + CTA,0.0,2.2,5.4,45
+Patient G,nnU-Net + CTA + norm.,0.0,0.1,5.4,45
+Patient G,follow-up MRI (positive control),0.767,5.3,5.4,45
+Patient H,small U-Net,0.006,14.6,19.4,42
+Patient H,tree,0.004,18.1,19.4,42
+Patient H,nnU-Net no CTA,0.008,1.0,19.4,42
+Patient H,nnU-Net + CTA,0.001,0.6,19.4,42
+Patient H,nnU-Net + CTA + norm.,0.0,0.6,19.4,42
+Patient H,follow-up MRI (positive control),0.761,23.0,19.4,42
+Patient I,small U-Net,0.318,84.4,101.3,47
+Patient I,tree,0.181,13.2,101.3,47
+Patient I,nnU-Net no CTA,0.242,15.5,101.3,47
+Patient I,nnU-Net + CTA,0.151,9.9,101.3,47
+Patient I,nnU-Net + CTA + norm.,0.279,20.9,101.3,47
+Patient I,follow-up MRI (positive control),0.906,113.4,101.3,47

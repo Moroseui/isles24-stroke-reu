@@ -1,0 +1,11 @@
+{
+ "image roots checked": 1,
+ "development patients with a raw CTP file": 0,
+ "development patients with an NCCT-registered CTP file": 0,
+ "search of the project folder (DRIVE_BASE)": "stopped after 180 s (raise CTP_SEARCH_SECONDS to finish)",
+ "CTP files for development patients found in the project folder": 0,
+ "their total size, GB": 0.0,
+ "top-level project subfolders holding them": {},
+ "CTP-named files for other patients (counted only, never opened)": 0,
+ "not checked here": "the private Modal Volume (needs Partho's own login); identity against the Zenodo v3 member list is not verifiable from this notebook"
+}

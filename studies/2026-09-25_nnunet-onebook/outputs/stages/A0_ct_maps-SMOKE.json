@@ -1,0 +1,71 @@
+{
+ "arm": "A0_ct_maps",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "860861677d",
+ "plans_digest": "ada29c9aba5b",
+ "recipe": "N_ct_maps",
+ "folds": [
+  0
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/sprint12-nnunet-onebook-PRIVATE/A0_ct_maps-SMOKE",
+ "checks": {
+  "folds_scored": true,
+  "recovery_test": true,
+  "plans_imported": {
+   "source_arm": "A1_ct_maps_cta",
+   "source_fingerprint": "775f207cd2",
+   "plans_digest": "3f10c38771b9"
+  },
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 33.92,
+  "peak_gpu_gb": 7.712890625,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "ncct": {
+    "median_clip_low": 0.003412003317790801,
+    "median_clip_high": 0.0956058774307465,
+    "median_sd": 0.22702669352293015,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbf": {
+    "median_clip_low": 0.16480472199701707,
+    "median_clip_high": 0.07578160629004374,
+    "median_sd": 0.28679606318473816,
+    "patients_over_98pct_clipped": 0
+   },
+   "cbv": {
+    "median_clip_low": 0.19752215244475357,
+    "median_clip_high": 0.059449401453884484,
+    "median_sd": 0.25880393385887146,
+    "patients_over_98pct_clipped": 0
+   },
+   "mtt": {
+    "median_clip_low": 0.20096063191712987,
+    "median_clip_high": 0.034674083607903416,
+    "median_sd": 0.31043708324432373,
+    "patients_over_98pct_clipped": 0
+   },
+   "tmax": {
+    "median_clip_low": 0.2787899893434903,
+    "median_clip_high": 0.11893100502149899,
+    "median_sd": 0.32708093523979187,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately"
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-09-25T20:27:35.276804"
+}

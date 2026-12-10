@@ -1,0 +1,19 @@
+{
+  "stage": "F_final",
+  "fingerprint": "e280d2b37ee9",
+  "utc": "2026-09-15T00:45:43.598212",
+  "session": "20260914T160907Z",
+  "outputs": [],
+  "output_hashes": {},
+  "inputs": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/frozen_final_panel.json": "f739b1a3e6f1861b",
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/roster.json": "8676c0e2e7f44c7f"
+  },
+  "expected_cases": {},
+  "ledger_rows": [],
+  "gates": {},
+  "not_run": {
+    "F_final": "MODE is not FINAL_EVAL (test labels stay locked)"
+  },
+  "records": {}
+}

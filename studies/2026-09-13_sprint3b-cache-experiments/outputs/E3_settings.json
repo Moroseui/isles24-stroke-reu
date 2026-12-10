@@ -1,0 +1,16 @@
+{
+  "cutoff_tuned": 0.08,
+  "dev_dice_all_at_cutoff": 0.19159116802418677,
+  "lesion_fraction_inside_territory": {
+    "dev_median": 0.62176,
+    "dev_q1_q3": [
+      0.2170212765957447,
+      0.7593984962406015
+    ],
+    "test_median": 0.5286086022651117,
+    "test_q1_q3": [
+      0.3054046168265762,
+      0.7586966120453738
+    ]
+  }
+}

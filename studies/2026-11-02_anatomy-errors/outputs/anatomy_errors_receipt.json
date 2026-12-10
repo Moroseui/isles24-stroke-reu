@@ -1,0 +1,589 @@
+{
+ "checks": {
+  "A1 has all five folds": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 10
+  },
+  "a comparison patient is available for every hard case": {
+   "failed": 0,
+   "passed": 17
+  },
+  "a completed follow-up r1b run exists (0 failed checks, all six sections completed, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "a completed map-quality r1b run exists (0 failed checks, all sections, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "a completed negative-Tmax r1b run exists (0 failed checks, all sections, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "boundary bands partition the volume": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 109
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance-repaired scores for every fold": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every development patient was measured or explicitly excluded": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every lesion patient has all five single-model rows": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "map-quality and negative-Tmax tables: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "module byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 109
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 109
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 109
+  },
+  "re-decoded mean(tree_TD, A1) at S_TD equals the predictability run exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "reproduces map quality r1b: Tmax negative share inside the brain mask": {
+   "failed": 0,
+   "passed": 99
+  },
+  "reproduces negative-Tmax r1b: the five-part infarct partition": {
+   "failed": 0,
+   "passed": 98
+  },
+  "reproduces the follow-up r1b in-mask 'outside both regions' share": {
+   "failed": 0,
+   "passed": 97
+  },
+  "shared-hard count equals the follow-up run's (17)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the follow-up's predictability run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "57e65f8d3e826c4a50f4f50f57974a12ff065f2918b20b53e7b853eb6828874e",
+ "fixed_settings": {
+  "bands": [
+   "outside_mask_over_5mm",
+   "outside_mask_0_5mm",
+   "internal_mask_hole",
+   "inside_0_5mm",
+   "inside_5_15mm",
+   "inside_over_15mm"
+  ],
+  "csf_like_hu": [
+   -10.0,
+   15.0
+  ],
+  "far_mm": [
+   40.0,
+   80.0
+  ],
+  "image_pairs": 5,
+  "image_seed": 2026,
+  "near_fluid_mm": 3.0,
+  "reference_min_ml": 20.0,
+  "tissue_like_hu": [
+   15.0,
+   60.0
+  ],
+  "tmax_bands": [
+   [
+    "0_2",
+    0.0,
+    2.0
+   ],
+   [
+    "2_4",
+    2.0,
+    4.0
+   ],
+   [
+    "4_6",
+    4.0,
+    6.0
+   ],
+   [
+    "6_10",
+    6.0,
+    10.0
+   ],
+   [
+    "over_10",
+    10.0,
+    Infinity
+   ]
+  ]
+ },
+ "notebook": "anatomy-error-location-cpu-r1b",
+ "results": {
+  "E2": {
+   "hard_vs_others_n": 82,
+   "occlusion_annotation_counts": {
+    "empty": 4,
+    "present": 95
+   },
+   "pooled_bands": [
+    {
+     "class": "reference",
+     "group": "all measured",
+     "inside_0_5mm": 0.1205,
+     "inside_5_15mm": 0.3636,
+     "inside_over_15mm": 0.4949,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0164,
+     "outside_mask_over_5mm": 0.0047,
+     "patients": 99,
+     "total_ml": 3356.77
+    },
+    {
+     "class": "reference",
+     "group": "shared-hard",
+     "inside_0_5mm": 0.0636,
+     "inside_5_15mm": 0.3116,
+     "inside_over_15mm": 0.6169,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0075,
+     "outside_mask_over_5mm": 0.0004,
+     "patients": 17,
+     "total_ml": 79.87
+    },
+    {
+     "class": "reference",
+     "group": "other lesion patients",
+     "inside_0_5mm": 0.1219,
+     "inside_5_15mm": 0.3649,
+     "inside_over_15mm": 0.4919,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0166,
+     "outside_mask_over_5mm": 0.0048,
+     "patients": 81,
+     "total_ml": 3276.9
+    },
+    {
+     "class": "correct",
+     "group": "all measured",
+     "inside_0_5mm": 0.0963,
+     "inside_5_15mm": 0.377,
+     "inside_over_15mm": 0.5212,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0048,
+     "outside_mask_over_5mm": 0.0007,
+     "patients": 99,
+     "total_ml": 1187.48
+    },
+    {
+     "class": "correct",
+     "group": "shared-hard",
+     "inside_0_5mm": 0.0181,
+     "inside_5_15mm": 0.1558,
+     "inside_over_15mm": 0.8261,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0,
+     "outside_mask_over_5mm": 0.0,
+     "patients": 17,
+     "total_ml": 0.41
+    },
+    {
+     "class": "correct",
+     "group": "other lesion patients",
+     "inside_0_5mm": 0.0963,
+     "inside_5_15mm": 0.3771,
+     "inside_over_15mm": 0.5211,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0048,
+     "outside_mask_over_5mm": 0.0007,
+     "patients": 81,
+     "total_ml": 1187.07
+    },
+    {
+     "class": "false_mark",
+     "group": "all measured",
+     "inside_0_5mm": 0.1049,
+     "inside_5_15mm": 0.2824,
+     "inside_over_15mm": 0.6062,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0056,
+     "outside_mask_over_5mm": 0.0009,
+     "patients": 99,
+     "total_ml": 1168.36
+    },
+    {
+     "class": "false_mark",
+     "group": "shared-hard",
+     "inside_0_5mm": 0.0849,
+     "inside_5_15mm": 0.2826,
+     "inside_over_15mm": 0.6275,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0046,
+     "outside_mask_over_5mm": 0.0003,
+     "patients": 17,
+     "total_ml": 187.3
+    },
+    {
+     "class": "false_mark",
+     "group": "other lesion patients",
+     "inside_0_5mm": 0.1022,
+     "inside_5_15mm": 0.2836,
+     "inside_over_15mm": 0.6074,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0059,
+     "outside_mask_over_5mm": 0.001,
+     "patients": 81,
+     "total_ml": 969.81
+    },
+    {
+     "class": "missed",
+     "group": "all measured",
+     "inside_0_5mm": 0.1337,
+     "inside_5_15mm": 0.3562,
+     "inside_over_15mm": 0.4805,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0227,
+     "outside_mask_over_5mm": 0.0068,
+     "patients": 99,
+     "total_ml": 2169.29
+    },
+    {
+     "class": "missed",
+     "group": "shared-hard",
+     "inside_0_5mm": 0.0638,
+     "inside_5_15mm": 0.3124,
+     "inside_over_15mm": 0.6158,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0075,
+     "outside_mask_over_5mm": 0.0004,
+     "patients": 17,
+     "total_ml": 79.46
+    },
+    {
+     "class": "missed",
+     "group": "other lesion patients",
+     "inside_0_5mm": 0.1364,
+     "inside_5_15mm": 0.3579,
+     "inside_over_15mm": 0.4753,
+     "internal_mask_hole": 0.0,
+     "outside_mask_0_5mm": 0.0233,
+     "outside_mask_over_5mm": 0.0071,
+     "patients": 81,
+     "total_ml": 2089.83
+    }
+   ],
+   "reference_tissue_available": 99,
+   "relation": [
+    {
+     "ci95": [
+      0.268,
+      0.587
+     ],
+     "ci95_size_adjusted": [
+      -0.163,
+      0.213
+     ],
+     "measure": "reference__outside_mask_0_5mm",
+     "n": 98,
+     "spearman_with_log_volume": 0.617,
+     "spearman_with_mean_dice": 0.443,
+     "spearman_with_size_adjusted_mean_dice": 0.023
+    },
+    {
+     "ci95": [
+      0.007,
+      0.411
+     ],
+     "ci95_size_adjusted": [
+      -0.209,
+      0.135
+     ],
+     "measure": "reference__inside_0_5mm",
+     "n": 98,
+     "spearman_with_log_volume": 0.389,
+     "spearman_with_mean_dice": 0.218,
+     "spearman_with_size_adjusted_mean_dice": -0.043
+    },
+    {
+     "ci95": [
+      -0.218,
+      0.221
+     ],
+     "ci95_size_adjusted": [
+      -0.089,
+      0.3
+     ],
+     "measure": "false_mark__outside_mask_0_5mm",
+     "n": 98,
+     "spearman_with_log_volume": -0.006,
+     "spearman_with_mean_dice": 0.006,
+     "spearman_with_size_adjusted_mean_dice": 0.11
+    },
+    {
+     "ci95": [
+      0.023,
+      0.397
+     ],
+     "ci95_size_adjusted": [
+      -0.098,
+      0.275
+     ],
+     "measure": "false_mark__inside_0_5mm",
+     "n": 98,
+     "spearman_with_log_volume": 0.34,
+     "spearman_with_mean_dice": 0.213,
+     "spearman_with_size_adjusted_mean_dice": 0.091
+    },
+    {
+     "ci95": [
+      0.029,
+      0.447
+     ],
+     "ci95_size_adjusted": [
+      -0.182,
+      0.171
+     ],
+     "measure": "missed__inside_0_5mm",
+     "n": 98,
+     "spearman_with_log_volume": 0.389,
+     "spearman_with_mean_dice": 0.251,
+     "spearman_with_size_adjusted_mean_dice": -0.001
+    },
+    {
+     "ci95": [
+      -0.24,
+      0.161
+     ],
+     "ci95_size_adjusted": [
+      -0.158,
+      0.22
+     ],
+     "measure": "missed__inside_over_15mm",
+     "n": 98,
+     "spearman_with_log_volume": -0.231,
+     "spearman_with_mean_dice": -0.047,
+     "spearman_with_size_adjusted_mean_dice": 0.03
+    },
+    {
+     "ci95": [
+      -0.225,
+      0.177
+     ],
+     "ci95_size_adjusted": [
+      -0.2,
+      0.187
+     ],
+     "measure": "reference__tmax_0_2_share_of_valid",
+     "n": 97,
+     "spearman_with_log_volume": 0.039,
+     "spearman_with_mean_dice": -0.019,
+     "spearman_with_size_adjusted_mean_dice": -0.011
+    },
+    {
+     "ci95": [
+      -0.527,
+      -0.179
+     ],
+     "ci95_size_adjusted": [
+      -0.402,
+      -0.044
+     ],
+     "measure": "reference__tmax_2_4_share_of_valid",
+     "n": 97,
+     "spearman_with_log_volume": -0.25,
+     "spearman_with_mean_dice": -0.362,
+     "spearman_with_size_adjusted_mean_dice": -0.239
+    },
+    {
+     "ci95": [
+      -0.547,
+      -0.133
+     ],
+     "ci95_size_adjusted": [
+      -0.461,
+      -0.119
+     ],
+     "measure": "reference__tmax_4_6_share_of_valid",
+     "n": 97,
+     "spearman_with_log_volume": -0.225,
+     "spearman_with_mean_dice": -0.348,
+     "spearman_with_size_adjusted_mean_dice": -0.311
+    },
+    {
+     "ci95": [
+      -0.806,
+      -0.56
+     ],
+     "ci95_size_adjusted": [
+      -0.728,
+      -0.476
+     ],
+     "measure": "reference__rel_cbf_median",
+     "n": 97,
+     "spearman_with_log_volume": -0.363,
+     "spearman_with_mean_dice": -0.7,
+     "spearman_with_size_adjusted_mean_dice": -0.626
+    },
+    {
+     "ci95": [
+      -0.415,
+      -0.006
+     ],
+     "ci95_size_adjusted": [
+      -0.27,
+      0.111
+     ],
+     "measure": "reference__hu_minus_reference",
+     "n": 98,
+     "spearman_with_log_volume": -0.126,
+     "spearman_with_mean_dice": -0.221,
+     "spearman_with_size_adjusted_mean_dice": -0.081
+    },
+    {
+     "ci95": [
+      -0.528,
+      -0.15
+     ],
+     "ci95_size_adjusted": [
+      -0.473,
+      -0.064
+     ],
+     "measure": "reference__occl_dist_median_mm",
+     "n": 95,
+     "spearman_with_log_volume": -0.066,
+     "spearman_with_mean_dice": -0.35,
+     "spearman_with_size_adjusted_mean_dice": -0.268
+    },
+    {
+     "ci95": [
+      -0.547,
+      -0.186
+     ],
+     "ci95_size_adjusted": [
+      -0.464,
+      -0.069
+     ],
+     "measure": "reference__occl_dist_over_40mm_share",
+     "n": 95,
+     "spearman_with_log_volume": -0.098,
+     "spearman_with_mean_dice": -0.38,
+     "spearman_with_size_adjusted_mean_dice": -0.274
+    },
+    {
+     "ci95": [
+      -0.408,
+      0.003
+     ],
+     "ci95_size_adjusted": [
+      -0.391,
+      -0.018
+     ],
+     "measure": "reference_piece_centroids_over_40mm_share",
+     "n": 95,
+     "spearman_with_log_volume": 0.012,
+     "spearman_with_mean_dice": -0.212,
+     "spearman_with_size_adjusted_mean_dice": -0.208
+    }
+   ],
+   "shared_hard": 17,
+   "tici": [
+    {
+     "lesion_patients": 2,
+     "mean_single_model_dice": 0.153,
+     "median_tmax6_fraction_overlapping_followup_infarct": 0.0982,
+     "others": 2,
+     "shared_hard": 0,
+     "tici_as_recorded": "2b"
+    },
+    {
+     "lesion_patients": 12,
+     "mean_single_model_dice": 0.322,
+     "median_tmax6_fraction_overlapping_followup_infarct": 0.1685,
+     "others": 10,
+     "shared_hard": 2,
+     "tici_as_recorded": "2c"
+    },
+    {
+     "lesion_patients": 54,
+     "mean_single_model_dice": 0.201,
+     "median_tmax6_fraction_overlapping_followup_infarct": 0.0276,
+     "others": 44,
+     "shared_hard": 10,
+     "tici_as_recorded": "3"
+    },
+    {
+     "lesion_patients": 30,
+     "mean_single_model_dice": 0.27,
+     "median_tmax6_fraction_overlapping_followup_infarct": 0.0793,
+     "others": 25,
+     "shared_hard": 5,
+     "tici_as_recorded": "not recorded"
+    }
+   ]
+  },
+  "E3": {
+   "folder": "case_images_PRIVATE (patient images; not in the bundle)",
+   "images": 10,
+   "pairs": 5
+  },
+  "followup_run": "20261101-233757",
+  "inputs_note": {},
+  "map_quality_run": "20261102-030020",
+  "measured_patients": 99,
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "negative_tmax_run": "20261102-041426",
+  "predictability_run": "20261101-193936",
+  "sections": {
+   "E0 inputs and shared-hard set": "completed",
+   "E1 per-patient anatomy, tissue state, distance and treatment": "completed",
+   "E2 summaries": "completed",
+   "E3 case images for inspection": "completed"
+  },
+  "treatment_headers": {
+   "door to groin": {
+    "files_with_header": 99,
+    "non_blank": 0
+   }
+  }
+ },
+ "stamp": "20261102-054530",
+ "test_mode": false,
+ "warnings": []
+}

@@ -1,0 +1,107 @@
+{
+ "not_assessed_answers": [
+  "not assessable",
+  "unavailable (no DWI)",
+  "unavailable (no Tmax map)",
+  "file present, mask empty",
+  "file not on Drive",
+  "no DWI"
+ ],
+ "prestated_comparisons": [
+  "share with pattern = 'scattered pieces, more than one territory'",
+  "share with relation_to_tmax6 = 'mostly outside' (either option)",
+  "share with dwi_match = 'partly' or 'does not match'",
+  "share with alignment = 'clear misalignment'",
+  "share with tmax_map = 'patchy or noisy', 'does not cover the infarct slices' or 'no visible deficit'"
+ ],
+ "questions": [
+  {
+   "answers": [
+    "matches",
+    "partly",
+    "does not match",
+    "unavailable (no DWI)",
+    "not assessable"
+   ],
+   "key": "dwi_match",
+   "question": "Does the green reference outline match a bright lesion on the follow-up DWI?"
+  },
+  {
+   "answers": [
+    "single territorial",
+    "several pieces, one territory",
+    "scattered pieces, more than one territory",
+    "small deep (lacunar-like)",
+    "other",
+    "not assessable"
+   ],
+   "key": "pattern",
+   "question": "Pattern of the reference infarct (use the montage)"
+  },
+  {
+   "answers": [
+    "mostly inside",
+    "partly inside",
+    "mostly outside, same hemisphere",
+    "mostly outside, other hemisphere or territory",
+    "no Tmax > 6 s region",
+    "not assessable"
+   ],
+   "key": "relation_to_tmax6",
+   "question": "Where does the reference infarct lie relative to the Tmax > 6 s region (red)? Judge on the slices, not the projection."
+  },
+  {
+   "answers": [
+    "clear deficit",
+    "patchy or noisy",
+    "does not cover the infarct slices",
+    "no visible deficit",
+    "unavailable (no Tmax map)",
+    "not assessable"
+   ],
+   "key": "tmax_map",
+   "question": "Admission Tmax map"
+  },
+  {
+   "answers": [
+    "present, plausible location",
+    "present, doubtful location",
+    "file present, mask empty",
+    "file not on Drive",
+    "not assessable"
+   ],
+   "key": "occlusion",
+   "question": "Occlusion mask (yellow, CT angiogram; the card states its status)"
+  },
+  {
+   "answers": [
+    "good",
+    "minor offset",
+    "clear misalignment",
+    "unavailable (no DWI)",
+    "not assessable"
+   ],
+   "key": "alignment",
+   "question": "Alignment of the follow-up DWI with the admission CT"
+  },
+  {
+   "answers": [
+    "visible",
+    "unclear",
+    "not visible",
+    "not assessable"
+   ],
+   "key": "early_ct_change",
+   "question": "Early hypodensity on the admission CT where the reference infarct lies"
+  },
+  {
+   "answers": [
+    "high",
+    "medium",
+    "low"
+   ],
+   "key": "confidence",
+   "question": "Your confidence in this case's answers"
+  }
+ ]
+}

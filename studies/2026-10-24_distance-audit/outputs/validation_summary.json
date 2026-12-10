@@ -1,0 +1,49 @@
+{
+ "notebook_version": "distance-feature-audit-r1b",
+ "checks": {
+  "startup: Drive folder and the Sprint 8 partition file exist": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: expected size": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cohort: partition patients equal the Sprint 8 manifest's development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "images: a train folder with derivatives was found (never a LOCKED folder)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "reference: a vessel-territory artery-assignment table exists": {
+   "passed": 1,
+   "failed": 0
+  },
+  "reference: the assignment table covers exactly the development cohort": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, patient and feature list": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: one feature row per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "audit: one row per development patient": {
+   "passed": 1,
+   "failed": 0
+  },
+  "privacy: no patient identifier in the aggregate export": {
+   "passed": 2,
+   "failed": 0
+  }
+ },
+ "warnings": {},
+ "all_checks_passed": true,
+ "vessel_run": "20261024-210244-analyse",
+ "lesion_blind": "only cache keys X, affine, mask, mask_shape, meta, voxel_ml were read; infarct masks were never indexed"
+}

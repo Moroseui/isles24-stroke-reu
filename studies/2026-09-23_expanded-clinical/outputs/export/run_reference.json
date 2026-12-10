@@ -1,0 +1,28 @@
+{
+ "fingerprint": "be2a3b7cb2",
+ "arms": [
+  "T_ref",
+  "T_adm",
+  "T_exp"
+ ],
+ "candidates": [
+  "hypertension",
+  "diabetes",
+  "atrial_fibrillation",
+  "anticoagulation",
+  "wake_up",
+  "hyperlipidemia",
+  "lipid_lowering_drugs",
+  "pais",
+  "in_house",
+  "referral",
+  "glucose",
+  "crp",
+  "inr",
+  "leucocytes",
+  "mrs_premorbid",
+  "mrs_admission"
+ ],
+ "complete": true,
+ "utc": "2026-09-23T14:52:48.784275"
+}

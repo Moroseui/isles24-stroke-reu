@@ -1,0 +1,80 @@
+{
+ "code_sha256": "15e74cd3de402d4e04c386f2e84a7ee996e17854c9f1abfafd0d1cc057e10b59",
+ "good": 52,
+ "models": {
+  "A3": {
+   "C": 0.1,
+   "exempt_columns": [],
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose"
+   ],
+   "lam": 0.3,
+   "sha256": "4c4d65995b8823cdc6bf53add7c616aa214a443f191291d19aed769fcfdfd277"
+  },
+  "AL": {
+   "C": 0.1,
+   "exempt_columns": [
+    "pred_deep_share",
+    "pred_insular_share",
+    "pred_left_share"
+   ],
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "pred_deep_share",
+    "pred_insular_share",
+    "pred_left_share"
+   ],
+   "lam": 0.3,
+   "sha256": "6b8805d71a3e1f1cd1b3bbf750083b27f7e3d168fb2f8b68025e82188842a884"
+  },
+  "RL": {
+   "C": 0.1,
+   "exempt_columns": [
+    "log_true_vol",
+    "true_deep_share",
+    "true_insular_share",
+    "true_left_share"
+   ],
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "log_true_vol",
+    "true_deep_share",
+    "true_insular_share",
+    "true_left_share"
+   ],
+   "lam": 3.0,
+   "sha256": "181b98830c7a0c8317193cc4d6c2e17fe686a5e6e62bbfa65ba3e5fc41f62199"
+  },
+  "RV": {
+   "C": 0.1,
+   "exempt_columns": [
+    "log_true_vol"
+   ],
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "log_true_vol"
+   ],
+   "lam": 0.3,
+   "sha256": "0bfd99ce04e3f7eb1c5a42ebc7ba19bda06af6b9d247fe4925364033f4e1fae6"
+  }
+ },
+ "n_training": 85,
+ "outcome_plan_sha256": "557481b1b04b6f73cb9c6d4fc933a54831e9724a0949cc03fb0db880bee99351",
+ "reg_hash": "af3cc0c5346fa8a5",
+ "sklearn": "1.6.1",
+ "stage": "dev",
+ "test_mode": false,
+ "training_cases_sha256": "db4f856d7ca2719b604af587c8eb3b68d2106296fa9ea7e741884c1690c371a4"
+}

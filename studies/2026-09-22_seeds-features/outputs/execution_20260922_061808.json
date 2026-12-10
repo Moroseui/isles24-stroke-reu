@@ -1,0 +1,15 @@
+{
+ "session_utc": "2026-09-22T06:18:08.275261",
+ "execution": {
+  "parts": [
+   "part1",
+   "part2"
+  ],
+  "run_e": true,
+  "e_seeds": [
+   1
+  ],
+  "map_shuffle": 101,
+  "map_seed": 1
+ }
+}

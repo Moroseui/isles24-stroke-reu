@@ -1,0 +1,1109 @@
+{
+ "approval": {
+  "given": "6dd6a60504db1aea7d15a222b2fbabe0a8b83ade4eacdbd314b49de36cefa350",
+  "required": "the approved plan's SHA-256 as recorded in notebook 1's freeze record"
+ },
+ "checks": {
+  "A1 has all five folds": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Q3: every reserve patient has exactly one pattern under each order": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Q3: the patients whose class changes with the order are exactly those meeting both criteria": {
+   "failed": 0,
+   "passed": 1
+  },
+  "R1: every development statistic equals the 11 Nov seal's (to 1e-9; unavailable values too)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "R1: the 11 Nov check's Stage 1 seal is on Drive (found by its SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "R1: the same approved anatomy, follow-up and predictability runs as the 11 Nov seal": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 5
+  },
+  "Stage 1 gate: every recomputed measure exists in the anatomy r1b table (apart from this notebook's new coverage columns)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "Stage 1 gate: the recomputed development measures equal the approved anatomy r1b table (every shared column; unavailable values too)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "Stage 2 starts only after every Stage 1 section completed": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Stage 2 starts only with an unchanged Stage 1 seal": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Stage 2 starts only with notebook 1's results SHA-256 in the settings (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Stage 2 starts only with the approval setting: the approved plan's SHA-256, equal to notebook 1's freeze record (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "U1 (R1, batch 7): this run's mask-read start record is saved and reads back, before any follow-up mask voxel is read": {
+   "failed": 0,
+   "passed": 1
+  },
+  "a completed anatomy r1b run exists (0 failed checks, all four sections, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "anatomy table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance-repaired scores for every fold": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every development lesion patient has all five single-model rows at S_TD": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every development lesion patient has an A1 row at S": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every development patient was measured or explicitly excluded": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every reserve patient was measured or explicitly excluded": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "historical reproduction: anatomy r1b's raw and residual-only correlations are reproduced (to its 3 decimals)": {
+   "failed": 0,
+   "passed": 5
+  },
+  "historical reproduction: the usable-patient count equals anatomy r1b's": {
+   "failed": 0,
+   "passed": 5
+  },
+  "inputs (R1, batch 3): each reference mask is the file notebook 0 locked (its digest, recorded before any reserve infarct was opened)": {
+   "failed": 0,
+   "passed": 24
+  },
+  "inputs: each admission file read here is the file notebook 1 inventoried (SHA-256)": {
+   "failed": 0,
+   "passed": 144
+  },
+  "inputs: each reference mask is the file notebook 1 scored": {
+   "failed": 0,
+   "passed": 24
+  },
+  "inputs: each sealed mask file matches the manifest": {
+   "failed": 0,
+   "passed": 24
+  },
+  "inventory (R1, batch 3): every admission file notebook 1 inventoried is still present (a missing one stops the stage before any measurement)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "inventory: every reserve patient has its sealed mask file and the reference mask notebook 1 scored": {
+   "failed": 0,
+   "passed": 1
+  },
+  "module byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "reproduction: the sealed A1 mask at S and the reference mask reproduce notebook 1's A1 row exactly (k, tp, n_true) (R1)": {
+   "failed": 0,
+   "passed": 24
+  },
+  "roster (R1): F3's freeze record names this test list, so the roster file is unchanged": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster (R1): no reserve patient is a development or test patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster (R1): the Sprint 6 seeded rule reproduces the 25 test patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster (R1): the reserve list is the planned one (count and SHA-256 of the sorted list)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: A1 and E6 at S share the reference voxel count for every patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: each saved Dice equals 2 x tp / (k + n_true) from its own row (r1b; F3's empty-mask convention)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "rows: one row per evaluated reserve patient for A1 and E6 at S (R1)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "rows: the mean Dice of the per-patient rows equals notebook 1's results.json (R1)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "seal chain (R1): notebook 1's freeze record is for the reserve and names this Stage 1 seal": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1): results.json is the result notebook 1 printed (R1_RESULTS_SHA256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1): the evaluation receipt belongs to this manifest, freeze record, plan, Stage 1 seal and result": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1): the freeze record holds this reserve roster": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1): the manifest belongs to this freeze record and this roster": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1): the predicted and the excluded patients together are exactly the reserve": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 3): each of notebook 1's outputs read here is the committed file (SHA-256)": {
+   "failed": 0,
+   "passed": 3
+  },
+  "seal chain (R1, batch 3): notebook 0's locked-mask digest file is the one the freeze record names (SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 3): notebook 1's evaluation finished (its commit marker exists; an interrupted evaluation has none)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 3): the commit marker names this result, manifest and freeze record": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 3): the digests cover exactly the reserve patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 3): the evaluation receipt used the same digests": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 3): the freeze record names notebook 0's locked-mask digests": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 5): every start in notebook 1's read log names its manifest, this freeze record and its code": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 5): notebook 1's commit marker exists and names this freeze record and notebook 1's frozen code": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 5): notebook 1's commit marker lists exactly its outputs, each present and unchanged (SHA-256)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 5): notebook 1's manifest is the one its commit marker and receipt name, and it belongs to this freeze record": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 5): notebook 1's saved results are the ones its commit marker, receipt and pending record name": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 5, batch 6): notebook 1's read log is a history notebook 1 could have written and matches its commit marker and start records (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain (R1, batch 6): notebook 1's pending record names a read start before its commit that is still in its read log (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain: no reserve patient is a development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal chain: notebook 1's single evaluation has run under this freeze": {
+   "failed": 0,
+   "passed": 1
+  },
+  "seal: unchanged since Stage 1 first ran with this code (the development figures cannot move after a reserve stage)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "sealed masks: the A1 mask at S is present": {
+   "failed": 0,
+   "passed": 24
+  },
+  "the anatomy run's follow-up run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the anatomy run's predictability run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the reserve cohort: at least one evaluated patient (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the seal names this code, these measures, this reading rule and the reserve (R1)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "d1e53ed1c9257d9d302f3fa6a9c711d14eadf99399e6fda5f5c1a83f68b684ea",
+ "development_statistics": {
+  "A1 at S": {
+   "reference__occl_dist_median_mm": {
+    "historical_residual_only": -0.2743001119820829,
+    "historical_residual_only_ci95": [
+     -0.45149961602647914,
+     -0.06615575471043637
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.3739973668907056,
+    "partial_rank_ci95": [
+     -0.546164552707389,
+     -0.16502782080538644
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.4175838837622325,
+     -0.35342686348311925
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.32370654737799776,
+    "raw_spearman_ci95": [
+     -0.4922018537431358,
+     -0.1169257637081312
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__occl_dist_over_40mm_share": {
+    "historical_residual_only": -0.27058958193368576,
+    "historical_residual_only_ci95": [
+     -0.441347466268584,
+     -0.0603001045243521
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.3841285986969626,
+    "partial_rank_ci95": [
+     -0.5437020605818546,
+     -0.19205331865287198
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.4100709069585645,
+     -0.3634042100535535
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.35149026042012843,
+    "raw_spearman_ci95": [
+     -0.5161252094577172,
+     -0.15186281470988225
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__rel_cbf_median": {
+    "historical_residual_only": -0.5526772564695982,
+    "historical_residual_only_ci95": [
+     -0.6703600810575711,
+     -0.40005634303959453
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.5593665756369155,
+    "partial_rank_ci95": [
+     -0.6895605089481326,
+     -0.3918087239557008
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.591354125018596,
+     -0.5426722551301746
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.6308326766815565,
+    "raw_spearman_ci95": [
+     -0.7555650876238988,
+     -0.4693134985467925
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_2_4_share_of_valid": {
+    "historical_residual_only": -0.172483168525142,
+    "historical_residual_only_ci95": [
+     -0.337564492946136,
+     0.02864092550214792
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.16838317166436698,
+    "partial_rank_ci95": [
+     -0.35996427942272474,
+     0.038091739053078895
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.19588450862180024,
+     -0.1393995311216629
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.2875060438919748,
+    "raw_spearman_ci95": [
+     -0.45216118197357585,
+     -0.08628528925071662
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_4_6_share_of_valid": {
+    "historical_residual_only": -0.2697112350094677,
+    "historical_residual_only_ci95": [
+     -0.4355260088694744,
+     -0.06724405735485944
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.21273325440874652,
+    "partial_rank_ci95": [
+     -0.4007810730242985,
+     -0.014248662952296173
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.23515600772742462,
+     -0.181302603707627
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3043584135757023,
+    "raw_spearman_ci95": [
+     -0.49486119695855585,
+     -0.0970196531573249
+    ],
+    "raw_spearman_undefined_resamples": 0
+   }
+  },
+  "five-model mean at S_TD": {
+   "reference__occl_dist_median_mm": {
+    "historical_residual_only": -0.2675531914893617,
+    "historical_residual_only_ci95": [
+     -0.4494016345839184,
+     -0.06932695428029034
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.4274777358675772,
+    "partial_rank_ci95": [
+     -0.5826316413577474,
+     -0.23826728105700626
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.46239753227406627,
+     -0.40640320443539807
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.34988451125112735,
+    "raw_spearman_ci95": [
+     -0.5185206144977594,
+     -0.15381056401079202
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__occl_dist_over_40mm_share": {
+    "historical_residual_only": -0.27380136933133326,
+    "historical_residual_only_ci95": [
+     -0.4508108441893055,
+     -0.07061868568875287
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 95,
+    "partial_rank": -0.4393552318048744,
+    "partial_rank_ci95": [
+     -0.5882579374715248,
+     -0.24724252321128593
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.46607379020949913,
+     -0.4148096639127895
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3797748585537824,
+    "raw_spearman_ci95": [
+     -0.5450399868670583,
+     -0.17884997536869515
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__rel_cbf_median": {
+    "historical_residual_only": -0.6262229118451503,
+    "historical_residual_only_ci95": [
+     -0.7275896135796949,
+     -0.4765708803108008
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.6722629717729031,
+    "partial_rank_ci95": [
+     -0.7775598707827243,
+     -0.5306598635822718
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.6955740694600572,
+     -0.6557571421429379
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.6996584047348767,
+    "raw_spearman_ci95": [
+     -0.8050756929389081,
+     -0.558282501958862
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_2_4_share_of_valid": {
+    "historical_residual_only": -0.23878339995792128,
+    "historical_residual_only_ci95": [
+     -0.40248725454724854,
+     -0.039547939958394146
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.27114913687614006,
+    "partial_rank_ci95": [
+     -0.4513690031788504,
+     -0.06852874900261488
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.3103048462317769,
+     -0.23561531702695904
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.36235234017198875,
+    "raw_spearman_ci95": [
+     -0.5205607767602884,
+     -0.16768005730532443
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_4_6_share_of_valid": {
+    "historical_residual_only": -0.31110614348832316,
+    "historical_residual_only_ci95": [
+     -0.46363766383321964,
+     -0.12196515745044934
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 97,
+    "partial_rank": -0.27406446921670813,
+    "partial_rank_ci95": [
+     -0.45716713199263254,
+     -0.0690148438197474
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.30449975263771717,
+     -0.2393529667987978
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3480702423450088,
+    "raw_spearman_ci95": [
+     -0.5380346965554398,
+     -0.14032674569226994
+    ],
+    "raw_spearman_undefined_resamples": 0
+   }
+  }
+ },
+ "excluded": [],
+ "not_opened": [
+  "the 25 test patients' files",
+  "any outcome or clinical file",
+  "any follow-up image",
+  "any model checkpoint"
+ ],
+ "notebook": "reserve-hard-profile-cpu-r1",
+ "opened_for_reserve_patients": [
+  "admission CT, Tmax, CBF, CBV, brain mask and occlusion annotation inventoried by notebook 1 (each hashed against its manifest)",
+  "the follow-up reference mask notebook 1 scored (hashed against its receipt)",
+  "notebook 1's sealed mask file (A1 at S)",
+  "notebook 1's per-patient rows"
+ ],
+ "q3": {
+  "statistics": {
+   "Q3 (same patients): relative CBF against A1 at S, given the 2 mm volume only": {
+    "ci95": [
+     -0.8319873385319299,
+     -0.3167752745800043
+    ],
+    "estimate": -0.6688507615715206,
+    "leave_one_out_range": [
+     -0.72666993785051,
+     -0.5921332345177073
+    ],
+    "n": 23,
+    "undefined_resamples": 0
+   },
+   "Q3: relative CBF against A1 at S, given the 2 mm volume AND the largest share": {
+    "ci95": [
+     -0.8399087882081145,
+     -0.30608207267630333
+    ],
+    "estimate": -0.6656459674558307,
+    "leave_one_out_range": [
+     -0.7337509780542951,
+     -0.5686844228494777
+    ],
+    "n": 23,
+    "undefined_resamples": 0
+   }
+  },
+  "table": [
+   {
+    "note": "fewer than 5 patients: count only",
+    "patients": 1,
+    "pattern": "no infarct"
+   },
+   {
+    "lesion_patients_scored": 9,
+    "mean_dice_A1_at_S": 0.3071423952765387,
+    "median_largest_share_ct": 0.994208864400496,
+    "median_pieces_ct": 2.0,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.48906710743904114,
+    "median_volume_ct_ml": 14.919853210449219,
+    "patients": 9,
+    "pattern": "single-lesion-dominant",
+    "relative_cbf_available": 9
+   },
+   {
+    "lesion_patients_scored": 8,
+    "mean_dice_A1_at_S": 0.12857336835113314,
+    "median_largest_share_ct": 0.6660111280752525,
+    "median_pieces_ct": 8.5,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.6607968211174011,
+    "median_volume_ct_ml": 3.93246401307988,
+    "patients": 8,
+    "pattern": "scattered",
+    "relative_cbf_available": 8
+   },
+   {
+    "lesion_patients_scored": 6,
+    "mean_dice_A1_at_S": 0.4277053554164254,
+    "median_largest_share_ct": 0.8408096193997027,
+    "median_pieces_ct": 13.5,
+    "median_relative_cbf_in_eligible_infarct_tissue": 0.5350487232208252,
+    "median_volume_ct_ml": 17.76685033447575,
+    "patients": 6,
+    "pattern": "mixed",
+    "relative_cbf_available": 6
+   }
+  ]
+ },
+ "reading_rule": {
+  "applies_to": "reference__rel_cbf_median against A1 at S, partial rank correlation given the 2 mm scoring-reference volume; the unrounded 95% interval decides",
+  "interval entirely negative": "supports the association in blind patients",
+  "interval entirely positive": "contradicts the association",
+  "interval includes zero": "inconclusive (the observed direction is reported beside it)",
+  "notes": [
+   "an inconclusive result is informative but not proof of no association (24 patients)",
+   "lying inside the development interval is not a formal agreement test",
+   "the sensitivity scores, the secondary measures and Q3 cannot change the reading"
+  ]
+ },
+ "recorded": {
+  "f3_results_sha256": "d589a26e9d248d38bc9d52bbf09e89aa1d45944e0f7cc36426698f49625e3980",
+  "hard_profile_11nov_run": "20261111-121101",
+  "hard_profile_11nov_seal_sha256": "f3bfd18f3c2a2cd1528a6cc1bd70fda94cb5788abb29d00fcdd3998db6f48cbd"
+ },
+ "reserve_statistics": {
+  "A1 at S": {
+   "reference__occl_dist_median_mm": {
+    "historical_residual_only": -0.3181818181818182,
+    "historical_residual_only_ci95": [
+     -0.6730031172379534,
+     0.11632188681562831
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.6005485701997405,
+    "partial_rank_ci95": [
+     -0.7984737646604804,
+     -0.22535212353117381
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.6674717019974538,
+     -0.529265679867836
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.19980227380237892,
+    "raw_spearman_ci95": [
+     -0.5807180325541212,
+     0.2956445381363085
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__occl_dist_over_40mm_share": {
+    "historical_residual_only": -0.33110947390857814,
+    "historical_residual_only_ci95": [
+     -0.7003132885131619,
+     0.06604781676832017
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.6470404062184485,
+    "partial_rank_ci95": [
+     -0.8174956689375561,
+     -0.2865700015456638
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.7020508831780677,
+     -0.5832669234480964
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.29977747555350753,
+    "raw_spearman_ci95": [
+     -0.6465861787931404,
+     0.18817715842335475
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__rel_cbf_median": {
+    "historical_residual_only": -0.5899209486166007,
+    "historical_residual_only_ci95": [
+     -0.8064910184697619,
+     -0.21665009940357882
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.6688507615715206,
+    "partial_rank_ci95": [
+     -0.8319873385319299,
+     -0.3167752745800043
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.72666993785051,
+     -0.5921332345177073
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.5628093752156119,
+    "raw_spearman_ci95": [
+     -0.7883760864783673,
+     -0.23558336234948882
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_2_4_share_of_valid": {
+    "historical_residual_only": 0.1689723320158103,
+    "historical_residual_only_ci95": [
+     -0.25779123861213415,
+     0.4712134085154573
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": 0.01694564466616466,
+    "partial_rank_ci95": [
+     -0.3642296391749487,
+     0.4195881080946879
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.1606705966322891,
+     0.10608610868623668
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": 0.20870435530842552,
+    "raw_spearman_ci95": [
+     -0.22124850616944955,
+     0.5894136208460365
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_4_6_share_of_valid": {
+    "historical_residual_only": -0.391304347826087,
+    "historical_residual_only_ci95": [
+     -0.710321613810346,
+     0.09327839332182536
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.3218200460509826,
+    "partial_rank_ci95": [
+     -0.6850185313826859,
+     0.16677812070196096
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.47044728747497144,
+     -0.21883473517844332
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.15331362593746897,
+    "raw_spearman_ci95": [
+     -0.6285442028234488,
+     0.39437577927740347
+    ],
+    "raw_spearman_undefined_resamples": 0
+   }
+  },
+  "E6 at S (sensitivity 1)": {
+   "reference__occl_dist_median_mm": {
+    "historical_residual_only": -0.39624505928853754,
+    "historical_residual_only_ci95": [
+     -0.705226968322871,
+     0.09043758958837674
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.6439140852003985,
+    "partial_rank_ci95": [
+     -0.8139863211201673,
+     -0.3184632596308391
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.6953549062244877,
+     -0.5879598479893584
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.2470966223198344,
+    "raw_spearman_ci95": [
+     -0.610805774216609,
+     0.23555427156263367
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__occl_dist_over_40mm_share": {
+    "historical_residual_only": -0.48529776623615484,
+    "historical_residual_only_ci95": [
+     -0.7430931529383292,
+     -0.028428941287522422
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.7107280995416281,
+    "partial_rank_ci95": [
+     -0.8513945177647193,
+     -0.41419956418040094
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.760495011713546,
+     -0.6611024581168663
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.3630746416213544,
+    "raw_spearman_ci95": [
+     -0.6886638273974995,
+     0.10530764040176656
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__rel_cbf_median": {
+    "historical_residual_only": -0.6195652173913044,
+    "historical_residual_only_ci95": [
+     -0.8168559697068954,
+     -0.20893300248138957
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.6806463880481242,
+    "partial_rank_ci95": [
+     -0.8461380787958805,
+     -0.32586078724910533
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.7479284418798634,
+     -0.6018246286782435
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.580677062451611,
+    "raw_spearman_ci95": [
+     -0.8022268282733876,
+     -0.24811833809184375
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_2_4_share_of_valid": {
+    "historical_residual_only": 0.03853754940711463,
+    "historical_residual_only_ci95": [
+     -0.3383832849423612,
+     0.41294427413159085
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.07016668487205548,
+    "partial_rank_ci95": [
+     -0.461173452801452,
+     0.34313364072491287
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.24279448140802057,
+     0.012693908389462782
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": 0.13639733552054858,
+    "raw_spearman_ci95": [
+     -0.2852449511732835,
+     0.5119126291414322
+    ],
+    "raw_spearman_undefined_resamples": 0
+   },
+   "reference__tmax_4_6_share_of_valid": {
+    "historical_residual_only": -0.31719367588932806,
+    "historical_residual_only_ci95": [
+     -0.6856910598506183,
+     0.1416080837938559
+    ],
+    "historical_residual_only_undefined_resamples": 0,
+    "n": 23,
+    "partial_rank": -0.2625772002906427,
+    "partial_rank_ci95": [
+     -0.6484334624251402,
+     0.2477628701838092
+    ],
+    "partial_rank_leave_one_out_range": [
+     -0.4206787702783814,
+     -0.16079583620294718
+    ],
+    "partial_rank_undefined_resamples": 0,
+    "raw_spearman": -0.11366444626712384,
+    "raw_spearman_ci95": [
+     -0.5939121481630583,
+     0.4350977445190753
+    ],
+    "raw_spearman_undefined_resamples": 0
+   }
+  }
+ },
+ "results": {
+  "anatomy_run": "20261102-054530",
+  "coverage": {
+   "development": {
+    "excluded": {},
+    "lesion_patients_measured": 98,
+    "measured": 99,
+    "occlusion_annotation": {
+     "empty": 3,
+     "present": 95
+    },
+    "occlusion_distance_usable": 95,
+    "patients": 99,
+    "per_patient_coverage": {
+     "reference__cbf_eligible_share_of_class": {
+      "median": 0.9323384562618476,
+      "min": 0.0,
+      "n": 98,
+      "p10_p90": [
+       0.7082653527269367,
+       0.9983736245590682
+      ]
+     },
+     "reference__inbrain_share_of_class": {
+      "median": 0.9995437230656501,
+      "min": 0.6217674739886888,
+      "n": 98,
+      "p10_p90": [
+       0.9698829957777825,
+       1.0
+      ]
+     },
+     "reference__no_valid_tmax_share": {
+      "median": 0.04695201998768618,
+      "min": 0.0,
+      "n": 98,
+      "p10_p90": [
+       0.0011153628433034943,
+       0.23984638386873225
+      ]
+     },
+     "reference_tissue_ml": {
+      "median": 694.8941060312548,
+      "min": 170.9637746254739,
+      "n": 98,
+      "p10_p90": [
+       441.5171056212607,
+       887.4087889136704
+      ]
+     }
+    },
+    "reference_tissue_available": 98,
+    "relative_cbf_usable": 97
+   },
+   "reserve": {
+    "excluded": {},
+    "lesion_patients_measured": 23,
+    "measured": 24,
+    "occlusion_annotation": {
+     "present": 23
+    },
+    "occlusion_distance_usable": 23,
+    "patients": 24,
+    "per_patient_coverage": {
+     "reference__cbf_eligible_share_of_class": {
+      "median": 0.9453131362488802,
+      "min": 0.5048605577689244,
+      "n": 23,
+      "p10_p90": [
+       0.7330201360695611,
+       0.9985856787354606
+      ]
+     },
+     "reference__inbrain_share_of_class": {
+      "median": 1.0,
+      "min": 0.8868499878565453,
+      "n": 23,
+      "p10_p90": [
+       0.9974576968216285,
+       1.0
+      ]
+     },
+     "reference__no_valid_tmax_share": {
+      "median": 0.0546868637511198,
+      "min": 0.0,
+      "n": 23,
+      "p10_p90": [
+       0.0014143212645393892,
+       0.26187448522677426
+      ]
+     },
+     "reference_tissue_ml": {
+      "median": 642.5954949569702,
+      "min": 204.5371416091919,
+      "n": 23,
+      "p10_p90": [
+       331.93933458557126,
+       895.9845907315242
+      ]
+     }
+    },
+    "reference_tissue_available": 23,
+    "relative_cbf_usable": 23
+   }
+  },
+  "descriptive_measures": 20,
+  "dev_gate_values_compared": 7623,
+  "dev_inputs_note": {},
+  "dev_measures_reused_from_an_earlier_session": 99,
+  "development_reference_matches_11nov": true,
+  "followup_run": "20261101-233757",
+  "historical_measures_reproduced": 5,
+  "manifest_sha256": "7e46afd285ee5bd8b07a17f5571d6e9886f4239869723267b320834357a64d4d",
+  "mask_read_starts": {
+   "note": "a mask-read start is recorded after U0 passes and before the first voxel is read; attempts that stopped earlier are not mask reads",
+   "stage2_attempts_including_rejected": 1,
+   "this_run": 1,
+   "total": 1
+  },
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "observed_direction": "negative",
+  "patients": {
+   "evaluated_by_notebook_1": 24,
+   "excluded_by_notebook_1": 0,
+   "reserve": 24
+  },
+  "plan_sha256": "6dd6a60504db1aea7d15a222b2fbabe0a8b83ade4eacdbd314b49de36cefa350",
+  "predictability_run": "20261101-193936",
+  "primary_inside_development_interval": true,
+  "primary_result": {
+   "historical_residual_only": -0.5899209486166007,
+   "historical_residual_only_ci95": [
+    -0.8064910184697619,
+    -0.21665009940357882
+   ],
+   "historical_residual_only_undefined_resamples": 0,
+   "n": 23,
+   "partial_rank": -0.6688507615715206,
+   "partial_rank_ci95": [
+    -0.8319873385319299,
+    -0.3167752745800043
+   ],
+   "partial_rank_leave_one_out_range": [
+    -0.72666993785051,
+    -0.5921332345177073
+   ],
+   "partial_rank_undefined_resamples": 0,
+   "raw_spearman": -0.5628093752156119,
+   "raw_spearman_ci95": [
+    -0.7883760864783673,
+    -0.23558336234948882
+   ],
+   "raw_spearman_undefined_resamples": 0
+  },
+  "q3": {
+   "classes (primary order)": {
+    "mixed": 6,
+    "no infarct": 1,
+    "scattered": 8,
+    "single-lesion-dominant": 9
+   },
+   "patients in the statistics": 23,
+   "patients whose class changes with the order": 0,
+   "under 5 ml on the CT-registered mask": 8
+  },
+  "reading": "supports the association in blind patients",
+  "reserve_files_hash_verified": 192,
+  "reserve_inputs_note": {
+   "lesion-msk.nii.gz resampled (nearest)": 1,
+   "lvo-msk.nii.gz resampled (nearest)": 1
+  },
+  "reserve_inventory": {
+   "brain: present": 24,
+   "cbf: present": 24,
+   "cbv: present": 24,
+   "lvo: present": 24,
+   "ncct: present": 24,
+   "reference mask: present": 24,
+   "sealed mask file: present": 24,
+   "tmax: present": 24
+  },
+  "results_sha256": "0a47d5aa42cf2cbe9e32283cb0f915583729c158a8c6068f43ec717b63e21870",
+  "seal_sha256": "605d0ea4fb7644afa810dcd85c62d346620c74f613aab0e123e3c1bcced17c96",
+  "secondaries_with_expected_sign": {
+   "computed": 4,
+   "negative": 3,
+   "of": 4
+  },
+  "sections": {
+   "T0 development inputs": "completed",
+   "T1 development measures and the reconstruction gate": "completed",
+   "T2 development statistics": "completed",
+   "T3 seal": "completed",
+   "U0 approval, seal and reserve inventory": "completed",
+   "U1 reserve-patient measures": "completed",
+   "U2 difficulty scores from notebook 1's rows": "completed",
+   "U3 reserve statistics and reading": "completed",
+   "U4 Q3 lesion pattern (descriptive)": "completed"
+  },
+  "sensitivity_2": {
+   "reason": "the fold-transfer rows exist only for the 25 test patients; the reserve plan's only alternative score is E6 at S",
+   "status": "not used (R1)"
+  },
+  "stage2_runs_with_this_code": 1
+ },
+ "stamp": "20261203-204742",
+ "test_mode": false,
+ "warnings": []
+}

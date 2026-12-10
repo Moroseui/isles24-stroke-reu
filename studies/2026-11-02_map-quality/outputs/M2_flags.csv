@@ -1,0 +1,8 @@
+flag,all_measured,measured,shared_hard,others,share_difference_hard_minus_others,ci95
+any blank brain slice,0,99,0/17,0/81,0.0,"[0.0, 0.0]"
+an infarct-bearing slice is blank,0,99,0/17,0/81,0.0,"[0.0, 0.0]"
+at least 10% of the infarct in zero-or-missing Tmax,0,99,0/17,0/81,0.0,"[0.0, 0.0]"
+Tmax > 6 s at least twice as concentrated in the outer 5 mm as the brain is,3,99,1/17,2/81,0.034,"[-0.049, 0.164]"
+Tmax > 6 s at least twice as concentrated in CSF-like tissue as the brain is,57,99,13/17,43/81,0.234,"[-0.002, 0.435]"
+under half of the core-rule region inside Tmax > 6 s,95,99,17/17,77/81,0.049,"[0.012, 0.099]"
+at least 10% of the core-rule region outside the brain mask,22,99,7/17,15/81,0.227,"[-0.012, 0.487]"

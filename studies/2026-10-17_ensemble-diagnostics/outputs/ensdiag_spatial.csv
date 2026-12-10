@@ -1,0 +1,241 @@
+case,ensemble,perfusion state,gained true infarct,lost true infarct,false alarms removed,false alarms added,group
+sub-stroke0006,ensemble A1 + A1_repeat,core-like,74,20,73,110,50 ml or more
+sub-stroke0006,ensemble A1 + A1_repeat,neither rule,85,12,121,22,50 ml or more
+sub-stroke0006,ensemble A1 + A1_repeat,penumbra-like,167,114,212,94,50 ml or more
+sub-stroke0006,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,118,20,119,196,50 ml or more
+sub-stroke0006,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,59,28,148,26,50 ml or more
+sub-stroke0006,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,266,191,318,159,50 ml or more
+sub-stroke0009,ensemble A1 + A1_repeat,core-like,0,0,40,20,5 to 50 ml
+sub-stroke0009,ensemble A1 + A1_repeat,neither rule,14,0,104,106,5 to 50 ml
+sub-stroke0009,ensemble A1 + A1_repeat,penumbra-like,35,0,204,173,5 to 50 ml
+sub-stroke0009,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,3,0,33,91,5 to 50 ml
+sub-stroke0009,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,15,0,235,159,5 to 50 ml
+sub-stroke0009,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,37,1,268,232,5 to 50 ml
+sub-stroke0015,ensemble A1 + A1_repeat,core-like,4,0,61,79,under 5 ml
+sub-stroke0015,ensemble A1 + A1_repeat,neither rule,5,0,643,897,under 5 ml
+sub-stroke0015,ensemble A1 + A1_repeat,penumbra-like,150,0,1280,849,under 5 ml
+sub-stroke0015,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,4,0,74,68,under 5 ml
+sub-stroke0015,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,10,0,810,546,under 5 ml
+sub-stroke0015,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,204,0,1291,1343,under 5 ml
+sub-stroke0021,ensemble A1 + A1_repeat,core-like,2,0,9,22,5 to 50 ml
+sub-stroke0021,ensemble A1 + A1_repeat,neither rule,3,0,22,14,5 to 50 ml
+sub-stroke0021,ensemble A1 + A1_repeat,penumbra-like,0,3,9,2,5 to 50 ml
+sub-stroke0021,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,2,1,9,23,5 to 50 ml
+sub-stroke0021,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,7,0,77,60,5 to 50 ml
+sub-stroke0021,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,2,8,5,5 to 50 ml
+sub-stroke0028,ensemble A1 + A1_repeat,core-like,0,0,1,3,5 to 50 ml
+sub-stroke0028,ensemble A1 + A1_repeat,neither rule,41,14,55,44,5 to 50 ml
+sub-stroke0028,ensemble A1 + A1_repeat,penumbra-like,6,4,32,12,5 to 50 ml
+sub-stroke0028,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,1,8,5 to 50 ml
+sub-stroke0028,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,48,28,97,29,5 to 50 ml
+sub-stroke0028,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,32,15,35,59,5 to 50 ml
+sub-stroke0030,ensemble A1 + A1_repeat,core-like,1,3,14,19,5 to 50 ml
+sub-stroke0030,ensemble A1 + A1_repeat,neither rule,4,5,46,11,5 to 50 ml
+sub-stroke0030,ensemble A1 + A1_repeat,penumbra-like,1,6,36,74,5 to 50 ml
+sub-stroke0030,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,3,7,23,31,5 to 50 ml
+sub-stroke0030,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,7,26,69,24,5 to 50 ml
+sub-stroke0030,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,2,25,60,143,5 to 50 ml
+sub-stroke0036,ensemble A1 + A1_repeat,core-like,0,7,45,0,5 to 50 ml
+sub-stroke0036,ensemble A1 + A1_repeat,neither rule,4,1,249,274,5 to 50 ml
+sub-stroke0036,ensemble A1 + A1_repeat,penumbra-like,0,16,323,363,5 to 50 ml
+sub-stroke0036,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,7,56,0,5 to 50 ml
+sub-stroke0036,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,10,1,254,258,5 to 50 ml
+sub-stroke0036,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,4,13,469,528,5 to 50 ml
+sub-stroke0038,ensemble A1 + A1_repeat,core-like,0,0,0,0,under 5 ml
+sub-stroke0038,ensemble A1 + A1_repeat,neither rule,0,3,144,126,under 5 ml
+sub-stroke0038,ensemble A1 + A1_repeat,penumbra-like,0,0,10,31,under 5 ml
+sub-stroke0038,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,0,under 5 ml
+sub-stroke0038,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,30,406,352,under 5 ml
+sub-stroke0038,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,0,16,100,under 5 ml
+sub-stroke0048,ensemble A1 + A1_repeat,core-like,0,0,9,61,under 5 ml
+sub-stroke0048,ensemble A1 + A1_repeat,neither rule,0,0,27,17,under 5 ml
+sub-stroke0048,ensemble A1 + A1_repeat,penumbra-like,0,1,217,176,under 5 ml
+sub-stroke0048,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,136,under 5 ml
+sub-stroke0048,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,0,68,43,under 5 ml
+sub-stroke0048,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,1,434,324,under 5 ml
+sub-stroke0074,ensemble A1 + A1_repeat,core-like,1,0,61,28,under 5 ml
+sub-stroke0074,ensemble A1 + A1_repeat,neither rule,6,0,508,536,under 5 ml
+sub-stroke0074,ensemble A1 + A1_repeat,penumbra-like,0,0,2,0,under 5 ml
+sub-stroke0074,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,51,55,under 5 ml
+sub-stroke0074,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,0,449,447,under 5 ml
+sub-stroke0074,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,0,2,0,under 5 ml
+sub-stroke0075,ensemble A1 + A1_repeat,core-like,0,16,156,239,under 5 ml
+sub-stroke0075,ensemble A1 + A1_repeat,neither rule,0,23,119,60,under 5 ml
+sub-stroke0075,ensemble A1 + A1_repeat,penumbra-like,5,8,277,295,under 5 ml
+sub-stroke0075,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,4,259,249,under 5 ml
+sub-stroke0075,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,3,2,120,83,under 5 ml
+sub-stroke0075,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,12,1,297,336,under 5 ml
+sub-stroke0077,ensemble A1 + A1_repeat,core-like,0,0,1,0,5 to 50 ml
+sub-stroke0077,ensemble A1 + A1_repeat,neither rule,0,0,7,29,5 to 50 ml
+sub-stroke0077,ensemble A1 + A1_repeat,penumbra-like,0,0,37,16,5 to 50 ml
+sub-stroke0077,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,11,5 to 50 ml
+sub-stroke0077,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,0,49,68,5 to 50 ml
+sub-stroke0077,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,4,129,103,5 to 50 ml
+sub-stroke0080,ensemble A1 + A1_repeat,core-like,60,38,133,195,50 ml or more
+sub-stroke0080,ensemble A1 + A1_repeat,neither rule,25,34,108,122,50 ml or more
+sub-stroke0080,ensemble A1 + A1_repeat,penumbra-like,35,42,131,49,50 ml or more
+sub-stroke0080,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,113,30,161,346,50 ml or more
+sub-stroke0080,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,48,51,233,110,50 ml or more
+sub-stroke0080,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,102,76,240,72,50 ml or more
+sub-stroke0095,ensemble A1 + A1_repeat,core-like,48,32,5,4,50 ml or more
+sub-stroke0095,ensemble A1 + A1_repeat,neither rule,54,72,49,19,50 ml or more
+sub-stroke0095,ensemble A1 + A1_repeat,penumbra-like,115,97,7,22,50 ml or more
+sub-stroke0095,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,89,41,7,4,50 ml or more
+sub-stroke0095,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,103,111,56,48,50 ml or more
+sub-stroke0095,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,189,228,13,23,50 ml or more
+sub-stroke0098,ensemble A1 + A1_repeat,core-like,24,20,0,13,50 ml or more
+sub-stroke0098,ensemble A1 + A1_repeat,neither rule,157,148,73,8,50 ml or more
+sub-stroke0098,ensemble A1 + A1_repeat,penumbra-like,73,24,17,7,50 ml or more
+sub-stroke0098,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,36,10,0,24,50 ml or more
+sub-stroke0098,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,173,233,89,6,50 ml or more
+sub-stroke0098,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,97,5,17,18,50 ml or more
+sub-stroke0102,ensemble A1 + A1_repeat,core-like,0,0,0,0,under 5 ml
+sub-stroke0102,ensemble A1 + A1_repeat,neither rule,5,0,46,21,under 5 ml
+sub-stroke0102,ensemble A1 + A1_repeat,penumbra-like,15,0,0,5,under 5 ml
+sub-stroke0102,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,0,under 5 ml
+sub-stroke0102,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,8,7,142,119,under 5 ml
+sub-stroke0102,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,15,3,0,10,under 5 ml
+sub-stroke0104,ensemble A1 + A1_repeat,core-like,7,0,31,50,5 to 50 ml
+sub-stroke0104,ensemble A1 + A1_repeat,neither rule,15,0,78,43,5 to 50 ml
+sub-stroke0104,ensemble A1 + A1_repeat,penumbra-like,18,1,254,231,5 to 50 ml
+sub-stroke0104,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,14,0,25,62,5 to 50 ml
+sub-stroke0104,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,29,1,108,144,5 to 50 ml
+sub-stroke0104,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,17,1,451,320,5 to 50 ml
+sub-stroke0105,ensemble A1 + A1_repeat,core-like,0,0,28,0,5 to 50 ml
+sub-stroke0105,ensemble A1 + A1_repeat,neither rule,19,0,282,52,5 to 50 ml
+sub-stroke0105,ensemble A1 + A1_repeat,penumbra-like,406,0,520,353,5 to 50 ml
+sub-stroke0105,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,29,17,5 to 50 ml
+sub-stroke0105,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,2,0,310,130,5 to 50 ml
+sub-stroke0105,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,200,0,618,608,5 to 50 ml
+sub-stroke0111,ensemble A1 + A1_repeat,core-like,0,0,57,70,5 to 50 ml
+sub-stroke0111,ensemble A1 + A1_repeat,neither rule,18,2,57,38,5 to 50 ml
+sub-stroke0111,ensemble A1 + A1_repeat,penumbra-like,1,6,330,325,5 to 50 ml
+sub-stroke0111,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,3,0,158,138,5 to 50 ml
+sub-stroke0111,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,53,1,125,25,5 to 50 ml
+sub-stroke0111,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,6,0,353,412,5 to 50 ml
+sub-stroke0113,ensemble A1 + A1_repeat,core-like,7,0,89,72,5 to 50 ml
+sub-stroke0113,ensemble A1 + A1_repeat,neither rule,62,3,112,132,5 to 50 ml
+sub-stroke0113,ensemble A1 + A1_repeat,penumbra-like,89,37,599,478,5 to 50 ml
+sub-stroke0113,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,13,6,137,200,5 to 50 ml
+sub-stroke0113,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,85,23,181,290,5 to 50 ml
+sub-stroke0113,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,100,113,1010,782,5 to 50 ml
+sub-stroke0117,ensemble A1 + A1_repeat,core-like,0,5,16,14,5 to 50 ml
+sub-stroke0117,ensemble A1 + A1_repeat,neither rule,0,4,103,149,5 to 50 ml
+sub-stroke0117,ensemble A1 + A1_repeat,penumbra-like,0,8,38,11,5 to 50 ml
+sub-stroke0117,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,11,1,80,17,5 to 50 ml
+sub-stroke0117,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,2,285,250,5 to 50 ml
+sub-stroke0117,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,5,0,36,121,5 to 50 ml
+sub-stroke0133,ensemble A1 + A1_repeat,core-like,0,0,6,0,5 to 50 ml
+sub-stroke0133,ensemble A1 + A1_repeat,neither rule,69,21,55,33,5 to 50 ml
+sub-stroke0133,ensemble A1 + A1_repeat,penumbra-like,0,1,23,4,5 to 50 ml
+sub-stroke0133,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,6,0,5 to 50 ml
+sub-stroke0133,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,32,26,47,39,5 to 50 ml
+sub-stroke0133,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,1,7,16,5 to 50 ml
+sub-stroke0134,ensemble A1 + A1_repeat,core-like,0,0,0,9,5 to 50 ml
+sub-stroke0134,ensemble A1 + A1_repeat,neither rule,0,0,118,161,5 to 50 ml
+sub-stroke0134,ensemble A1 + A1_repeat,penumbra-like,0,0,61,9,5 to 50 ml
+sub-stroke0134,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,4,14,5 to 50 ml
+sub-stroke0134,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,0,559,348,5 to 50 ml
+sub-stroke0134,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,13,0,171,359,5 to 50 ml
+sub-stroke0139,ensemble A1 + A1_repeat,core-like,9,3,75,12,5 to 50 ml
+sub-stroke0139,ensemble A1 + A1_repeat,neither rule,6,2,29,143,5 to 50 ml
+sub-stroke0139,ensemble A1 + A1_repeat,penumbra-like,2,7,174,118,5 to 50 ml
+sub-stroke0139,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,33,1,143,67,5 to 50 ml
+sub-stroke0139,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,5,0,61,162,5 to 50 ml
+sub-stroke0139,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,35,1,367,271,5 to 50 ml
+sub-stroke0140,ensemble A1 + A1_repeat,core-like,131,33,110,21,5 to 50 ml
+sub-stroke0140,ensemble A1 + A1_repeat,neither rule,48,10,130,18,5 to 50 ml
+sub-stroke0140,ensemble A1 + A1_repeat,penumbra-like,63,22,146,170,5 to 50 ml
+sub-stroke0140,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,175,39,112,25,5 to 50 ml
+sub-stroke0140,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,85,37,165,18,5 to 50 ml
+sub-stroke0140,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,133,34,188,139,5 to 50 ml
+sub-stroke0148,ensemble A1 + A1_repeat,core-like,166,36,87,184,5 to 50 ml
+sub-stroke0148,ensemble A1 + A1_repeat,neither rule,252,37,332,62,5 to 50 ml
+sub-stroke0148,ensemble A1 + A1_repeat,penumbra-like,25,19,424,246,5 to 50 ml
+sub-stroke0148,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,141,43,66,261,5 to 50 ml
+sub-stroke0148,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,237,123,646,121,5 to 50 ml
+sub-stroke0148,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,16,57,767,926,5 to 50 ml
+sub-stroke0151,ensemble A1 + A1_repeat,core-like,24,0,11,102,under 5 ml
+sub-stroke0151,ensemble A1 + A1_repeat,neither rule,2,0,10,25,under 5 ml
+sub-stroke0151,ensemble A1 + A1_repeat,penumbra-like,33,0,450,285,under 5 ml
+sub-stroke0151,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,26,0,64,128,under 5 ml
+sub-stroke0151,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,7,0,38,43,under 5 ml
+sub-stroke0151,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,55,0,632,475,under 5 ml
+sub-stroke0153,ensemble A1 + A1_repeat,core-like,2,0,83,1,50 ml or more
+sub-stroke0153,ensemble A1 + A1_repeat,neither rule,624,68,806,183,50 ml or more
+sub-stroke0153,ensemble A1 + A1_repeat,penumbra-like,613,431,54,19,50 ml or more
+sub-stroke0153,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,1,88,0,50 ml or more
+sub-stroke0153,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,597,153,901,29,50 ml or more
+sub-stroke0153,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,876,349,34,24,50 ml or more
+sub-stroke0154,ensemble A1 + A1_repeat,core-like,0,0,0,1,5 to 50 ml
+sub-stroke0154,ensemble A1 + A1_repeat,neither rule,0,1,39,9,5 to 50 ml
+sub-stroke0154,ensemble A1 + A1_repeat,penumbra-like,0,7,0,37,5 to 50 ml
+sub-stroke0154,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,1,5 to 50 ml
+sub-stroke0154,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,1,2,420,43,5 to 50 ml
+sub-stroke0154,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,270,0,9,116,5 to 50 ml
+sub-stroke0155,ensemble A1 + A1_repeat,core-like,26,22,87,165,50 ml or more
+sub-stroke0155,ensemble A1 + A1_repeat,neither rule,5,32,210,206,50 ml or more
+sub-stroke0155,ensemble A1 + A1_repeat,penumbra-like,109,216,253,309,50 ml or more
+sub-stroke0155,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,155,27,162,190,50 ml or more
+sub-stroke0155,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,32,46,323,115,50 ml or more
+sub-stroke0155,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,220,252,349,447,50 ml or more
+sub-stroke0157,ensemble A1 + A1_repeat,core-like,10,2,4,1,5 to 50 ml
+sub-stroke0157,ensemble A1 + A1_repeat,neither rule,25,48,11,35,5 to 50 ml
+sub-stroke0157,ensemble A1 + A1_repeat,penumbra-like,2,8,0,0,5 to 50 ml
+sub-stroke0157,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,16,7,2,2,5 to 50 ml
+sub-stroke0157,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,65,83,29,41,5 to 50 ml
+sub-stroke0157,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,4,7,0,0,5 to 50 ml
+sub-stroke0161,ensemble A1 + A1_repeat,core-like,22,60,3,11,5 to 50 ml
+sub-stroke0161,ensemble A1 + A1_repeat,neither rule,34,2,18,46,5 to 50 ml
+sub-stroke0161,ensemble A1 + A1_repeat,penumbra-like,6,10,35,9,5 to 50 ml
+sub-stroke0161,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,172,84,39,14,5 to 50 ml
+sub-stroke0161,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,17,34,125,26,5 to 50 ml
+sub-stroke0161,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,131,23,63,8,5 to 50 ml
+sub-stroke0163,ensemble A1 + A1_repeat,core-like,0,0,0,0,5 to 50 ml
+sub-stroke0163,ensemble A1 + A1_repeat,neither rule,0,0,95,95,5 to 50 ml
+sub-stroke0163,ensemble A1 + A1_repeat,penumbra-like,0,0,0,0,5 to 50 ml
+sub-stroke0163,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,186,0,0,18,5 to 50 ml
+sub-stroke0163,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,219,0,446,25,5 to 50 ml
+sub-stroke0163,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,3,0,5,0,5 to 50 ml
+sub-stroke0166,ensemble A1 + A1_repeat,core-like,0,0,0,0,5 to 50 ml
+sub-stroke0166,ensemble A1 + A1_repeat,neither rule,0,6,31,11,5 to 50 ml
+sub-stroke0166,ensemble A1 + A1_repeat,penumbra-like,0,5,0,31,5 to 50 ml
+sub-stroke0166,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,1,5 to 50 ml
+sub-stroke0166,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,1,9,108,71,5 to 50 ml
+sub-stroke0166,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,16,1,61,5 to 50 ml
+sub-stroke0175,ensemble A1 + A1_repeat,core-like,0,0,10,0,5 to 50 ml
+sub-stroke0175,ensemble A1 + A1_repeat,neither rule,44,0,456,436,5 to 50 ml
+sub-stroke0175,ensemble A1 + A1_repeat,penumbra-like,6,0,25,5,5 to 50 ml
+sub-stroke0175,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,10,1,5 to 50 ml
+sub-stroke0175,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,3,0,460,348,5 to 50 ml
+sub-stroke0175,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,0,25,143,5 to 50 ml
+sub-stroke0179,ensemble A1 + A1_repeat,core-like,0,0,0,0,under 5 ml
+sub-stroke0179,ensemble A1 + A1_repeat,neither rule,17,11,91,90,under 5 ml
+sub-stroke0179,ensemble A1 + A1_repeat,penumbra-like,0,1,4,0,under 5 ml
+sub-stroke0179,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,0,under 5 ml
+sub-stroke0179,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,42,0,166,112,under 5 ml
+sub-stroke0179,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,0,0,1,13,under 5 ml
+sub-stroke0180,ensemble A1 + A1_repeat,core-like,2,0,7,15,under 5 ml
+sub-stroke0180,ensemble A1 + A1_repeat,neither rule,0,0,200,316,under 5 ml
+sub-stroke0180,ensemble A1 + A1_repeat,penumbra-like,9,0,173,38,under 5 ml
+sub-stroke0180,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,3,43,7,under 5 ml
+sub-stroke0180,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,3,1,441,87,under 5 ml
+sub-stroke0180,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,134,0,271,528,under 5 ml
+sub-stroke0184,ensemble A1 + A1_repeat,core-like,0,0,0,0,under 5 ml
+sub-stroke0184,ensemble A1 + A1_repeat,neither rule,0,1,88,46,under 5 ml
+sub-stroke0184,ensemble A1 + A1_repeat,penumbra-like,0,0,6,49,under 5 ml
+sub-stroke0184,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,0,0,under 5 ml
+sub-stroke0184,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,0,2,262,207,under 5 ml
+sub-stroke0184,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,1,3,39,98,under 5 ml
+sub-stroke0185,ensemble A1 + A1_repeat,core-like,0,0,0,0,5 to 50 ml
+sub-stroke0185,ensemble A1 + A1_repeat,neither rule,0,0,0,0,5 to 50 ml
+sub-stroke0185,ensemble A1 + A1_repeat,penumbra-like,0,0,0,0,5 to 50 ml
+sub-stroke0185,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,0,0,96,4,5 to 50 ml
+sub-stroke0185,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,23,0,284,266,5 to 50 ml
+sub-stroke0185,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,7,0,235,315,5 to 50 ml
+sub-stroke0186,ensemble A1 + A1_repeat,core-like,1,1,1,10,5 to 50 ml
+sub-stroke0186,ensemble A1 + A1_repeat,neither rule,4,5,49,21,5 to 50 ml
+sub-stroke0186,ensemble A1 + A1_repeat,penumbra-like,21,6,51,56,5 to 50 ml
+sub-stroke0186,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",core-like,4,0,2,18,5 to 50 ml
+sub-stroke0186,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",neither rule,6,4,52,44,5 to 50 ml
+sub-stroke0186,"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",penumbra-like,10,3,70,49,5 to 50 ml

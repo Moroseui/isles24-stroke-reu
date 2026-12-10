@@ -1,0 +1,501 @@
+{
+ "amounts": {
+  "E6 at E": {
+   "definition": "E = round(mean over the six members of each member's whole-grid summed 2 mm probability); identical to the summed probability of E6 itself",
+   "mean_dice": 0.33496296557201805,
+   "median_abs_error_ml": 9.824000000000002,
+   "median_marked_ml": 14.728,
+   "median_signed_error_ml": -1.7280000000000006,
+   "pooled_dice": 0.4238310219017615,
+   "spearman_with_true_volume": 0.33692307692307694,
+   "vs_A1_alone_at_S": {
+    "better_worse_tied": [
+     10,
+     13,
+     2
+    ],
+    "comparison": "E6 at E minus A1 alone",
+    "mean_ci": [
+     -0.02568114234365662,
+     0.03668517697627026
+    ],
+    "mean_dice_change": 0.0052209933016389345,
+    "patients": 25,
+    "pooled_ci": [
+     -0.007994857617591389,
+     0.07305315263027128
+    ],
+    "pooled_dice_change": 0.038749258103805306,
+    "pooled_reading": "inconclusive",
+    "reading": "inconclusive"
+   },
+   "vs_E6_at_S": {
+    "better_worse_tied": [
+     12,
+     11,
+     2
+    ],
+    "comparison": "E6 at E minus E6",
+    "mean_ci": [
+     -0.030929725879075297,
+     0.02526824184966742
+    ],
+    "mean_dice_change": -0.002897310159675778,
+    "patients": 25,
+    "pooled_ci": [
+     -0.018844164494516157,
+     0.05344497608149067
+    ],
+    "pooled_dice_change": 0.023637330980014637,
+    "pooled_reading": "inconclusive",
+    "reading": "inconclusive"
+   }
+  },
+  "E6 at N": {
+   "definition": "N = round(mean over the six members of each member's own native segmentation volume (its 0.5 output), in 2 mm voxels)",
+   "mean_dice": 0.3318882128888905,
+   "median_abs_error_ml": 9.384,
+   "median_marked_ml": 13.68,
+   "median_signed_error_ml": -2.144,
+   "pooled_dice": 0.4209366693157217,
+   "spearman_with_true_volume": 0.33692307692307694,
+   "vs_A1_alone_at_S": {
+    "better_worse_tied": [
+     9,
+     14,
+     2
+    ],
+    "comparison": "E6 at N minus A1 alone",
+    "mean_ci": [
+     -0.02939962879465525,
+     0.03318587322684835
+    ],
+    "mean_dice_change": 0.0021462406185114038,
+    "patients": 25,
+    "pooled_ci": [
+     -0.009883073141958713,
+     0.06966569769588611
+    ],
+    "pooled_dice_change": 0.035854905517765545,
+    "pooled_reading": "inconclusive",
+    "reading": "inconclusive"
+   },
+   "vs_E6_at_S": {
+    "better_worse_tied": [
+     11,
+     12,
+     2
+    ],
+    "comparison": "E6 at N minus E6",
+    "mean_ci": [
+     -0.033972874188353624,
+     0.02145789011323747
+    ],
+    "mean_dice_change": -0.005972062842803308,
+    "patients": 25,
+    "pooled_ci": [
+     -0.021403999977223757,
+     0.049984094640967744
+    ],
+    "pooled_dice_change": 0.020742978393974876,
+    "pooled_reading": "inconclusive",
+    "reading": "inconclusive"
+   }
+  },
+  "S": {
+   "median_abs_error_ml": 9.928,
+   "median_marked_ml": 22.8,
+   "median_signed_error_ml": 5.456,
+   "spearman_with_true_volume": 0.3830769230769231
+  },
+  "note": "secondary and descriptive: E6's placement at other amounts, paired against E6 at S; the primary comparison stays at S",
+  "true_median_ml": 13.816
+ },
+ "annotation": {
+  "annotated": 25
+ },
+ "excluded_reasons": [],
+ "exclusion_note": "no patient was excluded",
+ "growth_curve": [
+  {
+   "mean_dice": 0.32974197227037905,
+   "recipe": "A1 alone"
+  },
+  {
+   "mean_dice": 0.33683781611355407,
+   "recipe": "mean(A1, A1b)"
+  },
+  {
+   "mean_dice": 0.33940610894276746,
+   "recipe": "growth: A1 + A1b + A1_multiwin"
+  },
+  {
+   "mean_dice": 0.3378471832218431,
+   "recipe": "growth: A1 + A1b + A1_multiwin + A1_histeq"
+  },
+  {
+   "mean_dice": 0.33842298567909185,
+   "recipe": "growth: A1 + A1b + A1_multiwin + A1_histeq + A1_L"
+  },
+  {
+   "mean_dice": 0.33786027573169375,
+   "recipe": "E6"
+  }
+ ],
+ "key_secondary": {
+  "better_worse_tied": [
+   15,
+   8,
+   2
+  ],
+  "comparison": "E6 minus mean(tree, A1)",
+  "mean_ci": [
+   -0.0020138692539541504,
+   0.028799733246131796
+  ],
+  "mean_dice_change": 0.01136798917925653,
+  "patients": 25,
+  "pooled_ci": [
+   -0.007995517949673415,
+   0.021115241924360553
+  ],
+  "pooled_dice_change": 0.005175179315423661,
+  "pooled_reading": "inconclusive",
+  "reading": "inconclusive"
+ },
+ "label": "held-out test: 25 of 25 final-evaluation patients",
+ "leave_one_out": [
+  {
+   "better_worse_tied": [
+    16,
+    4,
+    5
+   ],
+   "comparison": "E6 minus E6 except A1",
+   "mean_ci": [
+    0.000671080801772534,
+    0.007446202206383901
+   ],
+   "mean_dice_change": 0.004000171836123581,
+   "patients": 25,
+   "pooled_ci": [
+    0.0005244641751475793,
+    0.0044185599344437314
+   ],
+   "pooled_dice_change": 0.0022597274203798867,
+   "pooled_reading": "evidence of improvement",
+   "reading": "evidence of improvement"
+  },
+  {
+   "better_worse_tied": [
+    12,
+    9,
+    4
+   ],
+   "comparison": "E6 minus E6 except A1b",
+   "mean_ci": [
+    -0.0014911711780184588,
+    0.002426660929929285
+   ],
+   "mean_dice_change": 0.00044609601091011287,
+   "patients": 25,
+   "pooled_ci": [
+    -0.0006474344772160329,
+    0.0025444893902354542
+   ],
+   "pooled_dice_change": 0.0009583665398932295,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  },
+  {
+   "better_worse_tied": [
+    11,
+    10,
+    4
+   ],
+   "comparison": "E6 minus E6 except A1_multiwin",
+   "mean_ci": [
+    -0.0019437149675913881,
+    0.00857065059455184
+   ],
+   "mean_dice_change": 0.0025503520586029416,
+   "patients": 25,
+   "pooled_ci": [
+    -0.0010330320650412934,
+    0.004198427736549935
+   ],
+   "pooled_dice_change": 0.0013013608804866572,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  },
+  {
+   "better_worse_tied": [
+    11,
+    8,
+    6
+   ],
+   "comparison": "E6 minus E6 except A1_histeq",
+   "mean_ci": [
+    -0.00514663860741716,
+    0.004155355049275678
+   ],
+   "mean_dice_change": -0.00012431749138695075,
+   "patients": 25,
+   "pooled_ci": [
+    -0.0014777465431193167,
+    0.005794087400258331
+   ],
+   "pooled_dice_change": 0.002320255833425766,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  },
+  {
+   "better_worse_tied": [
+    9,
+    9,
+    7
+   ],
+   "comparison": "E6 minus E6 except A1_L",
+   "mean_ci": [
+    -0.000894577314982418,
+    0.0023435206192636525
+   ],
+   "mean_dice_change": 0.0006725186589474037,
+   "patients": 25,
+   "pooled_ci": [
+    -0.0013001586307154825,
+    0.0021876074728761586
+   ],
+   "pooled_dice_change": 0.00039343468479829946,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  },
+  {
+   "better_worse_tied": [
+    10,
+    12,
+    3
+   ],
+   "comparison": "E6 minus E6 except A1_bigspec",
+   "mean_ci": [
+    -0.0034200340360149542,
+    0.002211806428898482
+   ],
+   "mean_dice_change": -0.0005627099473980485,
+   "patients": 25,
+   "pooled_ci": [
+    -0.003516151804881591,
+    0.002235236998721562
+   ],
+   "pooled_dice_change": -0.0003228182029114124,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  }
+ ],
+ "native_rows": {
+  "A1 native 0.5": {
+   "mean_dice_native": 0.3205871576402688,
+   "mean_lesion_f1_native": 0.11906479731711932,
+   "median_abs_volume_error_ml": 9.204025162383914,
+   "median_signed_volume_error_ml": 0.46195448230719194
+  },
+  "E6 native 0.5": {
+   "mean_dice_native": 0.31671852676379886,
+   "mean_lesion_f1_native": 0.1535757575757576,
+   "median_abs_volume_error_ml": 8.939307094260585,
+   "median_signed_volume_error_ml": -5.284648800385185
+  }
+ },
+ "patients": 25,
+ "patients_evaluated": 25,
+ "patients_original": 25,
+ "primary": {
+  "better_worse_tied": [
+   12,
+   9,
+   4
+  ],
+  "comparison": "E6 minus A1 alone",
+  "mean_ci": [
+   -0.002785889218410911,
+   0.020759803152157433
+  ],
+  "mean_dice_change": 0.008118303461314712,
+  "patients": 25,
+  "pooled_ci": [
+   0.0037103600656526376,
+   0.025719147821664595
+  ],
+  "pooled_dice_change": 0.01511192712379067,
+  "pooled_reading": "evidence of improvement",
+  "reading": "inconclusive"
+ },
+ "recipes": {
+  "A1 alone": {
+   "mean_dice": 0.32974197227037905,
+   "mean_lesion_f1": 0.19902893242023675,
+   "pooled_dice": 0.38508176379795617
+  },
+  "A1_L alone": {
+   "mean_dice": 0.306358319233913,
+   "mean_lesion_f1": 0.17533455433455433,
+   "pooled_dice": 0.3719874504423618
+  },
+  "A1_bigspec alone": {
+   "mean_dice": 0.3050783762422429,
+   "mean_lesion_f1": 0.1758487394957983,
+   "pooled_dice": 0.37477175744247276
+  },
+  "A1_histeq alone": {
+   "mean_dice": 0.30542542392511524,
+   "mean_lesion_f1": 0.13718925518925518,
+   "pooled_dice": 0.3820250789391387
+  },
+  "A1_multiwin alone": {
+   "mean_dice": 0.32286201912257995,
+   "mean_lesion_f1": 0.15365138129844014,
+   "pooled_dice": 0.3821259596275485
+  },
+  "A1b alone": {
+   "mean_dice": 0.3235571131641791,
+   "mean_lesion_f1": 0.16376943056943055,
+   "pooled_dice": 0.3903880880083126
+  },
+  "E6": {
+   "mean_dice": 0.33786027573169375,
+   "mean_lesion_f1": 0.18308265647396083,
+   "pooled_dice": 0.40019369092174684
+  },
+  "E6 except A1": {
+   "mean_dice": 0.33386010389557014,
+   "mean_lesion_f1": 0.1731599511599512,
+   "pooled_dice": 0.39793396350136695
+  },
+  "E6 except A1_L": {
+   "mean_dice": 0.3371877570727463,
+   "mean_lesion_f1": 0.18226214365344803,
+   "pooled_dice": 0.39980025623694854
+  },
+  "E6 except A1_bigspec": {
+   "mean_dice": 0.33842298567909185,
+   "mean_lesion_f1": 0.19398534798534797,
+   "pooled_dice": 0.40051650912465825
+  },
+  "E6 except A1_histeq": {
+   "mean_dice": 0.3379845932230807,
+   "mean_lesion_f1": 0.16670170409300844,
+   "pooled_dice": 0.39787343508832107
+  },
+  "E6 except A1_multiwin": {
+   "mean_dice": 0.3353099236730908,
+   "mean_lesion_f1": 0.19451122790253225,
+   "pooled_dice": 0.3988923300412602
+  },
+  "E6 except A1b": {
+   "mean_dice": 0.33741417972078375,
+   "mean_lesion_f1": 0.1826430960344004,
+   "pooled_dice": 0.3992353243818536
+  },
+  "growth: A1 + A1b + A1_multiwin": {
+   "mean_dice": 0.33940610894276746,
+   "mean_lesion_f1": 0.1719059829059829,
+   "pooled_dice": 0.39753044074772764
+  },
+  "growth: A1 + A1b + A1_multiwin + A1_histeq": {
+   "mean_dice": 0.3378471832218431,
+   "mean_lesion_f1": 0.17223931623931624,
+   "pooled_dice": 0.39969937554853874
+  },
+  "growth: A1 + A1b + A1_multiwin + A1_histeq + A1_L": {
+   "mean_dice": 0.33842298567909185,
+   "mean_lesion_f1": 0.19398534798534797,
+   "pooled_dice": 0.40051650912465825
+  },
+  "mean(A1, A1b)": {
+   "mean_dice": 0.33683781611355407,
+   "mean_lesion_f1": 0.19219054858185292,
+   "pooled_dice": 0.3960575826969443
+  },
+  "mean(tree, A1)": {
+   "mean_dice": 0.3264922865524372,
+   "mean_lesion_f1": 0.18331753270883705,
+   "pooled_dice": 0.3950185116063232
+  },
+  "tree alone": {
+   "mean_dice": 0.2310426489800881,
+   "mean_lesion_f1": 0.11844200244200245,
+   "pooled_dice": 0.34387200258254563
+  }
+ },
+ "secondary": [
+  {
+   "better_worse_tied": [
+    10,
+    12,
+    3
+   ],
+   "comparison": "E6 minus mean(A1, A1b)",
+   "mean_ci": [
+    -0.007070508145518597,
+    0.00981434555042349
+   ],
+   "mean_dice_change": 0.0010224596181396517,
+   "patients": 25,
+   "pooled_ci": [
+    -0.003244356141284667,
+    0.013859363447131857
+   ],
+   "pooled_dice_change": 0.004136108224802537,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  },
+  {
+   "better_worse_tied": [
+    10,
+    13,
+    2
+   ],
+   "comparison": "A1b alone minus A1 alone",
+   "mean_ci": [
+    -0.023721968796356584,
+    0.00991388870627601
+   ],
+   "mean_dice_change": -0.006184859106199909,
+   "patients": 25,
+   "pooled_ci": [
+    -0.00924156707719376,
+    0.018796905869010425
+   ],
+   "pooled_dice_change": 0.005306324210356428,
+   "pooled_reading": "inconclusive",
+   "reading": "inconclusive"
+  }
+ ],
+ "size_groups": {
+  "5 to 50 ml": {
+   "interpreted": true,
+   "key_mean_change": 0.006225864276726368,
+   "patients": 13,
+   "primary_mean_change": 0.0029040891117770137
+  },
+  "50 ml or more": {
+   "interpreted": true,
+   "key_mean_change": 0.008103943030986582,
+   "patients": 7,
+   "primary_mean_change": 0.025235153668145802
+  },
+  "under 5 ml": {
+   "interpreted": true,
+   "key_mean_change": 0.029307178533412876,
+   "patients": 5,
+   "primary_mean_change": -0.002288329519450805
+  }
+ },
+ "volume_at_S": {
+  "median_abs_error_ml": 9.928,
+  "median_marked_ml": 22.8,
+  "median_signed_error_ml": 5.456,
+  "note": "every recipe at S marks the same volume (the voxels actually marked, min(S, tissue region)), so this is reported once for the shared amount rule",
+  "spearman_with_true_volume": 0.3830769230769231
+ }
+}

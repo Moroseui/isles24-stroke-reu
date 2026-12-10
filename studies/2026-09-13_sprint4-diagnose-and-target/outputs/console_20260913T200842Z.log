@@ -1,0 +1,30 @@
+[20:08:42 +  0.0m] start | config 7f02f9415e6b | feature config 6e63b7e4349d
+[20:08:49 +  0.1m] versions: numpy 2.1.3 pandas 2.2.3 xgboost 3.4.1 sklearn 1.6.1 | repo c17281a1
+[20:08:50 +  0.1m] XGBoost 3.4.1 preflight fit OK on cuda (0.7s)
+[20:12:28 +  3.8m] ===== COHORT 69 dev / 30 pseudo-test | incumbent E6_refined/self_volume_matched | zero-prediction baseline median abs volume error 13.9 ml =====
+[20:12:28 +  3.8m] stage complete: preflight
+[20:12:59 +  4.3m]   [E0_baselines/M1_v2_cutoff] Dice-all 0.173 (0.109-0.245) | <5ml 0.010 (n=8) | >=5ml 0.233 (n=22) | abs vol err 32.5 ml [zero-pred 13.9] (signed +29.8) | ASD 18.9 mm (n=30, empty 0) | penumbra AUC 0.704
+[20:13:00 +  4.3m]   [E6_refined/self_volume_matched] Dice-all 0.194 (0.132-0.261) | <5ml 0.011 (n=8) | >=5ml 0.260 (n=22) | abs vol err 15.3 ml [zero-pred 13.9] (signed +10.0) | ASD 16.5 mm (n=30, empty 0) | penumbra AUC 0.725
+[20:13:00 +  4.3m]   [baselines/predict_nothing] Dice-all 0.000 (0.000-0.000) | <5ml 0.000 (n=8) | >=5ml 0.000 (n=22) | abs vol err 13.9 ml [zero-pred 13.9] (signed -13.9) | ASD nan mm (n=0, empty 30)
+[20:13:00 +  4.3m] stage complete: S0_correct
+[20:13:11 +  4.5m]   support: dev mask coverage median 0.98, mean Dice ceiling from mask 0.964 (small lesions 0.934); territory ceiling mean 0.635
+[20:13:11 +  4.5m]   ranking (answer-informed, incumbent OOF): best-prefix Dice mean 0.228 (small lesions 0.049); at true volume 0.203
+[20:13:11 +  4.5m]   sampling: median sampled positives 563 (small lesions 112.0); fraction of small-lesion patients below 100: 0.47619047619047616
+[20:13:11 +  4.5m]   detection (incumbent, explicit component rule): dev {'truth_components': 641, 'detected': 134, 'false_positive_components': 5133} | test {'truth_components': 334, 'detected': 70, 'false_positive_components': 2060}
+[20:13:11 +  4.5m]   GATES: 2A (weighted sampling) = False | preprocessing repair recommended = False
+[20:13:12 +  4.5m]   geometry overlays written for 7 predeclared development cases (private)
+[20:13:12 +  4.5m] stage complete: S1_diagnose
+[20:13:12 +  4.5m]   gate closed: sampling adequate; S2A recorded as not needed
+[20:13:12 +  4.5m] stage complete: S2A_weighted
+[20:13:24 +  4.7m]   development OOF at fixed volume: 0.0 mm: Dice 0.172 (small 0.030) | 1.0 mm: Dice 0.179 (small 0.032) | 2.0 mm: Dice 0.187 (small 0.035) -> chosen 2.0 mm
+[20:13:34 +  4.9m]   [S2B_smoothing/scale_0mm__equals_incumbent] Dice-all 0.194 (0.132-0.261) | <5ml 0.011 (n=8) | >=5ml 0.260 (n=22) | abs vol err 15.3 ml [zero-pred 13.9] (signed +10.0) | ASD 16.5 mm (n=30, empty 0) | penumbra AUC 0.725
+[20:13:47 +  5.1m]   [S2B_smoothing/scale_1mm] Dice-all 0.202 (0.138-0.271) | <5ml 0.010 (n=8) | >=5ml 0.271 (n=22) | abs vol err 15.3 ml [zero-pred 13.9] (signed +10.0) | ASD 16.5 mm (n=30, empty 0) | penumbra AUC 0.735
+[20:14:01 +  5.3m]   [S2B_smoothing/scale_2mm__chosen_on_dev] Dice-all 0.215 (0.148-0.287) | <5ml 0.010 (n=8) | >=5ml 0.290 (n=22) | abs vol err 15.3 ml [zero-pred 13.9] (signed +10.0) | ASD 16.8 mm (n=30, empty 0) | penumbra AUC 0.748
+[20:14:01 +  5.3m] stage complete: S2B_smoothing
+[20:16:26 +  7.7m]   census: files/case {2: 99} | TICI-like fields {'ses-02_outcome::TICI postinterventional': 99} | raw values {'2c': 12, '3': 54, '2b': 2, 'nan': 31} | parsed grades 68 | parse failures 0
+[20:16:40 +  8.0m]   grade counts {'dev': {'0': 0, '1': 0, '2a': 0, '2b': 1, '2c': 9, '3': 35}, 'test': {'0': 0, '1': 0, '2a': 0, '2b': 1, '2c': 3, '3': 19}} | contrasts {'success_vs_failure': {'n_dev': [45, 0], 'n_test': [23, 0], 'estimable': False}, 'grade3_vs_2c': {'n_dev': [35, 9], 'n_test': [19, 3], 'estimable': True}}
+[20:16:53 +  8.2m]   [S3_phenotype_association/grade3_vs_2c__with_flag] Dice-all 0.175 (0.101-0.257) | <5ml 0.011 (n=6) | >=5ml 0.237 (n=16) | abs vol err 11.7 ml [zero-pred 13.9] (signed +8.4) | ASD 14.6 mm (n=22, empty 0) | penumbra AUC 0.740
+[20:17:06 +  8.4m]   [S3_phenotype_association/grade3_vs_2c__reference_same_patients] Dice-all 0.184 (0.108-0.269) | <5ml 0.013 (n=6) | >=5ml 0.248 (n=16) | abs vol err 18.0 ml [zero-pred 13.9] (signed +13.1) | ASD 14.3 mm (n=22, empty 0) | penumbra AUC 0.733
+[20:17:06 +  8.4m]   association: {'contrast': 'grade3_vs_2c', 'n': [19, 3], 'median_signed_err_group1': 11.904, 'median_signed_err_group0': -4.024000000000001, 'mannwhitney_p': 0.8571428571428573}
+[20:17:06 +  8.4m] stage complete: S3_phenotype
+[20:17:08 +  8.4m] stage complete: summary

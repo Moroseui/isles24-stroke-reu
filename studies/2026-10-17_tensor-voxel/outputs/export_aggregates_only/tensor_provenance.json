@@ -1,0 +1,34 @@
+{
+ "notebook_version": "tensor-voxel-r4",
+ "cohort": "99 development patients, split 101 (seed 1); LOCKED folders never entered",
+ "inputs": "14 channels per voxel on the 2 mm grid: CBF, CBV, MTT, Tmax, NCCT standardised per patient (median / 1.4826 MAD over valid voxels; SD fallback; clipped to +-10), an in-region indicator and a perfusion-available PROXY indicator (not all four perfusion maps exactly 0), and the same 7 channels flipped left-right (mirror; not hemisphere-registered). Outside the region all values and both indicators are 0.",
+ "patch": "5x5x5 voxels around each voxel (zero padding); scoring by conv3d on the CPU in float32 (TF32 also disabled for training on the GPU), checked against the explicit patch dot product",
+ "models": {
+  "B0": "centre voxel only, 15 parameters",
+  "B1": "dense weight tensor, 1751 parameters",
+  "T1": "CP rank 8 over (side, channel, x, y, z), 193 parameters; additive in own and mirror values",
+  "T2": "T1 with each component gated by a linear function of the patient context [1, log NIHSS, age, log Tmax>6.0 ml, HIR], 233 parameters; context standardised and imputed with training-patient statistics"
+ },
+ "training": {
+  "voxels": "2000 per patient inside the region (up to 1000 infarct), fixed per patient",
+  "weights": "class counts restored to each patient's region and every patient weighted equally (this corrects the deliberate infarct oversampling; it does not guarantee calibration, which is checked descriptively by held-out same-region Brier score and log loss)",
+  "loss": "weighted binary cross-entropy + lambda * ||W||_F^2 on the reconstructed weight tensor (the same for every model; for T2 averaged over training patients)",
+  "lambda": 0.0001,
+  "optimiser": "full-batch L-BFGS (strong-Wolfe) called in chunks of up to 50 iterations and 1000 evaluations, continued until max |gradient| <= 1e-06 or the objective changes by < 0.001 in either direction over >= 50 iterations (converged), two calls make no progress (stalled), 1000 iterations (limit) or a non-finite value (failed); failed restarts excluded; every verdict carries a caution if a fit behind it did not converge",
+  "restarts": "3 for CP models, chosen by training objective",
+  "folds": "split-101 outer folds; models trained on the outer training patients only",
+  "fractions": "25% and 50% subsets: fixed, stratified by size group, nested; B1 and T1 only"
+ },
+ "evaluation": "each probability map is smoothed inside the region with the tree's fold width and ranked; Dice at the tree's amount (primary) and at the summed-probability amount; the 50/50 fusion with nnU-Net follows the Sprint 14 recipe; Sprint 14 reproduced per patient",
+ "reading rules": {
+  "primary": {
+   "min_mean_gain": 0.01,
+   "min_lower_bound": -0.005,
+   "worst_group_mean": -0.01,
+   "groups_with_at_least": 10
+  },
+  "practical": "fusion with T1 minus Sprint 14 average: mean >= +0.01 and lower bound > -0.005",
+  "H1": "difference of gains (25% minus 100%) lower bound > 0"
+ },
+ "limits": "exploratory development analysis; intervals conditional on the fitted folds; the tree amount and smoothing come from full training folds; logistic models are weaker learners than the tree"
+}

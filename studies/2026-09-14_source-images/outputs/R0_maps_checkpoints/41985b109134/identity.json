@@ -1,0 +1,1 @@
+{"configuration": "3d_fullres", "dataset_identity": "359a03ac6d37", "fold": 0, "plans": "nnUNetResEncUNetMPlans", "trainer": "nnUNetTrainer_250epochs_ckpt10"}

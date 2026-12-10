@@ -1,0 +1,68 @@
+[19:16:33 +  0.0m] start | config 069bee2c6873 | feature config 6e63b7e4349d
+[19:16:40 +  0.1m] versions: numpy 2.1.3 pandas 2.2.3 xgboost 3.4.1 sklearn 1.6.1 | repo c17281a1
+[19:16:41 +  0.1m] XGBoost 3.4.1 preflight fit OK on cuda (0.7s)
+[19:19:30 +  3.0m] ===== COHORT: 69 development / 30 pseudo-test | caches valid and loaded in memory | v2 settings: {'m1_cutoff': 0.2, 'm2_offset_mm': 4.0, 'folds_completed': [0, 1, 2, 3, 4], 'folds_skipped': [], 'note': 'development metrics at these settings are OOF-tuned, not independent validation'} =====
+[19:19:30 +  3.0m] Metric framework: PRIMARY mean Dice over all pseudo-test patients; CO-PRIMARY median absolute volume error; stratified <5 / >=5 ml; secondary signed error, surface distance, penumbra / feature-mask AUC; decision rule = paired improvement over v2 Model 1 with no worsening of volume error.
+[19:19:31 +  3.0m] first run's ledger imported for reference (superseded)
+[19:19:31 +  3.0m] stage complete: preflight
+[19:20:46 +  4.2m]   [E0_baselines/M1_v2_cutoff] Dice-all 0.173 (0.109-0.245) | <5ml 0.010 | >=5ml 0.233 | abs vol err 32.5 ml (signed +29.8) | ASD 18.9 mm (n=30, empty preds 0) | penumbra AUC 0.704
+[19:20:54 +  4.4m]   [E0_baselines/M2_v2_offset] Dice-all 0.147 (0.084-0.217) | <5ml 0.005 | >=5ml 0.198 | abs vol err 10.0 ml (signed -9.9) | ASD 14.6 mm (n=26, empty preds 4)
+[19:22:31 +  6.0m]   re-tuned: M1 cutoff 0.18 (edge of grid: False) | M2 Dice-tuned offset 12 mm (edge: True) | M2 VOLUME-tuned offset 1 mm
+[19:22:41 +  6.1m]   [E0_baselines/M1_retuned] Dice-all 0.173 (0.110-0.243) | <5ml 0.010 | >=5ml 0.232 | abs vol err 37.8 ml (signed +36.8) | ASD 19.2 mm (n=30, empty preds 0) | penumbra AUC 0.704
+[19:22:51 +  6.3m]   [E0_baselines/M2_retuned] Dice-all 0.193 (0.129-0.263) | <5ml 0.011 | >=5ml 0.259 | abs vol err 43.5 ml (signed +37.9) | ASD 17.7 mm (n=30, empty preds 0)
+[19:22:58 +  6.4m]   [E0_baselines/M2_volume_tuned] Dice-all 0.116 (0.062-0.180) | <5ml 0.001 | >=5ml 0.158 | abs vol err 12.8 ml (signed -12.8) | ASD 17.8 mm (n=24, empty preds 6)
+[19:22:58 +  6.4m] stage complete: E0_baselines
+[19:23:05 +  6.5m]   fold 1/5: 3,300,000 voxels (2.4% dead) -> 14 held-out in 7s
+[19:23:12 +  6.7m]   fold 2/5: 3,300,000 voxels (2.9% dead) -> 14 held-out in 7s
+[19:23:19 +  6.8m]   fold 3/5: 3,300,000 voxels (2.9% dead) -> 14 held-out in 7s
+[19:23:26 +  6.9m]   fold 4/5: 3,300,000 voxels (3.0% dead) -> 14 held-out in 7s
+[19:23:33 +  7.0m]   fold 5/5: 3,360,000 voxels (2.9% dead) -> 13 held-out in 7s
+[19:24:09 +  7.6m]   calibration: {'cutoff_tuned': 0.1, 'dev_dice_all_at_cutoff': 0.18762483799120191, 'oof_expected_vs_true_median_signed_err_ml': 5.964321304321289, 'oof_expected_vs_true_spearman': 0.35534404500129024}
+[19:24:30 +  8.0m]   [E1_calibrated/cutoff_tuned] Dice-all 0.194 (0.127-0.271) | <5ml 0.011 | >=5ml 0.261 | abs vol err 33.1 ml (signed +30.8) | ASD 18.5 mm (n=30, empty preds 0) | penumbra AUC 0.711
+[19:24:39 +  8.1m]   [E1_calibrated/cutoff_0.5_untuned] Dice-all 0.115 (0.058-0.180) | <5ml 0.001 | >=5ml 0.156 | abs vol err 12.3 ml (signed -12.3) | ASD 19.3 mm (n=25, empty preds 5) | penumbra AUC 0.711
+[19:24:48 +  8.3m]   [E1_calibrated/self_volume_matched] Dice-all 0.183 (0.121-0.251) | <5ml 0.011 | >=5ml 0.245 | abs vol err 15.2 ml (signed +9.8) | ASD 16.9 mm (n=30, empty preds 0) | penumbra AUC 0.711
+[19:24:48 +  8.3m] stage complete: E1_calibrated
+[19:24:53 +  8.3m]   fold 1/5: 1,398,483 voxels (8.6% dead) -> 14 held-out in 4s
+[19:24:57 +  8.4m]   fold 2/5: 1,371,324 voxels (11.0% dead) -> 14 held-out in 4s
+[19:25:01 +  8.5m]   fold 3/5: 1,396,090 voxels (10.1% dead) -> 14 held-out in 4s
+[19:25:05 +  8.5m]   fold 4/5: 1,357,836 voxels (11.1% dead) -> 14 held-out in 4s
+[19:25:10 +  8.6m]   fold 5/5: 1,416,419 voxels (10.0% dead) -> 13 held-out in 4s
+[19:25:45 +  9.2m]   territory covers a median 62% of the true lesion on dev and 53% on test; this caps achievable Dice for territory-restricted models
+[19:26:01 +  9.5m]   [E3_territory/cutoff_tuned] Dice-all 0.192 (0.127-0.265) | <5ml 0.012 | >=5ml 0.257 | abs vol err 25.9 ml (signed +23.2) | ASD 18.1 mm (n=30, empty preds 0) | penumbra AUC 0.704
+[19:26:10 +  9.6m]   [E3_territory/self_volume_matched] Dice-all 0.158 (0.103-0.224) | <5ml 0.010 | >=5ml 0.212 | abs vol err 8.3 ml (signed -1.1) | ASD 17.2 mm (n=30, empty preds 0) | penumbra AUC 0.704
+[19:26:10 +  9.6m] stage complete: E3_territory
+[19:26:20 +  9.8m]   [E2_hybrid/v2M1_x_M2volume] Dice-all 0.113 (0.057-0.177) | <5ml 0.001 | >=5ml 0.154 | abs vol err 12.8 ml (signed -12.8) | ASD 14.6 mm (n=24, empty preds 6) | penumbra AUC 0.704
+[19:26:29 +  9.9m]   [E2_hybrid/naturalM1_x_M2volume] Dice-all 0.118 (0.060-0.184) | <5ml 0.001 | >=5ml 0.160 | abs vol err 12.8 ml (signed -12.8) | ASD 14.3 mm (n=24, empty preds 6) | penumbra AUC 0.711
+[19:26:38 + 10.1m]   [E2_hybrid/naturalM1_x_territoryVolume] Dice-all 0.160 (0.102-0.226) | <5ml 0.010 | >=5ml 0.215 | abs vol err 8.3 ml (signed -1.1) | ASD 16.6 mm (n=30, empty preds 0) | penumbra AUC 0.711
+[19:26:48 + 10.3m]   [E2_hybrid/v2M1_x_territoryVolume] Dice-all 0.146 (0.087-0.213) | <5ml 0.006 | >=5ml 0.196 | abs vol err 8.3 ml (signed -1.1) | ASD 17.3 mm (n=30, empty preds 0) | penumbra AUC 0.704
+[19:26:58 + 10.4m]   [E2_hybrid/DIAGNOSTIC_true_volume_x_naturalM1] Dice-all 0.209 (0.135-0.291) | <5ml 0.007 | >=5ml 0.283 | abs vol err 0.0 ml (signed +0.0) | ASD 15.6 mm (n=30, empty preds 0) | penumbra AUC 0.711
+[19:26:58 + 10.4m] stage complete: E2_hybrid
+[19:30:16 + 13.7m]   mTICI raw values seen: {} | column missing for 99 | unparsed 0
+[19:30:16 + 13.7m]   grade counts: {'dev': {'0': 0, '1': 0, '2a': 0, '2b': 0, '2c': 0, '3': 0}, 'test': {'0': 0, '1': 0, '2a': 0, '2b': 0, '2c': 0, '3': 0}}
+[19:30:16 + 13.7m]   success-vs-failure comparison NOT ESTIMABLE (dev groups [0, 0], test groups [0, 0])
+[19:30:16 + 13.7m]   grade 3 vs 2c comparison NOT ESTIMABLE either
+[19:30:16 + 13.7m] stage complete: E4_treatment_explanatory
+[19:30:43 + 14.2m]   [E5_ablations/all_features__self_volume] Dice-all 0.183 (0.121-0.251) | <5ml 0.011 | >=5ml 0.245 | abs vol err 15.2 ml (signed +9.8) | ASD 16.9 mm (n=30, empty preds 0) | penumbra AUC 0.711
+[19:30:43 + 14.2m]   [E5_ablations/all_features__M2_volume] Dice-all 0.118 (0.060-0.184) | <5ml 0.001 | >=5ml 0.160 | abs vol err 12.8 ml (signed -12.8) | ASD 14.3 mm (n=24, empty preds 6) | penumbra AUC 0.711
+[19:31:10 + 14.6m]   [E5_ablations/no_neighbourhood__self_volume] Dice-all 0.170 (0.111-0.236) | <5ml 0.016 | >=5ml 0.226 | abs vol err 14.7 ml (signed +10.0) | ASD 17.3 mm (n=30, empty preds 0) | penumbra AUC 0.696
+[19:31:10 + 14.6m]   [E5_ablations/no_neighbourhood__M2_volume] Dice-all 0.114 (0.059-0.177) | <5ml 0.001 | >=5ml 0.156 | abs vol err 12.8 ml (signed -12.8) | ASD 13.4 mm (n=24, empty preds 6) | penumbra AUC 0.696
+[19:31:36 + 15.1m]   [E5_ablations/no_normative__self_volume] Dice-all 0.180 (0.119-0.249) | <5ml 0.010 | >=5ml 0.242 | abs vol err 14.8 ml (signed +9.2) | ASD 16.9 mm (n=30, empty preds 0) | penumbra AUC 0.710
+[19:31:36 + 15.1m]   [E5_ablations/no_normative__M2_volume] Dice-all 0.118 (0.061-0.184) | <5ml 0.001 | >=5ml 0.161 | abs vol err 12.8 ml (signed -12.8) | ASD 14.5 mm (n=24, empty preds 6) | penumbra AUC 0.710
+[19:32:02 + 15.5m]   [E5_ablations/no_side_flag__self_volume] Dice-all 0.174 (0.112-0.244) | <5ml 0.009 | >=5ml 0.233 | abs vol err 15.2 ml (signed +10.5) | ASD 17.8 mm (n=30, empty preds 0) | penumbra AUC 0.676
+[19:32:02 + 15.5m]   [E5_ablations/no_side_flag__M2_volume] Dice-all 0.117 (0.060-0.182) | <5ml 0.001 | >=5ml 0.159 | abs vol err 12.8 ml (signed -12.8) | ASD 15.3 mm (n=24, empty preds 6) | penumbra AUC 0.676
+[19:32:29 + 15.9m]   [E5_ablations/no_slice_position__self_volume] Dice-all 0.194 (0.132-0.261) | <5ml 0.011 | >=5ml 0.260 | abs vol err 15.3 ml (signed +10.0) | ASD 16.5 mm (n=30, empty preds 0) | penumbra AUC 0.725
+[19:32:29 + 15.9m]   [E5_ablations/no_slice_position__M2_volume] Dice-all 0.118 (0.062-0.181) | <5ml 0.000 | >=5ml 0.161 | abs vol err 12.8 ml (signed -12.8) | ASD 14.0 mm (n=24, empty preds 6) | penumbra AUC 0.725
+[19:32:53 + 16.3m]   [E5_ablations/raw_maps_only__self_volume] Dice-all 0.179 (0.125-0.239) | <5ml 0.011 | >=5ml 0.239 | abs vol err 15.7 ml (signed +10.1) | ASD 17.6 mm (n=30, empty preds 0) | penumbra AUC 0.697
+[19:32:53 + 16.3m]   [E5_ablations/raw_maps_only__M2_volume] Dice-all 0.110 (0.057-0.171) | <5ml 0.000 | >=5ml 0.150 | abs vol err 12.8 ml (signed -12.8) | ASD 14.5 mm (n=24, empty preds 6) | penumbra AUC 0.697
+[19:32:53 + 16.3m] stage complete: E5_ablations
+[19:33:00 + 16.5m]   fold 1/5: 3,300,000 voxels (2.4% dead) -> 14 held-out in 7s
+[19:33:07 + 16.6m]   fold 2/5: 3,300,000 voxels (2.9% dead) -> 14 held-out in 7s
+[19:33:14 + 16.7m]   fold 3/5: 3,300,000 voxels (2.9% dead) -> 14 held-out in 7s
+[19:33:21 + 16.8m]   fold 4/5: 3,300,000 voxels (3.0% dead) -> 14 held-out in 7s
+[19:33:28 + 16.9m]   fold 5/5: 3,360,000 voxels (2.9% dead) -> 13 held-out in 7s
+[19:34:24 + 17.8m]   [E6_refined/cutoff_tuned] Dice-all 0.201 (0.134-0.274) | <5ml 0.009 | >=5ml 0.271 | abs vol err 39.2 ml (signed +36.1) | ASD 18.2 mm (n=30, empty preds 0) | penumbra AUC 0.725
+[19:34:33 + 18.0m]   [E6_refined/self_volume_matched] Dice-all 0.194 (0.132-0.261) | <5ml 0.011 | >=5ml 0.260 | abs vol err 15.3 ml (signed +10.0) | ASD 16.5 mm (n=30, empty preds 0) | penumbra AUC 0.725
+[19:34:44 + 18.2m]   [E6_refined/refined_x_territoryVolume] Dice-all 0.164 (0.107-0.228) | <5ml 0.008 | >=5ml 0.221 | abs vol err 8.3 ml (signed -1.1) | ASD 16.1 mm (n=30, empty preds 0) | penumbra AUC 0.725
+[19:34:44 + 18.2m] stage complete: E6_refined
+[19:34:46 + 18.2m] variants meeting the declared decision rule: E5_ablations/no_slice_position__self_volume (+0.021 Dice, CI +0.005..+0.037; vol err -16.7 ml); E6_refined/self_volume_matched (+0.021 Dice, CI +0.004..+0.036; vol err -16.7 ml); E5_ablations/all_features__self_volume (+0.010 Dice, CI -0.005..+0.025; vol err -18.7 ml); E1_calibrated/self_volume_matched (+0.010 Dice, CI -0.006..+0.024; vol err -18.7 ml); E5_ablations/no_normative__self_volume (+0.007 Dice, CI -0.009..+0.023; vol err -18.6 ml); E5_ablations/raw_maps_only__self_volume (+0.005 Dice, CI -0.015..+0.026; vol err -18.2 ml); E5_ablations/no_side_flag__self_volume (+0.000 Dice, CI -0.016..+0.016; vol err -15.9 ml)
+[19:34:46 + 18.2m] stage complete: summary

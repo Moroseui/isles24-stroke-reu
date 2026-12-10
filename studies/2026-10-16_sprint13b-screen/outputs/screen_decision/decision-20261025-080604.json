@@ -1,0 +1,55 @@
+{
+ "utc": "20261025-080604",
+ "status": {
+  "A1_ct_maps_cta": "ok",
+  "A1_repeat": "ok",
+  "A1_multiwin": "ok",
+  "A1_L": "ok",
+  "A1_zscore": "no full-stage receipt yet",
+  "A1_histeq": "ok",
+  "A1_occdist": "ok"
+ },
+ "hard_mismatches": [],
+ "information": [
+  "A1_repeat: software differs from Sprint 12 A1's run (torch 2.11.0+cu128 -> 2.11.0+cu130; cuda 12.8 -> 13.0)",
+  "A1_multiwin: software differs from Sprint 12 A1's run (torch 2.11.0+cu128 -> 2.11.0+cu130; cuda 12.8 -> 13.0)",
+  "A1_L: software differs from Sprint 12 A1's run (torch 2.11.0+cu128 -> 2.11.0+cu130; cuda 12.8 -> 13.0)",
+  "A1_histeq: software differs from Sprint 12 A1's run (torch 2.11.0+cu128 -> 2.11.0+cu130; cuda 12.8 -> 13.0)",
+  "A1_occdist: software differs from Sprint 12 A1's run (torch 2.11.0+cu128 -> 2.11.0+cu130; cuda 12.8 -> 13.0)"
+ ],
+ "alert": false,
+ "occdist_annotation_groups": [
+  {
+   "against": "A1_repeat",
+   "group": "annotated",
+   "patients": 39,
+   "mean Dice change": 0.0036
+  },
+  {
+   "against": "A1_repeat",
+   "group": "empty annotation",
+   "patients": 1,
+   "mean Dice change": 0.0
+  },
+  {
+   "against": "A1_ct_maps_cta",
+   "group": "annotated",
+   "patients": 39,
+   "mean Dice change": 0.0073
+  },
+  {
+   "against": "A1_ct_maps_cta",
+   "group": "empty annotation",
+   "patients": 1,
+   "mean Dice change": 0.0
+  }
+ ],
+ "rule": {
+  "min_gain": 0.02,
+  "alert_shift": 0.03,
+  "folds": [
+   0,
+   1
+  ]
+ }
+}

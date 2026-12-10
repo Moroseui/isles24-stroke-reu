@@ -1,0 +1,6 @@
+comparison,Dice (95% CI),Dice better/worse,precision (95% CI),precision better/worse,recall (95% CI),recall better/worse,lesion F1 (95% CI),lesion F1 better/worse
+nnU-Net + CTA minus nnU-Net no CTA,0.005 (-0.007 to 0.016),40/36 of 99,-0.006 (-0.030 to 0.016),33/42 of 98,0.009 (-0.002 to 0.021),37/37 of 98,0.004 (-0.012 to 0.021),14/15 of 99
+nnU-Net + CTA minus tree,-0.008 (-0.031 to 0.014),39/53 of 99,0.085 (0.049 to 0.124),49/43 of 99,-0.081 (-0.119 to -0.044),25/66 of 98,-0.028 (-0.057 to 0.001),9/24 of 99
+nnU-Net + CTA minus small U-Net,0.006 (-0.025 to 0.036),36/49 of 99,0.133 (0.090 to 0.180),56/29 of 99,-0.135 (-0.188 to -0.086),22/63 of 98,-0.007 (-0.030 to 0.017),13/17 of 99
+nnU-Net + CTA + norm. minus nnU-Net + CTA,0.003 (-0.014 to 0.019),38/35 of 99,0.030 (-0.006 to 0.069),33/40 of 99,0.003 (-0.012 to 0.019),39/34 of 98,0.007 (-0.006 to 0.021),15/14 of 99
+follow-up MRI (positive control) minus nnU-Net + CTA,0.560 (0.512 to 0.605),99/0 of 99,0.468 (0.406 to 0.523),96/2 of 98,0.575 (0.525 to 0.624),97/1 of 98,0.569 (0.520 to 0.615),95/1 of 99

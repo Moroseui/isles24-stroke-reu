@@ -1,0 +1,3 @@
+2026-09-13: exploratory sprint 5 'sprint5-learned-context-r1' on cached features (no download). 69 dev / 30 pseudo-test census cases (seed 20260908); reserved 49 untouched.
+Incumbent: sprint 4's 2 mm smoothed no-slice model. S0 replayed the real sprint-3b training draws (verified against fold markers) and applied the declared weighted-sampling gate: False.
+Stages completed ['preflight', 'S0_repairs', 'S1_smoothing_eval', 'S2_weighted', 'S3_cnn']; not run {'S2_weighted': 'NOT_RUN_GATE_CLOSED (replayed sampling did not meet the declared criterion)'}; failed {}; skipped {}. Zero-prediction baseline 13.9 ml.

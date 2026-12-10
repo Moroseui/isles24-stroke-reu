@@ -1,0 +1,2 @@
+patients,patients with no seed (front = probability ranking),median seeds per patient,max seeds,patients where the front at the tree's amount needed unreachable voxels,patients whose secondary amount exceeded the domain,patients whose true amount exceeded the domain
+99,60,0.0,13,0,0,0

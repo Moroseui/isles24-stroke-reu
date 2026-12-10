@@ -1,0 +1,104 @@
+{
+ "columns": {
+  "baseline": [
+   "age",
+   "alert to door",
+   "anticoagulation",
+   "atrial fibrillation",
+   "center",
+   "crp",
+   "diabetes",
+   "door to first series",
+   "door to groin",
+   "door to imaging",
+   "door to recanalization",
+   "glucose",
+   "hyperlipidemia",
+   "hypertension",
+   "in-house",
+   "inr",
+   "leucocytes",
+   "lipid lowering drugs",
+   "mrs at admission",
+   "mrs premorbid",
+   "nihss at admission",
+   "onset to door",
+   "pais",
+   "referral",
+   "sex",
+   "time of intervention",
+   "wake-up"
+  ],
+  "outcome_file_columns_listed_only": [
+   "mrs 24h",
+   "mrs 3 months",
+   "mrs discharge",
+   "nihss 24h",
+   "nihss discharge",
+   "tici postinterventional"
+  ]
+ },
+ "parsing": {
+  "age": {
+   "header_found": 99,
+   "missing": 0,
+   "parse_failures": 0,
+   "parsed": 99,
+   "raw_present": 99
+  },
+  "center": {
+   "header_found": 99,
+   "missing": 1,
+   "parse_failures": 0,
+   "parsed": 98,
+   "raw_present": 98
+  },
+  "door_to_imaging": {
+   "header_found": 99,
+   "missing": 99,
+   "parse_failures": 0,
+   "parsed": 0,
+   "raw_present": 0
+  },
+  "mrs_pre": {
+   "header_found": 99,
+   "missing": 37,
+   "parse_failures": 0,
+   "parsed": 62,
+   "raw_present": 62
+  },
+  "nihss": {
+   "header_found": 99,
+   "missing": 2,
+   "parse_failures": 0,
+   "parsed": 97,
+   "raw_present": 97
+  },
+  "onset_to_door": {
+   "header_found": 99,
+   "missing": 99,
+   "parse_failures": 0,
+   "parsed": 0,
+   "raw_present": 0
+  },
+  "tici": {
+   "header_found": 99,
+   "missing": 31,
+   "parse_failures": 0,
+   "parsed": 68,
+   "raw_present": 68
+  },
+  "wake_up": {
+   "header_found": 99,
+   "missing": 1,
+   "parse_failures": 0,
+   "parsed": 98,
+   "raw_present": 98
+  }
+ },
+ "perfusion_coverage": {
+  "cache_metadata_keys_mentioning_cover": [],
+  "field_used": null,
+  "status": "not available: no explicitly identified coverage field with known units"
+ }
+}

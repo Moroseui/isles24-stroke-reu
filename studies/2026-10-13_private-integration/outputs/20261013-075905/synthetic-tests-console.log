@@ -1,0 +1,7 @@
+test_integrity (reviewed_multiwin.synthetic_tests.<locals>.Tests.test_integrity) ... ok
+test_membership (reviewed_multiwin.synthetic_tests.<locals>.Tests.test_membership) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.320s
+
+OK

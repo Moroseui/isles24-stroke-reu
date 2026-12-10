@@ -1,0 +1,5 @@
+candidate,patients,Dice gain vs A1_repeat (95%),Dice gain vs S12 A1 (95%),fold means (candidate / A1 / A1_repeat),1: >=+0.02 vs A1_repeat,2: >=+0.02 vs A1,3: >= both in each fold,patients better / worse vs A1,lesion F1 change vs A1,recall change vs A1,"median abs. volume error change vs A1, ml",decision
+A1_multiwin,40.0,+0.0093 (-0.011 to +0.032),+0.0129 (-0.009 to +0.036),f0 0.195/0.178/0.185; f1 0.232/0.223/0.224,False,False,True,18 / 15,+0.028,+0.011,+0.1,DO NOT PROMOTE (screen: not a finding that the idea cannot help)
+A1_L,40.0,+0.0034 (-0.028 to +0.038),+0.0071 (-0.025 to +0.041),f0 0.182/0.178/0.185; f1 0.233/0.223/0.224,False,False,False,15 / 17,-0.001,-0.000,-0.0,DO NOT PROMOTE (screen: not a finding that the idea cannot help)
+A1_zscore,,,,,,,,,,,,INCOMPLETE: A1_zscore no full-stage receipt yet
+A1_histeq,40.0,+0.0081 (-0.022 to +0.040),+0.0117 (-0.019 to +0.051),f0 0.189/0.178/0.185; f1 0.236/0.223/0.224,False,False,True,15 / 18,+0.014,+0.011,+0.1,DO NOT PROMOTE (screen: not a finding that the idea cannot help)

@@ -1,0 +1,2 @@
+patients with infarct,true components (2 mm grid),components under 1 ml,share of all infarct voxels in components under 1 ml (pooled),mean per-patient share (approximates the share of foreground-centred patches),patients whose infarct is entirely in components under 1 ml
+98,975,850,0.0299,0.243,16

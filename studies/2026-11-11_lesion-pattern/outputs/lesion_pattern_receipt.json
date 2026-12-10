@@ -1,0 +1,387 @@
+{
+ "checks": {
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every development lesion patient has all five single-model rows at S_TD": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every development lesion patient has an A1 row at S": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every patient has exactly one pattern under each rule": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "gate: the 2 mm reference volume equals the follow-up table's (every patient)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "gate: the largest piece's share on the 2 mm grid equals the follow-up table's (every patient; unavailable must match unavailable)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "gate: the number of pieces on the 2 mm grid equals the follow-up table's (every patient)": {
+   "failed": 0,
+   "passed": 99
+  },
+  "gate: the partial rank function reproduces the sealed development figure for relative CBF (to 3 decimals)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "gate: the shared-hard group rebuilt here has the follow-up run's count": {
+   "failed": 0,
+   "passed": 1
+  },
+  "gate: the usable-patient count for relative CBF equals the sealed development figure's": {
+   "failed": 0,
+   "passed": 2
+  },
+  "hard-profile development table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "hard-profile development table: the patient count equals the seal's": {
+   "failed": 0,
+   "passed": 1
+  },
+  "hard-profile development table: the relative-CBF column is present": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the CT-registered reference mask exists for every development patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "the Stage 1 seal is byte-identical to the one recorded for the verified run": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the follow-up run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the number of patients whose class changes with the order equals the number meeting both criteria": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the order can only move patients between single-lesion-dominant and scattered": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the pinned hard-profile run folder holds a Stage 1 seal and a development table": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the predictability run is the approved, completed r1b run": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the seal is not a test-mode seal": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the seal names the reviewed r1b code (full hash)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "8d883efc3d2dbdd6cc65201396b078ee57cb7a18719331a8c8015ed78471417a",
+ "excluded": [],
+ "not_opened": [
+  "any test or reserve patient",
+  "the test hard-profile run's test table",
+  "any outcome or clinical file",
+  "any model checkpoint"
+ ],
+ "notebook": "lesion-pattern-cpu-r1b",
+ "pattern_rule": {
+  "labels": "operational descriptions of lesion shape and distribution; they do not establish micro-occlusions or any vascular mechanism in a patient",
+  "mask": "the released reference infarct mask registered to the admission CT (space-ncct), before this project's resampling to 2 mm; components by 26-connectivity, no size floor",
+  "mixed": "all remaining cases",
+  "no infarct": "total volume = 0",
+  "primary order": "no infarct, single-lesion-dominant, scattered, mixed (as written)",
+  "scattered": "components >= 3 AND (largest component < 60% of the total volume OR total volume < 5 ml)",
+  "sensitivity order": "no infarct, scattered, single-lesion-dominant, mixed",
+  "single-lesion-dominant": "largest component > 95% of the total volume",
+  "volume used for the classes and for the 5 ml subgroup": "the CT-registered mask's own volume",
+  "volume used for the statistical adjustment": "the 2 mm scoring-reference volume (the follow-up table's true_ml)"
+ },
+ "read": [
+  "the pinned test hard-profile r1b run's development table and Stage 1 seal (its combined receipt is not opened)",
+  "the predictability r1b rows",
+  "the follow-up r1b per-patient table",
+  "each development patient's 2 mm reference mask (feature cache)",
+  "each development patient's CT-registered reference mask (source mirror)"
+ ],
+ "reading_rule": {
+  "applies_to": "largest component's share of the reference infarct (CT-registered mask) against the mean Dice of the five single models at S_TD, all eligible lesion patients; partial rank correlation given the 2 mm scoring-reference volume; the unrounded 95% interval decides",
+  "interval entirely above zero": "A more concentrated infarct is associated with better performance after the specified rank adjustment for infarct volume",
+  "interval entirely below zero": "A more concentrated infarct is associated with worse performance after the specified rank adjustment for infarct volume",
+  "interval includes zero": "No clear association with performance after the specified rank adjustment for infarct volume",
+  "notes": [
+   "A1 at S and the 5 ml or more subset are sensitivities without their own rule",
+   "the secondary rows cannot change the reading"
+  ]
+ },
+ "results": {
+  "classes": {
+   "patients meeting both the single-lesion-dominant and the scattered criteria": 2,
+   "patients whose class changes with the grid": 2,
+   "patients whose class changes with the order": 2,
+   "primary (as written)": {
+    "mixed": 21,
+    "no infarct": 1,
+    "scattered": 37,
+    "single-lesion-dominant": 40
+   },
+   "sensitivity (2 mm grid, as written)": {
+    "mixed": 21,
+    "no infarct": 1,
+    "scattered": 36,
+    "single-lesion-dominant": 41
+   },
+   "sensitivity (scattered first)": {
+    "mixed": 21,
+    "no infarct": 1,
+    "scattered": 39,
+    "single-lesion-dominant": 38
+   },
+   "under 5 ml and scattered (primary)": 22,
+   "under 5 ml and single-lesion-dominant (primary)": 4,
+   "under 5 ml on the CT-registered mask": 28
+  },
+  "followup_run": "20261101-233757",
+  "grids": {
+   "ct_grid_voxel_ml_median": 0.00037176665500737727,
+   "ct_minus_2mm_volume_ml_median_abs": 0.07490478515624988,
+   "lesion_at_2mm_but_none_on_ct_grid": 0,
+   "lesion_on_2mm_grid": 98,
+   "lesion_on_ct_grid": 98,
+   "lesion_on_ct_grid_but_none_at_2mm": 0,
+   "patients": 99,
+   "pieces_2mm_median": 7.0,
+   "pieces_ct_median": 7.5
+  },
+  "hard_by_pattern": {
+   "primary (as written)": {
+    "mixed": 3,
+    "no infarct": 0,
+    "scattered": 12,
+    "single-lesion-dominant": 2
+   },
+   "sensitivity (2 mm grid, as written)": {
+    "mixed": 2,
+    "no infarct": 0,
+    "scattered": 12,
+    "single-lesion-dominant": 3
+   },
+   "sensitivity (scattered first)": {
+    "mixed": 3,
+    "no infarct": 0,
+    "scattered": 13,
+    "single-lesion-dominant": 1
+   }
+  },
+  "hard_profile_run": "20261111-121101",
+  "hard_under_5ml_on_ct_grid": 12,
+  "patients": {
+   "5 ml or more subset": 70,
+   "development": 99,
+   "primary usable": 98,
+   "shared_hard": 17,
+   "with a reference infarct at 2 mm (scored)": 98
+  },
+  "predictability_run": "20261101-193936",
+  "primary_result": {
+   "ci95": [
+    0.0889329872946582,
+    0.4432623539089978
+   ],
+   "estimate": 0.2655057690094983,
+   "leave_one_out_range": [
+    0.24427036656367287,
+    0.3128240985808861
+   ],
+   "n": 98
+  },
+  "reading": "A more concentrated infarct is associated with better performance after the specified rank adjustment for infarct volume",
+  "seal_sha256": "f3bfd18f3c2a2cd1528a6cc1bd70fda94cb5788abb29d00fcdd3998db6f48cbd",
+  "sealed_development_reference": {
+   "A1 at S": {
+    "n": 97,
+    "partial_rank": -0.5593665756369155
+   },
+   "five-model mean at S_TD": {
+    "n": 97,
+    "partial_rank": -0.6722629717729031
+   }
+  },
+  "sections": {
+   "P0 inputs": "completed",
+   "P1 lesion morphology and the reconstruction gates": "completed",
+   "P2 pattern classes": "completed",
+   "P3 table, statistics and reading": "completed"
+  },
+  "shared_hard_expected": 17
+ },
+ "stamp": "20261111-143613",
+ "statistics": {
+  "PRIMARY: largest share (CT-registered mask) against the five-model mean at S_TD, given the 2 mm volume; all eligible lesion patients": {
+   "ci95": [
+    0.0889329872946582,
+    0.4432623539089978
+   ],
+   "estimate": 0.2655057690094983,
+   "leave_one_out_range": [
+    0.24427036656367287,
+    0.3128240985808861
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "descriptive: Spearman of the largest share with the 2 mm volume": {
+   "ci95": [
+    0.44218747051884383,
+    0.7263785150483284
+   ],
+   "estimate": 0.5999254004971095,
+   "leave_one_out_range": [
+    0.589500716716994,
+    0.6473924429394091
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "descriptive: raw Spearman of the largest share with the five-model mean (no volume adjustment)": {
+   "ci95": [
+    0.42245897579873115,
+    0.7016554212407365
+   ],
+   "estimate": 0.5773153138214079,
+   "leave_one_out_range": [
+    0.5675351294849833,
+    0.6217241764818066
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "secondary (same patients): relative CBF against A1 at S, given the 2 mm volume only": {
+   "ci95": [
+    -0.6895605089481326,
+    -0.3918087239557008
+   ],
+   "estimate": -0.5593665756369155,
+   "leave_one_out_range": [
+    -0.591354125018596,
+    -0.5426722551301746
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary (same patients): relative CBF against five-model mean at S_TD, given the 2 mm volume only": {
+   "ci95": [
+    -0.7775598707827243,
+    -0.5306598635822718
+   ],
+   "estimate": -0.6722629717729031,
+   "leave_one_out_range": [
+    -0.6955740694600572,
+    -0.6557571421429379
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary: Spearman of the largest share with relative CBF": {
+   "ci95": [
+    -0.5784478200888024,
+    -0.2755752661591987
+   ],
+   "estimate": -0.43506478850106095,
+   "leave_one_out_range": [
+    -0.47128806999819933,
+    -0.4203079437193578
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary: relative CBF against A1 at S, given the 2 mm volume AND the largest share": {
+   "ci95": [
+    -0.6714225959322,
+    -0.35192069143698473
+   ],
+   "estimate": -0.5295309216251098,
+   "leave_one_out_range": [
+    -0.563350008512307,
+    -0.5095720792056242
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "secondary: relative CBF against five-model mean at S_TD, given the 2 mm volume AND the largest share": {
+   "ci95": [
+    -0.7578481815163323,
+    -0.4760997482389694
+   ],
+   "estimate": -0.6416120672417339,
+   "leave_one_out_range": [
+    -0.6688868345041025,
+    -0.6157982087416062
+   ],
+   "n": 97,
+   "undefined_resamples": 0
+  },
+  "sensitivity: the primary restricted to 5 ml or more (CT-registered volume)": {
+   "ci95": [
+    0.04215281594701087,
+    0.4918111808936736
+   ],
+   "estimate": 0.2859779221893521,
+   "leave_one_out_range": [
+    0.25778704073602265,
+    0.348256382973262
+   ],
+   "n": 70,
+   "undefined_resamples": 0
+  },
+  "sensitivity: the primary with the largest share taken on the 2 mm grid": {
+   "ci95": [
+    0.08488902732902422,
+    0.446214977517191
+   ],
+   "estimate": 0.25792525848666525,
+   "leave_one_out_range": [
+    0.24038267482170037,
+    0.29876075605527364
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  },
+  "sensitivity: the same against A1 at S": {
+   "ci95": [
+    0.036681389805000124,
+    0.38476990325578914
+   ],
+   "estimate": 0.20333574846270414,
+   "leave_one_out_range": [
+    0.17419422621393774,
+    0.2322568073484764
+   ],
+   "n": 98,
+   "undefined_resamples": 0
+  }
+ },
+ "test_mode": false,
+ "warnings": []
+}

@@ -1,0 +1,198 @@
+{
+ "attempt_id": "97e117b89aa0143a3ec4d37e36cd76ed",
+ "checks": {
+  "cohort: Sprint 8's development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate (R1, batch 5, batch 6): the read log, its start records and the commit marker form a history this notebook could have written (a commit marker exists only with a logged read; otherwise stop and ask Partho; nothing is deleted)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every earlier logged read was made with this manifest, freeze record and code (a re-prediction after a read stops) (R1, batch 4: code added)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every file the manifest lists matches its content hash (admission inputs, inventory, member models and predictions, tree, features, masks), recomputed before any truth is read": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every recipe marks exactly min(amount, region size) voxels, all inside the tissue region": {
+   "failed": 0,
+   "passed": 24
+  },
+  "evaluate: every reserve follow-up mask exists at its LOCKED path, checked for all patients before any is read (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every reserve follow-up mask is on the plain-CT grid (header only), checked for all patients before any is read (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: every reserve follow-up mask is the file notebook 0 recorded (SHA-256), checked for all patients before any is read (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: no evaluation output exists without a logged read (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: notebook 0's locked-mask digest file is the one recorded at the freeze (SHA-256) (R1, batch 4)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the 2 mm grid (spacing 2 mm; voxel 0.008 ml)": {
+   "failed": 0,
+   "passed": 24
+  },
+  "evaluate: the hard-profile Stage 1 seal recorded at the freeze is unchanged (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the lesion is on the plain-CT grid": {
+   "failed": 0,
+   "passed": 24
+  },
+  "evaluate: the manifest belongs to this freeze, code and roster": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest carries notebook 0's locked-mask digests as recorded at the freeze (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest is the recorded one": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest lists exactly the predicted patients everywhere": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest names notebook 0's digest for every predicted patient (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the manifest's mask digest for every predicted patient equals notebook 0's frozen digest file (R1, batch 4)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "evaluate: the masks hold every frozen recipe and amount row": {
+   "failed": 0,
+   "passed": 24
+  },
+  "evaluate: the native predictions and the lesion share one grid (shape and affine)": {
+   "failed": 0,
+   "passed": 24
+  },
+  "freeze: this code, configuration and embedded training pipeline are the frozen ones": {
+   "failed": 0,
+   "passed": 1
+  },
+  "pooled: F3's files are the ones recorded at the freeze (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "pooled: F3's saved per-patient rows reproduce F3's recorded comparison exactly (R1)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "pooled: no patient is in both cohorts (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "privacy: no patient identifier in the shareable export": {
+   "failed": 0,
+   "passed": 1
+  },
+  "read log (R1, batch 5): the read log is unchanged since this run's start, so nothing is committed over another session's read (otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "read log (R1, batch 5): the saved read log is the earlier log plus this run's start (one session at a time; otherwise stop and ask Partho)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "read log (R1, batch 6): this run's start record is saved next to the log, before anything is read": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: 24 reserve patients, none a development patient, none a test patient (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: F3's freeze record names this test list, so the roster file is unchanged (R1)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: the Sprint 6 seeded rule reproduces the final-evaluation patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: the expected configuration (Sprint 8's D_noslice settings) and features": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: the fold-0 reproduction was exact, on cuda (the device Sprint 8 used)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: the receipt passed and its files match their SHA-256": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tree: trained on Sprint 8's development patients (count and SHA-256 of the sorted list)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "fd7bf50b51a4682d658e77504dedc2672c2b23a0ad9bb8ac6d41c63fcec15970",
+ "env": {
+  "nibabel": "5.5.0",
+  "nnunetv2": null,
+  "numpy": "2.4.6",
+  "torch": "2.14.1+cpu",
+  "xgboost": "3.4.1"
+ },
+ "freeze_record_sha256": "ddd4b5de6033ec6e4fa15f315182e548ed71e1b097b547835f85e8ebc620b289",
+ "hard_profile_seal_sha256": "605d0ea4fb7644afa810dcd85c62d346620c74f613aab0e123e3c1bcced17c96",
+ "locked_mask_digests_sha256": "410f56ab377d43edf01d52e0d607f6aab75c1c52370813ef2e6de570a87f6c9e",
+ "manifest_sha256": "7e46afd285ee5bd8b07a17f5571d6e9886f4239869723267b320834357a64d4d",
+ "plan_sha256": "6dd6a60504db1aea7d15a222b2fbabe0a8b83ade4eacdbd314b49de36cefa350",
+ "read_counts": {
+  "committed_evaluations": 1,
+  "note": "a read start records that reading began, not that it finished; the single committed evaluation opens each follow-up mask for the 2 mm scores and again for the native-grid scores; later reproductions are logged in unblinding_log.json",
+  "of_which_recoveries": 0,
+  "read_starts": 1
+ },
+ "read_starts": 1,
+ "recovered_interrupted_run": false,
+ "reference_masks_scored_sha256": {
+  "sub-stroke0001": "f4b1f38dc07a124e2ccaf565d635fa428a4308ae3c2b120cb0a15a6d964f7807",
+  "sub-stroke0004": "e0352687af49630bef30a291ca8424d1b41d4a6676cc45ccadf4900fd3ec69b4",
+  "sub-stroke0010": "2e3af04284fca274b3240cababd896457cf22149bdafd81369970f462bdb10b3",
+  "sub-stroke0027": "dc3f49d953069364785cadc737c5a4d5b404187473bf13633370f99dc33fbc68",
+  "sub-stroke0040": "4ceffe6bb3f6c27b0a6847285f2c3165bb244a74665ffc14f6aadc70ce8e9dd9",
+  "sub-stroke0049": "4cbdeadf3a222739daedfb92d8fbf4d9cdf7e28523159c0431ce06338a70eb57",
+  "sub-stroke0052": "472932f468d72cfbce4e028a365da318fe82f6997d41f5ce5f04f683acf99284",
+  "sub-stroke0053": "2c87b257ae27f5696aa310ed8696226f3ad3bc9ed54e097c59e32b0169974db1",
+  "sub-stroke0066": "cc64912b518e2ff855f0f586b936d8629c01a1aac0cf7327d61d05d1bd69a83c",
+  "sub-stroke0073": "b7e4ccdaeb5e7ca9d2fda707192e21799e44c4fde6aec36222af5a7a3dfc01f6",
+  "sub-stroke0076": "1324e87c443c2b21b5679df8235312b38c1e20f2200bd71f3ae936cf435f5639",
+  "sub-stroke0085": "5f9030fb53f330f364baeafde3046fe25c808ba2a0366743f05137a92c18ac4e",
+  "sub-stroke0087": "a2b86fb83aebec5b3035b716a103fd086d2e1e360f3736452672621f8f542757",
+  "sub-stroke0091": "0c86479ae62e731d4f34f08134d81881c8f9cd028a95d1256f9615aea1291752",
+  "sub-stroke0118": "259b027ca8821f17fcaa2c897a9223f16dab3ec3b96f53b13517743c93260a34",
+  "sub-stroke0143": "c91073c52e8ba1457fdcc44a23e4ff7b2b7034f10c3402cdc2d62f7f8728bb6c",
+  "sub-stroke0146": "9091c2c036dc0a31b1a1514c19a69308a636e014f5cbaf4e97c62cd877384c03",
+  "sub-stroke0149": "62df8167334dd816e6f8ee4ef65f5a283a65d2d7fc6dd4f5edfdf54f9390fdd3",
+  "sub-stroke0152": "fc6a9294126c4475ff873384f17ebd5c11560613507ac633c16eacee7b35e5fb",
+  "sub-stroke0159": "984889da4c284194d76431d22f862145c2bc011c04602bf468031e371505b405",
+  "sub-stroke0162": "aecdca6b4f02fcada1da31f74d10be000b5ffb448f944b561ded1cd821d4d01a",
+  "sub-stroke0173": "a6ebebface04fabea559de892730d8e3c1d1e5220e39d4e2e261dadc24ae0050",
+  "sub-stroke0177": "9e44573438c8ff8bad0a9a92cfc52150b705d2b32911ace83526d0a1e438c8bb",
+  "sub-stroke0178": "8e2979187c0930f31761dd91590c5062c0483a88ae7c479e2eafecb6291c13d7"
+ },
+ "results_sha256": "0a47d5aa42cf2cbe9e32283cb0f915583729c158a8c6068f43ec717b63e21870",
+ "utc": "2026-12-03T20:42:11.178320+00:00"
+}

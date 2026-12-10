@@ -1,0 +1,2532 @@
+[
+ {
+  "case": "sub-stroke0002",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:32.952560"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:33.427343"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:33.911463"
+ },
+ {
+  "case": "sub-stroke0005",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:36.220600"
+ },
+ {
+  "case": "sub-stroke0005",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:36.614012"
+ },
+ {
+  "case": "sub-stroke0005",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:37.095518"
+ },
+ {
+  "case": "sub-stroke0006",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:39.331263"
+ },
+ {
+  "case": "sub-stroke0006",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:39.701821"
+ },
+ {
+  "case": "sub-stroke0006",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:40.176071"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:42.732492"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:43.191460"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:43.749370"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:46.394033"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:46.793556"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:47.289947"
+ },
+ {
+  "case": "sub-stroke0021",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:49.485210"
+ },
+ {
+  "case": "sub-stroke0021",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:49.897894"
+ },
+ {
+  "case": "sub-stroke0021",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:50.351126"
+ },
+ {
+  "case": "sub-stroke0022",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:52.487305"
+ },
+ {
+  "case": "sub-stroke0022",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:52.907103"
+ },
+ {
+  "case": "sub-stroke0022",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:53.368807"
+ },
+ {
+  "case": "sub-stroke0028",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:55.859310"
+ },
+ {
+  "case": "sub-stroke0028",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:41:56.371385"
+ },
+ {
+  "case": "sub-stroke0028",
+  "kind": "adc",
+  "utc": "2026-09-14T16:41:56.929458"
+ },
+ {
+  "case": "sub-stroke0033",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:41:59.824160"
+ },
+ {
+  "case": "sub-stroke0033",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:00.340560"
+ },
+ {
+  "case": "sub-stroke0033",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:00.942573"
+ },
+ {
+  "case": "sub-stroke0037",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:02.584854"
+ },
+ {
+  "case": "sub-stroke0037",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:02.811845"
+ },
+ {
+  "case": "sub-stroke0037",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:03.111145"
+ },
+ {
+  "case": "sub-stroke0045",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:05.579320"
+ },
+ {
+  "case": "sub-stroke0045",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:06.083548"
+ },
+ {
+  "case": "sub-stroke0045",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:06.668496"
+ },
+ {
+  "case": "sub-stroke0047",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:09.176551"
+ },
+ {
+  "case": "sub-stroke0047",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:09.610653"
+ },
+ {
+  "case": "sub-stroke0047",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:10.146542"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:12.725714"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:13.173900"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:13.729506"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:15.798232"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:16.199678"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:16.618379"
+ },
+ {
+  "case": "sub-stroke0068",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:18.976414"
+ },
+ {
+  "case": "sub-stroke0068",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:19.386594"
+ },
+ {
+  "case": "sub-stroke0068",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:19.903162"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:22.081909"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:22.493036"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:22.927929"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:25.080210"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:25.476258"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:25.929893"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:28.438950"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:28.879709"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:29.427701"
+ },
+ {
+  "case": "sub-stroke0077",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:31.876094"
+ },
+ {
+  "case": "sub-stroke0077",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:32.269601"
+ },
+ {
+  "case": "sub-stroke0077",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:32.778325"
+ },
+ {
+  "case": "sub-stroke0078",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:35.241140"
+ },
+ {
+  "case": "sub-stroke0078",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:35.646265"
+ },
+ {
+  "case": "sub-stroke0078",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:36.180473"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:38.574584"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:38.977906"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:39.469124"
+ },
+ {
+  "case": "sub-stroke0080",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:41.954470"
+ },
+ {
+  "case": "sub-stroke0080",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:42.392986"
+ },
+ {
+  "case": "sub-stroke0080",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:42.934580"
+ },
+ {
+  "case": "sub-stroke0081",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:45.448031"
+ },
+ {
+  "case": "sub-stroke0081",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:45.886566"
+ },
+ {
+  "case": "sub-stroke0081",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:46.464261"
+ },
+ {
+  "case": "sub-stroke0083",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:48.840185"
+ },
+ {
+  "case": "sub-stroke0083",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:49.243210"
+ },
+ {
+  "case": "sub-stroke0083",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:49.737648"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:51.970983"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:52.371812"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:52.832963"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:55.128755"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:55.531160"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:56.024200"
+ },
+ {
+  "case": "sub-stroke0089",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:42:58.352283"
+ },
+ {
+  "case": "sub-stroke0089",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:42:58.743222"
+ },
+ {
+  "case": "sub-stroke0089",
+  "kind": "adc",
+  "utc": "2026-09-14T16:42:59.227791"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:01.647409"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:02.088562"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:02.612980"
+ },
+ {
+  "case": "sub-stroke0093",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:04.874876"
+ },
+ {
+  "case": "sub-stroke0093",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:05.307320"
+ },
+ {
+  "case": "sub-stroke0093",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:05.801774"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:08.718528"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:09.323551"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:10.007624"
+ },
+ {
+  "case": "sub-stroke0096",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:12.799036"
+ },
+ {
+  "case": "sub-stroke0096",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:13.257745"
+ },
+ {
+  "case": "sub-stroke0096",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:13.812811"
+ },
+ {
+  "case": "sub-stroke0098",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:16.518880"
+ },
+ {
+  "case": "sub-stroke0098",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:16.998711"
+ },
+ {
+  "case": "sub-stroke0098",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:17.595791"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:19.912552"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:20.277576"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:20.726248"
+ },
+ {
+  "case": "sub-stroke0104",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:23.122278"
+ },
+ {
+  "case": "sub-stroke0104",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:23.493578"
+ },
+ {
+  "case": "sub-stroke0104",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:24.016366"
+ },
+ {
+  "case": "sub-stroke0105",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:26.412794"
+ },
+ {
+  "case": "sub-stroke0105",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:26.831499"
+ },
+ {
+  "case": "sub-stroke0105",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:27.335465"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:29.695540"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:30.069723"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:30.581184"
+ },
+ {
+  "case": "sub-stroke0107",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:33.178709"
+ },
+ {
+  "case": "sub-stroke0107",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:33.640693"
+ },
+ {
+  "case": "sub-stroke0107",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:34.242600"
+ },
+ {
+  "case": "sub-stroke0111",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:36.662346"
+ },
+ {
+  "case": "sub-stroke0111",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:37.034992"
+ },
+ {
+  "case": "sub-stroke0111",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:37.544577"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:40.104468"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:40.520710"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:41.051136"
+ },
+ {
+  "case": "sub-stroke0113",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:43.584498"
+ },
+ {
+  "case": "sub-stroke0113",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:44.059059"
+ },
+ {
+  "case": "sub-stroke0113",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:44.630905"
+ },
+ {
+  "case": "sub-stroke0117",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:47.142146"
+ },
+ {
+  "case": "sub-stroke0117",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:47.517283"
+ },
+ {
+  "case": "sub-stroke0117",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:48.049773"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:50.222149"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:50.604720"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:51.056419"
+ },
+ {
+  "case": "sub-stroke0133",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:52.974845"
+ },
+ {
+  "case": "sub-stroke0133",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:53.245024"
+ },
+ {
+  "case": "sub-stroke0133",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:53.638453"
+ },
+ {
+  "case": "sub-stroke0134",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:55.351995"
+ },
+ {
+  "case": "sub-stroke0134",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:55.590306"
+ },
+ {
+  "case": "sub-stroke0134",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:55.938545"
+ },
+ {
+  "case": "sub-stroke0136",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:43:57.679598"
+ },
+ {
+  "case": "sub-stroke0136",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:43:57.935336"
+ },
+ {
+  "case": "sub-stroke0136",
+  "kind": "adc",
+  "utc": "2026-09-14T16:43:58.303826"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:00.698062"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:01.150797"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:01.682176"
+ },
+ {
+  "case": "sub-stroke0138",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:03.513291"
+ },
+ {
+  "case": "sub-stroke0138",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:03.737621"
+ },
+ {
+  "case": "sub-stroke0138",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:04.072600"
+ },
+ {
+  "case": "sub-stroke0139",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:05.633349"
+ },
+ {
+  "case": "sub-stroke0139",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:05.853499"
+ },
+ {
+  "case": "sub-stroke0139",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:06.178249"
+ },
+ {
+  "case": "sub-stroke0140",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:07.838871"
+ },
+ {
+  "case": "sub-stroke0140",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:08.055922"
+ },
+ {
+  "case": "sub-stroke0140",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:08.405918"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:09.911724"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:10.109513"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:10.402687"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:11.942014"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:12.162645"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:12.474412"
+ },
+ {
+  "case": "sub-stroke0148",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:14.249926"
+ },
+ {
+  "case": "sub-stroke0148",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:14.614050"
+ },
+ {
+  "case": "sub-stroke0148",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:15.012842"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:16.764573"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:17.006094"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:17.364318"
+ },
+ {
+  "case": "sub-stroke0155",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:18.787560"
+ },
+ {
+  "case": "sub-stroke0155",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:18.973047"
+ },
+ {
+  "case": "sub-stroke0155",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:19.246820"
+ },
+ {
+  "case": "sub-stroke0156",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:20.691753"
+ },
+ {
+  "case": "sub-stroke0156",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:20.919769"
+ },
+ {
+  "case": "sub-stroke0156",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:21.232096"
+ },
+ {
+  "case": "sub-stroke0161",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:22.825457"
+ },
+ {
+  "case": "sub-stroke0161",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:23.065718"
+ },
+ {
+  "case": "sub-stroke0161",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:23.413728"
+ },
+ {
+  "case": "sub-stroke0163",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:25.051192"
+ },
+ {
+  "case": "sub-stroke0163",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:25.263088"
+ },
+ {
+  "case": "sub-stroke0163",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:25.590895"
+ },
+ {
+  "case": "sub-stroke0164",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:27.130194"
+ },
+ {
+  "case": "sub-stroke0164",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:27.360509"
+ },
+ {
+  "case": "sub-stroke0164",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:27.681906"
+ },
+ {
+  "case": "sub-stroke0166",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:29.220200"
+ },
+ {
+  "case": "sub-stroke0166",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:29.438649"
+ },
+ {
+  "case": "sub-stroke0166",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:29.757842"
+ },
+ {
+  "case": "sub-stroke0167",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:31.443028"
+ },
+ {
+  "case": "sub-stroke0167",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:31.672846"
+ },
+ {
+  "case": "sub-stroke0167",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:32.039227"
+ },
+ {
+  "case": "sub-stroke0170",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:34.402960"
+ },
+ {
+  "case": "sub-stroke0170",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:34.866064"
+ },
+ {
+  "case": "sub-stroke0170",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:35.374533"
+ },
+ {
+  "case": "sub-stroke0175",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:37.156447"
+ },
+ {
+  "case": "sub-stroke0175",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:37.372019"
+ },
+ {
+  "case": "sub-stroke0175",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:37.706073"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:39.421413"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:39.661060"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:40.017060"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:41.521210"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:41.716119"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:42.016415"
+ },
+ {
+  "case": "sub-stroke0181",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:43.700170"
+ },
+ {
+  "case": "sub-stroke0181",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:43.937771"
+ },
+ {
+  "case": "sub-stroke0181",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:44.303952"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:45.995014"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:46.235853"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:46.590364"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:48.778905"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:49.189161"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:49.674110"
+ },
+ {
+  "case": "sub-stroke0185",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:52.220928"
+ },
+ {
+  "case": "sub-stroke0185",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:52.644542"
+ },
+ {
+  "case": "sub-stroke0185",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:53.220624"
+ },
+ {
+  "case": "sub-stroke0186",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:55.880713"
+ },
+ {
+  "case": "sub-stroke0186",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:44:56.314342"
+ },
+ {
+  "case": "sub-stroke0186",
+  "kind": "adc",
+  "utc": "2026-09-14T16:44:56.904801"
+ },
+ {
+  "case": "sub-stroke0008",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:44:59.551040"
+ },
+ {
+  "case": "sub-stroke0008",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:00.021066"
+ },
+ {
+  "case": "sub-stroke0008",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:00.604452"
+ },
+ {
+  "case": "sub-stroke0009",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:02.883506"
+ },
+ {
+  "case": "sub-stroke0009",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:03.284288"
+ },
+ {
+  "case": "sub-stroke0009",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:03.754983"
+ },
+ {
+  "case": "sub-stroke0012",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:06.269987"
+ },
+ {
+  "case": "sub-stroke0012",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:06.760954"
+ },
+ {
+  "case": "sub-stroke0012",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:07.395862"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:10.095964"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:10.565541"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:11.136434"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:13.949559"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:14.432326"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:15.045112"
+ },
+ {
+  "case": "sub-stroke0025",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:17.726672"
+ },
+ {
+  "case": "sub-stroke0025",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:18.192902"
+ },
+ {
+  "case": "sub-stroke0025",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:18.736164"
+ },
+ {
+  "case": "sub-stroke0026",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:21.421855"
+ },
+ {
+  "case": "sub-stroke0026",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:21.927483"
+ },
+ {
+  "case": "sub-stroke0026",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:22.519675"
+ },
+ {
+  "case": "sub-stroke0030",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:24.720945"
+ },
+ {
+  "case": "sub-stroke0030",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:25.123727"
+ },
+ {
+  "case": "sub-stroke0030",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:25.600764"
+ },
+ {
+  "case": "sub-stroke0036",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:27.961500"
+ },
+ {
+  "case": "sub-stroke0036",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:28.364679"
+ },
+ {
+  "case": "sub-stroke0036",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:28.875523"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:30.941837"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:31.327141"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:31.754179"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:34.165974"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:34.577942"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:35.110084"
+ },
+ {
+  "case": "sub-stroke0071",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:37.326923"
+ },
+ {
+  "case": "sub-stroke0071",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:37.742315"
+ },
+ {
+  "case": "sub-stroke0071",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:38.215053"
+ },
+ {
+  "case": "sub-stroke0082",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:40.726506"
+ },
+ {
+  "case": "sub-stroke0082",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:41.166633"
+ },
+ {
+  "case": "sub-stroke0082",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:41.737631"
+ },
+ {
+  "case": "sub-stroke0088",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:44.213913"
+ },
+ {
+  "case": "sub-stroke0088",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:44.595026"
+ },
+ {
+  "case": "sub-stroke0088",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:45.100327"
+ },
+ {
+  "case": "sub-stroke0090",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:47.578589"
+ },
+ {
+  "case": "sub-stroke0090",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:47.974506"
+ },
+ {
+  "case": "sub-stroke0090",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:48.500488"
+ },
+ {
+  "case": "sub-stroke0095",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:50.881975"
+ },
+ {
+  "case": "sub-stroke0095",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:51.281085"
+ },
+ {
+  "case": "sub-stroke0095",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:51.777284"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:54.161544"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:54.544479"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:55.048882"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:45:57.469767"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:45:57.867210"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "adc",
+  "utc": "2026-09-14T16:45:58.393598"
+ },
+ {
+  "case": "sub-stroke0114",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:00.643605"
+ },
+ {
+  "case": "sub-stroke0114",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:00.997828"
+ },
+ {
+  "case": "sub-stroke0114",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:01.466357"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:03.198586"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:03.426836"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:03.773067"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:05.435620"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:05.691486"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:06.031979"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:07.536854"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:07.757481"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:08.066730"
+ },
+ {
+  "case": "sub-stroke0154",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:10.332193"
+ },
+ {
+  "case": "sub-stroke0154",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:10.789866"
+ },
+ {
+  "case": "sub-stroke0154",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:11.294620"
+ },
+ {
+  "case": "sub-stroke0157",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:12.710349"
+ },
+ {
+  "case": "sub-stroke0157",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:12.914347"
+ },
+ {
+  "case": "sub-stroke0157",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:13.153196"
+ },
+ {
+  "case": "sub-stroke0169",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:14.680305"
+ },
+ {
+  "case": "sub-stroke0169",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:14.923569"
+ },
+ {
+  "case": "sub-stroke0169",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:15.259993"
+ },
+ {
+  "case": "sub-stroke0174",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:16.835032"
+ },
+ {
+  "case": "sub-stroke0174",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:17.055513"
+ },
+ {
+  "case": "sub-stroke0174",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:17.388386"
+ },
+ {
+  "case": "sub-stroke0183",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:19.690605"
+ },
+ {
+  "case": "sub-stroke0183",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:20.128385"
+ },
+ {
+  "case": "sub-stroke0183",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:20.669747"
+ },
+ {
+  "case": "sub-stroke0187",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:22.932423"
+ },
+ {
+  "case": "sub-stroke0187",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:23.360897"
+ },
+ {
+  "case": "sub-stroke0187",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:23.848481"
+ },
+ {
+  "case": "sub-stroke0188",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:26.267173"
+ },
+ {
+  "case": "sub-stroke0188",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:26.709503"
+ },
+ {
+  "case": "sub-stroke0188",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:27.238772"
+ },
+ {
+  "case": "sub-stroke0189",
+  "kind": "lesion",
+  "utc": "2026-09-14T16:46:30.083005"
+ },
+ {
+  "case": "sub-stroke0189",
+  "kind": "dwi",
+  "utc": "2026-09-14T16:46:30.596377"
+ },
+ {
+  "case": "sub-stroke0189",
+  "kind": "adc",
+  "utc": "2026-09-14T16:46:31.235288"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:05.819727"
+ },
+ {
+  "case": "sub-stroke0005",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:06.285159"
+ },
+ {
+  "case": "sub-stroke0006",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:06.677343"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:07.045248"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:07.492532"
+ },
+ {
+  "case": "sub-stroke0021",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:07.888744"
+ },
+ {
+  "case": "sub-stroke0022",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:08.367040"
+ },
+ {
+  "case": "sub-stroke0028",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:08.768019"
+ },
+ {
+  "case": "sub-stroke0033",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:09.290975"
+ },
+ {
+  "case": "sub-stroke0037",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:09.769118"
+ },
+ {
+  "case": "sub-stroke0045",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:10.045171"
+ },
+ {
+  "case": "sub-stroke0047",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:10.553535"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:10.978254"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:11.433939"
+ },
+ {
+  "case": "sub-stroke0068",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:11.809898"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:12.284486"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:12.682096"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:13.068666"
+ },
+ {
+  "case": "sub-stroke0077",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:13.520751"
+ },
+ {
+  "case": "sub-stroke0078",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:13.923978"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:14.310373"
+ },
+ {
+  "case": "sub-stroke0080",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:14.707791"
+ },
+ {
+  "case": "sub-stroke0081",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:15.135866"
+ },
+ {
+  "case": "sub-stroke0083",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:15.560042"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:15.944854"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:16.386769"
+ },
+ {
+  "case": "sub-stroke0089",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:16.775332"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:17.151169"
+ },
+ {
+  "case": "sub-stroke0093",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:17.657434"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:18.064954"
+ },
+ {
+  "case": "sub-stroke0096",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:18.676885"
+ },
+ {
+  "case": "sub-stroke0098",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:19.107534"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:19.662790"
+ },
+ {
+  "case": "sub-stroke0104",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:20.021876"
+ },
+ {
+  "case": "sub-stroke0105",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:20.394339"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:20.778673"
+ },
+ {
+  "case": "sub-stroke0107",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:21.151353"
+ },
+ {
+  "case": "sub-stroke0111",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:21.616955"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:22.049574"
+ },
+ {
+  "case": "sub-stroke0113",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:22.442049"
+ },
+ {
+  "case": "sub-stroke0117",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:22.919980"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:23.279345"
+ },
+ {
+  "case": "sub-stroke0133",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:23.711161"
+ },
+ {
+  "case": "sub-stroke0134",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:24.020171"
+ },
+ {
+  "case": "sub-stroke0136",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:24.293978"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:24.649733"
+ },
+ {
+  "case": "sub-stroke0138",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:25.089293"
+ },
+ {
+  "case": "sub-stroke0139",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:25.360096"
+ },
+ {
+  "case": "sub-stroke0140",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:25.668251"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:25.963439"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:26.238829"
+ },
+ {
+  "case": "sub-stroke0148",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:26.543025"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:26.954581"
+ },
+ {
+  "case": "sub-stroke0155",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:27.232115"
+ },
+ {
+  "case": "sub-stroke0156",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:27.458011"
+ },
+ {
+  "case": "sub-stroke0161",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:27.726275"
+ },
+ {
+  "case": "sub-stroke0163",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:28.046037"
+ },
+ {
+  "case": "sub-stroke0164",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:28.290966"
+ },
+ {
+  "case": "sub-stroke0166",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:28.544993"
+ },
+ {
+  "case": "sub-stroke0167",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:28.793612"
+ },
+ {
+  "case": "sub-stroke0170",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:29.058210"
+ },
+ {
+  "case": "sub-stroke0175",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:29.570245"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:29.821460"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:30.110026"
+ },
+ {
+  "case": "sub-stroke0181",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:30.337919"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:30.665785"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:30.949758"
+ },
+ {
+  "case": "sub-stroke0185",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:31.345103"
+ },
+ {
+  "case": "sub-stroke0186",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:31.819058"
+ },
+ {
+  "case": "sub-stroke0008",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:32.244292"
+ },
+ {
+  "case": "sub-stroke0009",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:32.695017"
+ },
+ {
+  "case": "sub-stroke0012",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:33.100193"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:33.648963"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:34.113503"
+ },
+ {
+  "case": "sub-stroke0025",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:34.593584"
+ },
+ {
+  "case": "sub-stroke0026",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:35.013369"
+ },
+ {
+  "case": "sub-stroke0030",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:35.518861"
+ },
+ {
+  "case": "sub-stroke0036",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:35.915092"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:36.309887"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:36.678596"
+ },
+ {
+  "case": "sub-stroke0071",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:37.082943"
+ },
+ {
+  "case": "sub-stroke0082",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:37.474223"
+ },
+ {
+  "case": "sub-stroke0088",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:37.902178"
+ },
+ {
+  "case": "sub-stroke0090",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:38.264514"
+ },
+ {
+  "case": "sub-stroke0095",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:38.719127"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:39.086209"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:39.468875"
+ },
+ {
+  "case": "sub-stroke0114",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:39.911880"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:40.264695"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:40.530135"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:40.835046"
+ },
+ {
+  "case": "sub-stroke0154",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:41.095788"
+ },
+ {
+  "case": "sub-stroke0157",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:41.528314"
+ },
+ {
+  "case": "sub-stroke0169",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:41.739662"
+ },
+ {
+  "case": "sub-stroke0174",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:42.075536"
+ },
+ {
+  "case": "sub-stroke0183",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:42.373716"
+ },
+ {
+  "case": "sub-stroke0187",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:42.787056"
+ },
+ {
+  "case": "sub-stroke0188",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:43.200838"
+ },
+ {
+  "case": "sub-stroke0189",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:43.626402"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:44.175570"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:10:44.588228"
+ },
+ {
+  "case": "sub-stroke0015",
+  "kind": "adc",
+  "utc": "2026-09-14T17:10:45.095117"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:49.535987"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:10:49.944578"
+ },
+ {
+  "case": "sub-stroke0048",
+  "kind": "adc",
+  "utc": "2026-09-14T17:10:50.509872"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:10:56.230071"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:10:56.575970"
+ },
+ {
+  "case": "sub-stroke0057",
+  "kind": "adc",
+  "utc": "2026-09-14T17:10:57.001465"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:01.494998"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:01.849095"
+ },
+ {
+  "case": "sub-stroke0074",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:02.311034"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:06.756304"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:07.150189"
+ },
+ {
+  "case": "sub-stroke0075",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:07.704185"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:13.064985"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:13.430151"
+ },
+ {
+  "case": "sub-stroke0079",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:13.929909"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:18.486827"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:18.840606"
+ },
+ {
+  "case": "sub-stroke0084",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:19.299661"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:23.686432"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:24.063127"
+ },
+ {
+  "case": "sub-stroke0086",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:24.560382"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:28.889481"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:29.265857"
+ },
+ {
+  "case": "sub-stroke0092",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:29.785226"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:35.045696"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:35.596487"
+ },
+ {
+  "case": "sub-stroke0094",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:36.293780"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:42.577264"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:42.902097"
+ },
+ {
+  "case": "sub-stroke0102",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:43.356482"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:47.576591"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:47.915654"
+ },
+ {
+  "case": "sub-stroke0106",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:48.431615"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:52.946842"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:53.305196"
+ },
+ {
+  "case": "sub-stroke0112",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:53.835699"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:11:58.455651"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:11:58.796720"
+ },
+ {
+  "case": "sub-stroke0119",
+  "kind": "adc",
+  "utc": "2026-09-14T17:11:59.250164"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:03.493865"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:03.715088"
+ },
+ {
+  "case": "sub-stroke0141",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:04.020617"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:04.325508"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:04.609603"
+ },
+ {
+  "case": "sub-stroke0145",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:04.923147"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:07.820646"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:08.076476"
+ },
+ {
+  "case": "sub-stroke0151",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:08.442631"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:11.499417"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:11.750002"
+ },
+ {
+  "case": "sub-stroke0179",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:12.113737"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:15.360258"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:15.565840"
+ },
+ {
+  "case": "sub-stroke0180",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:15.873669"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:18.522668"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:18.774539"
+ },
+ {
+  "case": "sub-stroke0182",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:19.134293"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:22.433097"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:22.793915"
+ },
+ {
+  "case": "sub-stroke0184",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:23.285850"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:27.791057"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:28.195297"
+ },
+ {
+  "case": "sub-stroke0013",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:28.770607"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:34.200682"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:34.638863"
+ },
+ {
+  "case": "sub-stroke0019",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:35.265477"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:41.123729"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:41.527484"
+ },
+ {
+  "case": "sub-stroke0038",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:41.952263"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:46.535789"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:46.905486"
+ },
+ {
+  "case": "sub-stroke0055",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:47.445681"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:52.416129"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:52.772051"
+ },
+ {
+  "case": "sub-stroke0100",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:53.282772"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:12:57.134843"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:12:57.501554"
+ },
+ {
+  "case": "sub-stroke0109",
+  "kind": "adc",
+  "utc": "2026-09-14T17:12:58.035013"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:02.525250"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:02.778829"
+ },
+ {
+  "case": "sub-stroke0142",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:03.133596"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:06.353280"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:06.636617"
+ },
+ {
+  "case": "sub-stroke0147",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:06.989302"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:10.591622"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:11.008384"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:11.569415"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:17.795437"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:18.169944"
+ },
+ {
+  "case": "sub-stroke0070",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:18.617828"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:23.965872"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:24.468619"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:24.959752"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:31.411163"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:31.646088"
+ },
+ {
+  "case": "sub-stroke0153",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:31.965350"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:35.326520"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "dwi",
+  "utc": "2026-09-14T17:13:35.730262"
+ },
+ {
+  "case": "sub-stroke0137",
+  "kind": "adc",
+  "utc": "2026-09-14T17:13:36.269498"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:44.124237"
+ },
+ {
+  "case": "sub-stroke0005",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:48.396643"
+ },
+ {
+  "case": "sub-stroke0006",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:52.643897"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:13:57.105900"
+ },
+ {
+  "case": "sub-stroke0002",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:24:33.549686"
+ },
+ {
+  "case": "sub-stroke0005",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:24:58.490294"
+ },
+ {
+  "case": "sub-stroke0006",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:25:18.838688"
+ },
+ {
+  "case": "sub-stroke0014",
+  "kind": "lesion",
+  "utc": "2026-09-14T17:25:39.509604"
+ }
+]

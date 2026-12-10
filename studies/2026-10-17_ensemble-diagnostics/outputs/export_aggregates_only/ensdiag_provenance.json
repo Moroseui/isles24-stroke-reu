@@ -1,0 +1,42 @@
+{
+ "notebook_version": "ensdiag-r2",
+ "plan": "specialist_ensemble_plan_r3 (approved by Astra with bounded edits), sections 3, 4 and the section 6 branch table",
+ "cohort": "99 development patients, split 101 (seed 1); screen set = folds 0-1 (40 patients); the 25 final-evaluation and 24 reserve (LOCKED) patients are never read",
+ "endpoint": "pooled Dice = 2 * sum TP / (sum predicted + sum true); chosen after earlier results; per-patient mean Dice is the guardrail; under-5 ml and >= 50 ml rows reported separately",
+ "amounts": "S = round of the whole-grid summed probability of 0.5 tree + 0.5 A1 (current rule); E = round of the whole-grid summed probability of the mean of the recipe's nnU-Net probability volumes (unsmoothed); G = round(sqrt(S x E)); E and G exist only for nnU-Net-only recipes",
+ "amount rule": "judged on A1 + A1_repeat only: E or G qualifies with pooled gain >= +0.01 over S, lower bound > -0.005 and the guardrail; if both qualify the larger gain wins, and E within 0.003 (it removes the tree from an UNROUTED pipeline only); other rows are consistency checks; a chosen E or G is a SECONDARY amount on folds 2-4",
+ "placement": "every recipe: mean of member scores, smoothed inside the tissue region with the tree's fold width (Sprint 14), ranked (score descending, index ascending), top-k; the tree alone keeps its saved smoothed scores",
+ "4a": "spatial counts against A1 alone at S; over each patient's whole fixed-amount prediction the net false-positive change is exactly minus the net true-positive change (so this also holds in the size-group table, but NOT within a perfusion state); no causal TP/FP split is made",
+ "4b": "Krogh-Vedelsby identity on squared error of UNSMOOTHED member probabilities inside the region (ensemble error = average member error - spread); reported with the best member's error; not a Dice decomposition",
+ "4c": "every single model marks S; double fault = true infarct missed by both; shared false-alarm rate = false alarms in both / in either; A1 vs A1_repeat is a one-pair benchmark (different builds), descriptive",
+ "4d": "add-one = A1 + A1_repeat + X (equal weights) minus A1 + A1_repeat at S; membership candidates multiwin, histeq, L only (pnorm arms excluded: earlier pipeline); qualify (gain >= +0.005, lower bound > -0.005, guardrail), then ties within 0.003 of the best qualifying gain go to the cheapest; case B applies only if the specialist combination fails cases A and A-prime",
+ "4e": "voxels marked by exactly one model of a pair, by perfusion state, depth (6 mm), relation to the strict-majority consensus of the single-model masks, and true size group",
+ "router branch table": "S in ml against the plan's fixed cut-offs (25 ml primary, 10 ml exploratory); reference sizes used only to describe the branches; the cut-off is not changed after the specialist's predictions are seen",
+ "selection": "everything here is development selection on out-of-fold predictions (40 or 99 patients); choices are frozen before any folds 2-4 prediction from a new arm is seen",
+ "reading rule": {
+  "min_pooled_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "guardrail_mean_dice": -0.01
+ },
+ "member rule": {
+  "min_addone_gain": 0.005,
+  "min_lower_bound": -0.005,
+  "guardrail_mean_dice": -0.01,
+  "tie_margin": 0.003,
+  "candidates": [
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L"
+  ],
+  "cost_per_fold_A1_units": {
+   "A1_multiwin": 1.0,
+   "A1_histeq": 1.0,
+   "A1_L": 3.0
+  }
+ },
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "pooled": "ratio recomputed in every patient resample"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "primary": {
+  "comparison": "TD alone [S] minus T0 alone [S]",
+  "mean Dice per patient (95% CI)": "+0.014 (+0.003 to +0.026)",
+  "pooled Dice (95% CI)": "+0.011 (+0.004 to +0.019)",
+  "mean lesion F1 (95% CI)": "+0.014 (-0.005 to +0.036)",
+  "reading": "MET THE PRE-SET SCREENING RULE: promising development evidence, not an established improvement"
+ },
+ "primary_criteria": {
+  "mean per-patient Dice gain >= +0.01": true,
+  "lower 95% bound > -0.005": true,
+  "guardrail: pooled Dice change >= -0.01": true,
+  "guardrail: no size group with >= 10 patients loses more than 0.01 mean Dice": true
+ },
+ "key_secondary": {
+  "comparison": "mean(TD, A1) [S] minus mean(T0, A1) [S]",
+  "mean Dice per patient (95% CI)": "+0.007 (+0.002 to +0.012)",
+  "pooled Dice (95% CI)": "+0.005 (+0.002 to +0.008)",
+  "reading": "DID NOT MEET THE PRE-SET SCREENING RULE (this does not mean placement is unchanged)"
+ },
+ "key_secondary_criteria": {
+  "mean per-patient Dice gain >= +0.01": false,
+  "lower 95% bound > -0.005": true,
+  "guardrail: pooled Dice change >= -0.01": true,
+  "guardrail: no size group with >= 10 patients loses more than 0.01 mean Dice": true
+ },
+ "end_to_end": {
+  "comparison": "mean(TD, A1) [own] minus mean(T0, A1) [own]",
+  "mean Dice per patient (95% CI)": "+0.005 (-0.000 to +0.012)",
+  "pooled Dice (95% CI)": "+0.002 (-0.004 to +0.009)"
+ },
+ "decision": "NOT A CANDIDATE FOR THE FINAL RECIPE on this evidence: carrying the repair forward needs the rule met both alone and in the tree-nnU-Net combination",
+ "t0_role": "T0 reproduces the saved Sprint 8 tree exactly (max |diff| <= 1e-5 for every patient)",
+ "distance": {
+  "patients": 99,
+  "non-empty annotations": 95,
+  "empty annotations (150 mm kept)": 4,
+  "groups": {
+   "empty annotation (unchanged input)": 4,
+   "previously constant (repaired)": 81,
+   "previously varying (redefined)": 14
+  },
+  "new distance, median over tissue (mm), quantiles across patients": {
+   "0.1": 58.9,
+   "0.5": 67.6,
+   "0.9": 87.1
+  },
+  "previously varying patients, old vs new (descriptive)": {
+   "pearson r quantiles": {
+    "0.0": 0.688,
+    "0.5": 1.0,
+    "1.0": 1.0
+   },
+   "median |diff| mm, median": 0.49,
+   "max |diff| mm, max": 51.29
+  }
+ }
+}

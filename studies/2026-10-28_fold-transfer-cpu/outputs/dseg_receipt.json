@@ -1,0 +1,94 @@
+{
+ "code_sha256": "c3faf216044b8ceeee6bad53daeafbebc6c3a114d46db06a264460738303df55",
+ "dseg_code_sha256": "a1892d536555f9e8b255d87f0732192983f5b225a5758fa7c7388190e5b3564d",
+ "dseg_version": "r2",
+ "gates": {
+  "S_own_valid": true,
+  "amount_rule": {
+   "different": 0,
+   "rule": "S_k = round(0.5 x A1 probability summed over the whole 2 mm grid + 0.5 x tree scores summed over the tissue mask), identical on test",
+   "same": 99
+  },
+  "excluded_arm_folds": [],
+  "fold_tables": {
+   "A0_ct_maps fold 0": "reproduced",
+   "A0_ct_maps fold 1": "reproduced",
+   "A0_ct_maps fold 2": "reproduced",
+   "A0_ct_maps fold 3": "reproduced",
+   "A0_ct_maps fold 4": "reproduced",
+   "A1 fold 0": "reproduced",
+   "A1 fold 1": "reproduced",
+   "A1 fold 2": "reproduced",
+   "A1 fold 3": "reproduced",
+   "A1 fold 4": "reproduced",
+   "A1_L fold 0": "reproduced",
+   "A1_L fold 1": "reproduced",
+   "A1_bigspec fold 0": "reproduced",
+   "A1_bigspec fold 1": "reproduced",
+   "A1_histeq fold 0": "reproduced",
+   "A1_histeq fold 1": "reproduced",
+   "A1_multiwin fold 0": "reproduced",
+   "A1_multiwin fold 1": "reproduced",
+   "A1_occdist fold 0": "reproduced",
+   "A1_occdist fold 1": "reproduced",
+   "A1_pnorm_v2 fold 0": "reproduced",
+   "A1_pnorm_v2 fold 1": "reproduced",
+   "A1_pnorm_v2 fold 2": "reproduced",
+   "A1_pnorm_v2 fold 3": "reproduced",
+   "A1_pnorm_v2 fold 4": "reproduced",
+   "A1b fold 0": "reproduced",
+   "A1b fold 1": "reproduced"
+  },
+  "load_failures": {},
+  "rehearsal": {
+   "A1": "reproduced exactly (40 patients)",
+   "A1_L": "reproduced exactly (40 patients)",
+   "A1_bigspec": "reproduced exactly (40 patients)",
+   "A1_histeq": "reproduced exactly (40 patients)",
+   "A1_multiwin": "reproduced exactly (40 patients)",
+   "A1b": "reproduced exactly (40 patients)",
+   "E6": "reproduced exactly (40 patients)",
+   "mean(tree, A1)": "reproduced exactly (40 patients)",
+   "tree": "reproduced exactly (40 patients)"
+  },
+  "td_folds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "td_source": {
+   "0": {
+    "file_sha256": "6bbcd620e36cd83e348ce42c6f0d6c73cf965d9bf11b8ee23be2de930753f03a",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "1": {
+    "file_sha256": "9de14126b184893c72595a69257da144b4776786392e85a094e1820a7fe40da6",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "2": {
+    "file_sha256": "19f462ef28424356c518943d26e83d9fb83e1e88cf1e3da1fee59cd24eba8e8f",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "3": {
+    "file_sha256": "7135f66816de844f98cc0abb0ec26da92d96a223e443b2f6c2a63d3a8505aaad",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   },
+   "4": {
+    "file_sha256": "6916b8a6bd7e29d69ee66aaf1113129e38f25d25be16c2ba3f9991a8974b5db3",
+    "files_found": 1,
+    "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+   }
+  }
+ },
+ "inventory_digest": "981a2003bf2055e901f0431257b541dedf6c60cb97137bc70e8f423ee0277491",
+ "notebook": "fold-transfer-cpu-r2",
+ "table_sha256": "30a970d96140611871465451bbd17bb917ccb6aca0d088bc06abc03aaba81abf",
+ "test_mode": false,
+ "utc": "2026-10-28T05:55:50.607085+00:00"
+}

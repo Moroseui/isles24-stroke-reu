@@ -1,0 +1,31 @@
+{
+ "amount_rule": {
+  "chosen": "S",
+  "why": "neither E nor G qualified; S is kept",
+  "criteria": {
+   "E": {
+    "gain": false,
+    "lower bound": false,
+    "guardrail": false,
+    "_gain": -0.0012
+   },
+   "G": {
+    "gain": false,
+    "lower bound": false,
+    "guardrail": false,
+    "_gain": 0.0075
+   }
+  },
+  "use": "a chosen E or G is carried to folds 2-4 only as a pre-stated SECONDARY amount; every frozen recipe's primary there stays at S"
+ },
+ "case_B_candidate": {
+  "candidate": "A1_histeq",
+  "why": "qualifying set ['A1_histeq', 'A1_L']; largest gain +0.0068; tied within 0.003 of it: ['A1_histeq', 'A1_L']; cheapest tied candidate chosen"
+ },
+ "case_B_note": "applies only if the specialist combination notebook fails cases A and A-prime",
+ "router_branch": {
+  "primary_cutoff_ml": 25.0,
+  "under_5ml_share_to_large_branch_full_set": 0.036,
+  "note": "4% of under-5 ml patients would enter the specialist branch at 25 ml (at most a third)"
+ }
+}

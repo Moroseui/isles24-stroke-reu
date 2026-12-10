@@ -1,0 +1,49 @@
+{
+ "arm": "C_mri_ceiling",
+ "smoke": true,
+ "passed": true,
+ "problems": [],
+ "fingerprint": "ad26665601",
+ "plans_digest": "230842555740",
+ "recipe": "N_mri_ceiling",
+ "folds": [
+  0
+ ],
+ "run_dir": "/content/drive/MyDrive/isles-pilot/sprint12-nnunet-onebook-PRIVATE/C_mri_ceiling-SMOKE",
+ "checks": {
+  "folds_scored": true,
+  "recovery_test": true,
+  "plans_imported": null,
+  "training_stats_all_folds": true,
+  "losses_finite": true,
+  "median_epoch_s": 31.29,
+  "peak_gpu_gb": 7.642578125,
+  "gpu_total_gb": 80.0,
+  "lesion_in_brain_min": 0.8328859906688524,
+  "input_problems": [],
+  "clipping_report": {
+   "dwi": {
+    "median_clip_low": 0.0,
+    "median_clip_high": 0.0008465639742793511,
+    "median_sd": 0.09902482479810715,
+    "patients_over_98pct_clipped": 0
+   },
+   "adc": {
+    "median_clip_low": 0.0,
+    "median_clip_high": 0.0,
+    "median_sd": 0.09984084591269493,
+    "patients_over_98pct_clipped": 0
+   }
+  },
+  "memory_note": "smoke measurement is an estimate for the full run, whose dataset is planned separately"
+ },
+ "env": {
+  "nnunetv2": "2.8.1",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "numpy": "2.1.3",
+  "nibabel": "5.4.2"
+ },
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "utc": "2026-09-25T20:39:59.186829"
+}

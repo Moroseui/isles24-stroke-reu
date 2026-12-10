@@ -1,0 +1,239 @@
+{
+ "notebook_version": "outcome-prediction-r4b",
+ "written_utc": "2026-10-16T17:58:43.271716",
+ "seed": 20261015,
+ "outer": "10 x repeated stratified 5-fold",
+ "inner": "stratified 5-fold inside each outer training fold (tuning only)",
+ "bootstrap": 2000,
+ "targets": {
+  "binary": "mRS at 3 months <= 2: AUC, Brier, calibration (headline = probabilities averaged over repeats)",
+  "score": "mRS 0-6: MAE of the rounded expected mRS, quadratic weighted kappa, Spearman (headline = expected mRS averaged over repeats)"
+ },
+ "sets": [
+  {
+   "name": "A1",
+   "time": "admission",
+   "features": [
+    "nihss"
+   ],
+   "label": "NIHSS only"
+  },
+  {
+   "name": "A2",
+   "time": "admission",
+   "features": [
+    "nihss",
+    "age"
+   ],
+   "label": "NIHSS + age (the 9 Sept model's inputs)"
+  },
+  {
+   "name": "A3",
+   "time": "admission",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose"
+   ],
+   "label": "Core clinical: NIHSS, age, pre-stroke mRS, glucose"
+  },
+  {
+   "name": "A4",
+   "time": "admission",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "htn",
+    "dm",
+    "hld",
+    "anticoag",
+    "lipid_drugs",
+    "antiplatelet",
+    "crp",
+    "leucocytes",
+    "inr",
+    "wake_up",
+    "log_onset_to_door"
+   ],
+   "label": "All admission clinical fields (atrial fibrillation excluded: may be found after admission)"
+  },
+  {
+   "name": "A5",
+   "time": "admission (exploratory imaging)",
+   "features": [
+    "log_pred_vol_tree",
+    "log_pred_vol_nn",
+    "occlusion_present",
+    "pred_left"
+   ],
+   "label": "Imaging only: predicted volumes, occlusion, predicted side"
+  },
+  {
+   "name": "A6",
+   "time": "admission (exploratory imaging)",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "log_pred_vol_tree",
+    "occlusion_present",
+    "pred_left"
+   ],
+   "label": "Core clinical + tree-predicted volume, occlusion, side"
+  },
+  {
+   "name": "A7",
+   "time": "admission (exploratory imaging)",
+   "features": [
+    "nihss",
+    "age",
+    "log_pred_vol_tree"
+   ],
+   "label": "NIHSS + age + tree-predicted volume"
+  },
+  {
+   "name": "A8",
+   "time": "admission (exploratory imaging)",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "log_pred_vol_nn",
+    "occlusion_present",
+    "pred_left"
+   ],
+   "label": "Core clinical + nnU-Net-predicted volume, occlusion, side"
+  },
+  {
+   "name": "P1",
+   "time": "24 hours",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "nihss_24h"
+   ],
+   "label": "Core clinical + NIHSS at 24 h"
+  },
+  {
+   "name": "D1",
+   "time": "discharge",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "mrs_discharge"
+   ],
+   "label": "Core clinical + mRS at discharge"
+  },
+  {
+   "name": "D2",
+   "time": "discharge",
+   "features": [
+    "age",
+    "mrs_discharge",
+    "nihss_discharge"
+   ],
+   "label": "Age + mRS and NIHSS at discharge"
+  },
+  {
+   "name": "R1",
+   "time": "true-infarct reference",
+   "features": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "log_true_vol",
+    "occlusion_present",
+    "true_left"
+   ],
+   "label": "A6 with the TRUE infarct volume and side"
+  },
+  {
+   "name": "R2",
+   "time": "true-infarct reference",
+   "features": [
+    "nihss",
+    "age",
+    "log_true_vol"
+   ],
+   "label": "A7 with the TRUE infarct volume"
+  }
+ ],
+ "reference": "A2",
+ "primary_comparisons": [
+  [
+   "A3",
+   "A2"
+  ],
+  [
+   "A6",
+   "A3"
+  ],
+  [
+   "R1",
+   "A6"
+  ]
+ ],
+ "exploratory_comparisons": [
+  [
+   "A4",
+   "A3"
+  ],
+  [
+   "A8",
+   "A3"
+  ],
+  [
+   "A8",
+   "A6"
+  ],
+  [
+   "R2",
+   "A7"
+  ],
+  [
+   "P1",
+   "A3"
+  ],
+  [
+   "D1",
+   "A3"
+  ]
+ ],
+ "preprocessing": "inside each training fold: drop features with < 10 observed values or constant; median imputation; missing-value flag for features missing in >= 5 training patients; standardise",
+ "models": {
+  "logistic_tuned": "L2 logistic, C chosen by inner CV (log loss) from [0.03, 0.1, 0.3, 1.0, 3.0]",
+  "logistic_C1": "L2 logistic, C=1 (r1 baseline)",
+  "ordinal_tuned": "L2-penalised proportional-odds logistic, lambda chosen by inner CV (MAE) from [0.3, 1.0, 3.0, 10.0]; also gives P(mRS<=2)",
+  "ridge_tuned": "ridge on mRS 0-6, alpha by inner CV (MAE) from [1.0, 3.0, 10.0, 30.0]",
+  "tree": "depth-2 decision tree, >= 8 patients per leaf (readable rules)",
+  "median": "training-fold median mRS (0-6 baseline)"
+ },
+ "scope": "patients treated with interventional reperfusion therapy reaching mTICI 2c/3 (dataset inclusion); treatment and reperfusion are not predictors",
+ "cohort": "99 development patients of split 101 only; the 25 final-evaluation and 24 reserve patients are never listed or opened",
+ "note": "mRS labels of the 99 were already read on 9 Sept 2026 and the sets were designed after that run: exploratory development analysis, not a blind test",
+ "r4": {
+  "views": [
+   "univariable Spearman with 0-6 mRS (+ within-centre)",
+   "drop-column importance in nested repeated CV (A3, A4)",
+   "bootstrap stability of the tuned ordinal model (A3, A4)"
+  ],
+  "agreement_rule": "CONSISTENT = rho CI excludes 0 AND drop-column MAE importance CI > 0 in A3 or A4 AND same-sign share >= 0.90 (A4 ordinal); SOME EVIDENCE = two of three; else NOT ESTABLISHED",
+  "sensitivity": "S1: exclude recorded pre-stroke mRS >= 3 (missing kept)",
+  "n_boot_stability": 500,
+  "min_centre_n_for_within_centre_rho": 20,
+  "status": "exploratory: outcomes were read in earlier runs",
+  "labels_are_descriptive": "the three views are related analyses of the same patients, not independent confirmations; Holm-adjusted p-values are shown but do not govern the labels",
+  "direction_rule": "if the univariable rho and the A4 ordinal coefficient are both established but point in opposite directions, the label is DIRECTION CHANGES AFTER ADJUSTMENT, never CONSISTENT",
+  "stability_minimum": "stability is reported only if >= 90% of attempted bootstrap refits give a valid coefficient for that variable; otherwise it is unavailable and criterion 3 is not met"
+ }
+}

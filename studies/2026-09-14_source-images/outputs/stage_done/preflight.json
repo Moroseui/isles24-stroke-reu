@@ -1,0 +1,18 @@
+{
+  "stage": "preflight",
+  "fingerprint": "90c91342a631",
+  "utc": "2026-09-14T16:10:56.110475",
+  "session": "20260914T160907Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/environment_20260914T160907Z.json"
+  ],
+  "output_hashes": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/environment_20260914T160907Z.json": "79005c55b850e10c"
+  },
+  "inputs": {},
+  "expected_cases": {},
+  "ledger_rows": [],
+  "gates": {},
+  "not_run": {},
+  "records": {}
+}

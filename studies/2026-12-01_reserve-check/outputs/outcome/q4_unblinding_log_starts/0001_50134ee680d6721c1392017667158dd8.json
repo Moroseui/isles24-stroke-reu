@@ -1,0 +1,10 @@
+{
+ "attempt": 1,
+ "attempt_id": "50134ee680d6721c1392017667158dd8",
+ "code_sha256": "f4299450e089df30110b890ee2854aad61874067c94d4965a0897487d3ef43dd",
+ "freeze_record_sha256": "ddd4b5de6033ec6e4fa15f315182e548ed71e1b097b547835f85e8ebc620b289",
+ "kind": "first read",
+ "manifest_sha256": "856c1047d7934844be7fb4edae259bc9e169c69c0545fecd0fc8b02a4507230b",
+ "test_mode": false,
+ "utc": "2026-12-03T20:45:28.406225+00:00"
+}

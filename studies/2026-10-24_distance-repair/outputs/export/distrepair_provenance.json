@@ -1,0 +1,47 @@
+{
+ "notebook_version": "distrepair-r1",
+ "plan": "distance_repair_plan (approved by Astra, 24 Oct) with her build changes",
+ "run_config": {
+  "notebook": "distrepair-r1",
+  "xgboost": "3.4.1",
+  "nat_rows": 60000,
+  "model_params": {
+   "max_depth": 6,
+   "learning_rate": 0.08,
+   "subsample": 0.8,
+   "colsample_bytree": 0.8,
+   "min_child_weight": 20,
+   "tree_method": "hist"
+  },
+  "n_trees": 400,
+  "seed": 1,
+  "arms": [
+   "T0",
+   "TD"
+  ],
+  "dist_version": "dist-native-v1",
+  "sampling": "Sprint 8 fit(): normative stats seed 1, rows rng default_rng([1, 5]), natural regime, training patients in sorted order; the same rows for both arms"
+ },
+ "run_hash": "fd8732c9f3ba",
+ "run_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c",
+ "training_code_identity": "13ab10ec5ba38ddc22be2c03d190a3c90e06b2bf05915e61ba8f941cff465b70",
+ "distance_definition": "dist-native-v1: world-mm Euclidean distance from each 2 mm tissue-voxel centre to the nearest native annotated-voxel centre (value > 0.5); empty annotation -> 150.0 mm; side files in feature-cache-2mm-v2-distnative bound to the mask hash, row count/order, grid and annotation file hash",
+ "cohort": "99 development patients, split 101 (seed 1), five folds; the 25 final-evaluation and 24 reserve (LOCKED) patients are never read",
+ "arms": {
+  "T0": "T0 (control: Sprint 8 features)",
+  "TD": "TD (distance from the native annotation)"
+ },
+ "training": "Sprint 8 fit() reproduced; the same rows, row order and normative statistics for both arms; only the distance column differs (checked)",
+ "processing": "each score smoothed exactly once with Sprint 8's saved fold width (mask-normalised); ranking = score descending, voxel index ascending",
+ "amounts": "S = the historical amount (saved Sprint 8 tree + A1), frozen for the placement comparisons; own amounts S_0 and S_D from each tree's UNSMOOTHED probabilities with the same expression and spatial domain",
+ "endpoints": "primary = mean per-patient Dice; pooled Dice and lesion F1 secondary; paired patient bootstrap (2000 resamples, seed 0)",
+ "reading rule": {
+  "min_mean_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "guardrail_pooled": -0.01,
+  "max_group_loss": -0.01,
+  "group_min_n": 10
+ },
+ "interpretation": "a non-pass means the pre-set rule was not met, not that placement is unchanged; a pass is promising development evidence, not established improvement; carrying forward needs the rule met alone AND in the combination",
+ "subgroups": "lesion-blind distance groups; the empty-annotation group has unchanged inputs, but its predictions can change because TD is a different model (never a failure)"
+}

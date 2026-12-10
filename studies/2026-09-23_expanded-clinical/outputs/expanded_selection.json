@@ -1,0 +1,341 @@
+{
+ "101_0": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "101_1": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "101_2": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "in_house",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "101_3": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "101_4": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "202_0": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "202_1": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "202_2": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "in_house",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "202_3": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ },
+ "202_4": {
+  "final": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "inner": [
+   "hypertension",
+   "diabetes",
+   "atrial_fibrillation",
+   "anticoagulation",
+   "wake_up",
+   "hyperlipidemia",
+   "lipid_lowering_drugs",
+   "pais",
+   "referral",
+   "glucose"
+  ],
+  "excluded": {
+   "in_house": "smaller group < 5",
+   "crp": "missingness tracks the centre",
+   "inr": "missingness tracks the centre",
+   "leucocytes": "missingness tracks the centre",
+   "mrs_premorbid": "missingness tracks the centre",
+   "mrs_admission": "missingness tracks the centre"
+  }
+ }
+}

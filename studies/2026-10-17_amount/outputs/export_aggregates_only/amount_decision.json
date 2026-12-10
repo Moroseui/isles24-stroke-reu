@@ -1,0 +1,33 @@
+{
+ "primary_vs_T": {
+  "mean": -0.04652052640306048,
+  "ci95": [
+   -0.07063766306622003,
+   -0.021974016537991158
+  ]
+ },
+ "vs_S": {
+  "mean": -0.04887086801638646,
+  "ci95": [
+   -0.0733737976544103,
+   -0.0260208614617814
+  ]
+ },
+ "group_means_vs_T": {
+  "under 5 ml": 0.013929627262542927,
+  "5 to 50 ml": -0.008850687951076878,
+  "50 ml or more": -0.22765136398501723
+ },
+ "criteria": {
+  "vs T: mean gain >= +0.01": false,
+  "vs T: lower 95% bound > -0.005": false,
+  "vs T: no size group (>= 10 patients) worse by more than 0.01": false,
+  "vs S: mean gain > 0.0 and lower 95% bound > -0.005": false
+ },
+ "reading": "NOT PROMISING",
+ "clinical_coverage": {
+  "nihss": "97/99",
+  "age": "99/99",
+  "wake_up": "98/99"
+ }
+}

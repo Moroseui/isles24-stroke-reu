@@ -1,0 +1,42 @@
+{
+ "active": [
+  "F_baseclin_broadcast",
+  "G_postint_broadcast",
+  "H_both_broadcast",
+  "K_D_amount_volonly",
+  "I_D_amount_baseclin",
+  "J_D_amount_both"
+ ],
+ "skipped": {},
+ "arm_fields": {
+  "F_baseclin_broadcast": [
+   "age",
+   "sex",
+   "nihss_admission"
+  ],
+  "G_postint_broadcast": [
+   "mtici",
+   "mtici_recorded"
+  ],
+  "H_both_broadcast": [
+   "age",
+   "sex",
+   "nihss_admission",
+   "mtici",
+   "mtici_recorded"
+  ],
+  "K_D_amount_volonly": [],
+  "I_D_amount_baseclin": [
+   "age",
+   "sex",
+   "nihss_admission"
+  ],
+  "J_D_amount_both": [
+   "age",
+   "sex",
+   "nihss_admission",
+   "mtici",
+   "mtici_recorded"
+  ]
+ }
+}

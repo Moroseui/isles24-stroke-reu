@@ -1,0 +1,9 @@
+{
+ "utc": "2026-09-23T13:25:05+00:00",
+ "source": "/content/drive/MyDrive/isles-pilot/sprint10-comparison-PRIVATE/compare-875c56c278-0a60362503/all_percase.csv",
+ "source_sha256": "ca6a08951e2453c1ccdeab9d7513f3f63332d24179097d751913f589d19e9df9",
+ "n_boot": 2000,
+ "method": "patient repeats averaged; patients resampled with replacement; Dice and lesion F1 means; absolute volume error median of patient means; percentile 95% intervals",
+ "checks_passed": true,
+ "problems": []
+}

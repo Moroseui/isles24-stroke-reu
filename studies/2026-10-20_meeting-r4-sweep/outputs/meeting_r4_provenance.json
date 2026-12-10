@@ -1,0 +1,189 @@
+{
+ "notebook_version": "meeting-r4",
+ "plan": "meeting figures and eight-network sweep plan (20 Oct), approved by Astra with changes",
+ "pool": "40 development patients of folds 0-1 for the sweep; 13 case patients (9 from last week, 4 supplements); every prediction out of fold; the 25 final-evaluation and 24 reserve (LOCKED) patients are never read",
+ "networks": {
+  "A1_repeat": "13B screen",
+  "A1_multiwin": "13B screen",
+  "A1_histeq": "13B screen",
+  "A1_L": "13B screen",
+  "A1_pnorm_v2": "13B interim (earlier pipeline version)",
+  "A1_pnormct": "13B interim (earlier pipeline version)",
+  "A1_bigspec": "13B screen",
+  "A1": "Sprint 12 (five folds)"
+ },
+ "recipes": {
+  "A1 alone": [
+   "A1"
+  ],
+  "A1_repeat alone": [
+   "A1_repeat"
+  ],
+  "A1_multiwin alone": [
+   "A1_multiwin"
+  ],
+  "A1_histeq alone": [
+   "A1_histeq"
+  ],
+  "A1_L alone": [
+   "A1_L"
+  ],
+  "A1_pnorm_v2 alone": [
+   "A1_pnorm_v2"
+  ],
+  "A1_pnormct alone": [
+   "A1_pnormct"
+  ],
+  "A1_bigspec alone": [
+   "A1_bigspec"
+  ],
+  "tree alone": [
+   "tree"
+  ],
+  "mean(tree, A1)": [
+   "tree",
+   "A1"
+  ],
+  "ensemble A1 + A1_repeat": [
+   "A1",
+   "A1_repeat"
+  ],
+  "ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq"
+  ],
+  "ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L"
+  ],
+  "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_pnorm_v2",
+   "A1_pnormct"
+  ],
+  "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_pnorm_v2",
+   "A1_pnormct",
+   "A1_bigspec"
+  ],
+  "ensemble 6 current-pipeline nnU-Nets + tree": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec",
+   "tree"
+  ],
+  "A1 + A1_repeat + A1_multiwin": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin"
+  ],
+  "A1 + A1_repeat + A1_histeq": [
+   "A1",
+   "A1_repeat",
+   "A1_histeq"
+  ],
+  "A1 + A1_repeat + A1_L": [
+   "A1",
+   "A1_repeat",
+   "A1_L"
+  ],
+  "A1 + A1_repeat + A1_pnorm_v2": [
+   "A1",
+   "A1_repeat",
+   "A1_pnorm_v2"
+  ],
+  "A1 + A1_repeat + A1_pnormct": [
+   "A1",
+   "A1_repeat",
+   "A1_pnormct"
+  ],
+  "A1 + A1_repeat + A1_bigspec": [
+   "A1",
+   "A1_repeat",
+   "A1_bigspec"
+  ],
+  "A1 + A1_repeat + tree": [
+   "A1",
+   "A1_repeat",
+   "tree"
+  ],
+  "6 current-pipeline nnU-Nets except A1": [
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "6 current-pipeline nnU-Nets except A1_repeat": [
+   "A1",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "6 current-pipeline nnU-Nets except A1_multiwin": [
+   "A1",
+   "A1_repeat",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "6 current-pipeline nnU-Nets except A1_histeq": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "6 current-pipeline nnU-Nets except A1_L": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_bigspec"
+  ]
+ },
+ "placement": "member probabilities averaged, smoothed once inside the tissue region with the tree's fold width, ranked (score descending, voxel index ascending), top-S; the tree alone keeps its saved smoothed scores",
+ "amount": "S = round of the whole-grid sum of 0.5 tree + 0.5 A1 (unsmoothed), the same for every recipe and every tile, so differences show placement only; A1's own 0.5 output appears once, labelled 'as reported'",
+ "reading": "every comparison is descriptive: Option 1 (Astra, 20 Oct): the membership decision stays case B (A1_histeq); this sweep is descriptive. Folds 2-4 would be an evaluation on the remaining development folds, not an independent confirmation.",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "50 ml or more": "seed + 1"
+ },
+ "reproduced": "Sprint 14 and growth r2 (A1 and the current recipe), ensemble diagnostics r2 (every screen recipe it holds at S, and A1 and the current recipe for all case patients), specialist combination r1c (E_3, A1_bigspec alone, E_plain; and the E_3 minus E_plain row)",
+ "outcome": "saved out-of-fold predictions from run 20261016-175818, verified by reproducing its cohort AUC and MAE for A1, A3 and D2",
+ "runs": {
+  "ensemble diagnostics": "20261017-235052",
+  "specialist combination": "20261018-081232",
+  "case review": "20261013-214026",
+  "outcome": "20261016-175818",
+  "growth r2": "20261017-054517"
+ },
+ "limits": "6 patients of 50 ml or more in the sweep; these patients informed earlier choices; intervals are conditional on the trained models"
+}

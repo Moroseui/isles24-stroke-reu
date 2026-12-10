@@ -1,0 +1,121 @@
+{
+ "notebook_version": "final-tree-r1",
+ "plan": "final_run_plan_r2b",
+ "config": {
+  "notebook": "final-tree-r1",
+  "xgboost": "3.4.1",
+  "nat_rows": 60000,
+  "model_params": {
+   "max_depth": 6,
+   "learning_rate": 0.08,
+   "subsample": 0.8,
+   "colsample_bytree": 0.8,
+   "min_child_weight": 20,
+   "tree_method": "hist"
+  },
+  "n_trees": 400,
+  "seed": 1,
+  "features": [
+   "cbf",
+   "cbv",
+   "mtt",
+   "tmax",
+   "ncct_hu",
+   "rel_cbf",
+   "rel_tmax",
+   "rel_hu",
+   "tissue_class",
+   "z_cbf",
+   "z_cbv",
+   "z_tmax",
+   "z_hu",
+   "dist_occlusion_mm",
+   "affected_side",
+   "core_rule",
+   "penumbra_rule",
+   "local_mean_tmax",
+   "local_std_tmax",
+   "local_mean_relcbf"
+  ],
+  "sampling": "Sprint 8 fit(): normative stats seed 1, rows rng default_rng([1, 5]), natural regime, training patients in sorted order",
+  "objective": "binary:logistic"
+ },
+ "code_identity": "fb13743375bcae33a713b8c97b97e75cc48367ad759cd120faca53364d846038",
+ "cache_identity": "354e64c84e267fdd81648b54804ea486006888414500100955107cfa87978a02",
+ "training_patients": 99,
+ "training_patients_sha256": "8af6645a310fc5bb20f4fc836b954ab0ed45087167f724dcaf786e3cd1956d8e",
+ "rows": 5940000,
+ "infarct_rows": 163712,
+ "sampled_rows_sha256": "6b14e3a3936a7feec44c881f2fa1f23ed9b81bced6ffbe2c70bd78165cd33916",
+ "device": "cuda",
+ "xgboost": "3.4.1",
+ "reproduction_fold0": {
+  "fold": 0,
+  "patients": 20,
+  "max_abs_diff": 0.0,
+  "device": "cuda"
+ },
+ "readback": {
+  "patients": 3,
+  "f2_scoring_device": "cpu (a Booster loaded from the file, as F2 loads it)",
+  "max_abs_cpu_vs_cuda": 1.8477439880371094e-06
+ },
+ "build": "r1b",
+ "model_file": "final_tree.ubj",
+ "model_sha256": "5d8d6fbe19d451bd812cc5ccbb13ba9451c0955d1d5df867c93cb2118b4a898a",
+ "normative_file": "final_tree_normative.json",
+ "normative_sha256": "2543ed1fe93bcf40cf8d08df38000202414444f613a6b1b26a817bfa186c7adf",
+ "scoring": "raw = Booster.inplace_predict(apply_normative(X, normative)[:, IDX20]) on the lesion-blind 2 mm features, with the Booster loaded from the file (cpu); tree probability is 0 outside the tissue region",
+ "checks_passed": true,
+ "checks": {
+  "cohort: 99 development patients, each held out once in split 101": {
+   "passed": 1,
+   "failed": 0
+  },
+  "XGBoost: the pinned version is loaded (restart the runtime if an older one was already imported)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "device: cuda, as Sprint 8 trained (exact reproduction needs the same device); use any GPU runtime": {
+   "passed": 1,
+   "failed": 0
+  },
+  "cache: schema, Sprint 8 feature configuration hash, patient and feature list": {
+   "passed": 99,
+   "failed": 0
+  },
+  "cache: one finite feature row per tissue voxel": {
+   "passed": 99,
+   "failed": 0
+  },
+  "identity: Sprint 8's fold-0 scores belong to its run and hold exactly the fold's patients": {
+   "passed": 1,
+   "failed": 0
+  },
+  "reproduction: this code retrains Sprint 8's fold-0 tree exactly (max |difference| 0 on every held-out patient)": {
+   "passed": 1,
+   "failed": 0
+  },
+  "samples: each patient contributes min(60,000, its tissue voxels) rows": {
+   "passed": 1,
+   "failed": 0
+  },
+  "XGBoost: log-loss objective": {
+   "passed": 1,
+   "failed": 0
+  },
+  "saved model: the normative statistics read back exactly": {
+   "passed": 1,
+   "failed": 0
+  },
+  "saved model: the files, loaded as F2 loads them, give exactly the in-memory model's predictions on the same device (cpu)": {
+   "passed": 3,
+   "failed": 0
+  },
+  "saved model: cpu and cuda scoring agree to floating-point rounding (below 1e-4; reported, not required to be 0)": {
+   "passed": 1,
+   "failed": 0
+  }
+ },
+ "utc": "2026-10-25T20:58:22.657506+00:00"
+}

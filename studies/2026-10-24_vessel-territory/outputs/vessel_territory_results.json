@@ -1,0 +1,174 @@
+{
+ "primary": {
+  "comparison": "territory prior, alpha 0.5 minus current recipe (all 99; unchanged where not applicable)",
+  "patients": 99,
+  "prior_applied_in": 55,
+  "mean_dice_change": 0.00028688211415849106,
+  "mean_ci": [
+   -0.0020855157553219678,
+   0.0021584310004895456
+  ],
+  "pooled_dice_change": -0.0009279009793116688,
+  "pooled_ci": [
+   -0.004122794426717484,
+   0.0007940893075953998
+  ],
+  "lesion_f1_change": 8.745463290917848e-05,
+  "lesion_f1_ci": [
+   -0.00028860028860028844,
+   0.0005509641873278239
+  ],
+  "better_worse_tied": [
+   22,
+   17,
+   60
+  ],
+  "mean_change_under 5 ml": -2.9531056354219054e-05,
+  "n_under 5 ml": 28,
+  "mean_change_5 to 50 ml": 0.0007353348430692868,
+  "n_5 to 50 ml": 50,
+  "mean_change_50 ml or more": -0.00037692716369277927,
+  "n_50 ml or more": 20
+ },
+ "verdict": "DOES NOT PASS THE SCREENING BAR",
+ "decision_rule": {
+  "min_mean_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "max_group_loss": -0.01,
+  "guardrail_pooled": -0.01
+ },
+ "cross_fitted_alpha": {
+  "0": 0.5,
+  "1": 0.5,
+  "2": 0.5,
+  "3": 0.75,
+  "4": 0.75
+ },
+ "ensemble40": {
+  "comparison": "8-network ensemble + territory prior (alpha 0.5) minus 8-network ensemble, 40 patients of folds 0-1 (secondary)",
+  "mean_dice_change": -0.0019206362514922887,
+  "patients": 40
+ },
+ "diagnostics": {
+  "patients_with_territory": 55,
+  "patients_total": 99,
+  "territory": {
+   "median_volume_ml": 280.584,
+   "median_share_of_tissue_region": 0.2433200642502968,
+   "true_infarct_inside (pooled share of in-region infarct)": 0.8656150757984301,
+   "current-recipe true positives OUTSIDE (pooled share of its true positives)": 0.12266670516392614,
+   "current-recipe false alarms OUTSIDE (pooled share of its false alarms: what a restriction could remove)": 0.15875750523920337,
+   "missed infarct inside (pooled share of missed in-region infarct)": 0.8594187741891159,
+   "far-missed (> 8 mm) infarct inside (pooled share)": 0.844650634349555,
+   "missed infarct with perfusion measured but meeting neither rule, inside (pooled share)": 0.8291930605919261,
+   "missed infarct with perfusion unavailable (all four maps 0), inside (pooled share)": 0.0,
+   "median voxel AUC of 'inside' for infarct vs non-infarct": 0.8438727272473201
+  },
+  "hemisphere": {
+   "median_volume_ml": 556.6320000000001,
+   "median_share_of_tissue_region": 0.48837504764324735,
+   "true_infarct_inside (pooled share of in-region infarct)": 0.9828180238480436,
+   "current-recipe true positives OUTSIDE (pooled share of its true positives)": 0.003897847521979529,
+   "current-recipe false alarms OUTSIDE (pooled share of its false alarms: what a restriction could remove)": 0.01961969169055915,
+   "missed infarct inside (pooled share of missed in-region infarct)": 0.9757937083489187,
+   "far-missed (> 8 mm) infarct inside (pooled share)": 0.9672284289591617,
+   "missed infarct with perfusion measured but meeting neither rule, inside (pooled share)": 0.958983463986398,
+   "missed infarct with perfusion unavailable (all four maps 0), inside (pooled share)": 0.0,
+   "median voxel AUC of 'inside' for infarct vs non-infarct": 0.7581250833246923
+  },
+  "perfusion state of the current recipe's missed in-region infarct (pooled share of missed voxels; same categories as growth r2)": {
+   "perfusion unavailable (all four maps 0)": 0.0,
+   "perfusion measured, neither rule": 0.5073397506851197
+  },
+  "median voxel AUC of the model's own smoothed score": 0.9369514373883385,
+  "distance to the occlusion (recomputed here), all patients with an occlusion": {
+   "patients": 90,
+   "median_voxel_auc": 0.7629868381788469,
+   "median_share_of_tissue_over_60mm": 0.6090997974718905,
+   "cached Sprint 8 feature: median share over 60 mm": 1.0,
+   "cached Sprint 8 feature: median voxel AUC": 0.5
+  }
+ },
+ "assignment": {
+  "patients": 99,
+  "status": {
+   "applicable": 59,
+   "uncertain: far (heuristic)": 19,
+   "uncertain: ambiguous junction": 6,
+   "posterior circulation (not applied)": 5,
+   "no occlusion annotated (file present, empty)": 4,
+   "uncertain: ambiguous junction, far (heuristic)": 3,
+   "no artery near an occlusion component": 2,
+   "uncertain: communicating or variant segment": 1
+  },
+  "side": {
+   "L": 50,
+   "R": 41,
+   "unknown": 6,
+   "both": 2
+  },
+  "arteries": {
+   "MCA-L": 28,
+   "MCA-R": 26,
+   "BA-mid": 13,
+   "ICA-L": 5,
+   "ICA-R": 5,
+   "none": 4,
+   "PCA-L": 3,
+   "ACA-L": 3,
+   "ICA-L+PCA-L": 2,
+   "ACA-R": 2,
+   "ACA-L+BA-mid": 1,
+   "BA-mid+ICA-L": 1,
+   "BA-mid+MCA-L": 1,
+   "PCA-R": 1,
+   "ACA-R+MCA-R": 1,
+   "ICA-L+Pcom-L": 1,
+   "ACA-L+PCA-L": 1,
+   "BA-mid+ICA-R": 1
+  },
+  "label_side_check_failed": 0,
+  "union_sensitivity_eligible": 3,
+  "missing_files": {
+   "occlusion mask": 0,
+   "artery labels": 0
+  },
+  "components_per_patient": {
+   "0": 4,
+   "1": 84,
+   "2": 9,
+   "3": 1,
+   "4": 1
+  },
+  "nearest_distance_mm_quantiles": {
+   "0.1": 0.0,
+   "0.25": 0.0,
+   "0.5": 2.4,
+   "0.75": 14.7,
+   "0.9": 38.3
+  },
+  "rule": "nearest TopCoW label to each occlusion component (Euclidean, mm, physical CT grid); competing labels within 3.0 mm recorded; 'ambiguous junction' if the runner-up artery is within 2.0 mm of the nearest and maps to a different territory; 'far' (> 15.0 mm) is a heuristic flag; label sides checked by left/right pair order in physical (RAS) coordinates; a component's side is taken against the vessel midline (mean midpoint of the ICA, MCA, PCA, ACA pairs)",
+  "midline_source": {
+   "vessel pairs": 99
+  },
+  "vessel_minus_brain_midline_mm_quantiles": {
+   "0.05": -6.2,
+   "0.5": 0.3,
+   "0.95": 8.4
+  }
+ },
+ "registration": {
+  "available": 90,
+  "unavailable_share": 0.09090909090909094,
+  "technically_inconclusive": false,
+  "clean_anterior_assignments": 59,
+  "clean_anterior_with_registration": 55,
+  "qc_thresholds": {
+   "brain_dice_min": 0.85,
+   "midline_share_min": 0.85,
+   "ventricle_csf_min": 0.2
+  },
+  "manual_failures": 5,
+  "params_hash": "af3cc0c5346fa8a5"
+ }
+}

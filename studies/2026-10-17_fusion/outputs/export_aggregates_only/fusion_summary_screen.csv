@@ -1,0 +1,29 @@
+recipe,pooled Dice (95% CI),mean Dice per patient,"mean Dice, under 5 ml","mean Dice, 5 to 50 ml","mean Dice, 50 ml or more","false-positive ml, pooled","false-positive ml, under 5 ml patients",mean lesion F1
+A1 alone,0.385 (0.264 to 0.488),0.239,0.122,0.245,0.411,533.5,104.1,0.157
+A1_repeat alone,0.400 (0.288 to 0.496),0.26,0.141,0.27,0.418,518.4,102.2,0.162
+A1_multiwin alone,0.397 (0.281 to 0.496),0.245,0.137,0.243,0.43,521.6,102.9,0.171
+A1_histeq alone,0.397 (0.280 to 0.494),0.258,0.116,0.278,0.415,521.9,104.1,0.183
+A1_L alone,0.393 (0.280 to 0.489),0.243,0.098,0.26,0.414,525.3,104.0,0.181
+A1_pnorm_v2 alone,0.388 (0.273 to 0.484),0.238,0.152,0.229,0.417,531.1,100.0,0.154
+A1_pnormct alone,0.389 (0.275 to 0.484),0.238,0.097,0.251,0.42,530.2,104.1,0.156
+tree alone,0.350 (0.237 to 0.447),0.193,0.034,0.208,0.397,570.7,107.6,0.126
+U-Net alone,0.322 (0.201 to 0.432),0.178,0.045,0.177,0.404,599.2,106.7,0.089
+"mean(tree, A1)",0.400 (0.286 to 0.495),0.249,0.107,0.264,0.428,518.6,103.5,0.162
+"max(tree, A1)",0.397 (0.284 to 0.492),0.246,0.103,0.261,0.426,521.0,103.7,0.163
+"rank-max(tree, A1)",0.390 (0.274 to 0.486),0.233,0.06,0.256,0.428,528.9,105.8,0.16
+ensemble A1 + A1_repeat,0.403 (0.290 to 0.499),0.262,0.138,0.273,0.423,515.0,102.4,0.174
+"mean(tree, ensemble A1 + A1_repeat)",0.403 (0.290 to 0.497),0.253,0.106,0.269,0.431,515.3,103.5,0.178
+"max(tree, ensemble A1 + A1_repeat)",0.401 (0.288 to 0.495),0.249,0.099,0.265,0.432,517.3,104.0,0.165
+"rank-max(tree, ensemble A1 + A1_repeat)",0.395 (0.283 to 0.490),0.239,0.06,0.266,0.428,523.2,105.1,0.166
+"ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)",0.409 (0.295 to 0.505),0.27,0.15,0.28,0.432,508.7,102.0,0.193
+"mean(tree, ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq))",0.406 (0.293 to 0.501),0.262,0.126,0.275,0.434,511.6,102.6,0.17
+"max(tree, ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq))",0.404 (0.290 to 0.499),0.258,0.119,0.271,0.434,514.2,103.0,0.161
+"rank-max(tree, ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq))",0.402 (0.290 to 0.498),0.254,0.076,0.284,0.431,516.0,104.8,0.164
+"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",0.412 (0.298 to 0.509),0.271,0.14,0.286,0.432,505.6,102.2,0.199
+"mean(tree, ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L))",0.408 (0.292 to 0.502),0.263,0.121,0.279,0.434,510.1,102.7,0.175
+"max(tree, ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L))",0.403 (0.290 to 0.498),0.257,0.111,0.273,0.433,514.7,103.3,0.161
+"rank-max(tree, ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L))",0.403 (0.291 to 0.498),0.256,0.073,0.288,0.431,514.6,104.9,0.16
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",0.414 (0.302 to 0.508),0.279,0.161,0.289,0.432,503.6,100.4,0.203
+"mean(tree, ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct))",0.405 (0.291 to 0.499),0.259,0.115,0.276,0.433,512.8,102.9,0.169
+"max(tree, ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct))",0.401 (0.286 to 0.495),0.251,0.102,0.268,0.432,517.7,103.6,0.169
+"rank-max(tree, ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct))",0.404 (0.292 to 0.499),0.256,0.07,0.289,0.432,513.6,104.7,0.155

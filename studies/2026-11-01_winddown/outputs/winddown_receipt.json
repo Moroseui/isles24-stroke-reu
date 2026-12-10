@@ -1,0 +1,452 @@
+{
+ "checks": {
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 10
+  },
+  "Step 0 (weaker check): mean(A1, A1b) on folds 0-1 at S rounds to the meeting r4b value 0.262": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 (weaker check): mean(TD, A1) at its own amount minus mean(tree, A1) at S rounds to the distance-repair record 0.005": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 (weaker check): mean(tree_TD, A1) at S rounds to the distance-repair record 0.256": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 (weaker check): tree_TD alone at S rounds to the distance-repair record 0.22": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 gate: A1 on folds 0-1 at S equals the meeting r4b value 0.239 (3 decimals; the exact check is the rehearsal's integers above)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 gate: E6 on folds 0-1 at S equals the meeting r4b value 0.284 (3 decimals; the exact check is the rehearsal's integers above)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 gate: every fold table reproduced (native Dice, 1e-12)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0 gate: the rehearsal's S-own integers reproduced exactly for A1, every member, the tree, mean(tree, A1) and E6": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0: A1+A1b at S reproduces the rehearsal's saved per-patient counts exactly (mean(A1, A1b))": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0: baseline rows at S reproduce B1's rows exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 5
+  },
+  "Step 0: every E6 member has its folds 0-1 on Drive, and A1 has all five folds": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0: subset rows at S reproduce B1's single-member and E6 rows exactly (k, tp, n_true)": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Step 0: the development rows equal the saved fold-transfer CPU development table (k, tp, n_true; every overlapping row)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Step 0: the development-table module is byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "amount rule: the shared S-own rule equals the element-wise rule on every development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 198
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 2
+  },
+  "historical: S-own integers equal the rehearsal (40 patients, exact)": {
+   "failed": 0,
+   "passed": 9
+  },
+  "historical: native Dice equals the arm's own fold table (per patient, 1e-12)": {
+   "failed": 0,
+   "passed": 15
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 598
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 598
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 598
+  }
+ },
+ "code_sha256": "1ccc1f76ab9485795cb2ebe54fd3c45319e697a84886a551aafc7378e79272d8",
+ "exclusions": [],
+ "hash_budget_min": 40.0,
+ "hash_cap_gb": 2.0,
+ "hash_test_material": false,
+ "notebook": "winddown-cpu-r3b",
+ "part_a": {
+  "bound": 27,
+  "by_access": {
+   "dev": 18831,
+   "mirror": 1287,
+   "test": 1845
+  },
+  "files": 21963,
+  "gb": 885.86,
+  "hash_found_elsewhere": 0,
+  "hash_test_material": false,
+  "hashed": 2564,
+  "not_hashed_time": 16266,
+  "size_only_cap": 1,
+  "skipped_folders": 2,
+  "unreadable": 0
+ },
+ "part_b": {
+  "A1+A1b_mean_unrounded": 0.2617016570231726,
+  "agreement | S": {
+   "mixed_pairs_mean_mask_dice_range": [
+    0.44985573308398275,
+    0.5661752319973907
+   ],
+   "replicate_pair_mean_mask_dice": 0.5752744115841906
+  },
+  "agreement | S_TD": {
+   "mixed_pairs_mean_mask_dice_range": [
+    0.4540673122990008,
+    0.5697110538557817
+   ],
+   "replicate_pair_mean_mask_dice": 0.5761392344573513
+  },
+  "baselines | S": {
+   "A1": 0.2410687085470094,
+   "mean(tree, A1)": 0.24949299438790465,
+   "mean(tree_TD, A1)": 0.2561046656901821,
+   "tree": 0.20667098532954384,
+   "tree_TD": 0.22032090662849318
+  },
+  "baselines | S_TD": {
+   "A1": 0.2401130738243354,
+   "mean(tree, A1)": 0.24831468244836952,
+   "mean(tree_TD, A1)": 0.2546467111278056,
+   "tree": 0.2060744461538869,
+   "tree_TD": 0.2197223345275205
+  },
+  "exact_checks": {
+   "A1+A1b": "exact against rehearsal recipe 'mean(A1, A1b)'",
+   "A1+A1b+A1_multiwin+A1_histeq+A1_bigspec": "no saved per-patient counts found (weaker check only)"
+  },
+  "fold_transfer_table": {
+   "integers_identical": true,
+   "rows_compared": 1074,
+   "run": "20261028-051029"
+  },
+  "gates": {
+   "S_own_valid": true,
+   "amount_rule": {
+    "different": 0,
+    "rule": "S_k = round(0.5 x A1 probability summed over the whole 2 mm grid + 0.5 x tree scores summed over the tissue mask), identical on test",
+    "same": 99
+   },
+   "excluded_arm_folds": [],
+   "fold_tables": {
+    "A1 fold 0": "reproduced",
+    "A1 fold 1": "reproduced",
+    "A1 fold 2": "reproduced",
+    "A1 fold 3": "reproduced",
+    "A1 fold 4": "reproduced",
+    "A1_L fold 0": "reproduced",
+    "A1_L fold 1": "reproduced",
+    "A1_bigspec fold 0": "reproduced",
+    "A1_bigspec fold 1": "reproduced",
+    "A1_histeq fold 0": "reproduced",
+    "A1_histeq fold 1": "reproduced",
+    "A1_multiwin fold 0": "reproduced",
+    "A1_multiwin fold 1": "reproduced",
+    "A1b fold 0": "reproduced",
+    "A1b fold 1": "reproduced"
+   },
+   "rehearsal": {
+    "A1": "reproduced exactly (40 patients)",
+    "A1_L": "reproduced exactly (40 patients)",
+    "A1_bigspec": "reproduced exactly (40 patients)",
+    "A1_histeq": "reproduced exactly (40 patients)",
+    "A1_multiwin": "reproduced exactly (40 patients)",
+    "A1b": "reproduced exactly (40 patients)",
+    "E6": "reproduced exactly (40 patients)",
+    "mean(tree, A1)": "reproduced exactly (40 patients)",
+    "tree": "reproduced exactly (40 patients)"
+   }
+  },
+  "growth | S": [
+   {
+    "max_subset": 0.2598724556313091,
+    "mean_of_subsets": 0.25068511684616696,
+    "min_subset": 0.2391218529763198,
+    "size": 1,
+    "subsets": 6
+   },
+   {
+    "max_subset": 0.27915079497707823,
+    "mean_of_subsets": 0.26385996833835895,
+    "min_subset": 0.2474439147873634,
+    "size": 2,
+    "subsets": 15
+   },
+   {
+    "max_subset": 0.2868127445432523,
+    "mean_of_subsets": 0.2711267565297061,
+    "min_subset": 0.2573647793698154,
+    "size": 3,
+    "subsets": 20
+   },
+   {
+    "max_subset": 0.2868345710978636,
+    "mean_of_subsets": 0.27649195729176324,
+    "min_subset": 0.26452828385081045,
+    "size": 4,
+    "subsets": 15
+   },
+   {
+    "max_subset": 0.2848550671020579,
+    "mean_of_subsets": 0.28081283161717824,
+    "min_subset": 0.2712899141577476,
+    "size": 5,
+    "subsets": 6
+   },
+   {
+    "max_subset": 0.28404445498598224,
+    "mean_of_subsets": 0.28404445498598224,
+    "min_subset": 0.28404445498598224,
+    "size": 6,
+    "subsets": 1
+   }
+  ],
+  "growth | S_TD": [
+   {
+    "max_subset": 0.26102875549445215,
+    "mean_of_subsets": 0.24820163634949724,
+    "min_subset": 0.23435748469119871,
+    "size": 1,
+    "subsets": 6
+   },
+   {
+    "max_subset": 0.27996152784831574,
+    "mean_of_subsets": 0.25954148136358646,
+    "min_subset": 0.2456869102108942,
+    "size": 2,
+    "subsets": 15
+   },
+   {
+    "max_subset": 0.280245336638798,
+    "mean_of_subsets": 0.2654969372028373,
+    "min_subset": 0.249806420745944,
+    "size": 3,
+    "subsets": 20
+   },
+   {
+    "max_subset": 0.2799196563729321,
+    "mean_of_subsets": 0.27003100414166376,
+    "min_subset": 0.25716785768114053,
+    "size": 4,
+    "subsets": 15
+   },
+   {
+    "max_subset": 0.2779409447078186,
+    "mean_of_subsets": 0.27390190462113484,
+    "min_subset": 0.26446036452776733,
+    "size": 5,
+    "subsets": 6
+   },
+   {
+    "max_subset": 0.27720364348635923,
+    "mean_of_subsets": 0.27720364348635923,
+    "min_subset": 0.27720364348635923,
+    "size": 6,
+    "subsets": 1
+   }
+  ],
+  "member_folds_ok": {
+   "A1": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "A1_L": [
+    0,
+    1
+   ],
+   "A1_bigspec": [
+    0,
+    1
+   ],
+   "A1_histeq": [
+    0,
+    1
+   ],
+   "A1_multiwin": [
+    0,
+    1
+   ],
+   "A1b": [
+    0,
+    1
+   ]
+  },
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "pairs | S": {
+   "mixed_pairs_mean_dice_range": [
+    0.2474439147873634,
+    0.27915079497707823
+   ],
+   "mixed_pairs_median": 0.26323613090109366,
+   "replicate_pair_mean_dice": 0.2617016570231726,
+   "replicate_pair_rank_of_15": 10
+  },
+  "pairs | S_TD": {
+   "mixed_pairs_mean_dice_range": [
+    0.2456869102108942,
+    0.27996152784831574
+   ],
+   "mixed_pairs_median": 0.26012927934361263,
+   "replicate_pair_mean_dice": 0.26165701580984535,
+   "replicate_pair_rank_of_15": 7
+  },
+  "primary_amount": "S_TD (repaired tree)",
+  "provenance": {
+   "A1 fold 3": {
+    "checkpoint_vs_fold_receipt": "no checkpoint hash field in the fold receipt",
+    "checkpoint_vs_fold_transfer_record": true,
+    "gate_failed_criteria_counts": {
+     "mean foreground": 1
+    },
+    "known_mismatch": false,
+    "validation_files": {
+     "mismatch": 0,
+     "unverified (no historical hash)": 55,
+     "verified": 6
+    }
+   },
+   "A1b fold 1": {
+    "checkpoint_vs_fold_receipt": "no checkpoint hash field in the fold receipt",
+    "checkpoint_vs_fold_transfer_record": true,
+    "gate_failed_criteria_counts": {
+     "mean foreground": 1
+    },
+    "known_mismatch": false,
+    "validation_files": {
+     "mismatch": 0,
+     "unverified (no historical hash)": 55,
+     "verified": 6
+    }
+   }
+  },
+  "provenance_exclusions": {
+   "folds_left_out_of_all_rows": [],
+   "folds_left_out_of_member_subsets": [],
+   "known_mismatches": []
+  },
+  "rehearsal_recipe_names": [
+   "A1 alone",
+   "A1_L alone",
+   "A1_bigspec alone",
+   "A1_histeq alone",
+   "A1_multiwin alone",
+   "A1b alone",
+   "E6",
+   "E6 at 0.75 S",
+   "E6 at 1.25 S",
+   "E6 at E",
+   "E6 at N",
+   "E6 except A1",
+   "E6 except A1_L",
+   "E6 except A1_bigspec",
+   "E6 except A1_histeq",
+   "E6 except A1_multiwin",
+   "E6 except A1b",
+   "growth: A1 + A1b + A1_multiwin",
+   "growth: A1 + A1b + A1_multiwin + A1_histeq",
+   "growth: A1 + A1b + A1_multiwin + A1_histeq + A1_L",
+   "mean(A1, A1b)",
+   "mean(tree, A1)",
+   "tree alone"
+  ],
+  "repaired_tree": {
+   "folds_available": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "mean_TD_A1_at_S": 0.2561046656901821,
+   "mean_TD_A1_at_S_TD_minus_mean_tree_A1_at_S": 0.0051537167399009765,
+   "median_S_TD_over_S": 0.9941781749255348,
+   "source": {
+    "0": {
+     "file_sha256": "6bbcd620e36cd83e348ce42c6f0d6c73cf965d9bf11b8ee23be2de930753f03a",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "1": {
+     "file_sha256": "9de14126b184893c72595a69257da144b4776786392e85a094e1820a7fe40da6",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "2": {
+     "file_sha256": "19f462ef28424356c518943d26e83d9fb83e1e88cf1e3da1fee59cd24eba8e8f",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "3": {
+     "file_sha256": "7135f66816de844f98cc0abb0ec26da92d96a223e443b2f6c2a63d3a8505aaad",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    },
+    "4": {
+     "file_sha256": "6916b8a6bd7e29d69ee66aaf1113129e38f25d25be16c2ba3f9991a8974b5db3",
+     "files_found": 1,
+     "train_identity": "683d5eaad88020f413564871629e2239f460d4306cb4606a0f4be61883fd602c"
+    }
+   },
+   "tree_TD_at_S": 0.22032090662849318
+  },
+  "sections": {
+   "B0 module and inventory": "completed",
+   "B1-B3 gates, baselines and subsets": "completed",
+   "B4 provenance": "completed",
+   "B5 training inputs": "completed"
+  },
+  "subset_folds": [
+   0,
+   1
+  ],
+  "training_inputs": {
+   "all_development_inputs_present": true,
+   "preprocessed": "none found by name: the training notebooks build the nnU-Net dataset from the source mirror at the start of each run (about 1 h per arm in the screens)"
+  }
+ },
+ "stamp": "20261101-081806",
+ "test_mode": false,
+ "warnings": []
+}

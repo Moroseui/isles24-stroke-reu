@@ -1,0 +1,142 @@
+{
+ "kind": "pilot",
+ "registration_params_hash": "af3cc0c5346fa8a5",
+ "pilot_reviewed": false,
+ "decision": "proceed | revise",
+ "qc_thresholds": {
+  "brain_dice_min": 0.85,
+  "midline_share_min": 0.9,
+  "ventricle_csf_min": 0.2
+ },
+ "missing_inputs": {},
+ "missing_inputs_reviewed": false,
+ "instructions": "Open montage_pilot_PRIVATE.pdf (three pages per patient: native ventricles, native coronal/sagittal, template space). For each patient set alignment_ok true/false (the atlas outlines follow the anatomy: ventricle edges, basal ganglia, insula, midline); if you cannot decide, set false (territory unavailable) and say why in note. Patients judged false here are excluded from the territory analysis unless you later re-assess them in the full review. Look at missing_inputs (patients without an occlusion or artery-label file) and set missing_inputs_reviewed true once you have checked them against the source data. Keep or change qc_thresholds (they then stay fixed). Set pilot_reviewed true, decision 'proceed', fill reviewer and date, and save as pilot_review.json in the same folder. Each registration_digest binds your judgment to the exact registration you looked at; do not edit it.",
+ "patients": [
+  {
+   "pseudonym": "P76",
+   "artery": "MCA-L",
+   "status": "applicable",
+   "brain_dice": 0.934,
+   "midline_share": 0.954,
+   "ventricle_csf": 0.415,
+   "brain_csf_baseline": 0.041,
+   "atlas_in_brain": 0.851,
+   "registration_digest": "bff846d0717400ef1f4b",
+   "set": "pilot draw",
+   "proposed_flags": [],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P22",
+   "artery": "MCA-L",
+   "status": "applicable",
+   "brain_dice": 0.915,
+   "midline_share": 0.982,
+   "ventricle_csf": 0.896,
+   "brain_csf_baseline": 0.135,
+   "atlas_in_brain": 0.974,
+   "registration_digest": "3b4869daadd4de8fba3e",
+   "set": "pilot draw",
+   "proposed_flags": [],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P89",
+   "artery": "ICA-L",
+   "status": "applicable",
+   "brain_dice": 0.945,
+   "midline_share": 0.969,
+   "ventricle_csf": 0.29,
+   "brain_csf_baseline": 0.026,
+   "atlas_in_brain": 0.877,
+   "registration_digest": "9837fc7df8460c68a4c8",
+   "set": "pilot draw",
+   "proposed_flags": [],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P14",
+   "artery": "ICA-L",
+   "status": "applicable",
+   "brain_dice": 0.893,
+   "midline_share": 0.969,
+   "ventricle_csf": 0.948,
+   "brain_csf_baseline": 0.179,
+   "atlas_in_brain": 0.933,
+   "registration_digest": "8292280f1509adde5f72",
+   "set": "pilot draw",
+   "proposed_flags": [],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P79",
+   "artery": "PCA-L",
+   "status": "posterior circulation (not applied)",
+   "brain_dice": 0.936,
+   "midline_share": 0.955,
+   "ventricle_csf": 0.703,
+   "brain_csf_baseline": 0.063,
+   "atlas_in_brain": 0.846,
+   "registration_digest": "a83048d8fc480ef19d5d",
+   "set": "pilot draw",
+   "proposed_flags": [],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P17",
+   "artery": "ACA-L",
+   "status": "uncertain: ambiguous junction",
+   "brain_dice": 0.913,
+   "midline_share": 0.884,
+   "ventricle_csf": 0.934,
+   "brain_csf_baseline": 0.237,
+   "atlas_in_brain": 0.922,
+   "registration_digest": "bf8ada1e994747d4748a",
+   "set": "pilot draw",
+   "proposed_flags": [
+    "midline"
+   ],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P68",
+   "artery": "MCA-L",
+   "status": "applicable",
+   "brain_dice": 0.949,
+   "midline_share": 0.942,
+   "ventricle_csf": 0.291,
+   "brain_csf_baseline": 0.016,
+   "atlas_in_brain": 0.874,
+   "registration_digest": "6eea9217ec458b5fe5eb",
+   "set": "recheck (earlier pilot)",
+   "proposed_flags": [],
+   "alignment_ok": null,
+   "note": ""
+  },
+  {
+   "pseudonym": "P15",
+   "artery": "MCA-R",
+   "status": "applicable",
+   "brain_dice": 0.907,
+   "midline_share": 0.872,
+   "ventricle_csf": 0.812,
+   "brain_csf_baseline": 0.182,
+   "atlas_in_brain": 0.856,
+   "registration_digest": "7873f0c58401a4a732ff",
+   "set": "recheck (earlier pilot)",
+   "proposed_flags": [
+    "midline"
+   ],
+   "alignment_ok": null,
+   "note": ""
+  }
+ ],
+ "reviewer": "",
+ "date": ""
+}

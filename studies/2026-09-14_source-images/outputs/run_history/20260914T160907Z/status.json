@@ -1,0 +1,41 @@
+{
+  "session": "20260914T150936Z",
+  "planned": [
+    "preflight",
+    "P_roster",
+    "D_data",
+    "Q_qc",
+    "H_tree",
+    "H1_tree_1mm",
+    "R0_maps",
+    "R1_maps_cta",
+    "C_compare",
+    "F_final"
+  ],
+  "completed": [
+    "preflight",
+    "P_roster",
+    "D_data"
+  ],
+  "failed": {
+    "Q_qc": "AssertionError(\"GEOMETRY GATE: 1 volume(s) do not match their NCCT reference or are not 3-D/finite, e.g. [('sub-stroke0016', 'cow', {'shape_ok': False, 'affine_ok': True, 'finite_ok': True, 'ndim': 3})]\")"
+  },
+  "skipped": {
+    "H_tree": "upstream not completed: ['Q_qc']",
+    "H1_tree_1mm": "upstream not completed: ['Q_qc']",
+    "R0_maps": "upstream not completed: ['Q_qc']",
+    "R1_maps_cta": "upstream not completed: ['Q_qc']",
+    "C_compare": "upstream not completed: ['Q_qc']",
+    "F_final": "upstream not completed: ['C_compare']"
+  },
+  "not_run": {},
+  "fingerprints": {
+    "preflight": "c0978e588f74",
+    "P_roster": "09b28f64d3d7",
+    "D_data": "4d22d4853fe0"
+  },
+  "gates": {},
+  "notes": [],
+  "elapsed_min": 40.9,
+  "utc": "2026-09-14T15:50:31.552381"
+}

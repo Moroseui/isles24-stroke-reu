@@ -1,0 +1,584 @@
+{
+ "access": {
+  "inputs": "Drive API, file records only (files.get and revisions.list), with read-only metadata access requested; no input file is opened",
+  "note": "Google Drive is mounted only to write this note"
+ },
+ "api_methods_called": [
+  "files.get",
+  "revisions.list"
+ ],
+ "approved_preflight": {
+  "file": "preflight-20261204-214731-2efed3.json",
+  "note": {
+   "access": {
+    "inputs": "Drive API, file records only (files.get and revisions.list), with read-only metadata access requested; no input file is opened",
+    "note": "Google Drive is mounted only to write this note"
+   },
+   "api_methods_called": [
+    "files.get",
+    "revisions.list"
+   ],
+   "code_sha256": "74d73f48c0f55ddd20cb4f2210fbf476c83bea16f655f0f670662585fa6cc455",
+   "details": [],
+   "files_opened": [],
+   "inputs": {
+    "follow-up receipt": {
+     "anchors": "passed",
+     "drive_md5": "cf057e0c344f4ab5f785d6aa3be601e6",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-11-02T00:15:14.151Z"
+     }
+    },
+    "outcome per-patient": {
+     "anchors": "passed",
+     "drive_md5": "17bd2151133ae2742df73a607a03a655",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-10-16T18:44:52.650Z"
+     }
+    },
+    "outcome summary": {
+     "anchors": "passed",
+     "drive_md5": "331754fca3813c14c4490708a5091647",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-10-16T18:44:52.682Z"
+     }
+    },
+    "predictability factors": {
+     "anchors": "passed",
+     "drive_md5": "9433fb0c834130a78d0632ced7a729b8",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-11-01T20:23:40.427Z"
+     }
+    },
+    "predictability receipt": {
+     "anchors": "passed",
+     "drive_md5": "9420721f0377a1ca63ef5b2d7ca70cac",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-11-01T20:24:45.472Z"
+     }
+    },
+    "predictability rows": {
+     "anchors": "passed",
+     "drive_md5": "465ab5b0d731c7031d03708600aa40b5",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-11-01T20:23:40.397Z"
+     }
+    },
+    "roster": {
+     "anchors": "passed",
+     "drive_md5": "7f6c388fed3f3ccc119da9eb7049d67d",
+     "revision_time_seen": {
+      "matches": "the file's modification time (ChatGPT's reader)",
+      "value": "2026-09-22T06:18:08.262Z"
+     }
+    }
+   },
+   "mode": "metadata preflight",
+   "note_id": "20261204-214731-2efed3",
+   "notebook": "hard-outcome-overlap-cpu-r5",
+   "prespec_sha256": "deade1f05ff73c92dcb2d9c89a0efbfac651cd71ef703f2f59a19e0bb025a59b",
+   "result": "all anchors passed",
+   "stamp": "20261204-214731",
+   "status": "metadata only, awaiting review: the full check needs this note's SHA-256 in APPROVED_PREFLIGHT_SHA256 and Partho's separate yes",
+   "test_mode": false
+  },
+  "sha256": "e6a90c871f477d3851d0a4b93e01d1275ac361220f5948c37e3e6341d3a0b3a6"
+ },
+ "attempt": "20261204-221611-a11d5f",
+ "checks": {
+  "Drive record: Drive gives an MD5 checksum": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Drive record: each input's fresh record matches the approved preflight note (Drive's checksum)": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Drive record: every requested field is present, for the file and for each stored version": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Drive record: exactly one stored version, the pinned revision, which is also Drive's head revision": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Drive record: the file's pinned modification time": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Drive record: the pinned file, with its name, in its run folder, and Drive says it is not in the bin": {
+   "failed": 0,
+   "passed": 7
+  },
+  "Drive record: the pinned size": {
+   "failed": 0,
+   "passed": 7
+  },
+  "analysed set: the counts add up": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors and rows agree for every patient: fold, pseudonym, and reference volume = truth count x voxel volume": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: core-rule and Tmax > 6 s volumes finite and >= 0 where present": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: fold a whole number 0 to 4 (checked before it is compared with the rows table)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: lesion pieces whole numbers where present": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: numbers as written": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: one row per roster patient, keys well formed": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: reference volume finite and >= 0": {
+   "failed": 0,
+   "passed": 1
+  },
+  "factors: share outside the mask finite and in [0, 1] where present": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up receipt: the approved run and code, real data, 0 failed checks, shared-hard section completed, built on this predictability run": {
+   "failed": 0,
+   "passed": 1
+  },
+  "inputs: every Drive record was checked before any file was opened": {
+   "failed": 0,
+   "passed": 7
+  },
+  "inputs: the bytes match the SHA-256 of the copy made before this review": {
+   "failed": 0,
+   "passed": 3
+  },
+  "inputs: the bytes read here are Drive's stored version (MD5 against Drive's own checksum)": {
+   "failed": 0,
+   "passed": 7
+  },
+  "inputs: the bytes read here have the pinned size": {
+   "failed": 0,
+   "passed": 7
+  },
+  "inputs: the file is at its expected place": {
+   "failed": 0,
+   "passed": 7
+  },
+  "outcome summary: the expected run, cohort counts as recorded, set A3 is O3": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: good outcome = mRS 0 to 2": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: numbers as written": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: one row per patient, each a well-formed roster ID, the recorded count": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: reproduces O3's recorded AUC, Brier score and 0 to 6 error (summary and prespec)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: reproduces the recorded mRS counts and O3's table of true against predicted mRS": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: the good-outcome column, as written, uses one spelling of 0 and 1": {
+   "failed": 0,
+   "passed": 1
+  },
+  "outcome table: three-month and predicted mRS whole numbers 0 to 6; probabilities finite in [0, 1]": {
+   "failed": 0,
+   "passed": 1
+  },
+  "predictability receipt: per-fold mean Dice at S_TD reproduced (recorded to 4 decimals)": {
+   "failed": 0,
+   "passed": 10
+  },
+  "predictability receipt: the approved run and code, real data, 0 failed checks": {
+   "failed": 0,
+   "passed": 1
+  },
+  "provisional: every count is a whole number": {
+   "failed": 0,
+   "passed": 2
+  },
+  "provisional: every shown statistic has at least 5 patients in each group it describes, and hidden blocks carry no values": {
+   "failed": 0,
+   "passed": 2
+  },
+  "provisional: no patient identifier or pseudonym": {
+   "failed": 0,
+   "passed": 2
+  },
+  "provisional: only allowlisted keys": {
+   "failed": 0,
+   "passed": 2
+  },
+  "roster: the Sprint 8 manifest reproduces its recorded fingerprint": {
+   "failed": 0,
+   "passed": 1
+  },
+  "roster: the recorded number of development patients, each a well-formed, unique ID": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: Dice finite, in [0, 1] and equal to the Dice its counts give": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: counts are whole numbers with 0 <= true positives <= both counts, and in-mask truth <= truth": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: each patient has one truth count, voxel volume, fold and pseudonym across all rows": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: each patient's pseudonym is the one the predictability run gave them (roster order)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: each row and amount covers exactly its expected patients (99, or the folds 0-1 patients)": {
+   "failed": 0,
+   "passed": 39
+  },
+  "rows: every patient key is a well-formed roster ID": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: known rows, panels and amounts": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: numbers as written (counts, volume, Dice, fold)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: one per (row, amount, patient)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "rows: voxel volume finite and positive; fold 0 to 4": {
+   "failed": 0,
+   "passed": 1
+  },
+  "shared-hard label: the group's factor medians equal the follow-up run's record (corroborates the group; medians cannot prove who is in it)": {
+   "failed": 0,
+   "passed": 10
+  },
+  "shared-hard label: the recomputed count, cohort and size groups equal the follow-up run's record and the prespec": {
+   "failed": 0,
+   "passed": 1
+  },
+  "tables: both reads agree on columns, rows and patient keys": {
+   "failed": 0,
+   "passed": 3
+  },
+  "tables: every needed column is present": {
+   "failed": 0,
+   "passed": 2
+  },
+  "tables: no repeated column names": {
+   "failed": 0,
+   "passed": 3
+  },
+  "tables: the exact column list": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "74d73f48c0f55ddd20cb4f2210fbf476c83bea16f655f0f670662585fa6cc455",
+ "cohort": {
+  "analysed": 85,
+  "analysed_others": 71,
+  "analysed_shared_hard": 14,
+  "development": 99,
+  "with_3m_mrs": 85,
+  "with_3m_mrs_but_no_reference_infarct": 0,
+  "with_reference_infarct": 98,
+  "with_reference_infarct_but_no_3m_mrs": 13
+ },
+ "details_private": [],
+ "earlier_attempts_listed": [],
+ "input_order": [
+  [
+   "metadata",
+   "predictability rows"
+  ],
+  [
+   "metadata",
+   "predictability factors"
+  ],
+  [
+   "metadata",
+   "predictability receipt"
+  ],
+  [
+   "metadata",
+   "follow-up receipt"
+  ],
+  [
+   "metadata",
+   "outcome per-patient"
+  ],
+  [
+   "metadata",
+   "outcome summary"
+  ],
+  [
+   "metadata",
+   "roster"
+  ],
+  [
+   "read",
+   "roster"
+  ],
+  [
+   "read",
+   "predictability rows"
+  ],
+  [
+   "read",
+   "predictability factors"
+  ],
+  [
+   "read",
+   "predictability receipt"
+  ],
+  [
+   "read",
+   "follow-up receipt"
+  ],
+  [
+   "read",
+   "outcome per-patient"
+  ],
+  [
+   "read",
+   "outcome summary"
+  ]
+ ],
+ "inputs_bound_private": {
+  "follow-up receipt": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-11-02T00:15:14.151Z",
+   "md5": "cf057e0c344f4ab5f785d6aa3be601e6",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-02T00:15:14.151Z"
+   },
+   "sha256": "b8e585a452e6512633e3f9d7affbdb74a78576dca7726b8438a614b062576692",
+   "size": 10467
+  },
+  "outcome per-patient": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-10-16T18:44:52.650Z",
+   "md5": "17bd2151133ae2742df73a607a03a655",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-10-16T18:44:52.650Z"
+   },
+   "sha256": "08e9b55aaf7661816ebd0046fef82d116169045689524e4b5a47ef662234b163",
+   "size": 52567
+  },
+  "outcome summary": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-10-16T18:44:52.682Z",
+   "md5": "331754fca3813c14c4490708a5091647",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-10-16T18:44:52.682Z"
+   },
+   "sha256": "0a557630567af3ede1fb715cddf6582cebd9af1be8e3581030819c7dd99443a6",
+   "size": 172873
+  },
+  "predictability factors": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-11-01T20:23:40.427Z",
+   "md5": "9433fb0c834130a78d0632ced7a729b8",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-01T20:23:40.427Z"
+   },
+   "sha256": "a4c9fc7783cf722280dd19c32c99a7efbf22352c2dd4c55c885476e6d3cf30c7",
+   "size": 11097
+  },
+  "predictability receipt": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-11-01T20:24:45.472Z",
+   "md5": "9420721f0377a1ca63ef5b2d7ca70cac",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-01T20:24:45.472Z"
+   },
+   "sha256": "907441d0f3986e64fedafe266fa328f3895cd39dd4cc58b9307633d5445c9a34",
+   "size": 12838
+  },
+  "predictability rows": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-11-01T20:23:40.397Z",
+   "md5": "465ab5b0d731c7031d03708600aa40b5",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-11-01T20:23:40.397Z"
+   },
+   "sha256": "321a049e57841e7d0c703368ef6811a87cf3874d15ba25c4f1b2ab37e25f6b68",
+   "size": 223377
+  },
+  "roster": {
+   "drive_head_revision": "DRIVE-REVISION-REDACTED",
+   "drive_modified": "2026-09-22T06:18:08.262Z",
+   "md5": "7f6c388fed3f3ccc119da9eb7049d67d",
+   "revision_time_seen": {
+    "matches": "the file's modification time (ChatGPT's reader)",
+    "value": "2026-09-22T06:18:08.262Z"
+   },
+   "sha256": "0175f819427f6ba3706fb92c2362ca91e6797df2af3fede24ff302541665b3ad",
+   "size": 14808
+  }
+ },
+ "notebook": "hard-outcome-overlap-cpu-r5",
+ "post_hoc_exploratory": true,
+ "prespec_earlier_sha256": {
+  "v1": "014b468d29a863dbf0285ecc37a057cc5471ff288c8c9db172516a410676d490",
+  "v2": "e25e07651349db128f9fe4ef5f8404dbf6900375c431f598aaf324b4566e0cb0",
+  "v3": "7359168d9b3efe7e13d3dc6bc536eb06bf96c6339f9c07f11a42fe6353bbdb5f",
+  "v4": "2a75c956b450031ea07656ef24637025587701d34cc744b963b58ffb03d7be49"
+ },
+ "prespec_sha256": "deade1f05ff73c92dcb2d9c89a0efbfac651cd71ef703f2f59a19e0bb025a59b",
+ "primary": {
+  "ci95": [
+   -0.13817204668050587,
+   0.08051180545793811
+  ],
+  "difference": -0.042183727740484844,
+  "mean_hard": 0.15624385634858604,
+  "mean_others": 0.19842758408907088,
+  "n_hard": 14,
+  "n_others": 71
+ },
+ "revision_time_as_in_approved_note": {
+  "follow-up receipt": true,
+  "outcome per-patient": true,
+  "outcome summary": true,
+  "predictability factors": true,
+  "predictability receipt": true,
+  "predictability rows": true,
+  "roster": true
+ },
+ "runs": {
+  "followup": "20261101-233757",
+  "outcome": "20261016-175818",
+  "predictability": "20261101-193936",
+  "roster": "run-875c56c278"
+ },
+ "secondary": {
+  "abs_error_0_6": {
+   "ci95": [
+    -0.5774647887323943,
+    0.43382796780683786
+   ],
+   "difference": -0.0663983903420522,
+   "mean_hard": 1.2857142857142858,
+   "mean_others": 1.352112676056338,
+   "n_hard": 14,
+   "n_others": 71
+  },
+  "auc": {
+   "others": 0.7276422764227642,
+   "shared_hard": 0.9090909090909091
+  },
+  "cells_under_5_ml": [
+   9,
+   15,
+   5,
+   56
+  ],
+  "classes": {
+   "others": {
+    "good": 41,
+    "n": 71,
+    "poor": 30
+   },
+   "shared_hard": {
+    "good": 11,
+    "n": 14,
+    "poor": 3
+   }
+  },
+  "optimism": {
+   "others": {
+    "good_share": 0.5774647887323944,
+    "p_minus_observed": 0.029725691924658904,
+    "pred_minus_true_0_6": -0.14084507042253522
+   },
+   "shared_hard": {
+    "good_share": 0.7857142857142857,
+    "p_minus_observed": -0.12754623923448727,
+    "pred_minus_true_0_6": 0.5714285714285714
+   }
+  },
+  "shuffle": 0.46355364463553644,
+  "under_5_ml": {
+   "ci95": [
+    -0.10947179906620494,
+    0.1974647010768011
+   ],
+   "difference": 0.023238730328163787,
+   "mean_hard": 0.16405021556334892,
+   "mean_others": 0.14081148523518514,
+   "n_hard": 9,
+   "n_others": 15
+  },
+  "within_good": {
+   "ci95": [
+    -0.08349917441701708,
+    0.15063191579173743
+   ],
+   "difference": 0.010992273004733946,
+   "mean_hard": 0.12762193327581176,
+   "mean_others": 0.11662966027107781,
+   "n_hard": 11,
+   "n_others": 41
+  },
+  "within_poor": {
+   "ci95": [
+    -0.17169431880938055,
+    0.06122593633109538
+   ],
+   "difference": -0.049027172358236226,
+   "mean_hard": 0.2611909076154251,
+   "mean_others": 0.31021807997366135,
+   "n_hard": 3,
+   "n_others": 30
+  }
+ },
+ "stopped": null,
+ "test_mode": false,
+ "written_digests": {
+  "private/joined_per_patient_PRIVATE.csv": "3525389dbacfce7c2f6ddf3e95574c0de13eb4ef9edd5e8f63dcd5f3cdd46f79",
+  "private/provisional_PRIVATE.json": "de10bc746c885c9da9f1bad1024612aab517166fbd9f100250cf755d4bd7214e"
+ }
+}

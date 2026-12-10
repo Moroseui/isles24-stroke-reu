@@ -1,0 +1,60 @@
+{
+ "notebook_version": "outcome-centre-check-r5c",
+ "question": "does the later-time-point gain over A3 survive when centre cannot act through missing-value flags?",
+ "analyses": {
+  "a": "full cohort, r3 models (reproduction check against the saved r4b/r3 summary)",
+  "b": "full cohort, no missing-value flags",
+  "c": "full cohort + centre-2 indicator in every set",
+  "d": "centre 1 only",
+  "centre_only": "full cohort, centre-2 indicator alone"
+ },
+ "sets": {
+  "A1": [
+   "nihss"
+  ],
+  "A3": [
+   "nihss",
+   "age",
+   "mrs_pre",
+   "glucose"
+  ],
+  "P1": [
+   "nihss",
+   "age",
+   "mrs_pre",
+   "glucose",
+   "nihss_24h"
+  ],
+  "D1": [
+   "nihss",
+   "age",
+   "mrs_pre",
+   "glucose",
+   "mrs_discharge"
+  ],
+  "D2": [
+   "age",
+   "mrs_discharge",
+   "nihss_discharge"
+  ]
+ },
+ "comparisons": [
+  [
+   "P1",
+   "A3"
+  ],
+  [
+   "D1",
+   "A3"
+  ],
+  [
+   "D2",
+   "A3"
+  ]
+ ],
+ "outer": "10 x repeated stratified 5-fold; same seeds and grids as r3",
+ "bootstrap": 2000,
+ "reading_rule": "labels summarise point estimates and are applied only where (a)'s 95% interval excludes 0; against (a): < half (or reversed) in (c) -> 'Gain smaller after adding centre'; else < half in (d) -> 'Gain smaller within centre 1'; else 'Gain retained in these sensitivity analyses'. Not causal: removing flags leaves imputed values and other centre differences; a centre term changes the fitted model; centre 1 alone changes patients and sample size. (b) for information.",
+ "source_audit": "before fitting: per centre and field, counts of missing file, missing header, blank value, rejected value, parsed value; unrecognised headers listed by centre",
+ "status": "exploratory"
+}

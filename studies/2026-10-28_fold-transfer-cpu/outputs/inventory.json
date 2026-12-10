@@ -1,0 +1,3132 @@
+{
+ "arms": {
+  "A0_ct_maps": {
+   "arm": "A0_ct_maps",
+   "dataset_sha256": "cb611e33f826c4a7dfa6648ced9ba767ac29cf76e4e496eaaa5a17561033c54b",
+   "folder": "sprint12-nnunet-r8-PRIVATE/A0_ct_maps",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813891237,
+     "plans_digest": "e66f0adf3403",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       21233592,
+       20181
+      ],
+      "sub-stroke0015": [
+       24674369,
+       20614
+      ],
+      "sub-stroke0021": [
+       15751471,
+       20154
+      ],
+      "sub-stroke0038": [
+       15580210,
+       18632
+      ],
+      "sub-stroke0074": [
+       18921343,
+       18712
+      ],
+      "sub-stroke0075": [
+       27254238,
+       27765
+      ],
+      "sub-stroke0080": [
+       33473697,
+       46789
+      ],
+      "sub-stroke0098": [
+       27033589,
+       27966
+      ],
+      "sub-stroke0111": [
+       27496321,
+       27511
+      ],
+      "sub-stroke0113": [
+       27171664,
+       32342
+      ],
+      "sub-stroke0133": [
+       18958947,
+       16201
+      ],
+      "sub-stroke0134": [
+       17583006,
+       14430
+      ],
+      "sub-stroke0140": [
+       22733153,
+       18832
+      ],
+      "sub-stroke0153": [
+       15848262,
+       16612
+      ],
+      "sub-stroke0154": [
+       23163622,
+       21812
+      ],
+      "sub-stroke0157": [
+       11934492,
+       12313
+      ],
+      "sub-stroke0163": [
+       18214716,
+       12278
+      ],
+      "sub-stroke0166": [
+       16384174,
+       12330
+      ],
+      "sub-stroke0175": [
+       17408792,
+       12610
+      ],
+      "sub-stroke0180": [
+       15978189,
+       11361
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813891429,
+     "plans_digest": "e66f0adf3403",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       27416522,
+       33458
+      ],
+      "sub-stroke0028": [
+       17145762,
+       27031
+      ],
+      "sub-stroke0030": [
+       23230692,
+       22149
+      ],
+      "sub-stroke0036": [
+       25241204,
+       19807
+      ],
+      "sub-stroke0048": [
+       23996183,
+       24628
+      ],
+      "sub-stroke0077": [
+       25806630,
+       18504
+      ],
+      "sub-stroke0095": [
+       27474687,
+       24930
+      ],
+      "sub-stroke0102": [
+       21040619,
+       18126
+      ],
+      "sub-stroke0104": [
+       32318312,
+       24956
+      ],
+      "sub-stroke0105": [
+       22339864,
+       19426
+      ],
+      "sub-stroke0117": [
+       25920311,
+       17807
+      ],
+      "sub-stroke0139": [
+       17168134,
+       16214
+      ],
+      "sub-stroke0148": [
+       15498789,
+       17383
+      ],
+      "sub-stroke0151": [
+       19958781,
+       14137
+      ],
+      "sub-stroke0155": [
+       17117430,
+       14816
+      ],
+      "sub-stroke0161": [
+       17332637,
+       15683
+      ],
+      "sub-stroke0179": [
+       18325401,
+       13804
+      ],
+      "sub-stroke0184": [
+       22318030,
+       19467
+      ],
+      "sub-stroke0185": [
+       26543184,
+       19834
+      ],
+      "sub-stroke0186": [
+       29637615,
+       23736
+      ]
+     }
+    },
+    "2": {
+     "checkpoint_size": 813890981,
+     "plans_digest": "e66f0adf3403",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0008",
+      "sub-stroke0026",
+      "sub-stroke0033",
+      "sub-stroke0037",
+      "sub-stroke0055",
+      "sub-stroke0057",
+      "sub-stroke0068",
+      "sub-stroke0070",
+      "sub-stroke0078",
+      "sub-stroke0081",
+      "sub-stroke0084",
+      "sub-stroke0096",
+      "sub-stroke0112",
+      "sub-stroke0137",
+      "sub-stroke0138",
+      "sub-stroke0164",
+      "sub-stroke0174",
+      "sub-stroke0182",
+      "sub-stroke0183",
+      "sub-stroke0188"
+     ],
+     "validation_sizes": {
+      "sub-stroke0008": [
+       26693589,
+       22453
+      ],
+      "sub-stroke0026": [
+       22665668,
+       24751
+      ],
+      "sub-stroke0033": [
+       26254427,
+       24809
+      ],
+      "sub-stroke0037": [
+       12722030,
+       14993
+      ],
+      "sub-stroke0055": [
+       27910078,
+       20925
+      ],
+      "sub-stroke0057": [
+       15167444,
+       19637
+      ],
+      "sub-stroke0068": [
+       24110782,
+       20543
+      ],
+      "sub-stroke0070": [
+       21483404,
+       33227
+      ],
+      "sub-stroke0078": [
+       34270754,
+       46517
+      ],
+      "sub-stroke0081": [
+       23979499,
+       21084
+      ],
+      "sub-stroke0084": [
+       19237455,
+       19004
+      ],
+      "sub-stroke0096": [
+       32363323,
+       36455
+      ],
+      "sub-stroke0112": [
+       26638130,
+       21632
+      ],
+      "sub-stroke0137": [
+       35099817,
+       45085
+      ],
+      "sub-stroke0138": [
+       21683491,
+       21176
+      ],
+      "sub-stroke0164": [
+       18509577,
+       20057
+      ],
+      "sub-stroke0174": [
+       17554437,
+       17006
+      ],
+      "sub-stroke0182": [
+       17128491,
+       14939
+      ],
+      "sub-stroke0183": [
+       24382057,
+       22690
+      ],
+      "sub-stroke0188": [
+       20929855,
+       21650
+      ]
+     }
+    },
+    "3": {
+     "checkpoint_size": 813891237,
+     "plans_digest": "e66f0adf3403",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0002",
+      "sub-stroke0012",
+      "sub-stroke0014",
+      "sub-stroke0019",
+      "sub-stroke0022",
+      "sub-stroke0045",
+      "sub-stroke0047",
+      "sub-stroke0071",
+      "sub-stroke0079",
+      "sub-stroke0083",
+      "sub-stroke0086",
+      "sub-stroke0094",
+      "sub-stroke0100",
+      "sub-stroke0106",
+      "sub-stroke0114",
+      "sub-stroke0119",
+      "sub-stroke0141",
+      "sub-stroke0147",
+      "sub-stroke0156",
+      "sub-stroke0169"
+     ],
+     "validation_sizes": {
+      "sub-stroke0002": [
+       18054746,
+       24549
+      ],
+      "sub-stroke0012": [
+       30268742,
+       26965
+      ],
+      "sub-stroke0014": [
+       34108380,
+       41891
+      ],
+      "sub-stroke0019": [
+       29910276,
+       24191
+      ],
+      "sub-stroke0022": [
+       21592620,
+       29825
+      ],
+      "sub-stroke0045": [
+       27883839,
+       26332
+      ],
+      "sub-stroke0047": [
+       25448370,
+       22842
+      ],
+      "sub-stroke0071": [
+       20310178,
+       20706
+      ],
+      "sub-stroke0079": [
+       26196447,
+       22113
+      ],
+      "sub-stroke0083": [
+       25067320,
+       21257
+      ],
+      "sub-stroke0086": [
+       23747860,
+       20557
+      ],
+      "sub-stroke0094": [
+       24168675,
+       32609
+      ],
+      "sub-stroke0100": [
+       24923918,
+       19139
+      ],
+      "sub-stroke0106": [
+       25490091,
+       18002
+      ],
+      "sub-stroke0114": [
+       27062520,
+       19839
+      ],
+      "sub-stroke0119": [
+       21505858,
+       19095
+      ],
+      "sub-stroke0141": [
+       16577250,
+       11883
+      ],
+      "sub-stroke0147": [
+       14988237,
+       14710
+      ],
+      "sub-stroke0156": [
+       15283592,
+       15646
+      ],
+      "sub-stroke0169": [
+       14696112,
+       14077
+      ]
+     }
+    },
+    "4": {
+     "checkpoint_size": 813891173,
+     "plans_digest": "e66f0adf3403",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0005",
+      "sub-stroke0013",
+      "sub-stroke0025",
+      "sub-stroke0082",
+      "sub-stroke0088",
+      "sub-stroke0089",
+      "sub-stroke0090",
+      "sub-stroke0092",
+      "sub-stroke0093",
+      "sub-stroke0107",
+      "sub-stroke0109",
+      "sub-stroke0136",
+      "sub-stroke0142",
+      "sub-stroke0145",
+      "sub-stroke0167",
+      "sub-stroke0170",
+      "sub-stroke0181",
+      "sub-stroke0187",
+      "sub-stroke0189"
+     ],
+     "validation_sizes": {
+      "sub-stroke0005": [
+       22808432,
+       20916
+      ],
+      "sub-stroke0013": [
+       24166906,
+       23369
+      ],
+      "sub-stroke0025": [
+       29320984,
+       28014
+      ],
+      "sub-stroke0082": [
+       31397469,
+       34073
+      ],
+      "sub-stroke0088": [
+       26908419,
+       18169
+      ],
+      "sub-stroke0089": [
+       24066969,
+       20513
+      ],
+      "sub-stroke0090": [
+       27395895,
+       20636
+      ],
+      "sub-stroke0092": [
+       22517602,
+       20782
+      ],
+      "sub-stroke0093": [
+       17232707,
+       21133
+      ],
+      "sub-stroke0107": [
+       23873701,
+       23710
+      ],
+      "sub-stroke0109": [
+       27381864,
+       20596
+      ],
+      "sub-stroke0136": [
+       20941818,
+       15173
+      ],
+      "sub-stroke0142": [
+       19539683,
+       13328
+      ],
+      "sub-stroke0145": [
+       18652278,
+       13089
+      ],
+      "sub-stroke0167": [
+       23167667,
+       17374
+      ],
+      "sub-stroke0170": [
+       24506378,
+       22239
+      ],
+      "sub-stroke0181": [
+       22307556,
+       15325
+      ],
+      "sub-stroke0187": [
+       22506706,
+       30219
+      ],
+      "sub-stroke0189": [
+       28386352,
+       26122
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "c9372ea3ab",
+   "plans_sha256": "230ba1db1bc9f681edf03f33dd1f4c7cc8c6ce5417047fa1fd56e67e228078dd",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "s12",
+    "A0_ct_maps"
+   ],
+   "status": "ok"
+  },
+  "A1": {
+   "arm": "A1",
+   "dataset_sha256": "ca07775ac58484ef4dc1e3b31a3278d974f3836c79d5b8a71e216f0e8296b49b",
+   "folder": "sprint12-nnunet-r8-PRIVATE/A1_ct_maps_cta",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813893541,
+     "plans_digest": "46838066a978",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       21710200,
+       23033
+      ],
+      "sub-stroke0015": [
+       24116725,
+       18958
+      ],
+      "sub-stroke0021": [
+       15906667,
+       20381
+      ],
+      "sub-stroke0038": [
+       15385617,
+       18513
+      ],
+      "sub-stroke0074": [
+       18673704,
+       18600
+      ],
+      "sub-stroke0075": [
+       27365349,
+       29761
+      ],
+      "sub-stroke0080": [
+       32573124,
+       45739
+      ],
+      "sub-stroke0098": [
+       27108962,
+       26432
+      ],
+      "sub-stroke0111": [
+       28026685,
+       28037
+      ],
+      "sub-stroke0113": [
+       29883828,
+       37073
+      ],
+      "sub-stroke0133": [
+       18429424,
+       16574
+      ],
+      "sub-stroke0134": [
+       17259052,
+       13832
+      ],
+      "sub-stroke0140": [
+       22250609,
+       18101
+      ],
+      "sub-stroke0153": [
+       13967193,
+       12795
+      ],
+      "sub-stroke0154": [
+       22835921,
+       22024
+      ],
+      "sub-stroke0157": [
+       11706279,
+       12010
+      ],
+      "sub-stroke0163": [
+       17991947,
+       12298
+      ],
+      "sub-stroke0166": [
+       16746241,
+       12754
+      ],
+      "sub-stroke0175": [
+       18182825,
+       12676
+      ],
+      "sub-stroke0180": [
+       15416720,
+       11115
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813893797,
+     "plans_digest": "46838066a978",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       28154027,
+       33861
+      ],
+      "sub-stroke0028": [
+       17830896,
+       26282
+      ],
+      "sub-stroke0030": [
+       24342288,
+       22949
+      ],
+      "sub-stroke0036": [
+       27249924,
+       20027
+      ],
+      "sub-stroke0048": [
+       26162041,
+       25038
+      ],
+      "sub-stroke0077": [
+       28404462,
+       19284
+      ],
+      "sub-stroke0095": [
+       28938712,
+       25174
+      ],
+      "sub-stroke0102": [
+       21827672,
+       18249
+      ],
+      "sub-stroke0104": [
+       33423580,
+       26515
+      ],
+      "sub-stroke0105": [
+       23548056,
+       19476
+      ],
+      "sub-stroke0117": [
+       27414769,
+       17891
+      ],
+      "sub-stroke0139": [
+       18818838,
+       16954
+      ],
+      "sub-stroke0148": [
+       16007341,
+       17468
+      ],
+      "sub-stroke0151": [
+       21600208,
+       14991
+      ],
+      "sub-stroke0155": [
+       17959263,
+       14833
+      ],
+      "sub-stroke0161": [
+       18285123,
+       16076
+      ],
+      "sub-stroke0179": [
+       19981381,
+       14040
+      ],
+      "sub-stroke0184": [
+       23046090,
+       19645
+      ],
+      "sub-stroke0185": [
+       27331953,
+       20095
+      ],
+      "sub-stroke0186": [
+       30686438,
+       22920
+      ]
+     }
+    },
+    "2": {
+     "checkpoint_size": 813893221,
+     "plans_digest": "46838066a978",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0008",
+      "sub-stroke0026",
+      "sub-stroke0033",
+      "sub-stroke0037",
+      "sub-stroke0055",
+      "sub-stroke0057",
+      "sub-stroke0068",
+      "sub-stroke0070",
+      "sub-stroke0078",
+      "sub-stroke0081",
+      "sub-stroke0084",
+      "sub-stroke0096",
+      "sub-stroke0112",
+      "sub-stroke0137",
+      "sub-stroke0138",
+      "sub-stroke0164",
+      "sub-stroke0174",
+      "sub-stroke0182",
+      "sub-stroke0183",
+      "sub-stroke0188"
+     ],
+     "validation_sizes": {
+      "sub-stroke0008": [
+       27094422,
+       22803
+      ],
+      "sub-stroke0026": [
+       21784221,
+       24405
+      ],
+      "sub-stroke0033": [
+       26409261,
+       24224
+      ],
+      "sub-stroke0037": [
+       12626276,
+       14727
+      ],
+      "sub-stroke0055": [
+       29627333,
+       21457
+      ],
+      "sub-stroke0057": [
+       16005642,
+       19457
+      ],
+      "sub-stroke0068": [
+       26188833,
+       20515
+      ],
+      "sub-stroke0070": [
+       21273444,
+       31386
+      ],
+      "sub-stroke0078": [
+       34992205,
+       44306
+      ],
+      "sub-stroke0081": [
+       25341029,
+       21226
+      ],
+      "sub-stroke0084": [
+       20770085,
+       18861
+      ],
+      "sub-stroke0096": [
+       32623802,
+       34910
+      ],
+      "sub-stroke0112": [
+       27777519,
+       21797
+      ],
+      "sub-stroke0137": [
+       34796324,
+       43665
+      ],
+      "sub-stroke0138": [
+       21445190,
+       21225
+      ],
+      "sub-stroke0164": [
+       19010937,
+       20063
+      ],
+      "sub-stroke0174": [
+       17591353,
+       16589
+      ],
+      "sub-stroke0182": [
+       17508917,
+       14745
+      ],
+      "sub-stroke0183": [
+       25444475,
+       22053
+      ],
+      "sub-stroke0188": [
+       22221397,
+       22255
+      ]
+     }
+    },
+    "3": {
+     "checkpoint_size": 813893605,
+     "plans_digest": "46838066a978",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0002",
+      "sub-stroke0012",
+      "sub-stroke0014",
+      "sub-stroke0019",
+      "sub-stroke0022",
+      "sub-stroke0045",
+      "sub-stroke0047",
+      "sub-stroke0071",
+      "sub-stroke0079",
+      "sub-stroke0083",
+      "sub-stroke0086",
+      "sub-stroke0094",
+      "sub-stroke0100",
+      "sub-stroke0106",
+      "sub-stroke0114",
+      "sub-stroke0119",
+      "sub-stroke0141",
+      "sub-stroke0147",
+      "sub-stroke0156",
+      "sub-stroke0169"
+     ],
+     "validation_sizes": {
+      "sub-stroke0002": [
+       18421594,
+       24871
+      ],
+      "sub-stroke0012": [
+       29648198,
+       25660
+      ],
+      "sub-stroke0014": [
+       34113159,
+       41579
+      ],
+      "sub-stroke0019": [
+       30344774,
+       23645
+      ],
+      "sub-stroke0022": [
+       21589701,
+       28355
+      ],
+      "sub-stroke0045": [
+       27212161,
+       25018
+      ],
+      "sub-stroke0047": [
+       25647646,
+       23059
+      ],
+      "sub-stroke0071": [
+       21258554,
+       21158
+      ],
+      "sub-stroke0079": [
+       26679337,
+       21678
+      ],
+      "sub-stroke0083": [
+       25273567,
+       21228
+      ],
+      "sub-stroke0086": [
+       24830305,
+       20136
+      ],
+      "sub-stroke0094": [
+       24489296,
+       32720
+      ],
+      "sub-stroke0100": [
+       25551025,
+       18953
+      ],
+      "sub-stroke0106": [
+       26760262,
+       17898
+      ],
+      "sub-stroke0114": [
+       25087311,
+       19133
+      ],
+      "sub-stroke0119": [
+       22054829,
+       19778
+      ],
+      "sub-stroke0141": [
+       17100224,
+       11570
+      ],
+      "sub-stroke0147": [
+       15575367,
+       14690
+      ],
+      "sub-stroke0156": [
+       15993786,
+       15443
+      ],
+      "sub-stroke0169": [
+       15163885,
+       14012
+      ]
+     }
+    },
+    "4": {
+     "checkpoint_size": 813893541,
+     "plans_digest": "46838066a978",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0005",
+      "sub-stroke0013",
+      "sub-stroke0025",
+      "sub-stroke0082",
+      "sub-stroke0088",
+      "sub-stroke0089",
+      "sub-stroke0090",
+      "sub-stroke0092",
+      "sub-stroke0093",
+      "sub-stroke0107",
+      "sub-stroke0109",
+      "sub-stroke0136",
+      "sub-stroke0142",
+      "sub-stroke0145",
+      "sub-stroke0167",
+      "sub-stroke0170",
+      "sub-stroke0181",
+      "sub-stroke0187",
+      "sub-stroke0189"
+     ],
+     "validation_sizes": {
+      "sub-stroke0005": [
+       22544375,
+       20976
+      ],
+      "sub-stroke0013": [
+       23120076,
+       23080
+      ],
+      "sub-stroke0025": [
+       29032487,
+       30493
+      ],
+      "sub-stroke0082": [
+       31856257,
+       33934
+      ],
+      "sub-stroke0088": [
+       25935994,
+       18504
+      ],
+      "sub-stroke0089": [
+       22430788,
+       19336
+      ],
+      "sub-stroke0090": [
+       26633031,
+       20688
+      ],
+      "sub-stroke0092": [
+       22197211,
+       20887
+      ],
+      "sub-stroke0093": [
+       17557189,
+       20956
+      ],
+      "sub-stroke0107": [
+       23471016,
+       23600
+      ],
+      "sub-stroke0109": [
+       26672332,
+       22200
+      ],
+      "sub-stroke0136": [
+       18961050,
+       15175
+      ],
+      "sub-stroke0142": [
+       18603363,
+       13226
+      ],
+      "sub-stroke0145": [
+       17249774,
+       13446
+      ],
+      "sub-stroke0167": [
+       22535749,
+       17776
+      ],
+      "sub-stroke0170": [
+       23850873,
+       22091
+      ],
+      "sub-stroke0181": [
+       21943055,
+       18368
+      ],
+      "sub-stroke0187": [
+       22109338,
+       32590
+      ],
+      "sub-stroke0189": [
+       27885306,
+       26229
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "92a75bb3d6",
+   "plans_sha256": "532aa8160bf0db6c83ceeb0c1456d3bf6f2f7b528cdb0a9586866ac724de92d0",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_repeat"
+   ],
+   "status": "ok"
+  },
+  "A1_L": {
+   "arm": "A1_L",
+   "dataset_sha256": "74ca22b38b31cc8b51e03284b7d32084f06cf37d1fa39a5ea9691bc5d2829642",
+   "folder": "sprint13b-screen-PRIVATE/A1_L",
+   "folds": {
+    "0": {
+     "checkpoint_size": 1127007989,
+     "plans_digest": "e89925e3d7a4",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       19704148,
+       27444
+      ],
+      "sub-stroke0015": [
+       20745534,
+       18807
+      ],
+      "sub-stroke0021": [
+       13926974,
+       20399
+      ],
+      "sub-stroke0038": [
+       13739618,
+       19514
+      ],
+      "sub-stroke0074": [
+       16167712,
+       18544
+      ],
+      "sub-stroke0075": [
+       22024401,
+       24909
+      ],
+      "sub-stroke0080": [
+       30824117,
+       44959
+      ],
+      "sub-stroke0098": [
+       22171994,
+       25688
+      ],
+      "sub-stroke0111": [
+       22996734,
+       22321
+      ],
+      "sub-stroke0113": [
+       23204635,
+       27790
+      ],
+      "sub-stroke0133": [
+       16176544,
+       15978
+      ],
+      "sub-stroke0134": [
+       14798486,
+       14235
+      ],
+      "sub-stroke0140": [
+       19831108,
+       20173
+      ],
+      "sub-stroke0153": [
+       13312781,
+       18214
+      ],
+      "sub-stroke0154": [
+       18954870,
+       21595
+      ],
+      "sub-stroke0157": [
+       9979104,
+       11569
+      ],
+      "sub-stroke0163": [
+       15345465,
+       12588
+      ],
+      "sub-stroke0166": [
+       14106320,
+       12410
+      ],
+      "sub-stroke0175": [
+       15367042,
+       12580
+      ],
+      "sub-stroke0180": [
+       13945910,
+       11707
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 1127007925,
+     "plans_digest": "e89925e3d7a4",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       23954188,
+       35392
+      ],
+      "sub-stroke0028": [
+       14514557,
+       26584
+      ],
+      "sub-stroke0030": [
+       19736054,
+       22222
+      ],
+      "sub-stroke0036": [
+       22301102,
+       20388
+      ],
+      "sub-stroke0048": [
+       20971795,
+       23981
+      ],
+      "sub-stroke0077": [
+       22154160,
+       18297
+      ],
+      "sub-stroke0095": [
+       24751707,
+       26415
+      ],
+      "sub-stroke0102": [
+       18624182,
+       17830
+      ],
+      "sub-stroke0104": [
+       29482077,
+       27781
+      ],
+      "sub-stroke0105": [
+       19249633,
+       19267
+      ],
+      "sub-stroke0117": [
+       21331547,
+       17720
+      ],
+      "sub-stroke0139": [
+       15052168,
+       15840
+      ],
+      "sub-stroke0148": [
+       13599130,
+       18413
+      ],
+      "sub-stroke0151": [
+       17095727,
+       14484
+      ],
+      "sub-stroke0155": [
+       14034652,
+       12899
+      ],
+      "sub-stroke0161": [
+       15708667,
+       16730
+      ],
+      "sub-stroke0179": [
+       17100719,
+       14243
+      ],
+      "sub-stroke0184": [
+       19134928,
+       19644
+      ],
+      "sub-stroke0185": [
+       22263733,
+       19780
+      ],
+      "sub-stroke0186": [
+       24206263,
+       22315
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "f7697bbdb4",
+   "plans_sha256": "b8ec5a28be561fc1687edd1f83bd80c02fd0d95ae0663e33d3cb080eb4695dd3",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_L"
+   ],
+   "status": "ok"
+  },
+  "A1_bigspec": {
+   "arm": "A1_bigspec",
+   "dataset_sha256": "65bc1acec2d731d01977f077a36a3b44132c0c4c75ea68e76fb1626be3335de7",
+   "folder": "sprint13b-screen-PRIVATE/A1_bigspec",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813893733,
+     "plans_digest": "6f2b8c021a85",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       21876354,
+       26125
+      ],
+      "sub-stroke0015": [
+       24908144,
+       18804
+      ],
+      "sub-stroke0021": [
+       16168924,
+       20308
+      ],
+      "sub-stroke0038": [
+       15529071,
+       18995
+      ],
+      "sub-stroke0074": [
+       18815773,
+       18565
+      ],
+      "sub-stroke0075": [
+       26106824,
+       25674
+      ],
+      "sub-stroke0080": [
+       32330583,
+       45984
+      ],
+      "sub-stroke0098": [
+       26428489,
+       25513
+      ],
+      "sub-stroke0111": [
+       27491216,
+       23604
+      ],
+      "sub-stroke0113": [
+       27676298,
+       29289
+      ],
+      "sub-stroke0133": [
+       18095847,
+       16171
+      ],
+      "sub-stroke0134": [
+       17805891,
+       14209
+      ],
+      "sub-stroke0140": [
+       21940749,
+       18856
+      ],
+      "sub-stroke0153": [
+       15327862,
+       18535
+      ],
+      "sub-stroke0154": [
+       22497943,
+       21966
+      ],
+      "sub-stroke0157": [
+       11475561,
+       11979
+      ],
+      "sub-stroke0163": [
+       17808105,
+       12128
+      ],
+      "sub-stroke0166": [
+       16222409,
+       12368
+      ],
+      "sub-stroke0175": [
+       17795450,
+       12473
+      ],
+      "sub-stroke0180": [
+       15561490,
+       11225
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813893541,
+     "plans_digest": "6f2b8c021a85",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       27076902,
+       33390
+      ],
+      "sub-stroke0028": [
+       17797589,
+       25895
+      ],
+      "sub-stroke0030": [
+       23155062,
+       21656
+      ],
+      "sub-stroke0036": [
+       26566909,
+       19118
+      ],
+      "sub-stroke0048": [
+       24761035,
+       23194
+      ],
+      "sub-stroke0077": [
+       25840466,
+       18228
+      ],
+      "sub-stroke0095": [
+       26933942,
+       25918
+      ],
+      "sub-stroke0102": [
+       20884262,
+       17796
+      ],
+      "sub-stroke0104": [
+       32440201,
+       27402
+      ],
+      "sub-stroke0105": [
+       22657547,
+       19481
+      ],
+      "sub-stroke0117": [
+       26355404,
+       17720
+      ],
+      "sub-stroke0139": [
+       16679309,
+       15403
+      ],
+      "sub-stroke0148": [
+       15182711,
+       17257
+      ],
+      "sub-stroke0151": [
+       20954219,
+       14520
+      ],
+      "sub-stroke0155": [
+       17380486,
+       15536
+      ],
+      "sub-stroke0161": [
+       17728607,
+       15969
+      ],
+      "sub-stroke0179": [
+       19129443,
+       13816
+      ],
+      "sub-stroke0184": [
+       22332876,
+       19426
+      ],
+      "sub-stroke0185": [
+       26669683,
+       19854
+      ],
+      "sub-stroke0186": [
+       29094058,
+       21656
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "41905a1ad3",
+   "plans_sha256": "1baaffc181c3453f0323ad5f65d355cdcc5302da85e4480ad2cfdbc56d0f3c9c",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_bigspec"
+   ],
+   "status": "ok"
+  },
+  "A1_histeq": {
+   "arm": "A1_histeq",
+   "dataset_sha256": "862a7421f8eb150e1e900a9d69978e67926703ce48991e68bfe850da2f76b589",
+   "folder": "sprint13b-screen-PRIVATE/A1_histeq",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813893541,
+     "plans_digest": "723f9ad31407",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       21106156,
+       21203
+      ],
+      "sub-stroke0015": [
+       24605677,
+       18756
+      ],
+      "sub-stroke0021": [
+       16304249,
+       19926
+      ],
+      "sub-stroke0038": [
+       15761378,
+       18800
+      ],
+      "sub-stroke0074": [
+       19766959,
+       18756
+      ],
+      "sub-stroke0075": [
+       29364057,
+       38741
+      ],
+      "sub-stroke0080": [
+       33832686,
+       48706
+      ],
+      "sub-stroke0098": [
+       28745881,
+       25345
+      ],
+      "sub-stroke0111": [
+       29684949,
+       30477
+      ],
+      "sub-stroke0113": [
+       29378131,
+       30349
+      ],
+      "sub-stroke0133": [
+       18841599,
+       16011
+      ],
+      "sub-stroke0134": [
+       17666401,
+       13923
+      ],
+      "sub-stroke0140": [
+       23296712,
+       19400
+      ],
+      "sub-stroke0153": [
+       16572800,
+       19871
+      ],
+      "sub-stroke0154": [
+       23565976,
+       21696
+      ],
+      "sub-stroke0157": [
+       11884382,
+       11684
+      ],
+      "sub-stroke0163": [
+       18887523,
+       12778
+      ],
+      "sub-stroke0166": [
+       16763456,
+       12616
+      ],
+      "sub-stroke0175": [
+       17642745,
+       12516
+      ],
+      "sub-stroke0180": [
+       16436376,
+       11356
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813893797,
+     "plans_digest": "723f9ad31407",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       29084175,
+       36218
+      ],
+      "sub-stroke0028": [
+       18069415,
+       27061
+      ],
+      "sub-stroke0030": [
+       23909352,
+       21886
+      ],
+      "sub-stroke0036": [
+       26910716,
+       19572
+      ],
+      "sub-stroke0048": [
+       26043290,
+       22897
+      ],
+      "sub-stroke0077": [
+       28578101,
+       18514
+      ],
+      "sub-stroke0095": [
+       31002359,
+       27478
+      ],
+      "sub-stroke0102": [
+       22507593,
+       17648
+      ],
+      "sub-stroke0104": [
+       35512206,
+       26511
+      ],
+      "sub-stroke0105": [
+       23985740,
+       19579
+      ],
+      "sub-stroke0117": [
+       28168724,
+       17720
+      ],
+      "sub-stroke0139": [
+       18509838,
+       16710
+      ],
+      "sub-stroke0148": [
+       16241697,
+       17445
+      ],
+      "sub-stroke0151": [
+       20298345,
+       14645
+      ],
+      "sub-stroke0155": [
+       17999228,
+       14330
+      ],
+      "sub-stroke0161": [
+       18197259,
+       15579
+      ],
+      "sub-stroke0179": [
+       21049892,
+       14978
+      ],
+      "sub-stroke0184": [
+       23366776,
+       19706
+      ],
+      "sub-stroke0185": [
+       27153545,
+       19842
+      ],
+      "sub-stroke0186": [
+       30877430,
+       22669
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "c9ffae7148",
+   "plans_sha256": "c4bacfb7a5ad563f474352267763f70652fb422d4c9765ffa5d834b6e056ea30",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_histeq"
+   ],
+   "status": "ok"
+  },
+  "A1_multiwin": {
+   "arm": "A1_multiwin",
+   "dataset_sha256": "2465442ceff9197b7ce21ba434b7024db9480b5b36ec028f98bc4075ff8b1cbd",
+   "folder": "sprint13b-screen-PRIVATE/A1_multiwin",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813908709,
+     "plans_digest": "0851ea4e8463",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       22179002,
+       24776
+      ],
+      "sub-stroke0015": [
+       24742678,
+       20132
+      ],
+      "sub-stroke0021": [
+       15857834,
+       20386
+      ],
+      "sub-stroke0038": [
+       15651227,
+       18603
+      ],
+      "sub-stroke0074": [
+       18712682,
+       18899
+      ],
+      "sub-stroke0075": [
+       29717046,
+       36250
+      ],
+      "sub-stroke0080": [
+       33001774,
+       47485
+      ],
+      "sub-stroke0098": [
+       28224666,
+       26517
+      ],
+      "sub-stroke0111": [
+       29202319,
+       29081
+      ],
+      "sub-stroke0113": [
+       29738180,
+       33097
+      ],
+      "sub-stroke0133": [
+       18875779,
+       16442
+      ],
+      "sub-stroke0134": [
+       17437357,
+       14472
+      ],
+      "sub-stroke0140": [
+       24370384,
+       19164
+      ],
+      "sub-stroke0153": [
+       16418331,
+       17956
+      ],
+      "sub-stroke0154": [
+       22269960,
+       21803
+      ],
+      "sub-stroke0157": [
+       11359449,
+       11673
+      ],
+      "sub-stroke0163": [
+       17351335,
+       12253
+      ],
+      "sub-stroke0166": [
+       16493828,
+       12583
+      ],
+      "sub-stroke0175": [
+       18466582,
+       12919
+      ],
+      "sub-stroke0180": [
+       15914850,
+       11462
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813908837,
+     "plans_digest": "0851ea4e8463",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       27333724,
+       33820
+      ],
+      "sub-stroke0028": [
+       17362796,
+       26356
+      ],
+      "sub-stroke0030": [
+       22042220,
+       22116
+      ],
+      "sub-stroke0036": [
+       25265635,
+       19766
+      ],
+      "sub-stroke0048": [
+       23628495,
+       22560
+      ],
+      "sub-stroke0077": [
+       25473753,
+       18931
+      ],
+      "sub-stroke0095": [
+       28333257,
+       25923
+      ],
+      "sub-stroke0102": [
+       20642565,
+       17961
+      ],
+      "sub-stroke0104": [
+       29071964,
+       21539
+      ],
+      "sub-stroke0105": [
+       21550670,
+       19343
+      ],
+      "sub-stroke0117": [
+       25240096,
+       17720
+      ],
+      "sub-stroke0139": [
+       16325819,
+       15622
+      ],
+      "sub-stroke0148": [
+       15461064,
+       18138
+      ],
+      "sub-stroke0151": [
+       19468460,
+       14522
+      ],
+      "sub-stroke0155": [
+       18300598,
+       17924
+      ],
+      "sub-stroke0161": [
+       17020812,
+       17188
+      ],
+      "sub-stroke0179": [
+       18689806,
+       13918
+      ],
+      "sub-stroke0184": [
+       22765837,
+       19647
+      ],
+      "sub-stroke0185": [
+       25384725,
+       19827
+      ],
+      "sub-stroke0186": [
+       28890695,
+       22749
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "ebda106ac8",
+   "plans_sha256": "118197903d5ae82debd0c37a3d7ff1395ad2f0acc35c218e5c6904bea168bf25",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_multiwin"
+   ],
+   "status": "ok"
+  },
+  "A1_occdist": {
+   "arm": "A1_occdist",
+   "dataset_sha256": "70d86aac0c045a5cabd05dd2a26fc8d654b0fb11af256ee731de805869fec0b5",
+   "folder": "sprint13b-screen-PRIVATE/A1_occdist",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813896037,
+     "plans_digest": "769f0a008e45",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       21618011,
+       23385
+      ],
+      "sub-stroke0015": [
+       24702154,
+       20352
+      ],
+      "sub-stroke0021": [
+       15924710,
+       20275
+      ],
+      "sub-stroke0038": [
+       15176077,
+       18592
+      ],
+      "sub-stroke0074": [
+       18478719,
+       18826
+      ],
+      "sub-stroke0075": [
+       28391045,
+       35669
+      ],
+      "sub-stroke0080": [
+       32510123,
+       46296
+      ],
+      "sub-stroke0098": [
+       25879854,
+       24778
+      ],
+      "sub-stroke0111": [
+       28440369,
+       27437
+      ],
+      "sub-stroke0113": [
+       28141140,
+       35254
+      ],
+      "sub-stroke0133": [
+       19032244,
+       16683
+      ],
+      "sub-stroke0134": [
+       17634892,
+       14427
+      ],
+      "sub-stroke0140": [
+       22636328,
+       18951
+      ],
+      "sub-stroke0153": [
+       15273461,
+       17488
+      ],
+      "sub-stroke0154": [
+       22927865,
+       21876
+      ],
+      "sub-stroke0157": [
+       11437783,
+       11805
+      ],
+      "sub-stroke0163": [
+       18133912,
+       12362
+      ],
+      "sub-stroke0166": [
+       16060271,
+       12409
+      ],
+      "sub-stroke0175": [
+       17384299,
+       12604
+      ],
+      "sub-stroke0180": [
+       15738576,
+       11609
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813896293,
+     "plans_digest": "769f0a008e45",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       27377548,
+       35171
+      ],
+      "sub-stroke0028": [
+       16909310,
+       26749
+      ],
+      "sub-stroke0030": [
+       22722090,
+       22195
+      ],
+      "sub-stroke0036": [
+       25795348,
+       20376
+      ],
+      "sub-stroke0048": [
+       24545037,
+       23723
+      ],
+      "sub-stroke0077": [
+       26192604,
+       18991
+      ],
+      "sub-stroke0095": [
+       27813307,
+       27256
+      ],
+      "sub-stroke0102": [
+       22070042,
+       18283
+      ],
+      "sub-stroke0104": [
+       31633349,
+       24336
+      ],
+      "sub-stroke0105": [
+       22903390,
+       19359
+      ],
+      "sub-stroke0117": [
+       26586955,
+       17925
+      ],
+      "sub-stroke0139": [
+       17230448,
+       16325
+      ],
+      "sub-stroke0148": [
+       16093475,
+       17720
+      ],
+      "sub-stroke0151": [
+       19831619,
+       15007
+      ],
+      "sub-stroke0155": [
+       17564245,
+       15721
+      ],
+      "sub-stroke0161": [
+       16468852,
+       15221
+      ],
+      "sub-stroke0179": [
+       19608664,
+       14215
+      ],
+      "sub-stroke0184": [
+       21841272,
+       19378
+      ],
+      "sub-stroke0185": [
+       26652119,
+       20311
+      ],
+      "sub-stroke0186": [
+       29247954,
+       22773
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "f7faec86a0",
+   "plans_sha256": "470152396a8891326072b32c07326cea4680b19064a683c229c37e302eb4579a",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_occdist"
+   ],
+   "status": "ok"
+  },
+  "A1_pnorm_v2": {
+   "arm": "A1_pnorm_v2",
+   "dataset_sha256": "ca07775ac58484ef4dc1e3b31a3278d974f3836c79d5b8a71e216f0e8296b49b",
+   "folder": "sprint12-nnunet-r8-PRIVATE/A1_pnorm_v2",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813893605,
+     "plans_digest": "a8554ba2e1ff",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       21515709,
+       22397
+      ],
+      "sub-stroke0015": [
+       24149164,
+       19226
+      ],
+      "sub-stroke0021": [
+       15855039,
+       20440
+      ],
+      "sub-stroke0038": [
+       14945120,
+       18735
+      ],
+      "sub-stroke0074": [
+       18567398,
+       18664
+      ],
+      "sub-stroke0075": [
+       27694745,
+       31817
+      ],
+      "sub-stroke0080": [
+       33028383,
+       48129
+      ],
+      "sub-stroke0098": [
+       28869790,
+       30108
+      ],
+      "sub-stroke0111": [
+       29762898,
+       30723
+      ],
+      "sub-stroke0113": [
+       28751153,
+       31561
+      ],
+      "sub-stroke0133": [
+       18170157,
+       16597
+      ],
+      "sub-stroke0134": [
+       16627832,
+       13789
+      ],
+      "sub-stroke0140": [
+       22487238,
+       19852
+      ],
+      "sub-stroke0153": [
+       16362818,
+       19847
+      ],
+      "sub-stroke0154": [
+       22527312,
+       22108
+      ],
+      "sub-stroke0157": [
+       11213755,
+       11890
+      ],
+      "sub-stroke0163": [
+       17612991,
+       12666
+      ],
+      "sub-stroke0166": [
+       15596253,
+       12714
+      ],
+      "sub-stroke0175": [
+       16636067,
+       12579
+      ],
+      "sub-stroke0180": [
+       15284973,
+       11467
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813893797,
+     "plans_digest": "a8554ba2e1ff",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       28094760,
+       34390
+      ],
+      "sub-stroke0028": [
+       17202628,
+       26654
+      ],
+      "sub-stroke0030": [
+       24239613,
+       22350
+      ],
+      "sub-stroke0036": [
+       27155960,
+       19633
+      ],
+      "sub-stroke0048": [
+       25232226,
+       24028
+      ],
+      "sub-stroke0077": [
+       25784270,
+       18448
+      ],
+      "sub-stroke0095": [
+       29102695,
+       26983
+      ],
+      "sub-stroke0102": [
+       20239110,
+       17895
+      ],
+      "sub-stroke0104": [
+       33529443,
+       25849
+      ],
+      "sub-stroke0105": [
+       22519616,
+       19529
+      ],
+      "sub-stroke0117": [
+       25426543,
+       17795
+      ],
+      "sub-stroke0139": [
+       18672170,
+       18259
+      ],
+      "sub-stroke0148": [
+       16376973,
+       17905
+      ],
+      "sub-stroke0151": [
+       20691739,
+       14981
+      ],
+      "sub-stroke0155": [
+       18036826,
+       14494
+      ],
+      "sub-stroke0161": [
+       18114736,
+       15919
+      ],
+      "sub-stroke0179": [
+       19225086,
+       14213
+      ],
+      "sub-stroke0184": [
+       21877679,
+       19518
+      ],
+      "sub-stroke0185": [
+       26133187,
+       20210
+      ],
+      "sub-stroke0186": [
+       29978518,
+       22218
+      ]
+     }
+    },
+    "2": {
+     "checkpoint_size": 813893349,
+     "plans_digest": "a8554ba2e1ff",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0008",
+      "sub-stroke0026",
+      "sub-stroke0033",
+      "sub-stroke0037",
+      "sub-stroke0055",
+      "sub-stroke0057",
+      "sub-stroke0068",
+      "sub-stroke0070",
+      "sub-stroke0078",
+      "sub-stroke0081",
+      "sub-stroke0084",
+      "sub-stroke0096",
+      "sub-stroke0112",
+      "sub-stroke0137",
+      "sub-stroke0138",
+      "sub-stroke0164",
+      "sub-stroke0174",
+      "sub-stroke0182",
+      "sub-stroke0183",
+      "sub-stroke0188"
+     ],
+     "validation_sizes": {
+      "sub-stroke0008": [
+       28316918,
+       22390
+      ],
+      "sub-stroke0026": [
+       23226831,
+       24556
+      ],
+      "sub-stroke0033": [
+       28079628,
+       24633
+      ],
+      "sub-stroke0037": [
+       13858493,
+       15410
+      ],
+      "sub-stroke0055": [
+       29101474,
+       20309
+      ],
+      "sub-stroke0057": [
+       15991873,
+       18695
+      ],
+      "sub-stroke0068": [
+       27981372,
+       22052
+      ],
+      "sub-stroke0070": [
+       21949676,
+       29711
+      ],
+      "sub-stroke0078": [
+       36155106,
+       46109
+      ],
+      "sub-stroke0081": [
+       25951044,
+       21627
+      ],
+      "sub-stroke0084": [
+       20753042,
+       18913
+      ],
+      "sub-stroke0096": [
+       33894949,
+       34852
+      ],
+      "sub-stroke0112": [
+       27701836,
+       20814
+      ],
+      "sub-stroke0137": [
+       36051353,
+       45759
+      ],
+      "sub-stroke0138": [
+       22467069,
+       20648
+      ],
+      "sub-stroke0164": [
+       19978103,
+       19826
+      ],
+      "sub-stroke0174": [
+       18327842,
+       16875
+      ],
+      "sub-stroke0182": [
+       18287453,
+       14752
+      ],
+      "sub-stroke0183": [
+       26369818,
+       22693
+      ],
+      "sub-stroke0188": [
+       22061834,
+       21194
+      ]
+     }
+    },
+    "3": {
+     "checkpoint_size": 813893669,
+     "plans_digest": "a8554ba2e1ff",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0002",
+      "sub-stroke0012",
+      "sub-stroke0014",
+      "sub-stroke0019",
+      "sub-stroke0022",
+      "sub-stroke0045",
+      "sub-stroke0047",
+      "sub-stroke0071",
+      "sub-stroke0079",
+      "sub-stroke0083",
+      "sub-stroke0086",
+      "sub-stroke0094",
+      "sub-stroke0100",
+      "sub-stroke0106",
+      "sub-stroke0114",
+      "sub-stroke0119",
+      "sub-stroke0141",
+      "sub-stroke0147",
+      "sub-stroke0156",
+      "sub-stroke0169"
+     ],
+     "validation_sizes": {
+      "sub-stroke0002": [
+       18440358,
+       25501
+      ],
+      "sub-stroke0012": [
+       30281757,
+       27583
+      ],
+      "sub-stroke0014": [
+       32426576,
+       40359
+      ],
+      "sub-stroke0019": [
+       30011411,
+       23839
+      ],
+      "sub-stroke0022": [
+       21589965,
+       29856
+      ],
+      "sub-stroke0045": [
+       27460315,
+       25683
+      ],
+      "sub-stroke0047": [
+       26256577,
+       23610
+      ],
+      "sub-stroke0071": [
+       19873809,
+       20254
+      ],
+      "sub-stroke0079": [
+       26327858,
+       22058
+      ],
+      "sub-stroke0083": [
+       24543175,
+       20324
+      ],
+      "sub-stroke0086": [
+       25241469,
+       21644
+      ],
+      "sub-stroke0094": [
+       25317358,
+       33494
+      ],
+      "sub-stroke0100": [
+       24697363,
+       18566
+      ],
+      "sub-stroke0106": [
+       26247066,
+       18025
+      ],
+      "sub-stroke0114": [
+       25579136,
+       19925
+      ],
+      "sub-stroke0119": [
+       22905888,
+       21975
+      ],
+      "sub-stroke0141": [
+       15872155,
+       11558
+      ],
+      "sub-stroke0147": [
+       15318682,
+       14783
+      ],
+      "sub-stroke0156": [
+       15222637,
+       15304
+      ],
+      "sub-stroke0169": [
+       15176175,
+       14405
+      ]
+     }
+    },
+    "4": {
+     "checkpoint_size": 813893477,
+     "plans_digest": "a8554ba2e1ff",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0005",
+      "sub-stroke0013",
+      "sub-stroke0025",
+      "sub-stroke0082",
+      "sub-stroke0088",
+      "sub-stroke0089",
+      "sub-stroke0090",
+      "sub-stroke0092",
+      "sub-stroke0093",
+      "sub-stroke0107",
+      "sub-stroke0109",
+      "sub-stroke0136",
+      "sub-stroke0142",
+      "sub-stroke0145",
+      "sub-stroke0167",
+      "sub-stroke0170",
+      "sub-stroke0181",
+      "sub-stroke0187",
+      "sub-stroke0189"
+     ],
+     "validation_sizes": {
+      "sub-stroke0005": [
+       22886966,
+       21839
+      ],
+      "sub-stroke0013": [
+       23379859,
+       22257
+      ],
+      "sub-stroke0025": [
+       30030877,
+       30062
+      ],
+      "sub-stroke0082": [
+       30311973,
+       30418
+      ],
+      "sub-stroke0088": [
+       26081532,
+       19579
+      ],
+      "sub-stroke0089": [
+       22672805,
+       19324
+      ],
+      "sub-stroke0090": [
+       27324441,
+       19996
+      ],
+      "sub-stroke0092": [
+       21498916,
+       20674
+      ],
+      "sub-stroke0093": [
+       16867478,
+       20838
+      ],
+      "sub-stroke0107": [
+       23937421,
+       24295
+      ],
+      "sub-stroke0109": [
+       27295129,
+       21496
+      ],
+      "sub-stroke0136": [
+       20776103,
+       14856
+      ],
+      "sub-stroke0142": [
+       20529132,
+       14074
+      ],
+      "sub-stroke0145": [
+       19366024,
+       13742
+      ],
+      "sub-stroke0167": [
+       23786582,
+       17735
+      ],
+      "sub-stroke0170": [
+       23799603,
+       21945
+      ],
+      "sub-stroke0181": [
+       22150409,
+       14500
+      ],
+      "sub-stroke0187": [
+       22979490,
+       30224
+      ],
+      "sub-stroke0189": [
+       27194354,
+       25727
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "4c75376f8b",
+   "plans_sha256": "0e8325100bffe8c25ee2d7ae6365248ecba37633228eeb4cc561b0d2605b49ef",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "s12",
+    "A1_pnorm_v2"
+   ],
+   "status": "ok"
+  },
+  "A1_pnormct": {
+   "arm": "A1_pnormct",
+   "folder": "sprint13b-screen-PRIVATE/A1_pnormct",
+   "folds": {},
+   "reason": "no model_bundle folder",
+   "recipe": [
+    "f1",
+    "A1_pnormct"
+   ],
+   "status": "not on Drive"
+  },
+  "A1_zscore": {
+   "arm": "A1_zscore",
+   "folder": "sprint13b-screen-PRIVATE/A1_zscore",
+   "folds": {},
+   "reason": "no model_bundle folder",
+   "recipe": [
+    "f1",
+    "A1_zscore"
+   ],
+   "status": "not on Drive"
+  },
+  "A1b": {
+   "arm": "A1b",
+   "dataset_sha256": "74ca22b38b31cc8b51e03284b7d32084f06cf37d1fa39a5ea9691bc5d2829642",
+   "folder": "sprint13b-screen-PRIVATE/A1_repeat",
+   "folds": {
+    "0": {
+     "checkpoint_size": 813893541,
+     "plans_digest": "1595f2163a48",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0009",
+      "sub-stroke0015",
+      "sub-stroke0021",
+      "sub-stroke0038",
+      "sub-stroke0074",
+      "sub-stroke0075",
+      "sub-stroke0080",
+      "sub-stroke0098",
+      "sub-stroke0111",
+      "sub-stroke0113",
+      "sub-stroke0133",
+      "sub-stroke0134",
+      "sub-stroke0140",
+      "sub-stroke0153",
+      "sub-stroke0154",
+      "sub-stroke0157",
+      "sub-stroke0163",
+      "sub-stroke0166",
+      "sub-stroke0175",
+      "sub-stroke0180"
+     ],
+     "validation_sizes": {
+      "sub-stroke0009": [
+       22947280,
+       23003
+      ],
+      "sub-stroke0015": [
+       24302372,
+       19427
+      ],
+      "sub-stroke0021": [
+       16117800,
+       20093
+      ],
+      "sub-stroke0038": [
+       15657678,
+       18618
+      ],
+      "sub-stroke0074": [
+       19216549,
+       18803
+      ],
+      "sub-stroke0075": [
+       29041891,
+       33605
+      ],
+      "sub-stroke0080": [
+       33521029,
+       46249
+      ],
+      "sub-stroke0098": [
+       28012526,
+       25663
+      ],
+      "sub-stroke0111": [
+       28843913,
+       26130
+      ],
+      "sub-stroke0113": [
+       29981461,
+       34859
+      ],
+      "sub-stroke0133": [
+       18830137,
+       16601
+      ],
+      "sub-stroke0134": [
+       17312819,
+       13756
+      ],
+      "sub-stroke0140": [
+       23737488,
+       19570
+      ],
+      "sub-stroke0153": [
+       15293090,
+       14107
+      ],
+      "sub-stroke0154": [
+       22864483,
+       21870
+      ],
+      "sub-stroke0157": [
+       11781583,
+       11880
+      ],
+      "sub-stroke0163": [
+       18114759,
+       12204
+      ],
+      "sub-stroke0166": [
+       16740115,
+       12500
+      ],
+      "sub-stroke0175": [
+       17941823,
+       12671
+      ],
+      "sub-stroke0180": [
+       16007044,
+       11310
+      ]
+     }
+    },
+    "1": {
+     "checkpoint_size": 813893669,
+     "plans_digest": "1595f2163a48",
+     "reason": "",
+     "status": "ok",
+     "validation_cases": [
+      "sub-stroke0006",
+      "sub-stroke0028",
+      "sub-stroke0030",
+      "sub-stroke0036",
+      "sub-stroke0048",
+      "sub-stroke0077",
+      "sub-stroke0095",
+      "sub-stroke0102",
+      "sub-stroke0104",
+      "sub-stroke0105",
+      "sub-stroke0117",
+      "sub-stroke0139",
+      "sub-stroke0148",
+      "sub-stroke0151",
+      "sub-stroke0155",
+      "sub-stroke0161",
+      "sub-stroke0179",
+      "sub-stroke0184",
+      "sub-stroke0185",
+      "sub-stroke0186"
+     ],
+     "validation_sizes": {
+      "sub-stroke0006": [
+       27475040,
+       34800
+      ],
+      "sub-stroke0028": [
+       17018379,
+       26791
+      ],
+      "sub-stroke0030": [
+       21992076,
+       21740
+      ],
+      "sub-stroke0036": [
+       25882401,
+       20437
+      ],
+      "sub-stroke0048": [
+       24101116,
+       24625
+      ],
+      "sub-stroke0077": [
+       26262428,
+       18590
+      ],
+      "sub-stroke0095": [
+       27999951,
+       25781
+      ],
+      "sub-stroke0102": [
+       20891071,
+       17817
+      ],
+      "sub-stroke0104": [
+       32672290,
+       26477
+      ],
+      "sub-stroke0105": [
+       22328893,
+       19562
+      ],
+      "sub-stroke0117": [
+       26359145,
+       17730
+      ],
+      "sub-stroke0139": [
+       16587567,
+       15099
+      ],
+      "sub-stroke0148": [
+       15107702,
+       17491
+      ],
+      "sub-stroke0151": [
+       20363231,
+       15972
+      ],
+      "sub-stroke0155": [
+       16906049,
+       14767
+      ],
+      "sub-stroke0161": [
+       16981020,
+       15779
+      ],
+      "sub-stroke0179": [
+       18847244,
+       14015
+      ],
+      "sub-stroke0184": [
+       22030003,
+       19542
+      ],
+      "sub-stroke0185": [
+       25634325,
+       20037
+      ],
+      "sub-stroke0186": [
+       29846098,
+       23016
+      ]
+     }
+    }
+   },
+   "manifest_fingerprint": "07714c1bc3",
+   "plans_sha256": "92dd4e6cab7dafc67297212af2911f3b5756fe054005d82d1d3a7a45ff19520e",
+   "reader": "SimpleITKIO",
+   "reason": "",
+   "recipe": [
+    "f1",
+    "A1_repeat"
+   ],
+   "status": "ok"
+  }
+ },
+ "other_folders": [
+  {
+   "folder": "sprint12-nnunet-r8-PRIVATE/C_mri_ceiling",
+   "reason": "needs follow-up MRI inputs (DWI, ADC); the test patients' follow-up MRI is not on Drive (if it ever ran: 'follow-up MRI reference')",
+   "status": "excluded"
+  }
+ ]
+}

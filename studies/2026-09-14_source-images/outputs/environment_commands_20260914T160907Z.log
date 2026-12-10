@@ -1,0 +1,67 @@
+
+COMMAND: /usr/bin/python3 -m pip -q install 'nibabel>=5.2,<6' 'xgboost>=2.0' psutil
+STDOUT:
+
+STDERR:
+
+EXIT: 0
+
+COMMAND: /usr/bin/python3 -m pip -q install --no-deps 'panoptica==1.1.19'
+STDOUT:
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.7/64.7 kB 5.1 MB/s eta 0:00:00
+
+STDERR:
+
+EXIT: 0
+
+COMMAND: /usr/bin/python3 -m pip -q install 'nnunetv2==2.8.1'
+STDOUT:
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.1/63.1 kB 7.0 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 291.1/291.1 kB 20.3 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 102.8/102.8 kB 11.7 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 76.8/76.8 kB 8.9 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53.6/53.6 kB 5.8 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.8/52.8 MB 51.5 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 28.1/28.1 MB 95.0 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 105.5 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 116.9 MB/s eta 0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 96.4/96.4 kB 11.4 MB/s eta 0:00:00
+
+STDERR:
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+panoptica 1.1.19 requires ruamel.yaml<0.19.0,>=0.18.6, which is not installed.
+panoptica 1.1.19 requires connected-components-3d<4.0.0,>=3.12.3, but you have connected-components-3d 4.1.0 which is incompatible.
+panoptica 1.1.19 requires numpy<2.0.0,>=1.20.0, but you have numpy 2.1.3 which is incompatible.
+panoptica 1.1.19 requires scikit-image<0.23.0,>=0.22.0, but you have scikit-image 0.25.2 which is incompatible.
+
+EXIT: 0
+
+COMMAND: nnUNetv2_train -h > /dev/null
+STDOUT:
+
+STDERR:
+
+EXIT: 0
+
+COMMAND: /usr/bin/python3 -m pip -q install surfa
+STDOUT:
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 105.5/105.5 kB 6.3 MB/s eta 0:00:00
+
+STDERR:
+
+EXIT: 0
+
+COMMAND: git init -q scout-repo-sprint6 && cd scout-repo-sprint6 && git remote add origin https://github.com/Moroseui/concept-research-scout && git fetch -q --depth 1 origin c17281a11dd2ed15e59cc38bbb526fb6c466b145 && git checkout -q FETCH_HEAD
+STDOUT:
+
+STDERR:
+
+EXIT: 0
+
+COMMAND: cd scout-repo-sprint6 && git rev-parse HEAD
+STDOUT:
+c17281a11dd2ed15e59cc38bbb526fb6c466b145
+
+STDERR:
+
+EXIT: 0

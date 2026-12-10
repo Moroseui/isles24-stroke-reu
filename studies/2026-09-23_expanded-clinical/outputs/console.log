@@ -1,0 +1,21 @@
+[+   0.0 min] 99 development patients; the reserved and final-evaluation patients are never read
+[+   0.6 min]   loaded 25/99 caches
+[+   1.1 min]   loaded 50/99 caches
+[+   1.6 min]   loaded 75/99 caches
+[+   2.1 min] XGBoost 3.4.1 preflight fit OK on cuda
+[+   2.1 min] caches in memory; device cuda; common grid (2.0, 2.0, 2.0) mm (8 mm3); cache content identity 43c34981463c
+[+   4.4 min] arms: ['T_ref', 'T_adm', 'T_exp'] | expanded candidates (selection happens inside each training partition): ['hypertension', 'diabetes', 'atrial_fibrillation', 'anticoagulation', 'wake_up', 'hyperlipidemia', 'lipid_lowering_drugs', 'pais', 'in_house', 'referral', 'glucose', 'crp', 'inr', 'leucocytes', 'mrs_premorbid', 'mrs_admission']
+[+   4.4 min] run fingerprint be2a3b7cb2 -> /content/drive/MyDrive/isles-pilot/sprint11-expanded-clinical-PRIVATE/run-be2a3b7cb2
+[+   4.4 min] partitions identical to Sprint 8 for all 10 shuffle/fold pairs
+[+   4.4 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   6.2 min] shuffle 101 fold 1/5 seed 1 in 1.8 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.181, T_adm=0.148, T_exp=0.113
+[+   8.0 min] shuffle 101 fold 2/5 seed 1 in 1.8 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.220, T_adm=0.180, T_exp=0.187
+[+   9.8 min] shuffle 101 fold 3/5 seed 1 in 1.8 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 14} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 3.0} | Dice T_ref=0.264, T_adm=0.279, T_exp=0.253
+[+  11.5 min] shuffle 101 fold 4/5 seed 1 in 1.8 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.163, T_adm=0.128, T_exp=0.109
+[+  13.3 min] shuffle 101 fold 5/5 seed 1 in 1.7 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.213, T_adm=0.174, T_exp=0.184
+[+  15.0 min] shuffle 202 fold 1/5 seed 1 in 1.7 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 3.0} | Dice T_ref=0.137, T_adm=0.123, T_exp=0.114
+[+  16.7 min] shuffle 202 fold 2/5 seed 1 in 1.8 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.171, T_adm=0.175, T_exp=0.174
+[+  18.5 min] shuffle 202 fold 3/5 seed 1 in 1.7 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 14} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.263, T_adm=0.240, T_exp=0.218
+[+  20.2 min] shuffle 202 fold 4/5 seed 1 in 1.7 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.256, T_adm=0.231, T_exp=0.242
+[+  21.9 min] shuffle 202 fold 5/5 seed 1 in 1.8 min | clinical columns {'T_ref': 0, 'T_adm': 3, 'T_exp': 13} | smoothing {'T_ref': 4.0, 'T_adm': 4.0, 'T_exp': 4.0} | Dice T_ref=0.189, T_adm=0.214, T_exp=0.195
+[+  21.9 min] all planned combinations run

@@ -1,0 +1,11 @@
+source,measure,n,spearman_with_mean_dice,ci95,spearman_with_size_adjusted_mean_dice,ci95_size_adjusted,spearman_with_log_volume
+negative-tmax r1b,tmax_negative_share,98,-0.054,"[-0.269, 0.169]",0.047,"[-0.178, 0.274]",-0.069
+negative-tmax r1b,infarct_share_negative_tmax,98,0.197,"[-0.011, 0.403]",0.039,"[-0.172, 0.241]",0.35
+negative-tmax r1b,infarct_negative_enrichment,98,0.204,"[-0.023, 0.417]",0.04,"[-0.168, 0.236]",0.358
+negative-tmax r1b,inmask_infarct_share_outside_both_and_native_negative,97,0.206,"[-0.0, 0.399]",-0.048,"[-0.25, 0.154]",0.369
+negative-tmax r1b,inmask_infarct_share_outside_both_and_not_negative,97,-0.528,"[-0.655, -0.372]",-0.369,"[-0.515, -0.178]",-0.377
+negative-tmax r1b,negative_blank_slices,98,-0.066,"[-0.276, 0.154]",-0.025,"[-0.254, 0.2]",-0.08
+map-quality r1b,tmax6_csf_enrichment,98,-0.423,"[-0.58, -0.24]",-0.242,"[-0.408, -0.06]",-0.413
+map-quality r1b,core_rule_share_in_tmax6,98,0.399,"[0.219, 0.556]",0.37,"[0.167, 0.533]",0.284
+map-quality r1b,core_rule_share_outside_brainmask,98,-0.235,"[-0.434, -0.029]",-0.177,"[-0.384, 0.042]",-0.097
+map-quality r1b,cache_vs_native_tmax6_dice_shared_region,98,0.429,"[0.26, 0.571]",0.281,"[0.075, 0.45]",0.354

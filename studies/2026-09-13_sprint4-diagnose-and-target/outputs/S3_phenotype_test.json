@@ -1,0 +1,54 @@
+{
+  "field": "ses-02_outcome::TICI postinterventional",
+  "grade_counts": {
+    "dev": {
+      "0": 0,
+      "1": 0,
+      "2a": 0,
+      "2b": 1,
+      "2c": 9,
+      "3": 35
+    },
+    "test": {
+      "0": 0,
+      "1": 0,
+      "2a": 0,
+      "2b": 1,
+      "2c": 3,
+      "3": 19
+    }
+  },
+  "n_with_grade": 68,
+  "success_vs_failure": {
+    "n_dev": [
+      45,
+      0
+    ],
+    "n_test": [
+      23,
+      0
+    ],
+    "estimable": false
+  },
+  "grade3_vs_2c": {
+    "n_dev": [
+      35,
+      9
+    ],
+    "n_test": [
+      19,
+      3
+    ],
+    "estimable": true
+  },
+  "association_overprediction": {
+    "contrast": "grade3_vs_2c",
+    "n": [
+      19,
+      3
+    ],
+    "median_signed_err_group1": 11.904,
+    "median_signed_err_group0": -4.024000000000001,
+    "mannwhitney_p": 0.8571428571428573
+  }
+}

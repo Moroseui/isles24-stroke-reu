@@ -1,0 +1,115 @@
+{
+  "id": "isles24-scout-007-c01",
+  "track": "wide",
+  "search_mode": "A",
+  "design_template": "conditional-observational",
+  "title": "Which observed cases numerically carry the band-2/3 reversal?",
+  "parent_ids": [
+    "idea-023",
+    "idea-045"
+  ],
+  "kernel_provenance": "Operator-authored successor grounded in idea-023's ratified finding that no per-patient contribution analysis had been computed, idea-045's tissue-composition analysis, and the unexecuted 2026-08-28 clinical-outcome join. Critique and debate narrowed it from stable-carrier classification to a finite-population description.",
+  "deliverable_original": "A pre-registered per-patient contribution census resolving whether the band-2/3 reversal is cohort-diffuse or subset-concentrated, plus an exploratory screen of whether contribution strata differ on bundle-derivable features and released clinical outcome scores.",
+  "question": "Which of the 99 observed cases contribute most to the realized band-3-minus-band-2 mean contrast?",
+  "deliverable_sentence": "In the realized 99-case estimator, the band-3-minus-band-2 contrast is numerically dominated by these observed case contributions, or no small observed set dominates it.",
+  "scientific_uncertainty": "Idea-023 found opposite-signed band means while patient medians were near zero, but did not report how the realized mean gap is distributed across cases. The unresolved finite-population question is whether a steep head of observed contributions accounts for most of that estimator or whether numerical support is broadly distributed across this census.",
+  "mechanism": "This is an estimator audit, not a biological mechanism test. It identifies which observed cases deserve targeted follow-up; it cannot establish that contribution rank is a stable patient property.",
+  "keystone_prerequisite": "The imported take-13 per_patient.csv contains exactly one finite d value for each of bands 2 and 3 for each of the same 99 unique cases, permitting deterministic case-level decomposition of the equal-patient band-gap estimator.",
+  "keystone_status": "INSPECTED_TRUE",
+  "keystone_evidence": "Direct inspection recorded in keystone_screen.md and critique.md: per_patient.csv has 297 unique case-by-stratum rows, 99 unique cases, exactly 99 rows per stratum, and 297/297 finite d values.",
+  "keystone_residual_assumption": "If I have only verified the nearest checkable thing, what am I still assuming? Nothing further is required to decompose this realized estimator. Interpreting rank as repeatable would require repeated or independently calibrated measurements, which this dataset lacks and this card prohibits.",
+  "X_measurement": "For case i, signed contribution to the realized band-gap mean is c_i = (d_i,band3 - d_i,band2) / 99. Report every c_i, the descending signed cumulative-contribution curve, the absolute-contribution Lorenz curve, fixed top-k shares for k = 1, 5, 10, and 20, and the smallest k accounting for 50% and 80% of observed positive contribution. These are descriptive summaries, not a classifier or uncertainty model.",
+  "rung": "Finite-population estimator audit below the charter's model-use rungs. It probes no model and makes no population or patient-stability claim. Its value is to localize an already-ratified aggregate result for successor design.",
+  "smallest_decisive_experiment": "Compute the frozen case contributions and publish the full ranked and cumulative curves with fixed top-k summaries. This decisively accounts for the arithmetic of the realized estimator, but does not decide whether the pattern is population-diffuse or carried by stable patient types.",
+  "secondary_analysis": "If the pinned phenotype archive is restaged, restrict reads to the 99 analyzed identifiers and compare predeclared contribution-rank groups descriptively on exactly: deficit-region voxel count, vessel-cap statistic, exclusion flags, NIHSS at 24 hours, and mRS at 3 months. Display deficit size jointly with clinical outcomes. This optional analysis cannot redefine the primary result.",
+  "anticipated_negative": {
+    "classification": "Decisive for numerical dominance in this realized estimator; not a population-level negative",
+    "meaning": "If the ranked curve has no steep head and fixed top-k groups account for only modest shares, the result rules out the claim that a few observed cases numerically account for most of this realized estimator. It does not establish cohort-wide biology, stable diffuseness, or rank stability under repeat measurement."
+  },
+  "standing_confounds_addressed": "Scanner, vendor, protocol, reconstruction, site, positioning, habitus, referral, prevalence, and report leakage cannot explain the arithmetic decomposition of a fixed estimator, though they can explain individual d values and prevent transport. Severity, deficit size, treatment, lesion topology, and measurement noise remain alternatives to any biological reading of rank.",
+  "claim_identifiability": {
+    "positive": "Identifies exactly which observed case contributions dominate the frozen equal-patient estimator and by how much.",
+    "negative": "A shallow ranked curve rules out dominance by a small observed set for this estimator, without establishing stable or population-level diffuseness.",
+    "alternatives": [
+      "Large contributions may reflect one realized lesion field rather than a stable phenotype; not ruled out.",
+      "Deficit size or severity may drive both contribution magnitude and outcomes; displayed jointly, not ruled out.",
+      "Acquisition and referral factors may shape the cohort distribution; no transport claim is made."
+    ]
+  },
+  "confirmatory_separation": "Exploratory by construction because the 99 outcomes were opened in idea-023. Definitions and summaries are frozen before computation. The 49 reserved cases remain untouched. No inferential threshold, null classifier, or post hoc rank cut is permitted.",
+  "prohibited_conclusions": [
+    "Do not call high-contribution cases stable carriers or a biological subtype.",
+    "Do not classify the population or cohort as diffuse versus concentrated.",
+    "Do not infer uncertainty from voxel counts or bootstrap one realized lesion field as patient-level replication.",
+    "Do not claim model use, causation, prediction, or clinical utility.",
+    "Do not generalize beyond the 99 observed cases and frozen estimator.",
+    "Do not describe clinical differences as independent signatures when they track deficit size."
+  ],
+  "dies_like_prior": "No annotation-provenance failure applies because the primary measurement is computed from the frozen table. The exact load-bearing rows were inspected, avoiding the wrong-keystone error. Unlike ideas 009 and 016, the claim is restricted to estimator arithmetic. The original binary design did fail identifiability because no replication unit supports stable-carrier classification; that claim is removed.",
+  "closest_prior_work": "Case-deletion, jackknife influence, and Lorenz-style summaries are standard. The exact delta is their governed application to idea-023's estimator, whose interpretation explicitly recorded that no per-patient contribution analysis existed. No methodological novelty claim is made.",
+  "existing_legwork": "The imported per_patient.csv contains all primary inputs. archive_manifest.csv establishes phenotype files for all 99 analyzed identifiers inside the pinned 99 GB archive; column-level outcome completeness remains uninspected and optional.",
+  "verified_facts": [
+    "per_patient.csv contains 297 unique case-by-stratum rows: 99 cases per band, all d finite.",
+    "Band-2 mean d is -0.03200 and band-3 mean d is +0.02308, with intervals excluding zero in opposite directions.",
+    "No per-patient contribution analysis was computed in idea-023.",
+    "archive_manifest.csv lists a ses-02 outcome file for each analyzed identifier; values were not inspected."
+  ],
+  "unverified_claims": [
+    "The observed concentration shape and which cases occupy its head.",
+    "Completeness of NIHSS and mRS values among the 99 cases.",
+    "Any descriptive association between contribution rank and predeclared variables."
+  ],
+  "data_and_compute": "Primary analysis uses the imported table and minutes of CPU. Optional phenotype analysis requires restaging the pinned approximately 99 GB train.7z and reading only the 99 analyzed identifiers. No DUA, GPU, or annotation.",
+  "scores": {
+    "clarity": {
+      "value": 5,
+      "why": "One exact finite-population decomposition with frozen descriptive summaries."
+    },
+    "identifiability": {
+      "value": 4,
+      "why": "The realized estimator is exactly decomposed; stable-patient and population claims are excluded."
+    },
+    "medical_relevance": {
+      "value": 3,
+      "why": "Localizes an unexplained stroke-imaging result but makes no direct clinical claim."
+    },
+    "interest": {
+      "value": 3,
+      "why": "Clarifies whether a striking aggregate is numerically broad or head-heavy."
+    },
+    "prior_legwork": {
+      "value": 5,
+      "why": "All primary inputs and the parent interpretation are imported and reviewed."
+    },
+    "feasibility": {
+      "value": 5,
+      "why": "The primary keystone is inspected true and computation is deterministic."
+    },
+    "data_readiness": {
+      "value": 5,
+      "why": "The complete primary table is already in-tree; phenotype restaging is optional."
+    },
+    "evaluation_readiness": {
+      "value": 5,
+      "why": "Formula, curves, fixed k values, and claim bounds are specified."
+    },
+    "negative_result_value": {
+      "value": 3,
+      "why": "A shallow head rejects few-case numerical dominance, not stable diffuseness."
+    },
+    "novelty_confidence": {
+      "value": 3,
+      "why": "The local gap is verified, but methods are standard and no broad novelty claim is made."
+    },
+    "regret": {
+      "value": 4,
+      "why": "A cheap audit can prevent follow-up aimed at an arithmetic artifact."
+    }
+  },
+  "priority_score": 4.1,
+  "related_ideas": [
+    "idea-023",
+    "idea-045",
+    "idea-047 (successor: keystone-ten clinical characterization)"
+  ]
+}

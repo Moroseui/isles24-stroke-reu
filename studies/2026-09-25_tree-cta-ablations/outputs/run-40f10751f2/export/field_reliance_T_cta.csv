@@ -1,0 +1,6 @@
+,used in folds,mean |contribution| when used (log-odds),range across folds
+cta_mean,10 of 10,0.12775275707244874,0.1038–0.1723
+vessel_frac_10mm,10 of 10,0.10322897806763649,0.0868–0.1184
+rel_cta,10 of 10,0.09361831545829773,0.0753–0.1152
+vessel_asym_10mm,10 of 10,0.07404622435569763,0.0624–0.0882
+vessel_frac,10 of 10,0.007578646624460816,0.0041–0.0140

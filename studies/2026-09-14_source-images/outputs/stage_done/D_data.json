@@ -1,0 +1,23 @@
+{
+  "stage": "D_data",
+  "fingerprint": "449f4b87a932",
+  "utc": "2026-09-14T16:41:26.891275",
+  "session": "20260914T160907Z",
+  "outputs": [
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/extracted_paths.json"
+  ],
+  "output_hashes": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/extracted_paths.json": "06aeb9785c2c3187"
+  },
+  "inputs": {
+    "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/roster.json": "8676c0e2e7f44c7f",
+    "scout-repo-sprint6/probes/023/results/results_v2/archive_manifest.csv": "14b0fe422bc4053d"
+  },
+  "expected_cases": {},
+  "ledger_rows": [],
+  "gates": {},
+  "not_run": {},
+  "records": {
+    "D_data.route": "mirror"
+  }
+}

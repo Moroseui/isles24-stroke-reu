@@ -1,0 +1,103 @@
+{
+ "development": {
+  "excluded": {},
+  "lesion_patients_measured": 98,
+  "measured": 99,
+  "occlusion_annotation": {
+   "empty": 3,
+   "present": 95
+  },
+  "occlusion_distance_usable": 95,
+  "patients": 99,
+  "per_patient_coverage": {
+   "reference__cbf_eligible_share_of_class": {
+    "median": 0.9323384562618476,
+    "min": 0.0,
+    "n": 98,
+    "p10_p90": [
+     0.7082653527269367,
+     0.9983736245590682
+    ]
+   },
+   "reference__inbrain_share_of_class": {
+    "median": 0.9995437230656501,
+    "min": 0.6217674739886888,
+    "n": 98,
+    "p10_p90": [
+     0.9698829957777825,
+     1.0
+    ]
+   },
+   "reference__no_valid_tmax_share": {
+    "median": 0.04695201998768618,
+    "min": 0.0,
+    "n": 98,
+    "p10_p90": [
+     0.0011153628433034943,
+     0.23984638386873225
+    ]
+   },
+   "reference_tissue_ml": {
+    "median": 694.8941060312548,
+    "min": 170.9637746254739,
+    "n": 98,
+    "p10_p90": [
+     441.5171056212607,
+     887.4087889136704
+    ]
+   }
+  },
+  "reference_tissue_available": 98,
+  "relative_cbf_usable": 97
+ },
+ "test": {
+  "excluded": {},
+  "lesion_patients_measured": 24,
+  "measured": 25,
+  "occlusion_annotation": {
+   "present": 24
+  },
+  "occlusion_distance_usable": 24,
+  "patients": 25,
+  "per_patient_coverage": {
+   "reference__cbf_eligible_share_of_class": {
+    "median": 0.9547024243993976,
+    "min": 0.5429851838302543,
+    "n": 24,
+    "p10_p90": [
+     0.6431918228048855,
+     0.9846585750479886
+    ]
+   },
+   "reference__inbrain_share_of_class": {
+    "median": 0.9997749717229283,
+    "min": 0.5474056459971953,
+    "n": 24,
+    "p10_p90": [
+     0.7771849649988456,
+     1.0
+    ]
+   },
+   "reference__no_valid_tmax_share": {
+    "median": 0.03478467929351034,
+    "min": 0.001570867547304534,
+    "n": 24,
+    "p10_p90": [
+     0.008014160672965032,
+     0.16882813015226633
+    ]
+   },
+   "reference_tissue_ml": {
+    "median": 745.0707224588577,
+    "min": 296.49235610961915,
+    "n": 24,
+    "p10_p90": [
+     358.7753098007612,
+     942.8912129807266
+    ]
+   }
+  },
+  "reference_tissue_available": 24,
+  "relative_cbf_usable": 24
+ }
+}

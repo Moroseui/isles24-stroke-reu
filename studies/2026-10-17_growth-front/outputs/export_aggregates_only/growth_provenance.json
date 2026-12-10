@@ -1,0 +1,43 @@
+{
+ "notebook_version": "growth-front-r2",
+ "cohort": "99 development patients, split 101, first training run (seed 1); LOCKED folders never entered",
+ "inputs": "Sprint 8 tree scores and masks; Sprint 12 nnU-Net + CTA fold-model probabilities on the 2 mm grid (cache reused only on an exact identity match); Sprint 14 per-patient primary rows (reproduced)",
+ "eligible region": "the Sprint 8 tissue mask (as Sprint 14); the same region and smoothing (the tree's fold width) for every ordering",
+ "front": {
+  "probability": "Sprint 14 smoothed average of tree and nnU-Net + CTA",
+  "cost": "1 / (0.05 + p)",
+  "seeds": "3x3x3 local maxima with p >= 0.5, kept greedily (highest p first) at least 10.0 mm apart; all kept seeds used",
+  "arrival": "multi-source Dijkstra on the 26-connected voxel graph inside the region; edge cost = mean of the two voxel costs x centre distance (mm)",
+  "ordering": "arrival ascending, then probability descending, then voxel index; unreachable voxels last (by probability)",
+  "no seed": "probability ranking"
+ },
+ "amounts": {
+  "primary": "the tree's predicted voxel count (Sprint 14)",
+  "secondary": "round(sum of the unsmoothed average over the whole grid), the Sprint 14 'own summed-probability amount'",
+  "oracle": "true voxel count (separate rows)"
+ },
+ "primary comparison": "Dice, front minus probability ranking of the smoothed average, at the tree's amount",
+ "reading rule": {
+  "min_mean_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "worst_group_mean": -0.01,
+  "groups_with_at_least": 10
+ },
+ "secondary comparisons (reported, never selected from)": [
+  "tree: front minus nn",
+  "tree: dist minus avg",
+  "tree: front minus dist",
+  "tree: front_tmax minus avg",
+  "own: front minus avg",
+  "true: front minus avg"
+ ],
+ "secondary cost": "Tmax-based: 1 / (0.05 + clip((Tmax - 2.0) / (10.0 - 2.0), 0, 1)), same seeds; voxels with unavailable perfusion (Tmax stored as 0) get speed 0, i.e. are treated as not hypoperfused (their extent is reported in growth_perfusion_availability.csv)",
+ "audits": "outcome-informed diagnostics (not stopping rules): missed infarct by distance, perfusion state (outside region; perfusion unavailable = all four cached maps 0, a validity proxy; core-like 0 < rel. CBF < 0.30; penumbra-like Tmax > 6 s and not core-like; perfusion available but neither rule) and side; added tissue by distance; amount needed for 50% / 80% recall along the deterministic mask ordering, with precision and false-positive volume; tie-aware score AUC (probabilities; fronts: minus arrival cost, unreachable tied lowest; no seed: the average probability) with the number of patients where it is defined; unreachable infarct reported, never removed",
+ "reading meaning": "PROMISING = further research worthwhile; it does not establish superiority and the interval may include zero",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "intervals": "95% percentile, patient resampling (within the group for group rows)"
+ },
+ "limits": "exploratory development diagnostic on a repeatedly examined cohort; intervals ignore training and selection uncertainty; nothing is trained or tuned"
+}

@@ -1,0 +1,22 @@
+{
+  "n": 30,
+  "dice_cnn": 0.22080865539443698,
+  "dice_reference_recomputed_lexsort": 0.21492215032943682,
+  "pred_components": [
+    280,
+    245
+  ],
+  "false_positive_components": [
+    245,
+    202
+  ],
+  "detected_of_truth": [
+    53,
+    60,
+    334
+  ],
+  "best_prefix_smoothed": [
+    0.25991997066757816,
+    0.25805288602485227
+  ]
+}

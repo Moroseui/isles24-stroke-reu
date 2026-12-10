@@ -1,0 +1,103 @@
+{
+ "classes": {
+  "classes (primary order)": {
+   "mixed": 6,
+   "no infarct": 1,
+   "scattered": 8,
+   "single-lesion-dominant": 9
+  },
+  "patients in the statistics": 23,
+  "patients whose class changes with the order": 0,
+  "under 5 ml on the CT-registered mask": 8
+ },
+ "plan": {
+  "min_cell": 5,
+  "outputs": [
+   "the number of reserve patients in each pattern class (primary order), and the number whose class would change with the sensitivity order",
+   "for each class with at least 5 patients: the mean Dice of A1 at S, the median CT-registered volume, number of components, largest-component share and relative CBF; smaller classes as counts only",
+   "Q1's statistic (relative CBF against A1 at S) with the largest-component share as a second adjustment beside the 2 mm volume, and the same patients with the volume alone, each with the Q1 bootstrap and leave-one-out range"
+  ],
+  "pattern_rule": {
+   "labels": "operational descriptions of lesion shape and distribution; they do not establish micro-occlusions or any vascular mechanism in a patient",
+   "mask": "the released reference infarct mask registered to the admission CT (space-ncct), before this project's resampling to 2 mm; components by 26-connectivity, no size floor",
+   "mixed": "all remaining cases",
+   "no infarct": "total volume = 0",
+   "primary order": "no infarct, single-lesion-dominant, scattered, mixed (as written)",
+   "scattered": "components >= 3 AND (largest component < 60% of the total volume OR total volume < 5 ml)",
+   "sensitivity order": "no infarct, scattered, single-lesion-dominant, mixed",
+   "single-lesion-dominant": "largest component > 95% of the total volume",
+   "volume used for the classes and for the 5 ml subgroup": "the CT-registered mask's own volume",
+   "volume used for the statistical adjustment": "the 2 mm scoring-reference volume (reserve: notebook 1's n_true x 0.008 ml, as for Q1)"
+  },
+  "question": "Q3 of reserve_check_plan_r1, secondary and descriptive: scattered against single-lesion infarcts",
+  "reading": "none: descriptive, as the plan states"
+ },
+ "statistics": {
+  "Q3 (same patients): relative CBF against A1 at S, given the 2 mm volume only": {
+   "ci95": [
+    -0.8319873385319299,
+    -0.3167752745800043
+   ],
+   "estimate": -0.6688507615715206,
+   "leave_one_out_range": [
+    -0.72666993785051,
+    -0.5921332345177073
+   ],
+   "n": 23,
+   "undefined_resamples": 0
+  },
+  "Q3: relative CBF against A1 at S, given the 2 mm volume AND the largest share": {
+   "ci95": [
+    -0.8399087882081145,
+    -0.30608207267630333
+   ],
+   "estimate": -0.6656459674558307,
+   "leave_one_out_range": [
+    -0.7337509780542951,
+    -0.5686844228494777
+   ],
+   "n": 23,
+   "undefined_resamples": 0
+  }
+ },
+ "table": [
+  {
+   "note": "fewer than 5 patients: count only",
+   "patients": 1,
+   "pattern": "no infarct"
+  },
+  {
+   "lesion_patients_scored": 9,
+   "mean_dice_A1_at_S": 0.3071423952765387,
+   "median_largest_share_ct": 0.994208864400496,
+   "median_pieces_ct": 2.0,
+   "median_relative_cbf_in_eligible_infarct_tissue": 0.48906710743904114,
+   "median_volume_ct_ml": 14.919853210449219,
+   "patients": 9,
+   "pattern": "single-lesion-dominant",
+   "relative_cbf_available": 9
+  },
+  {
+   "lesion_patients_scored": 8,
+   "mean_dice_A1_at_S": 0.12857336835113314,
+   "median_largest_share_ct": 0.6660111280752525,
+   "median_pieces_ct": 8.5,
+   "median_relative_cbf_in_eligible_infarct_tissue": 0.6607968211174011,
+   "median_volume_ct_ml": 3.93246401307988,
+   "patients": 8,
+   "pattern": "scattered",
+   "relative_cbf_available": 8
+  },
+  {
+   "lesion_patients_scored": 6,
+   "mean_dice_A1_at_S": 0.4277053554164254,
+   "median_largest_share_ct": 0.8408096193997027,
+   "median_pieces_ct": 13.5,
+   "median_relative_cbf_in_eligible_infarct_tissue": 0.5350487232208252,
+   "median_volume_ct_ml": 17.76685033447575,
+   "patients": 6,
+   "pattern": "mixed",
+   "relative_cbf_available": 6
+  }
+ ]
+}

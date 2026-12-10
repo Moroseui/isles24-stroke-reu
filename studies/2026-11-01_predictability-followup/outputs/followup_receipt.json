@@ -1,0 +1,430 @@
+{
+ "checks": {
+  "Q1: cache volumes equal the predictability run's factors": {
+   "failed": 0,
+   "passed": 1
+  },
+  "Sprint 8 scores: each fold's file belongs to its run, holds exactly that fold's patients and the 4 mm width": {
+   "failed": 0,
+   "passed": 5
+  },
+  "a completed predictability r1b run exists (0 failed checks; P0, P1 and A2 completed; approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache features: one row per eligible-mask voxel": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "distance repair: the fold-score folder name still holds its folder path (r2: reserved name)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every 99-panel network has all five folds; every E6 member has folds 0-1": {
+   "failed": 0,
+   "passed": 1
+  },
+  "module byte-identical to the fold-transfer notebooks'": {
+   "failed": 0,
+   "passed": 1
+  },
+  "predictability factors: one per patient, exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "predictability rows cover exactly the development patients": {
+   "failed": 0,
+   "passed": 12
+  },
+  "predictability rows cover exactly the folds 0-1 patients": {
+   "failed": 0,
+   "passed": 12
+  },
+  "predictability rows: one per (row, amount, patient)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "probabilities: agree with the saved segmentation (Dice >= 0.99)": {
+   "failed": 0,
+   "passed": 497
+  },
+  "probabilities: finite, in [0, 1] and on the segmentation's grid": {
+   "failed": 0,
+   "passed": 497
+  },
+  "probabilities: two output channels (background, infarct)": {
+   "failed": 0,
+   "passed": 497
+  },
+  "re-decoded rows equal the predictability run exactly (k, tp, n_true) at S_TD": {
+   "failed": 0,
+   "passed": 834
+  }
+ },
+ "code_sha256": "049fb16f665781b34eec466e2c6b08a6bd3c2e171a0e9c6a9c9743445b9f4023",
+ "exclusions": [],
+ "notebook": "predictability-followup-cpu-r1b",
+ "results": {
+  "Q2": {
+   "folds 0-1 lesion patients, six E6 members | Dice at S_TD (reference)": {
+    "model": 0.002,
+    "n": 40,
+    "not_available": 0,
+    "patient": 0.94,
+    "patient_95": [
+     0.883,
+     0.974
+    ]
+   },
+   "folds 0-1 lesion patients, six E6 members | Dice at the true volume (diagnostic)": {
+    "model": 0.002,
+    "n": 40,
+    "not_available": 0,
+    "patient": 0.903,
+    "patient_95": [
+     0.828,
+     0.951
+    ]
+   },
+   "folds 0-1 lesion patients, six E6 members | placement efficiency at S_TD (Dice / maximum possible Dice; still depends on the amount)": {
+    "model": 0.003,
+    "n": 40,
+    "not_available": 0,
+    "patient": 0.865,
+    "patient_95": [
+     0.757,
+     0.94
+    ]
+   },
+   "folds 0-1 lesion patients, six E6 members | voxel AUC (amount-free ranking)": {
+    "model": 0.002,
+    "n": 40,
+    "not_available": 0,
+    "patient": 0.792,
+    "patient_95": [
+     0.633,
+     0.894
+    ]
+   },
+   "lesion patients, five single models | Dice at S_TD (reference)": {
+    "model": 0.007,
+    "n": 98,
+    "not_available": 0,
+    "patient": 0.927,
+    "patient_95": [
+     0.895,
+     0.95
+    ]
+   },
+   "lesion patients, five single models | Dice at the true volume (diagnostic)": {
+    "model": 0.007,
+    "n": 98,
+    "not_available": 0,
+    "patient": 0.917,
+    "patient_95": [
+     0.883,
+     0.942
+    ]
+   },
+   "lesion patients, five single models | placement efficiency at S_TD (Dice / maximum possible Dice; still depends on the amount)": {
+    "model": 0.008,
+    "n": 97,
+    "not_available": 1,
+    "patient": 0.881,
+    "patient_95": [
+     0.819,
+     0.923
+    ]
+   },
+   "lesion patients, five single models | voxel AUC (amount-free ranking)": {
+    "model": 0.005,
+    "n": 97,
+    "not_available": 1,
+    "patient": 0.771,
+    "patient_95": [
+     0.643,
+     0.865
+    ]
+   }
+  },
+  "Q3": {
+   "placement_auc": [
+    {
+     "ci95": [
+      0.459,
+      0.735
+     ],
+     "factor": "core_rule_share_in_reference_infarct",
+     "n": 97,
+     "spearman": 0.616
+    },
+    {
+     "ci95": [
+      0.44,
+      0.712
+     ],
+     "factor": "tmax6_share_in_reference_infarct",
+     "n": 97,
+     "spearman": 0.591
+    },
+    {
+     "ci95": [
+      -0.709,
+      -0.445
+     ],
+     "factor": "surface_share",
+     "n": 97,
+     "spearman": -0.59
+    },
+    {
+     "ci95": [
+      0.435,
+      0.71
+     ],
+     "factor": "largest_piece_share",
+     "n": 97,
+     "spearman": 0.589
+    },
+    {
+     "ci95": [
+      -0.679,
+      -0.41
+     ],
+     "factor": "inmask_infarct_share_outside_both_regions",
+     "n": 97,
+     "spearman": -0.555
+    },
+    {
+     "ci95": [
+      0.368,
+      0.687
+     ],
+     "factor": "inmask_infarct_share_in_core_rule",
+     "n": 97,
+     "spearman": 0.545
+    }
+   ],
+   "size_adjusted_difficulty": [
+    {
+     "ci95": [
+      0.322,
+      0.617
+     ],
+     "factor": "inmask_infarct_share_in_core_rule",
+     "n": 97,
+     "spearman": 0.488
+    },
+    {
+     "ci95": [
+      -0.566,
+      -0.27
+     ],
+     "factor": "lesion_pieces",
+     "n": 98,
+     "spearman": -0.433
+    },
+    {
+     "ci95": [
+      -0.528,
+      -0.225
+     ],
+     "factor": "inmask_infarct_share_outside_both_regions",
+     "n": 97,
+     "spearman": -0.399
+    },
+    {
+     "ci95": [
+      0.199,
+      0.536
+     ],
+     "factor": "tmax_median_in_inmask_infarct_s",
+     "n": 97,
+     "spearman": 0.391
+    },
+    {
+     "ci95": [
+      0.157,
+      0.505
+     ],
+     "factor": "inmask_infarct_share_in_tmax6",
+     "n": 97,
+     "spearman": 0.352
+    },
+    {
+     "ci95": [
+      0.199,
+      0.445
+     ],
+     "factor": "core_rule_share_in_reference_infarct",
+     "n": 98,
+     "spearman": 0.334
+    }
+   ]
+  },
+  "Q3_centre": [
+   {
+    "ci95": [
+     -0.1473,
+     0.0587
+    ],
+    "mean_difference_1_minus_2": -0.0467,
+    "n_centre1": 67,
+    "n_centre2": 30,
+    "target": "difficulty"
+   },
+   {
+    "ci95": [
+     -0.0582,
+     0.0362
+    ],
+    "mean_difference_1_minus_2": -0.0114,
+    "n_centre1": 66,
+    "n_centre2": 30,
+    "target": "placement_auc"
+   },
+   {
+    "ci95": [
+     -0.1248,
+     1.0867
+    ],
+    "mean_difference_1_minus_2": 0.4711,
+    "n_centre1": 67,
+    "n_centre2": 30,
+    "target": "amount_log_ratio"
+   }
+  ],
+  "Q4": {
+   "error_types_all": {
+    "about right (0.5x to 2x) | AUC not available (no infarct inside the mask)": 0,
+    "about right (0.5x to 2x) | placement AUC at or above median": 22,
+    "about right (0.5x to 2x) | placement AUC below median": 20,
+    "over-marked (more than 2x) | AUC not available (no infarct inside the mask)": 1,
+    "over-marked (more than 2x) | placement AUC at or above median": 15,
+    "over-marked (more than 2x) | placement AUC below median": 18,
+    "under-marked (less than half) | AUC not available (no infarct inside the mask)": 0,
+    "under-marked (less than half) | placement AUC at or above median": 12,
+    "under-marked (less than half) | placement AUC below median": 10
+   },
+   "error_types_shared_hard": {
+    "about right (0.5x to 2x) | AUC not available (no infarct inside the mask)": 0,
+    "about right (0.5x to 2x) | placement AUC at or above median": 0,
+    "about right (0.5x to 2x) | placement AUC below median": 4,
+    "over-marked (more than 2x) | AUC not available (no infarct inside the mask)": 1,
+    "over-marked (more than 2x) | placement AUC at or above median": 2,
+    "over-marked (more than 2x) | placement AUC below median": 8,
+    "under-marked (less than half) | AUC not available (no infarct inside the mask)": 0,
+    "under-marked (less than half) | placement AUC at or above median": 0,
+    "under-marked (less than half) | placement AUC below median": 2
+   },
+   "lesion_patients": 98,
+   "medians_all": {
+    "core_ml": [
+     88.016,
+     75.08
+    ],
+    "inmask_infarct_share_in_tmax6": [
+     0.212125371768474,
+     0.6048223966340319
+    ],
+    "inmask_infarct_share_outside_both_regions": [
+     0.7159645232815965,
+     0.3461794019933555
+    ],
+    "inmask_missed_infarct_share_outside_tmax6": [
+     0.787874628231526,
+     0.48189890710382516
+    ],
+    "largest_piece_share": [
+     0.47058823529411764,
+     0.9293091477174101
+    ],
+    "lesion_pieces": [
+     6.0,
+     8.0
+    ],
+    "marked_outside_reference_infarct_share_in_tmax6": [
+     0.7532355478861087,
+     0.7018633540372671
+    ],
+    "nihss": [
+     7.0,
+     11.0
+    ],
+    "outside_mask_fraction": [
+     0.0009451795841209,
+     0.0287769784172661
+    ],
+    "pieces_ge_0p5ml_touched": [
+     0.0,
+     1.0
+    ],
+    "tmax6_ml": [
+     91.8,
+     131.936
+    ],
+    "tmax6_share_in_reference_infarct": [
+     0.0024400871459694987,
+     0.07442990824021077
+    ],
+    "true_ml": [
+     1.408,
+     15.84
+    ]
+   },
+   "shared_hard": 17,
+   "shared_hard_by_size_group": {
+    "5 to 50 ml": 5,
+    "under 5 ml": 12
+   },
+   "size_group_counts": {
+    "5 to 50 ml": 50,
+    "50 ml or more": 20,
+    "under 5 ml": 28
+   }
+  },
+  "Q5": {
+   "admission: log core-rule volume, log Tmax>6, NIHSS, age, centre": {
+    "cv_r2": 0.152,
+    "cv_spearman": 0.374,
+    "n": 98,
+    "note": "exploratory cross-validation on saved development scores; not an independent validation for future patients or final models",
+    "status": "fitted"
+   },
+   "retrospective reference: admission + in-mask infarct shares in Tmax>6 and outside both regions": {
+    "cv_r2": 0.299,
+    "cv_spearman": 0.553,
+    "n": 98,
+    "note": "exploratory cross-validation on saved development scores; not an independent validation for future patients or final models",
+    "status": "fitted"
+   },
+   "retrospective reference: log true volume only": {
+    "cv_r2": 0.409,
+    "cv_spearman": 0.707,
+    "n": 98,
+    "note": "exploratory cross-validation on saved development scores; not an independent validation for future patients or final models",
+    "status": "fitted"
+   }
+  },
+  "module_sha256": "478373fea79e3d86ce4150e34af68fbe9386ad5f82a01311542ec2086fd2169d",
+  "predictability_run": "20261101-193936",
+  "sections": {
+   "Q0 inputs": "completed",
+   "Q1 per-patient placement, threshold regions, shape and errors": "completed",
+   "Q2 variance without the shared amount": "completed",
+   "Q3 factors before and after a size adjustment": "completed",
+   "Q4 shared-hard profiles and error types": "completed",
+   "Q5 exploratory prediction of difficulty": "completed"
+  }
+ },
+ "stamp": "20261101-233757",
+ "test_mode": false,
+ "warnings": []
+}

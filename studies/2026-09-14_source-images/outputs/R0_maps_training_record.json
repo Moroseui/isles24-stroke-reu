@@ -1,0 +1,156 @@
+{
+  "trainer": "nnUNetTrainer_250epochs_ckpt10",
+  "epochs_logged": 250,
+  "median_epoch_s": 37.05,
+  "wall_h_this_session": 2.87,
+  "trained_this_session": true,
+  "parameters": 381293738,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "durable_checkpoint": {
+    "path": "/content/drive/MyDrive/isles-pilot/sprint6-source-images-PRIVATE/R0_maps_checkpoints/41985b109134/checkpoint_final.pth",
+    "epoch": 250,
+    "utc": "2026-09-14T21:15:34"
+  },
+  "bundle_hashes": {
+    "plans.json": "32daf9b860b3ea56",
+    "dataset.json": "d2c3e92cd449758f",
+    "dataset_fingerprint.json": "f6f1d7db3260a626",
+    "fold_0/checkpoint_final.pth": "08f00076451a0d2e"
+  },
+  "realized_plan": {
+    "spacing": [
+      2.0,
+      0.41015625,
+      0.41015625
+    ],
+    "patch_size": [
+      32,
+      256,
+      192
+    ],
+    "batch_size": 2,
+    "architecture": {
+      "network_class_name": "dynamic_network_architectures.architectures.unet.ResidualEncoderUNet",
+      "arch_kwargs": {
+        "n_stages": 6,
+        "features_per_stage": [
+          32,
+          64,
+          128,
+          256,
+          320,
+          320
+        ],
+        "conv_op": "torch.nn.modules.conv.Conv3d",
+        "kernel_sizes": [
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ],
+          [
+            3,
+            3,
+            3
+          ]
+        ],
+        "strides": [
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "n_blocks_per_stage": [
+          1,
+          3,
+          4,
+          6,
+          6,
+          6
+        ],
+        "n_conv_per_stage_decoder": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "conv_bias": true,
+        "norm_op": "torch.nn.modules.instancenorm.InstanceNorm3d",
+        "norm_op_kwargs": {
+          "eps": 1e-05,
+          "affine": true
+        },
+        "dropout_op": null,
+        "dropout_op_kwargs": null,
+        "nonlin": "torch.nn.LeakyReLU",
+        "nonlin_kwargs": {
+          "inplace": true
+        }
+      },
+      "_kw_requires_import": [
+        "conv_op",
+        "norm_op",
+        "dropout_op",
+        "nonlin"
+      ]
+    }
+  },
+  "reader": "SimpleITKIO",
+  "probability_layout": [
+    "transpose_210"
+  ],
+  "model_identity": {
+    "dataset_identity": "359a03ac6d37",
+    "plans": "nnUNetResEncUNetMPlans",
+    "configuration": "3d_fullres",
+    "trainer": "nnUNetTrainer_250epochs_ckpt10",
+    "fold": 0
+  }
+}

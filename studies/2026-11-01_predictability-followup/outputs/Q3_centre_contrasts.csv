@@ -1,0 +1,4 @@
+target,n_centre1,n_centre2,mean_difference_1_minus_2,ci95
+difficulty,67,30,-0.0467,"[-0.1473, 0.0587]"
+placement_auc,66,30,-0.0114,"[-0.0582, 0.0362]"
+amount_log_ratio,67,30,0.4711,"[-0.1248, 1.0867]"

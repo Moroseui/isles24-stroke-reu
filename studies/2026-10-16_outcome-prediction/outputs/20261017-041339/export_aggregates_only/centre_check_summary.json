@@ -1,0 +1,818 @@
+{
+ "notebook_version": "outcome-centre-check-r5c",
+ "stamp": "20261017-041339",
+ "plan": {
+  "notebook_version": "outcome-centre-check-r5c",
+  "question": "does the later-time-point gain over A3 survive when centre cannot act through missing-value flags?",
+  "analyses": {
+   "a": "full cohort, r3 models (reproduction check against the saved r4b/r3 summary)",
+   "b": "full cohort, no missing-value flags",
+   "c": "full cohort + centre-2 indicator in every set",
+   "d": "centre 1 only",
+   "centre_only": "full cohort, centre-2 indicator alone"
+  },
+  "sets": {
+   "A1": [
+    "nihss"
+   ],
+   "A3": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose"
+   ],
+   "P1": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "nihss_24h"
+   ],
+   "D1": [
+    "nihss",
+    "age",
+    "mrs_pre",
+    "glucose",
+    "mrs_discharge"
+   ],
+   "D2": [
+    "age",
+    "mrs_discharge",
+    "nihss_discharge"
+   ]
+  },
+  "comparisons": [
+   [
+    "P1",
+    "A3"
+   ],
+   [
+    "D1",
+    "A3"
+   ],
+   [
+    "D2",
+    "A3"
+   ]
+  ],
+  "outer": "10 x repeated stratified 5-fold; same seeds and grids as r3",
+  "bootstrap": 2000,
+  "reading_rule": "labels summarise point estimates and are applied only where (a)'s 95% interval excludes 0; against (a): < half (or reversed) in (c) -> 'Gain smaller after adding centre'; else < half in (d) -> 'Gain smaller within centre 1'; else 'Gain retained in these sensitivity analyses'. Not causal: removing flags leaves imputed values and other centre differences; a centre term changes the fitted model; centre 1 alone changes patients and sample size. (b) for information.",
+  "source_audit": "before fitting: per centre and field, counts of missing file, missing header, blank value, rejected value, parsed value; unrecognised headers listed by centre",
+  "status": "exploratory"
+ },
+ "results": {
+  "source_audit": {
+   "status": "no sign of lost source data: centre gaps are blank values, absent headers with no related unrecognised header, or missing files",
+   "suspect": []
+  },
+  "a": {
+   "label": "full cohort, r3 models",
+   "n": 85,
+   "good": 52,
+   "sets": {
+    "A1": {
+     "auc": 0.6993006993006992,
+     "mae": 1.5294117647058822,
+     "spearman_pred": 0.36005121408857566,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7156839826839826,
+      "median": 0.7205627705627706,
+      "fold_range_2.5_97.5": [
+       0.4739285714285714,
+       0.9142857142857143
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "A3": {
+     "auc": 0.7505827505827506,
+     "mae": 1.3411764705882352,
+     "spearman_pred": 0.48858577696558525,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7605367965367965,
+      "median": 0.7575757575757576,
+      "fold_range_2.5_97.5": [
+       0.5460714285714287,
+       0.9863636363636362
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "P1": {
+     "auc": 0.7558275058275058,
+     "mae": 1.3411764705882352,
+     "spearman_pred": 0.5694752038334918,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.777991341991342,
+      "median": 0.7714285714285714,
+      "fold_range_2.5_97.5": [
+       0.5589285714285714,
+       0.9696969696969697
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D1": {
+     "auc": 0.7791375291375291,
+     "mae": 1.1294117647058823,
+     "spearman_pred": 0.5640498157928847,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8065108225108224,
+      "median": 0.8257575757575757,
+      "fold_range_2.5_97.5": [
+       0.5921428571428572,
+       0.9931818181818182
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D2": {
+     "auc": 0.824009324009324,
+     "mae": 1.0705882352941176,
+     "spearman_pred": 0.6178724731199433,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8355497835497835,
+      "median": 0.8357142857142856,
+      "fold_range_2.5_97.5": [
+       0.6592857142857143,
+       0.9935714285714285
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    }
+   },
+   "comparisons": {
+    "P1-A3": {
+     "auc_gain": 0.005244755244755206,
+     "auc_gain_ci": [
+      -0.045454545454545414,
+      0.056156761600309905
+     ],
+     "share_favouring_auc": 0.585,
+     "mae_reduction": 0.0,
+     "mae_reduction_ci": [
+      -0.11764705882352944,
+      0.11764705882352944
+     ],
+     "share_favouring_mae": 0.463,
+     "within_fold_auc": {
+      "mean_diff": 0.017454545454545445,
+      "fold_range_2.5_97.5": [
+       -0.11243506493506494,
+       0.12691558441558445
+      ],
+      "share_folds_favouring": 0.6,
+      "n_folds": 50
+     }
+    },
+    "D1-A3": {
+     "auc_gain": 0.028554778554778504,
+     "auc_gain_ci": [
+      -0.0430502778651567,
+      0.10573918110069393
+     ],
+     "share_favouring_auc": 0.801,
+     "mae_reduction": 0.21176470588235285,
+     "mae_reduction_ci": [
+      0.0585294117647057,
+      0.3764705882352941
+     ],
+     "share_favouring_mae": 0.994,
+     "within_fold_auc": {
+      "mean_diff": 0.045974025974025966,
+      "fold_range_2.5_97.5": [
+       -0.13116883116883118,
+       0.18483766233766236
+      ],
+      "share_folds_favouring": 0.76,
+      "n_folds": 50
+     }
+    },
+    "D2-A3": {
+     "auc_gain": 0.07342657342657344,
+     "auc_gain_ci": [
+      -0.01056944444444454,
+      0.16493181818181826
+     ],
+     "share_favouring_auc": 0.963,
+     "mae_reduction": 0.2705882352941176,
+     "mae_reduction_ci": [
+      0.08235294117647052,
+      0.47058823529411764
+     ],
+     "share_favouring_mae": 0.999,
+     "within_fold_auc": {
+      "mean_diff": 0.07501298701298702,
+      "fold_range_2.5_97.5": [
+       -0.030303030303030276,
+       0.22727272727272727
+      ],
+      "share_folds_favouring": 0.74,
+      "n_folds": 50
+     }
+    }
+   },
+   "reproduced_from": {
+    "notebook_version": "outcome-prediction-r4b",
+    "stamp": "20261016-175818"
+   }
+  },
+  "b": {
+   "label": "full cohort, no missing-value flags",
+   "n": 85,
+   "good": 52,
+   "sets": {
+    "A1": {
+     "auc": 0.6993006993006992,
+     "mae": 1.5294117647058822,
+     "spearman_pred": 0.36005121408857566,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7156839826839826,
+      "median": 0.7205627705627706,
+      "fold_range_2.5_97.5": [
+       0.4739285714285714,
+       0.9142857142857143
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "A3": {
+     "auc": 0.7581585081585082,
+     "mae": 1.3764705882352941,
+     "spearman_pred": 0.4985540500013773,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7750043290043291,
+      "median": 0.7928571428571428,
+      "fold_range_2.5_97.5": [
+       0.5323701298701299,
+       0.9903571428571428
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "P1": {
+     "auc": 0.7762237762237761,
+     "mae": 1.3411764705882352,
+     "spearman_pred": 0.541325362373262,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7938614718614718,
+      "median": 0.7878787878787878,
+      "fold_range_2.5_97.5": [
+       0.5857142857142856,
+       0.9818290043290043
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D1": {
+     "auc": 0.8199300699300699,
+     "mae": 1.223529411764706,
+     "spearman_pred": 0.5716413476722555,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8331601731601731,
+      "median": 0.8428571428571429,
+      "fold_range_2.5_97.5": [
+       0.5985714285714286,
+       0.9857142857142858
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D2": {
+     "auc": 0.828088578088578,
+     "mae": 1.1764705882352942,
+     "spearman_pred": 0.5790724244524587,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8327705627705626,
+      "median": 0.8484848484848484,
+      "fold_range_2.5_97.5": [
+       0.6428571428571429,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    }
+   },
+   "comparisons": {
+    "P1-A3": {
+     "auc_gain": 0.01806526806526798,
+     "auc_gain_ci": [
+      -0.02909561834561842,
+      0.07320413085499308
+     ],
+     "share_favouring_auc": 0.763,
+     "mae_reduction": 0.03529411764705892,
+     "mae_reduction_ci": [
+      -0.08235294117647052,
+      0.14117647058823524
+     ],
+     "share_favouring_mae": 0.6965,
+     "within_fold_auc": {
+      "mean_diff": 0.018857142857142857,
+      "fold_range_2.5_97.5": [
+       -0.11322510822510817,
+       0.09795454545454543
+      ],
+      "share_folds_favouring": 0.72,
+      "n_folds": 50
+     }
+    },
+    "D1-A3": {
+     "auc_gain": 0.061771561771561734,
+     "auc_gain_ci": [
+      -0.010635233680329599,
+      0.13739658025372312
+     ],
+     "share_favouring_auc": 0.9475,
+     "mae_reduction": 0.15294117647058814,
+     "mae_reduction_ci": [
+      0.011764705882353121,
+      0.30588235294117627
+     ],
+     "share_favouring_mae": 0.981,
+     "within_fold_auc": {
+      "mean_diff": 0.05815584415584417,
+      "fold_range_2.5_97.5": [
+       -0.04487012987012983,
+       0.1935714285714285
+      ],
+      "share_folds_favouring": 0.72,
+      "n_folds": 50
+     }
+    },
+    "D2-A3": {
+     "auc_gain": 0.0699300699300699,
+     "auc_gain_ci": [
+      -0.024954286770140388,
+      0.16457380952380943
+     ],
+     "share_favouring_auc": 0.936,
+     "mae_reduction": 0.19999999999999996,
+     "mae_reduction_ci": [
+      0.0,
+      0.3882352941176471
+     ],
+     "share_favouring_mae": 0.973,
+     "within_fold_auc": {
+      "mean_diff": 0.05776623376623378,
+      "fold_range_2.5_97.5": [
+       -0.06499999999999999,
+       0.2553571428571427
+      ],
+      "share_folds_favouring": 0.66,
+      "n_folds": 50
+     }
+    }
+   }
+  },
+  "c": {
+   "label": "full cohort + centre-2 indicator",
+   "n": 85,
+   "good": 52,
+   "sets": {
+    "A1": {
+     "auc": 0.7278554778554778,
+     "mae": 1.5058823529411764,
+     "spearman_pred": 0.4913736843136236,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7475151515151514,
+      "median": 0.7678571428571428,
+      "fold_range_2.5_97.5": [
+       0.4739285714285715,
+       0.9308928571428571
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "A3": {
+     "auc": 0.7715617715617715,
+     "mae": 1.223529411764706,
+     "spearman_pred": 0.5962812338381923,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7929177489177489,
+      "median": 0.8015151515151515,
+      "fold_range_2.5_97.5": [
+       0.5889285714285715,
+       0.9967857142857143
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "P1": {
+     "auc": 0.7808857808857809,
+     "mae": 1.2352941176470589,
+     "spearman_pred": 0.6031908315461005,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7987532467532468,
+      "median": 0.7928571428571428,
+      "fold_range_2.5_97.5": [
+       0.49071428571428577,
+       0.9965909090909091
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D1": {
+     "auc": 0.8036130536130536,
+     "mae": 1.0588235294117647,
+     "spearman_pred": 0.6300670606566869,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8276883116883117,
+      "median": 0.8428571428571429,
+      "fold_range_2.5_97.5": [
+       0.6032142857142857,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D2": {
+     "auc": 0.8286713286713286,
+     "mae": 0.9882352941176471,
+     "spearman_pred": 0.6365253783981861,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8495930735930735,
+      "median": 0.8571428571428572,
+      "fold_range_2.5_97.5": [
+       0.635,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    }
+   },
+   "comparisons": {
+    "P1-A3": {
+     "auc_gain": 0.009324009324009341,
+     "auc_gain_ci": [
+      -0.0453526930485456,
+      0.07106738624217444
+     ],
+     "share_favouring_auc": 0.6235,
+     "mae_reduction": -0.0117647058823529,
+     "mae_reduction_ci": [
+      -0.12941176470588234,
+      0.10588235294117632
+     ],
+     "share_favouring_mae": 0.383,
+     "within_fold_auc": {
+      "mean_diff": 0.005835497835497837,
+      "fold_range_2.5_97.5": [
+       -0.2146428571428572,
+       0.10000000000000006
+      ],
+      "share_folds_favouring": 0.68,
+      "n_folds": 50
+     }
+    },
+    "D1-A3": {
+     "auc_gain": 0.03205128205128205,
+     "auc_gain_ci": [
+      -0.028985507246376722,
+      0.10275681679104169
+     ],
+     "share_favouring_auc": 0.837,
+     "mae_reduction": 0.16470588235294126,
+     "mae_reduction_ci": [
+      0.0,
+      0.3294117647058823
+     ],
+     "share_favouring_mae": 0.966,
+     "within_fold_auc": {
+      "mean_diff": 0.034770562770562785,
+      "fold_range_2.5_97.5": [
+       -0.08749999999999998,
+       0.17928571428571424
+      ],
+      "share_folds_favouring": 0.7,
+      "n_folds": 50
+     }
+    },
+    "D2-A3": {
+     "auc_gain": 0.05710955710955712,
+     "auc_gain_ci": [
+      -0.016150048875855416,
+      0.13608818177783694
+     ],
+     "share_favouring_auc": 0.9325,
+     "mae_reduction": 0.23529411764705888,
+     "mae_reduction_ci": [
+      0.04705882352941182,
+      0.43529411764705883
+     ],
+     "share_favouring_mae": 0.9915,
+     "within_fold_auc": {
+      "mean_diff": 0.05667532467532468,
+      "fold_range_2.5_97.5": [
+       -0.07142857142857148,
+       0.21892857142857136
+      ],
+      "share_folds_favouring": 0.72,
+      "n_folds": 50
+     }
+    }
+   }
+  },
+  "d": {
+   "label": "centre 1 only",
+   "n": 57,
+   "good": 29,
+   "sets": {
+    "A1": {
+     "auc": 0.6539408866995073,
+     "mae": 1.631578947368421,
+     "spearman_pred": 0.2978701636387081,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.6836111111111112,
+      "median": 0.6944444444444444,
+      "fold_range_2.5_97.5": [
+       0.39138888888888895,
+       0.9843749999999999
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "A3": {
+     "auc": 0.7315270935960592,
+     "mae": 1.4035087719298245,
+     "spearman_pred": 0.52484393694838,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7557777777777779,
+      "median": 0.7666666666666666,
+      "fold_range_2.5_97.5": [
+       0.4494444444444445,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "P1": {
+     "auc": 0.7672413793103448,
+     "mae": 1.280701754385965,
+     "spearman_pred": 0.588861336758025,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.7776666666666666,
+      "median": 0.8,
+      "fold_range_2.5_97.5": [
+       0.5383333333333333,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D1": {
+     "auc": 0.83128078817734,
+     "mae": 1.0526315789473684,
+     "spearman_pred": 0.7259474396923032,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8474444444444444,
+      "median": 0.8333333333333334,
+      "fold_range_2.5_97.5": [
+       0.7006944444444445,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    },
+    "D2": {
+     "auc": 0.8780788177339901,
+     "mae": 1.0175438596491229,
+     "spearman_pred": 0.7230510226315071,
+     "fails": {
+      "log": 0,
+      "ord": 0
+     },
+     "within_fold_auc": {
+      "mean": 0.8851111111111111,
+      "median": 0.8944444444444445,
+      "fold_range_2.5_97.5": [
+       0.7247222222222223,
+       1.0
+      ],
+      "n_folds": 50,
+      "of_folds": 50
+     }
+    }
+   },
+   "comparisons": {
+    "P1-A3": {
+     "auc_gain": 0.03571428571428559,
+     "auc_gain_ci": [
+      -0.06404336191692517,
+      0.1280495314189596
+     ],
+     "share_favouring_auc": 0.773,
+     "mae_reduction": 0.12280701754385959,
+     "mae_reduction_ci": [
+      -0.07017543859649122,
+      0.29824561403508776
+     ],
+     "share_favouring_mae": 0.903,
+     "within_fold_auc": {
+      "mean_diff": 0.021888888888888895,
+      "fold_range_2.5_97.5": [
+       -0.13763888888888892,
+       0.22222222222222232
+      ],
+      "share_folds_favouring": 0.48,
+      "n_folds": 50
+     }
+    },
+    "D1-A3": {
+     "auc_gain": 0.0997536945812808,
+     "auc_gain_ci": [
+      -0.0037041632202923142,
+      0.20321567118226594
+     ],
+     "share_favouring_auc": 0.9715,
+     "mae_reduction": 0.3508771929824561,
+     "mae_reduction_ci": [
+      0.10526315789473695,
+      0.5964912280701755
+     ],
+     "share_favouring_mae": 0.9975,
+     "within_fold_auc": {
+      "mean_diff": 0.09166666666666667,
+      "fold_range_2.5_97.5": [
+       -0.06666666666666665,
+       0.33333333333333337
+      ],
+      "share_folds_favouring": 0.64,
+      "n_folds": 50
+     }
+    },
+    "D2-A3": {
+     "auc_gain": 0.14655172413793094,
+     "auc_gain_ci": [
+      0.029772998805257037,
+      0.25985843658257446
+     ],
+     "share_favouring_auc": 0.995,
+     "mae_reduction": 0.3859649122807016,
+     "mae_reduction_ci": [
+      0.12280701754385959,
+      0.6666666666666666
+     ],
+     "share_favouring_mae": 0.9985,
+     "within_fold_auc": {
+      "mean_diff": 0.12933333333333338,
+      "fold_range_2.5_97.5": [
+       -0.06416666666666675,
+       0.39249999999999996
+      ],
+      "share_folds_favouring": 0.72,
+      "n_folds": 50
+     }
+    }
+   }
+  },
+  "centre_only": {
+   "auc": 0.5145687645687645,
+   "auc_ci": [
+    0.3856960408684547,
+    0.6372221458717547
+   ],
+   "mae": 1.6470588235294117,
+   "within_fold_auc": {
+    "mean": 0.6611341991341991,
+    "median": 0.6571428571428573,
+    "fold_range_2.5_97.5": [
+     0.471693722943723,
+     0.842840909090909
+    ],
+    "n_folds": 50,
+    "of_folds": 50
+   },
+   "good_by_centre": {
+    "1": "29/57",
+    "2": "23/27",
+    "not recorded": "0/1"
+   }
+  },
+  "reading": {
+   "P1-A3": {
+    "auc": "no clear gain in (a) (+0.005, 95% interval includes 0 or below): no label applied | (a) +0.005, (b) +0.018, (c) +0.009, (d) +0.036",
+    "mae": "no clear gain in (a) (+0.000, 95% interval includes 0 or below): no label applied | (a) +0.000, (b) +0.035, (c) -0.012, (d) +0.123"
+   },
+   "D1-A3": {
+    "auc": "no clear gain in (a) (+0.029, 95% interval includes 0 or below): no label applied | (a) +0.029, (b) +0.062, (c) +0.032, (d) +0.100",
+    "mae": "Gain retained in these sensitivity analyses (point estimates in (c) and (d) at least half of (a)) | (a) +0.212, (b) +0.153, (c) +0.165, (d) +0.351"
+   },
+   "D2-A3": {
+    "auc": "no clear gain in (a) (+0.073, 95% interval includes 0 or below): no label applied | (a) +0.073, (b) +0.070, (c) +0.057, (d) +0.147",
+    "mae": "Gain retained in these sensitivity analyses (point estimates in (c) and (d) at least half of (a)) | (a) +0.271, (b) +0.200, (c) +0.235, (d) +0.386"
+   }
+  }
+ },
+ "missing_in_centre_1": {
+  "mrs_pre": 5,
+  "glucose": 4,
+  "nihss_24h": 9,
+  "mrs_discharge": 3,
+  "nihss_discharge": 5
+ },
+ "warning_categories": {},
+ "caveats": [
+  "exploratory: the same 85 patients and outcomes as r3/r4b",
+  "within-fold AUC: about 17 patients per fold (11-12 in centre 1); the range shown is the spread over folds, not a confidence interval",
+  "centre 1 only has 57 patients: wide intervals",
+  "intervals are conditional bootstraps of frozen cross-validated predictions",
+  "discharge variables are recorded close to the 3-month outcome and are not admission predictors"
+ ]
+}

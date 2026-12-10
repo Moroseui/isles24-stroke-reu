@@ -1,0 +1,9 @@
+model,captured-infarct Jaccard with A1,disagreement with A1,false-positive Jaccard with A1,disagreement exceeds the observed A1-repeat difference?
+A1_repeat,0.821,0.179,0.452,False
+A1_multiwin,0.774,0.226,0.411,True
+A1_histeq,0.758,0.242,0.366,True
+A1_L,0.758,0.242,0.396,True
+A1_pnorm_v2,0.785,0.215,0.371,True
+A1_pnormct,0.774,0.226,0.369,True
+tree,0.585,0.415,0.209,True
+U-Net,0.489,0.511,0.191,True

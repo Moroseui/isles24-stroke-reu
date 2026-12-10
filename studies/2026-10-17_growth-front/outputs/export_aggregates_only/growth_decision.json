@@ -1,0 +1,20 @@
+{
+ "primary": {
+  "mean": -0.006459423516175567,
+  "ci95": [
+   -0.012277512714041802,
+   -0.0011743748724707263
+  ]
+ },
+ "group_means": {
+  "under 5 ml": -0.0003268602191886169,
+  "5 to 50 ml": 0.0021243247538309733,
+  "50 ml or more": -0.03682735398278243
+ },
+ "criteria": {
+  "mean gain >= +0.01": false,
+  "lower 95% bound > -0.005": false,
+  "no size group (>= 10 patients) worse by more than 0.01": false
+ },
+ "reading": "NOT PROMISING"
+}

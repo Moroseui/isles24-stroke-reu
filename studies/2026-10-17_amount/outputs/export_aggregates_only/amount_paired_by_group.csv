@@ -1,0 +1,33 @@
+role,ranking,comparison,true group,patients,Dice (95% CI),mean Dice change,better / worse / tied,"median signed volume error, ml (x then y)",false-positive ml change (mean)
+PRIMARY,avg,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+12.2 / +15.3,-3.06
+PRIMARY,avg,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),under 5 ml,28,+0.014 (+0.000 to +0.032),0.013929627262542927,14 / 7 / 7,+9.8 / +17.1,-7.59
+PRIMARY,avg,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),5 to 50 ml,50,-0.009 (-0.035 to +0.015),-0.008850687951076878,22 / 26 / 2,-2.6 / +5.6,-9.64
+PRIMARY,avg,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),50 ml or more,20,-0.228 (-0.284 to -0.171),-0.22765136398501723,1 / 19 / 0,-88.4 / -38.9,-10.35
+REQUIRED (vs summed probability),avg,LEARNED: clinical + imaging (primary) minus summed probability,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+12.2 / +7.7,4.5
+REQUIRED (vs summed probability),avg,LEARNED: clinical + imaging (primary) minus summed probability,under 5 ml,28,+0.002 (-0.003 to +0.008),0.0022961715944383094,12 / 8 / 8,+9.8 / +10.2,1.73
+REQUIRED (vs summed probability),avg,LEARNED: clinical + imaging (primary) minus summed probability,5 to 50 ml,50,-0.011 (-0.035 to +0.010),-0.010697931166908673,28 / 19 / 3,-2.6 / -1.3,-2.79
+REQUIRED (vs summed probability),avg,LEARNED: clinical + imaging (primary) minus summed probability,50 ml or more,20,-0.218 (-0.286 to -0.148),-0.21838060899605494,2 / 18 / 0,-88.4 / -40.0,-11.2
+secondary,avg,LEARNED: clinical + imaging (primary) minus geometric mean of T and S,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+12.2 / +10.9,1.35
+secondary,avg,LEARNED: clinical + imaging (primary) minus geometric mean of T and S,under 5 ml,28,+0.008 (-0.001 to +0.020),0.008285976448924658,13 / 8 / 7,+9.8 / +13.2,-2.21
+secondary,avg,LEARNED: clinical + imaging (primary) minus geometric mean of T and S,5 to 50 ml,50,-0.011 (-0.035 to +0.010),-0.010942442600221498,25 / 22 / 3,-2.6 / +1.4,-5.69
+secondary,avg,LEARNED: clinical + imaging (primary) minus geometric mean of T and S,50 ml or more,20,-0.223 (-0.285 to -0.160),-0.2232872746598437,1 / 19 / 0,-88.4 / -38.3,-10.54
+secondary,avg,LEARNED: clinical + imaging (primary) minus low-relative-CBF volume proxy,no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+12.2 / +98.5,-86.32
+secondary,avg,LEARNED: clinical + imaging (primary) minus low-relative-CBF volume proxy,under 5 ml,28,+0.034 (+0.012 to +0.066),0.033867385812668675,15 / 9 / 4,+9.8 / +67.1,-67.56
+secondary,avg,LEARNED: clinical + imaging (primary) minus low-relative-CBF volume proxy,5 to 50 ml,50,+0.039 (-0.004 to +0.082),0.03881140469719633,25 / 23 / 2,-2.6 / +54.1,-59.59
+secondary,avg,LEARNED: clinical + imaging (primary) minus low-relative-CBF volume proxy,50 ml or more,20,-0.350 (-0.402 to -0.295),-0.34999552994727495,0 / 20 / 0,-88.4 / +1.3,-36.2
+descriptive,avg,learned: NIHSS only minus tree's amount (PRIMARY comparator),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+10.0 / +15.3,-5.3
+descriptive,avg,learned: NIHSS only minus tree's amount (PRIMARY comparator),under 5 ml,28,+0.010 (+0.001 to +0.020),0.009996265116664155,15 / 5 / 8,+10.4 / +17.1,-8.2
+descriptive,avg,learned: NIHSS only minus tree's amount (PRIMARY comparator),5 to 50 ml,50,-0.017 (-0.048 to +0.010),-0.016943644559104177,23 / 25 / 2,-2.3 / +5.6,-8.98
+descriptive,avg,learned: NIHSS only minus tree's amount (PRIMARY comparator),50 ml or more,20,-0.206 (-0.275 to -0.138),-0.2058126060141904,1 / 19 / 0,-87.7 / -38.9,-10.25
+descriptive,avg,learned: imaging only minus tree's amount (PRIMARY comparator),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+18.1 / +15.3,2.81
+descriptive,avg,learned: imaging only minus tree's amount (PRIMARY comparator),under 5 ml,28,+0.007 (-0.002 to +0.018),0.0069047231719958245,12 / 9 / 7,+10.9 / +17.1,-7.28
+descriptive,avg,learned: imaging only minus tree's amount (PRIMARY comparator),5 to 50 ml,50,-0.009 (-0.034 to +0.013),-0.00884525376237968,23 / 25 / 2,-2.8 / +5.6,-9.9
+descriptive,avg,learned: imaging only minus tree's amount (PRIMARY comparator),50 ml or more,20,-0.256 (-0.313 to -0.199),-0.2564113550642068,1 / 19 / 0,-90.5 / -38.9,-10.54
+context,avg,summed probability minus tree's amount (PRIMARY comparator),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+7.7 / +15.3,-7.56
+context,avg,summed probability minus tree's amount (PRIMARY comparator),under 5 ml,28,+0.012 (+0.002 to +0.025),0.011633455668104616,13 / 7 / 8,+10.2 / +17.1,-9.32
+context,avg,summed probability minus tree's amount (PRIMARY comparator),5 to 50 ml,50,+0.002 (-0.010 to +0.014),0.001847243215831796,22 / 26 / 2,-1.3 / +5.6,-6.85
+context,avg,summed probability minus tree's amount (PRIMARY comparator),50 ml or more,20,-0.009 (-0.035 to +0.015),-0.009270754988962324,10 / 10 / 0,-40.0 / -38.9,0.85
+descriptive (nnU-Net ranking),nn,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,+12.2 / +15.3,-3.06
+descriptive (nnU-Net ranking),nn,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),under 5 ml,28,+0.009 (-0.003 to +0.022),0.008815318770257515,12 / 8 / 8,+9.8 / +17.1,-7.58
+descriptive (nnU-Net ranking),nn,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),5 to 50 ml,50,-0.008 (-0.035 to +0.014),-0.008459619232471908,22 / 25 / 3,-2.6 / +5.6,-9.57
+descriptive (nnU-Net ranking),nn,LEARNED: clinical + imaging (primary) minus tree's amount (PRIMARY comparator),50 ml or more,20,-0.210 (-0.269 to -0.152),-0.21048272735416768,1 / 19 / 0,-88.4 / -38.9,-12.04

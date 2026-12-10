@@ -1,0 +1,103 @@
+{
+ "development": {
+  "excluded": {},
+  "lesion_patients_measured": 98,
+  "measured": 99,
+  "occlusion_annotation": {
+   "empty": 3,
+   "present": 95
+  },
+  "occlusion_distance_usable": 95,
+  "patients": 99,
+  "per_patient_coverage": {
+   "reference__cbf_eligible_share_of_class": {
+    "median": 0.9323384562618476,
+    "min": 0.0,
+    "n": 98,
+    "p10_p90": [
+     0.7082653527269367,
+     0.9983736245590682
+    ]
+   },
+   "reference__inbrain_share_of_class": {
+    "median": 0.9995437230656501,
+    "min": 0.6217674739886888,
+    "n": 98,
+    "p10_p90": [
+     0.9698829957777825,
+     1.0
+    ]
+   },
+   "reference__no_valid_tmax_share": {
+    "median": 0.04695201998768618,
+    "min": 0.0,
+    "n": 98,
+    "p10_p90": [
+     0.0011153628433034943,
+     0.23984638386873225
+    ]
+   },
+   "reference_tissue_ml": {
+    "median": 694.8941060312548,
+    "min": 170.9637746254739,
+    "n": 98,
+    "p10_p90": [
+     441.5171056212607,
+     887.4087889136704
+    ]
+   }
+  },
+  "reference_tissue_available": 98,
+  "relative_cbf_usable": 97
+ },
+ "reserve": {
+  "excluded": {},
+  "lesion_patients_measured": 23,
+  "measured": 24,
+  "occlusion_annotation": {
+   "present": 23
+  },
+  "occlusion_distance_usable": 23,
+  "patients": 24,
+  "per_patient_coverage": {
+   "reference__cbf_eligible_share_of_class": {
+    "median": 0.9453131362488802,
+    "min": 0.5048605577689244,
+    "n": 23,
+    "p10_p90": [
+     0.7330201360695611,
+     0.9985856787354606
+    ]
+   },
+   "reference__inbrain_share_of_class": {
+    "median": 1.0,
+    "min": 0.8868499878565453,
+    "n": 23,
+    "p10_p90": [
+     0.9974576968216285,
+     1.0
+    ]
+   },
+   "reference__no_valid_tmax_share": {
+    "median": 0.0546868637511198,
+    "min": 0.0,
+    "n": 23,
+    "p10_p90": [
+     0.0014143212645393892,
+     0.26187448522677426
+    ]
+   },
+   "reference_tissue_ml": {
+    "median": 642.5954949569702,
+    "min": 204.5371416091919,
+    "n": 23,
+    "p10_p90": [
+     331.93933458557126,
+     895.9845907315242
+    ]
+   }
+  },
+  "reference_tissue_available": 23,
+  "relative_cbf_usable": 23
+ }
+}

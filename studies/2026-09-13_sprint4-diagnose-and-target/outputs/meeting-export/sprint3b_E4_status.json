@@ -1,0 +1,5 @@
+{
+  "sprint3b_E4": "NO_USABLE_TICI_FIELD / SCHEMA_UNRESOLVED (strict finder accepted only 'mTICI postinterventional'; the release header is 'TICI postinterventional')",
+  "conflicting_evidence": "the first sprint-3 parser (permissive column match, strict value parse) recognised 49 grades, all >= 2b; unparsed numeric forms could account for the other 50",
+  "conclusion": "no treatment comparison has been performed; S3 in this notebook does the schema census"
+}

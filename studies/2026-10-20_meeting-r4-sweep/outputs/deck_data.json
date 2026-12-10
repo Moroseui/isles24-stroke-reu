@@ -1,0 +1,1637 @@
+{
+ "cases": [
+  {
+   "label": "Case 1",
+   "group": "under 5 ml",
+   "true_ml": 1.0,
+   "S_ml": 19.3,
+   "ensemble_view": false,
+   "fold_0_1": false,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.013,
+    "A1 alone": 0.002,
+    "mean(tree, A1)": 0.013,
+    "A1 as reported (0.5)": 0.0
+   },
+   "ml": {
+    "tree alone": 19.3,
+    "A1 alone": 19.3,
+    "mean(tree, A1)": 19.3,
+    "A1 as reported (0.5)": 1.1
+   },
+   "tiles": [
+    "case01/A_ncct.png",
+    "case01/A_cta.png",
+    "case01/A_cbf.png",
+    "case01/A_cbv.png",
+    "case01/A_mtt.png",
+    "case01/A_tmax.png",
+    "case01/B_vessels_slice.png",
+    "case01/B_vessels_projection.png",
+    "case01/C_dwi.png",
+    "case01/C_adc.png",
+    "case01/C_truth.png",
+    "case01/D1_tree_S.png",
+    "case01/D2_A1_S.png",
+    "case01/D3_current_S.png",
+    "case01/D4_A1_reported_0.5.png",
+    "case01/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 7,
+    "lvo_nearest_mm": 3.6,
+    "labels_within_3mm": [],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     9,
+     30
+    ],
+    "slab_mm": 44.0,
+    "main_slice_in_slab": true
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.651,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "A1": {
+     "p_good": 0.639,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.78,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "80",
+    "nihss": "10",
+    "mrs_pre": "0",
+    "mrs_discharge": "1",
+    "nihss_discharge": "1",
+    "mrs_3m": "1"
+   }
+  },
+  {
+   "label": "Case 2",
+   "group": "under 5 ml",
+   "true_ml": 2.6,
+   "S_ml": 6.4,
+   "ensemble_view": false,
+   "fold_0_1": false,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.0,
+    "A1 alone": 0.0,
+    "mean(tree, A1)": 0.0,
+    "A1 as reported (0.5)": 0.0
+   },
+   "ml": {
+    "tree alone": 6.4,
+    "A1 alone": 6.4,
+    "mean(tree, A1)": 6.4,
+    "A1 as reported (0.5)": 0.0
+   },
+   "tiles": [
+    "case02/A_ncct.png",
+    "case02/A_cta.png",
+    "case02/A_cbf.png",
+    "case02/A_cbv.png",
+    "case02/A_mtt.png",
+    "case02/A_tmax.png",
+    "case02/B_vessels_slice.png",
+    "case02/B_vessels_projection.png",
+    "case02/C_dwi.png",
+    "case02/C_adc.png",
+    "case02/C_truth.png",
+    "case02/D1_tree_S.png",
+    "case02/D2_A1_S.png",
+    "case02/D3_current_S.png",
+    "case02/D4_A1_reported_0.5.png",
+    "case02/I_outcome_card.png"
+   ],
+   "vessels": {
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     11,
+     12
+    ],
+    "lvo_ml": 0.0,
+    "slab_slices": [
+     13,
+     21
+    ],
+    "slab_mm": 36.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.819,
+     "mrs_pred": 1,
+     "missing_inputs": [
+      "mRS before stroke"
+     ]
+    },
+    "A1": {
+     "p_good": 0.807,
+     "mrs_pred": 1,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.81,
+     "mrs_pred": 1,
+     "missing_inputs": [
+      "mRS at discharge",
+      "NIHSS at discharge"
+     ]
+    }
+   },
+   "recorded": {
+    "age": "59.3",
+    "nihss": "2",
+    "mrs_pre": "not recorded",
+    "mrs_discharge": "not recorded",
+    "nihss_discharge": "not recorded",
+    "mrs_3m": "0"
+   }
+  },
+  {
+   "label": "Case 3",
+   "group": "under 5 ml",
+   "true_ml": 1.4,
+   "S_ml": 14.9,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.002,
+    "A1 alone": 0.001,
+    "mean(tree, A1)": 0.0,
+    "A1_repeat alone": 0.0,
+    "A1_multiwin alone": 0.03,
+    "A1_histeq alone": 0.001,
+    "A1_L alone": 0.002,
+    "A1_pnorm_v2 alone": 0.0,
+    "A1_pnormct alone": 0.0,
+    "A1_bigspec alone": 0.02,
+    "ensemble A1 + A1_repeat": 0.0,
+    "A1 + A1_repeat + A1_bigspec": 0.0,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.0,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.0,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.0,
+    "A1 as reported (0.5)": 0.002
+   },
+   "ml": {
+    "tree alone": 14.9,
+    "A1 alone": 14.9,
+    "mean(tree, A1)": 14.9,
+    "A1_repeat alone": 14.9,
+    "A1_multiwin alone": 14.9,
+    "A1_histeq alone": 14.9,
+    "A1_L alone": 14.9,
+    "A1_pnorm_v2 alone": 14.9,
+    "A1_pnormct alone": 14.9,
+    "A1_bigspec alone": 14.9,
+    "ensemble A1 + A1_repeat": 14.9,
+    "A1 + A1_repeat + A1_bigspec": 14.9,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 14.9,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 14.9,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 14.9,
+    "A1 as reported (0.5)": 6.6
+   },
+   "tiles": [
+    "case03/A_ncct.png",
+    "case03/A_cta.png",
+    "case03/A_cbf.png",
+    "case03/A_cbv.png",
+    "case03/A_mtt.png",
+    "case03/A_tmax.png",
+    "case03/B_vessels_slice.png",
+    "case03/B_vessels_projection.png",
+    "case03/C_dwi.png",
+    "case03/C_adc.png",
+    "case03/C_truth.png",
+    "case03/D1_tree_S.png",
+    "case03/D2_A1_S.png",
+    "case03/D3_current_S.png",
+    "case03/D4_A1_reported_0.5.png",
+    "case03/E1_A1.png",
+    "case03/E2_A1_repeat.png",
+    "case03/E3_A1_multiwin.png",
+    "case03/E4_A1_histeq.png",
+    "case03/E5_A1_L.png",
+    "case03/E6_A1_pnorm_v2.png",
+    "case03/E7_A1_pnormct.png",
+    "case03/E8_A1_bigspec.png",
+    "case03/F1_A1_plus_A1_repeat.png",
+    "case03/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case03/F3_Six_current-pipeline_networks.png",
+    "case03/F4_Previous_7-network_ensemble.png",
+    "case03/F5_All_8_networks.png",
+    "case03/G_agreement.png",
+    "case03/H_difference_ensemble_vs_current.png",
+    "case03/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 7,
+    "lvo_nearest_mm": 3.8,
+    "labels_within_3mm": [],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     7,
+     29
+    ],
+    "slab_mm": 46.0,
+    "main_slice_in_slab": true
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.731,
+     "mrs_pred": 1,
+     "missing_inputs": []
+    },
+    "A1": {
+     "p_good": 0.769,
+     "mrs_pred": 1,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.78,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "79",
+    "nihss": "4",
+    "mrs_pre": "0",
+    "mrs_discharge": "1",
+    "nihss_discharge": "0",
+    "mrs_3m": "0"
+   }
+  },
+  {
+   "label": "Case 4",
+   "group": "5 to 50 ml",
+   "true_ml": 11.8,
+   "S_ml": 9.7,
+   "ensemble_view": false,
+   "fold_0_1": false,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.023,
+    "A1 alone": 0.192,
+    "mean(tree, A1)": 0.16,
+    "A1 as reported (0.5)": 0.096
+   },
+   "ml": {
+    "tree alone": 9.7,
+    "A1 alone": 9.7,
+    "mean(tree, A1)": 9.7,
+    "A1 as reported (0.5)": 1.2
+   },
+   "tiles": [
+    "case04/A_ncct.png",
+    "case04/A_cta.png",
+    "case04/A_cbf.png",
+    "case04/A_cbv.png",
+    "case04/A_mtt.png",
+    "case04/A_tmax.png",
+    "case04/B_vessels_slice.png",
+    "case04/B_vessels_projection.png",
+    "case04/C_dwi.png",
+    "case04/C_adc.png",
+    "case04/C_truth.png",
+    "case04/D1_tree_S.png",
+    "case04/D2_A1_S.png",
+    "case04/D3_current_S.png",
+    "case04/D4_A1_reported_0.5.png",
+    "case04/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 11,
+    "lvo_nearest_mm": 0.0,
+    "labels_within_3mm": [
+     11
+    ],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     12,
+     30
+    ],
+    "slab_mm": 38.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": false
+   },
+   "recorded": {
+    "age": "80",
+    "nihss": "not recorded",
+    "mrs_pre": "2",
+    "mrs_discharge": "3",
+    "nihss_discharge": "2",
+    "mrs_3m": "not recorded"
+   }
+  },
+  {
+   "label": "Case 5",
+   "group": "5 to 50 ml",
+   "true_ml": 14.7,
+   "S_ml": 33.3,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.219,
+    "A1 alone": 0.17,
+    "mean(tree, A1)": 0.162,
+    "A1_repeat alone": 0.196,
+    "A1_multiwin alone": 0.202,
+    "A1_histeq alone": 0.173,
+    "A1_L alone": 0.149,
+    "A1_pnorm_v2 alone": 0.197,
+    "A1_pnormct alone": 0.227,
+    "A1_bigspec alone": 0.154,
+    "ensemble A1 + A1_repeat": 0.183,
+    "A1 + A1_repeat + A1_bigspec": 0.181,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.177,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.19,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.189,
+    "A1 as reported (0.5)": 0.182
+   },
+   "ml": {
+    "tree alone": 33.3,
+    "A1 alone": 33.3,
+    "mean(tree, A1)": 33.3,
+    "A1_repeat alone": 33.3,
+    "A1_multiwin alone": 33.3,
+    "A1_histeq alone": 33.3,
+    "A1_L alone": 33.3,
+    "A1_pnorm_v2 alone": 33.3,
+    "A1_pnormct alone": 33.3,
+    "A1_bigspec alone": 33.3,
+    "ensemble A1 + A1_repeat": 33.3,
+    "A1 + A1_repeat + A1_bigspec": 33.3,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 33.3,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 33.3,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 33.3,
+    "A1 as reported (0.5)": 29.2
+   },
+   "tiles": [
+    "case05/A_ncct.png",
+    "case05/A_cta.png",
+    "case05/A_cbf.png",
+    "case05/A_cbv.png",
+    "case05/A_mtt.png",
+    "case05/A_tmax.png",
+    "case05/B_vessels_slice.png",
+    "case05/B_vessels_projection.png",
+    "case05/C_dwi.png",
+    "case05/C_adc.png",
+    "case05/C_truth.png",
+    "case05/D1_tree_S.png",
+    "case05/D2_A1_S.png",
+    "case05/D3_current_S.png",
+    "case05/D4_A1_reported_0.5.png",
+    "case05/E1_A1.png",
+    "case05/E2_A1_repeat.png",
+    "case05/E3_A1_multiwin.png",
+    "case05/E4_A1_histeq.png",
+    "case05/E5_A1_L.png",
+    "case05/E6_A1_pnorm_v2.png",
+    "case05/E7_A1_pnormct.png",
+    "case05/E8_A1_bigspec.png",
+    "case05/F1_A1_plus_A1_repeat.png",
+    "case05/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case05/F3_Six_current-pipeline_networks.png",
+    "case05/F4_Previous_7-network_ensemble.png",
+    "case05/F5_All_8_networks.png",
+    "case05/G_agreement.png",
+    "case05/H_difference_ensemble_vs_current.png",
+    "case05/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 7,
+    "lvo_nearest_mm": 0.0,
+    "labels_within_3mm": [
+     7
+    ],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     9,
+     30
+    ],
+    "slab_mm": 44.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.738,
+     "mrs_pred": 1,
+     "missing_inputs": []
+    },
+    "A1": {
+     "p_good": 0.733,
+     "mrs_pred": 1,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.888,
+     "mrs_pred": 1,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "71",
+    "nihss": "6",
+    "mrs_pre": "0",
+    "mrs_discharge": "0",
+    "nihss_discharge": "0",
+    "mrs_3m": "1"
+   }
+  },
+  {
+   "label": "Case 6",
+   "group": "5 to 50 ml",
+   "true_ml": 7.0,
+   "S_ml": 5.7,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.071,
+    "A1 alone": 0.074,
+    "mean(tree, A1)": 0.086,
+    "A1_repeat alone": 0.075,
+    "A1_multiwin alone": 0.078,
+    "A1_histeq alone": 0.115,
+    "A1_L alone": 0.086,
+    "A1_pnorm_v2 alone": 0.08,
+    "A1_pnormct alone": 0.076,
+    "A1_bigspec alone": 0.083,
+    "ensemble A1 + A1_repeat": 0.076,
+    "A1 + A1_repeat + A1_bigspec": 0.079,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.081,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.081,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.083,
+    "A1 as reported (0.5)": 0.066
+   },
+   "ml": {
+    "tree alone": 5.7,
+    "A1 alone": 5.7,
+    "mean(tree, A1)": 5.7,
+    "A1_repeat alone": 5.7,
+    "A1_multiwin alone": 5.7,
+    "A1_histeq alone": 5.7,
+    "A1_L alone": 5.7,
+    "A1_pnorm_v2 alone": 5.7,
+    "A1_pnormct alone": 5.7,
+    "A1_bigspec alone": 5.7,
+    "ensemble A1 + A1_repeat": 5.7,
+    "A1 + A1_repeat + A1_bigspec": 5.7,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 5.7,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 5.7,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 5.7,
+    "A1 as reported (0.5)": 1.2
+   },
+   "tiles": [
+    "case06/A_ncct.png",
+    "case06/A_cta.png",
+    "case06/A_cbf.png",
+    "case06/A_cbv.png",
+    "case06/A_mtt.png",
+    "case06/A_tmax.png",
+    "case06/B_vessels_slice.png",
+    "case06/B_vessels_projection.png",
+    "case06/C_dwi.png",
+    "case06/C_adc.png",
+    "case06/C_truth.png",
+    "case06/D1_tree_S.png",
+    "case06/D2_A1_S.png",
+    "case06/D3_current_S.png",
+    "case06/D4_A1_reported_0.5.png",
+    "case06/E1_A1.png",
+    "case06/E2_A1_repeat.png",
+    "case06/E3_A1_multiwin.png",
+    "case06/E4_A1_histeq.png",
+    "case06/E5_A1_L.png",
+    "case06/E6_A1_pnorm_v2.png",
+    "case06/E7_A1_pnormct.png",
+    "case06/E8_A1_bigspec.png",
+    "case06/F1_A1_plus_A1_repeat.png",
+    "case06/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case06/F3_Six_current-pipeline_networks.png",
+    "case06/F4_Previous_7-network_ensemble.png",
+    "case06/F5_All_8_networks.png",
+    "case06/G_agreement.png",
+    "case06/H_difference_ensemble_vs_current.png",
+    "case06/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 7,
+    "lvo_nearest_mm": 0.7,
+    "labels_within_3mm": [
+     7
+    ],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.02,
+    "slab_slices": [
+     12,
+     32
+    ],
+    "slab_mm": 42.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.667,
+     "mrs_pred": 2,
+     "missing_inputs": [
+      "mRS before stroke",
+      "glucose (mg/dl)"
+     ]
+    },
+    "A1": {
+     "p_good": 0.378,
+     "mrs_pred": 3,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.485,
+     "mrs_pred": 3,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "88",
+    "nihss": "19",
+    "mrs_pre": "not recorded",
+    "mrs_discharge": "2",
+    "nihss_discharge": "4",
+    "mrs_3m": "4"
+   }
+  },
+  {
+   "label": "Case 7",
+   "group": "50 ml or more",
+   "true_ml": 180.8,
+   "S_ml": 17.8,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.171,
+    "A1 alone": 0.095,
+    "mean(tree, A1)": 0.171,
+    "A1_repeat alone": 0.155,
+    "A1_multiwin alone": 0.174,
+    "A1_histeq alone": 0.171,
+    "A1_L alone": 0.173,
+    "A1_pnorm_v2 alone": 0.17,
+    "A1_pnormct alone": 0.174,
+    "A1_bigspec alone": 0.171,
+    "ensemble A1 + A1_repeat": 0.155,
+    "A1 + A1_repeat + A1_bigspec": 0.172,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.173,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.173,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.174,
+    "A1 as reported (0.5)": 0.004
+   },
+   "ml": {
+    "tree alone": 17.8,
+    "A1 alone": 17.8,
+    "mean(tree, A1)": 17.8,
+    "A1_repeat alone": 17.8,
+    "A1_multiwin alone": 17.8,
+    "A1_histeq alone": 17.8,
+    "A1_L alone": 17.8,
+    "A1_pnorm_v2 alone": 17.8,
+    "A1_pnormct alone": 17.8,
+    "A1_bigspec alone": 17.8,
+    "ensemble A1 + A1_repeat": 17.8,
+    "A1 + A1_repeat + A1_bigspec": 17.8,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 17.8,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 17.8,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 17.8,
+    "A1 as reported (0.5)": 0.7
+   },
+   "tiles": [
+    "case07/A_ncct.png",
+    "case07/A_cta.png",
+    "case07/A_cbf.png",
+    "case07/A_cbv.png",
+    "case07/A_mtt.png",
+    "case07/A_tmax.png",
+    "case07/B_vessels_slice.png",
+    "case07/B_vessels_projection.png",
+    "case07/C_dwi.png",
+    "case07/C_adc.png",
+    "case07/C_truth.png",
+    "case07/D1_tree_S.png",
+    "case07/D2_A1_S.png",
+    "case07/D3_current_S.png",
+    "case07/D4_A1_reported_0.5.png",
+    "case07/E1_A1.png",
+    "case07/E2_A1_repeat.png",
+    "case07/E3_A1_multiwin.png",
+    "case07/E4_A1_histeq.png",
+    "case07/E5_A1_L.png",
+    "case07/E6_A1_pnorm_v2.png",
+    "case07/E7_A1_pnormct.png",
+    "case07/E8_A1_bigspec.png",
+    "case07/F1_A1_plus_A1_repeat.png",
+    "case07/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case07/F3_Six_current-pipeline_networks.png",
+    "case07/F4_Previous_7-network_ensemble.png",
+    "case07/F5_All_8_networks.png",
+    "case07/G_agreement.png",
+    "case07/H_difference_ensemble_vs_current.png",
+    "case07/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 5,
+    "lvo_nearest_mm": 20.5,
+    "labels_within_3mm": [],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     6,
+     17
+    ],
+    "slab_mm": 48.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": false
+   },
+   "recorded": {
+    "age": "80.6",
+    "nihss": "13",
+    "mrs_pre": "not recorded",
+    "mrs_discharge": "not recorded",
+    "nihss_discharge": "not recorded",
+    "mrs_3m": "not recorded"
+   }
+  },
+  {
+   "label": "Case 8",
+   "group": "50 ml or more",
+   "true_ml": 67.8,
+   "S_ml": 52.9,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.505,
+    "A1 alone": 0.521,
+    "mean(tree, A1)": 0.549,
+    "A1_repeat alone": 0.472,
+    "A1_multiwin alone": 0.522,
+    "A1_histeq alone": 0.511,
+    "A1_L alone": 0.453,
+    "A1_pnorm_v2 alone": 0.475,
+    "A1_pnormct alone": 0.462,
+    "A1_bigspec alone": 0.456,
+    "ensemble A1 + A1_repeat": 0.504,
+    "A1 + A1_repeat + A1_bigspec": 0.493,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.527,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.532,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.522,
+    "A1 as reported (0.5)": 0.443
+   },
+   "ml": {
+    "tree alone": 52.9,
+    "A1 alone": 52.9,
+    "mean(tree, A1)": 52.9,
+    "A1_repeat alone": 52.9,
+    "A1_multiwin alone": 52.9,
+    "A1_histeq alone": 52.9,
+    "A1_L alone": 52.9,
+    "A1_pnorm_v2 alone": 52.9,
+    "A1_pnormct alone": 52.9,
+    "A1_bigspec alone": 52.9,
+    "ensemble A1 + A1_repeat": 52.9,
+    "A1 + A1_repeat + A1_bigspec": 52.9,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 52.9,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 52.9,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 52.9,
+    "A1 as reported (0.5)": 28.3
+   },
+   "tiles": [
+    "case08/A_ncct.png",
+    "case08/A_cta.png",
+    "case08/A_cbf.png",
+    "case08/A_cbv.png",
+    "case08/A_mtt.png",
+    "case08/A_tmax.png",
+    "case08/B_vessels_slice.png",
+    "case08/B_vessels_projection.png",
+    "case08/C_dwi.png",
+    "case08/C_adc.png",
+    "case08/C_truth.png",
+    "case08/D1_tree_S.png",
+    "case08/D2_A1_S.png",
+    "case08/D3_current_S.png",
+    "case08/D4_A1_reported_0.5.png",
+    "case08/E1_A1.png",
+    "case08/E2_A1_repeat.png",
+    "case08/E3_A1_multiwin.png",
+    "case08/E4_A1_histeq.png",
+    "case08/E5_A1_L.png",
+    "case08/E6_A1_pnorm_v2.png",
+    "case08/E7_A1_pnormct.png",
+    "case08/E8_A1_bigspec.png",
+    "case08/F1_A1_plus_A1_repeat.png",
+    "case08/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case08/F3_Six_current-pipeline_networks.png",
+    "case08/F4_Previous_7-network_ensemble.png",
+    "case08/F5_All_8_networks.png",
+    "case08/G_agreement.png",
+    "case08/H_difference_ensemble_vs_current.png",
+    "case08/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 5,
+    "lvo_nearest_mm": 0.0,
+    "labels_within_3mm": [
+     5
+    ],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     5,
+     15
+    ],
+    "slab_mm": 44.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": false
+   },
+   "recorded": {
+    "age": "90",
+    "nihss": "18",
+    "mrs_pre": "not recorded",
+    "mrs_discharge": "not recorded",
+    "nihss_discharge": "not recorded",
+    "mrs_3m": "not recorded"
+   }
+  },
+  {
+   "label": "Case 9",
+   "group": "50 ml or more",
+   "true_ml": 98.3,
+   "S_ml": 70.6,
+   "ensemble_view": false,
+   "fold_0_1": false,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.61,
+    "A1 alone": 0.645,
+    "mean(tree, A1)": 0.653,
+    "A1 as reported (0.5)": 0.624
+   },
+   "ml": {
+    "tree alone": 70.6,
+    "A1 alone": 70.6,
+    "mean(tree, A1)": 70.6,
+    "A1 as reported (0.5)": 69.6
+   },
+   "tiles": [
+    "case09/A_ncct.png",
+    "case09/A_cta.png",
+    "case09/A_cbf.png",
+    "case09/A_cbv.png",
+    "case09/A_mtt.png",
+    "case09/A_tmax.png",
+    "case09/B_vessels_slice.png",
+    "case09/B_vessels_projection.png",
+    "case09/C_dwi.png",
+    "case09/C_adc.png",
+    "case09/C_truth.png",
+    "case09/D1_tree_S.png",
+    "case09/D2_A1_S.png",
+    "case09/D3_current_S.png",
+    "case09/D4_A1_reported_0.5.png",
+    "case09/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 5,
+    "lvo_nearest_mm": 0.0,
+    "labels_within_3mm": [
+     5
+    ],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9,
+     11,
+     12
+    ],
+    "lvo_ml": 0.01,
+    "slab_slices": [
+     20,
+     41
+    ],
+    "slab_mm": 44.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.468,
+     "mrs_pred": 4,
+     "missing_inputs": []
+    },
+    "A1": {
+     "p_good": 0.684,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.067,
+     "mrs_pred": 5,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "77",
+    "nihss": "8",
+    "mrs_pre": "2",
+    "mrs_discharge": "5",
+    "nihss_discharge": "15",
+    "mrs_3m": "4"
+   }
+  },
+  {
+   "label": "Case 10",
+   "group": "under 5 ml",
+   "true_ml": 3.6,
+   "S_ml": 27.7,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.101,
+    "A1 alone": 0.003,
+    "mean(tree, A1)": 0.101,
+    "A1_repeat alone": 0.099,
+    "A1_multiwin alone": 0.0,
+    "A1_histeq alone": 0.01,
+    "A1_L alone": 0.046,
+    "A1_pnorm_v2 alone": 0.199,
+    "A1_pnormct alone": 0.073,
+    "A1_bigspec alone": 0.141,
+    "ensemble A1 + A1_repeat": 0.084,
+    "A1 + A1_repeat + A1_bigspec": 0.082,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.059,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.114,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.112,
+    "A1 as reported (0.5)": 0.0
+   },
+   "ml": {
+    "tree alone": 27.7,
+    "A1 alone": 27.7,
+    "mean(tree, A1)": 27.7,
+    "A1_repeat alone": 27.7,
+    "A1_multiwin alone": 27.7,
+    "A1_histeq alone": 27.7,
+    "A1_L alone": 27.7,
+    "A1_pnorm_v2 alone": 27.7,
+    "A1_pnormct alone": 27.7,
+    "A1_bigspec alone": 27.7,
+    "ensemble A1 + A1_repeat": 27.7,
+    "A1 + A1_repeat + A1_bigspec": 27.7,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 27.7,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 27.7,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 27.7,
+    "A1 as reported (0.5)": 0.7
+   },
+   "tiles": [
+    "case10/A_ncct.png",
+    "case10/A_cta.png",
+    "case10/A_cbf.png",
+    "case10/A_cbv.png",
+    "case10/A_mtt.png",
+    "case10/A_tmax.png",
+    "case10/B_vessels_slice.png",
+    "case10/B_vessels_projection.png",
+    "case10/C_dwi.png",
+    "case10/C_adc.png",
+    "case10/C_truth.png",
+    "case10/D1_tree_S.png",
+    "case10/D2_A1_S.png",
+    "case10/D3_current_S.png",
+    "case10/D4_A1_reported_0.5.png",
+    "case10/E1_A1.png",
+    "case10/E2_A1_repeat.png",
+    "case10/E3_A1_multiwin.png",
+    "case10/E4_A1_histeq.png",
+    "case10/E5_A1_L.png",
+    "case10/E6_A1_pnorm_v2.png",
+    "case10/E7_A1_pnormct.png",
+    "case10/E8_A1_bigspec.png",
+    "case10/F1_A1_plus_A1_repeat.png",
+    "case10/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case10/F3_Six_current-pipeline_networks.png",
+    "case10/F4_Previous_7-network_ensemble.png",
+    "case10/F5_All_8_networks.png",
+    "case10/G_agreement.png",
+    "case10/H_difference_ensemble_vs_current.png",
+    "case10/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 6,
+    "lvo_nearest_mm": 0.0,
+    "labels_within_3mm": [
+     6
+    ],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.05,
+    "slab_slices": [
+     4,
+     37
+    ],
+    "slab_mm": 68.0,
+    "main_slice_in_slab": true
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.563,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "A1": {
+     "p_good": 0.638,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.787,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "97",
+    "nihss": "10",
+    "mrs_pre": "0",
+    "mrs_discharge": "0",
+    "nihss_discharge": "0",
+    "mrs_3m": "0"
+   }
+  },
+  {
+   "label": "Case 11",
+   "group": "under 5 ml",
+   "true_ml": 1.4,
+   "S_ml": 14.5,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.06,
+    "A1 alone": 0.0,
+    "mean(tree, A1)": 0.028,
+    "A1_repeat alone": 0.072,
+    "A1_multiwin alone": 0.115,
+    "A1_histeq alone": 0.093,
+    "A1_L alone": 0.093,
+    "A1_pnorm_v2 alone": 0.119,
+    "A1_pnormct alone": 0.086,
+    "A1_bigspec alone": 0.114,
+    "ensemble A1 + A1_repeat": 0.059,
+    "A1 + A1_repeat + A1_bigspec": 0.074,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.089,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.089,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.09,
+    "A1 as reported (0.5)": 0.0
+   },
+   "ml": {
+    "tree alone": 14.5,
+    "A1 alone": 14.5,
+    "mean(tree, A1)": 14.5,
+    "A1_repeat alone": 14.5,
+    "A1_multiwin alone": 14.5,
+    "A1_histeq alone": 14.5,
+    "A1_L alone": 14.5,
+    "A1_pnorm_v2 alone": 14.5,
+    "A1_pnormct alone": 14.5,
+    "A1_bigspec alone": 14.5,
+    "ensemble A1 + A1_repeat": 14.5,
+    "A1 + A1_repeat + A1_bigspec": 14.5,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 14.5,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 14.5,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 14.5,
+    "A1 as reported (0.5)": 4.4
+   },
+   "tiles": [
+    "case11/A_ncct.png",
+    "case11/A_cta.png",
+    "case11/A_cbf.png",
+    "case11/A_cbv.png",
+    "case11/A_mtt.png",
+    "case11/A_tmax.png",
+    "case11/B_vessels_slice.png",
+    "case11/B_vessels_projection.png",
+    "case11/C_dwi.png",
+    "case11/C_adc.png",
+    "case11/C_truth.png",
+    "case11/D1_tree_S.png",
+    "case11/D2_A1_S.png",
+    "case11/D3_current_S.png",
+    "case11/D4_A1_reported_0.5.png",
+    "case11/E1_A1.png",
+    "case11/E2_A1_repeat.png",
+    "case11/E3_A1_multiwin.png",
+    "case11/E4_A1_histeq.png",
+    "case11/E5_A1_L.png",
+    "case11/E6_A1_pnorm_v2.png",
+    "case11/E7_A1_pnormct.png",
+    "case11/E8_A1_bigspec.png",
+    "case11/F1_A1_plus_A1_repeat.png",
+    "case11/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case11/F3_Six_current-pipeline_networks.png",
+    "case11/F4_Previous_7-network_ensemble.png",
+    "case11/F5_All_8_networks.png",
+    "case11/G_agreement.png",
+    "case11/H_difference_ensemble_vs_current.png",
+    "case11/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 1,
+    "lvo_nearest_mm": 51.9,
+    "labels_within_3mm": [],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     11,
+     12
+    ],
+    "lvo_ml": 0.04,
+    "slab_slices": [
+     1,
+     20
+    ],
+    "slab_mm": 80.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.783,
+     "mrs_pred": 1,
+     "missing_inputs": [
+      "mRS before stroke",
+      "glucose (mg/dl)"
+     ]
+    },
+    "A1": {
+     "p_good": 0.609,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.762,
+     "mrs_pred": 1,
+     "missing_inputs": [
+      "mRS at discharge",
+      "NIHSS at discharge"
+     ]
+    }
+   },
+   "recorded": {
+    "age": "68.1",
+    "nihss": "11",
+    "mrs_pre": "not recorded",
+    "mrs_discharge": "not recorded",
+    "nihss_discharge": "not recorded",
+    "mrs_3m": "1"
+   }
+  },
+  {
+   "label": "Case 12",
+   "group": "5 to 50 ml",
+   "true_ml": 6.4,
+   "S_ml": 9.3,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.285,
+    "A1 alone": 0.074,
+    "mean(tree, A1)": 0.27,
+    "A1_repeat alone": 0.0,
+    "A1_multiwin alone": 0.0,
+    "A1_histeq alone": 0.054,
+    "A1_L alone": 0.0,
+    "A1_pnorm_v2 alone": 0.0,
+    "A1_pnormct alone": 0.125,
+    "A1_bigspec alone": 0.021,
+    "ensemble A1 + A1_repeat": 0.056,
+    "A1 + A1_repeat + A1_bigspec": 0.054,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.044,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.087,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.087,
+    "A1 as reported (0.5)": 0.0
+   },
+   "ml": {
+    "tree alone": 9.3,
+    "A1 alone": 9.3,
+    "mean(tree, A1)": 9.3,
+    "A1_repeat alone": 9.3,
+    "A1_multiwin alone": 9.3,
+    "A1_histeq alone": 9.3,
+    "A1_L alone": 9.3,
+    "A1_pnorm_v2 alone": 9.3,
+    "A1_pnormct alone": 9.3,
+    "A1_bigspec alone": 9.3,
+    "ensemble A1 + A1_repeat": 9.3,
+    "A1 + A1_repeat + A1_bigspec": 9.3,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 9.3,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 9.3,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 9.3,
+    "A1 as reported (0.5)": 0.1
+   },
+   "tiles": [
+    "case12/A_ncct.png",
+    "case12/A_cta.png",
+    "case12/A_cbf.png",
+    "case12/A_cbv.png",
+    "case12/A_mtt.png",
+    "case12/A_tmax.png",
+    "case12/B_vessels_slice.png",
+    "case12/B_vessels_projection.png",
+    "case12/C_dwi.png",
+    "case12/C_adc.png",
+    "case12/C_truth.png",
+    "case12/D1_tree_S.png",
+    "case12/D2_A1_S.png",
+    "case12/D3_current_S.png",
+    "case12/D4_A1_reported_0.5.png",
+    "case12/E1_A1.png",
+    "case12/E2_A1_repeat.png",
+    "case12/E3_A1_multiwin.png",
+    "case12/E4_A1_histeq.png",
+    "case12/E5_A1_L.png",
+    "case12/E6_A1_pnorm_v2.png",
+    "case12/E7_A1_pnormct.png",
+    "case12/E8_A1_bigspec.png",
+    "case12/F1_A1_plus_A1_repeat.png",
+    "case12/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case12/F3_Six_current-pipeline_networks.png",
+    "case12/F4_Previous_7-network_ensemble.png",
+    "case12/F5_All_8_networks.png",
+    "case12/G_agreement.png",
+    "case12/H_difference_ensemble_vs_current.png",
+    "case12/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 3,
+    "lvo_nearest_mm": 5.8,
+    "labels_within_3mm": [],
+    "cow_labels": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     10,
+     11,
+     12
+    ],
+    "lvo_ml": 0.02,
+    "slab_slices": [
+     7,
+     28
+    ],
+    "slab_mm": 44.0,
+    "main_slice_in_slab": true
+   },
+   "outcome": {
+    "in_cohort": true,
+    "A3": {
+     "p_good": 0.31,
+     "mrs_pred": 5,
+     "missing_inputs": []
+    },
+    "A1": {
+     "p_good": 0.702,
+     "mrs_pred": 2,
+     "missing_inputs": []
+    },
+    "D2": {
+     "p_good": 0.269,
+     "mrs_pred": 4,
+     "missing_inputs": []
+    }
+   },
+   "recorded": {
+    "age": "87",
+    "nihss": "8",
+    "mrs_pre": "3",
+    "mrs_discharge": "4",
+    "nihss_discharge": "1",
+    "mrs_3m": "4"
+   }
+  },
+  {
+   "label": "Case 13",
+   "group": "50 ml or more",
+   "true_ml": 136.2,
+   "S_ml": 177.3,
+   "ensemble_view": true,
+   "fold_0_1": true,
+   "geometry_flag": false,
+   "dice": {
+    "tree alone": 0.646,
+    "A1 alone": 0.672,
+    "mean(tree, A1)": 0.669,
+    "A1_repeat alone": 0.67,
+    "A1_multiwin alone": 0.688,
+    "A1_histeq alone": 0.688,
+    "A1_L alone": 0.664,
+    "A1_pnorm_v2 alone": 0.665,
+    "A1_pnormct alone": 0.668,
+    "A1_bigspec alone": 0.661,
+    "ensemble A1 + A1_repeat": 0.673,
+    "A1 + A1_repeat + A1_bigspec": 0.67,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 0.677,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 0.678,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 0.676,
+    "A1 as reported (0.5)": 0.671
+   },
+   "ml": {
+    "tree alone": 177.3,
+    "A1 alone": 177.3,
+    "mean(tree, A1)": 177.3,
+    "A1_repeat alone": 177.3,
+    "A1_multiwin alone": 177.3,
+    "A1_histeq alone": 177.3,
+    "A1_L alone": 177.3,
+    "A1_pnorm_v2 alone": 177.3,
+    "A1_pnormct alone": 177.3,
+    "A1_bigspec alone": 177.3,
+    "ensemble A1 + A1_repeat": 177.3,
+    "A1 + A1_repeat + A1_bigspec": 177.3,
+    "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": 177.3,
+    "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": 177.3,
+    "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": 177.3,
+    "A1 as reported (0.5)": 189.6
+   },
+   "tiles": [
+    "case13/A_ncct.png",
+    "case13/A_cta.png",
+    "case13/A_cbf.png",
+    "case13/A_cbv.png",
+    "case13/A_mtt.png",
+    "case13/A_tmax.png",
+    "case13/B_vessels_slice.png",
+    "case13/B_vessels_projection.png",
+    "case13/C_dwi.png",
+    "case13/C_adc.png",
+    "case13/C_truth.png",
+    "case13/D1_tree_S.png",
+    "case13/D2_A1_S.png",
+    "case13/D3_current_S.png",
+    "case13/D4_A1_reported_0.5.png",
+    "case13/E1_A1.png",
+    "case13/E2_A1_repeat.png",
+    "case13/E3_A1_multiwin.png",
+    "case13/E4_A1_histeq.png",
+    "case13/E5_A1_L.png",
+    "case13/E6_A1_pnorm_v2.png",
+    "case13/E7_A1_pnormct.png",
+    "case13/E8_A1_bigspec.png",
+    "case13/F1_A1_plus_A1_repeat.png",
+    "case13/F2_A1_plus_A1_repeat_plus_specialist.png",
+    "case13/F3_Six_current-pipeline_networks.png",
+    "case13/F4_Previous_7-network_ensemble.png",
+    "case13/F5_All_8_networks.png",
+    "case13/G_agreement.png",
+    "case13/H_difference_ensemble_vs_current.png",
+    "case13/I_outcome_card.png"
+   ],
+   "vessels": {
+    "lvo_nearest_label": 12,
+    "lvo_nearest_mm": 2.3,
+    "labels_within_3mm": [
+     12
+    ],
+    "cow_labels": [
+     1,
+     4,
+     5,
+     11,
+     12
+    ],
+    "lvo_ml": 0.06,
+    "slab_slices": [
+     1,
+     30
+    ],
+    "slab_mm": 60.0,
+    "main_slice_in_slab": false
+   },
+   "outcome": {
+    "in_cohort": false
+   },
+   "recorded": {
+    "age": "72",
+    "nihss": "24",
+    "mrs_pre": "3",
+    "mrs_discharge": "4",
+    "nihss_discharge": "16",
+    "mrs_3m": "not recorded"
+   }
+  }
+ ],
+ "notebook_version": "meeting-r4",
+ "networks": [
+  "A1",
+  "A1_repeat",
+  "A1_multiwin",
+  "A1_histeq",
+  "A1_L",
+  "A1_pnorm_v2",
+  "A1_pnormct",
+  "A1_bigspec"
+ ],
+ "labels": {
+  "A1": "A1",
+  "A1_repeat": "A1_repeat",
+  "A1_multiwin": "A1_multiwin",
+  "A1_histeq": "A1_histeq",
+  "A1_L": "A1_L",
+  "A1_pnorm_v2": "A1_pnorm_v2 (earlier pipeline)",
+  "A1_pnormct": "A1_pnormct (earlier pipeline)",
+  "A1_bigspec": "A1_bigspec (large-infarct specialist)",
+  "tree": "Tree (Sprint 8)"
+ },
+ "recipes": {
+  "mean(tree, A1)": [
+   "tree",
+   "A1"
+  ],
+  "ensemble A1 + A1_repeat": [
+   "A1",
+   "A1_repeat"
+  ],
+  "A1 + A1_repeat + A1_bigspec": [
+   "A1",
+   "A1_repeat",
+   "A1_bigspec"
+  ],
+  "ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L"
+  ],
+  "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec"
+  ],
+  "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_pnorm_v2",
+   "A1_pnormct"
+  ],
+  "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_pnorm_v2",
+   "A1_pnormct",
+   "A1_bigspec"
+  ],
+  "ensemble 6 current-pipeline nnU-Nets + tree": [
+   "A1",
+   "A1_repeat",
+   "A1_multiwin",
+   "A1_histeq",
+   "A1_L",
+   "A1_bigspec",
+   "tree"
+  ]
+ },
+ "short_names": {
+  "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec)": "All 8 networks",
+  "ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)": "Previous 7-network ensemble",
+  "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec)": "Six current-pipeline networks",
+  "ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)": "Five (no specialist)",
+  "ensemble A1 + A1_repeat": "A1 + A1_repeat",
+  "A1 + A1_repeat + A1_bigspec": "A1 + A1_repeat + specialist",
+  "mean(tree, A1)": "Current recipe: mean(tree, A1)",
+  "ensemble 6 current-pipeline nnU-Nets + tree": "Six networks + tree",
+  "A1 alone": "A1 alone",
+  "ensemble 4 nnU-Nets (A1, repeat, multiwin, histeq)": "Four networks"
+ },
+ "key_rows": [
+  {
+   "role": "KEY: the specialist added to the previous all-network ensemble (8 minus 7)",
+   "comparison": "ensemble all 8 nnU-Nets (the 7 above + A1_bigspec) [S] minus ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct) [S]",
+   "pooled Dice (95% CI)": "+0.002 (-0.002 to +0.008)",
+   "mean Dice per patient (95% CI)": "+0.008 (-0.001 to +0.025)",
+   "50 ml or more: pooled Dice (95% CI)": "-0.002 (-0.004 to +0.000)",
+   "50 ml or more: mean Dice": "-0.002 (6 patients)",
+   "5 to 50 ml: mean Dice": "+0.016 (24)",
+   "under 5 ml: mean Dice": "-0.003 (10)",
+   "false-positive ml change, under 5 ml patients": 0.1,
+   "patients that differ": 34,
+   "better / worse / tied": "17 / 17 / 6",
+   "reading": "would not meet the usual rule"
+  },
+  {
+   "role": "KEY: the specialist added to the five current-pipeline networks (6 minus 5)",
+   "comparison": "ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec) [S] minus ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L) [S]",
+   "pooled Dice (95% CI)": "+0.004 (-0.002 to +0.013)",
+   "mean Dice per patient (95% CI)": "+0.013 (-0.001 to +0.035)",
+   "50 ml or more: pooled Dice (95% CI)": "-0.002 (-0.005 to +0.001)",
+   "50 ml or more: mean Dice": "-0.002 (6 patients)",
+   "5 to 50 ml: mean Dice": "+0.022 (24)",
+   "under 5 ml: mean Dice": "-0.001 (10)",
+   "false-positive ml change, under 5 ml patients": -0.0,
+   "patients that differ": 34,
+   "better / worse / tied": "20 / 14 / 6",
+   "reading": "would not meet the usual rule"
+  },
+  {
+   "role": "reproduction check: the specialist added to A1 + A1_repeat (specialist-combination r1c: E_3 minus E_plain)",
+   "comparison": "A1 + A1_repeat + A1_bigspec [S] minus ensemble A1 + A1_repeat [S]",
+   "pooled Dice (95% CI)": "+0.006 (-0.001 to +0.016)",
+   "mean Dice per patient (95% CI)": "+0.015 (-0.002 to +0.040)",
+   "50 ml or more: pooled Dice (95% CI)": "+0.001 (-0.005 to +0.009)",
+   "50 ml or more: mean Dice": "+0.000 (6 patients)",
+   "5 to 50 ml: mean Dice": "+0.026 (24)",
+   "under 5 ml: mean Dice": "-0.000 (10)",
+   "false-positive ml change, under 5 ml patients": -0.2,
+   "patients that differ": 35,
+   "better / worse / tied": "18 / 17 / 5",
+   "reading": "would not meet the usual rule"
+  }
+ ],
+ "option1": "Option 1 (Astra, 20 Oct): the membership decision stays case B (A1_histeq); this sweep is descriptive. Folds 2-4 would be an evaluation on the remaining development folds, not an independent confirmation.",
+ "figures": {
+  "all_vs_current": "fig_dice_change_all_vs_current.png",
+  "six_vs_current": "fig_dice_change_six_vs_current.png",
+  "all_vs_previous7": "fig_dice_change_all_vs_previous7.png",
+  "six_vs_five": "fig_dice_change_six_vs_five.png",
+  "pair_vs_current": "fig_dice_change_pair_vs_current.png",
+  "growth": "fig_growth_curve.png",
+  "members": "fig_member_value.png"
+ },
+ "outcome_cohort": {
+  "A3": {
+   "auc": 0.7505827505827506,
+   "mae": 1.3411764705882352,
+   "n": 85
+  },
+  "A1": {
+   "auc": 0.6993006993006993,
+   "mae": 1.5294117647058822,
+   "n": 85
+  },
+  "D2": {
+   "auc": 0.824009324009324,
+   "mae": 1.0705882352941176,
+   "n": 85
+  }
+ },
+ "slice_rule": "slice chosen with hindsight: the largest true-infarct slice",
+ "scale_bar_mm": 20
+}

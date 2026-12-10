@@ -1,0 +1,18 @@
+recipe,short name,pooled Dice (95% CI),mean Dice per patient = voxel F1 (95% CI),mean lesion-wise F1 (95% CI),mean precision,mean recall,mean lesion count difference,median absolute volume error (ml),"lesion F1, under 5 ml","lesion F1, 5 to 50 ml","lesion F1, 50 ml or more"
+"mean(tree, A1)","Current recipe: mean(tree, A1)",0.400 (0.286 to 0.495),0.249 (0.180 to 0.325),0.162 (0.086 to 0.251),0.295,0.298,9.18,9.0,0.014,0.16,0.417
+tree alone,Tree alone,0.350 (0.237 to 0.447),0.193 (0.136 to 0.255),0.126 (0.058 to 0.207),0.235,0.228,8.85,9.0,0.0,0.105,0.417
+A1 alone,A1 alone,0.385 (0.264 to 0.488),0.239 (0.168 to 0.313),0.157 (0.078 to 0.253),0.274,0.281,9.43,9.0,0.022,0.15,0.409
+ensemble A1 + A1_repeat,A1 + A1_repeat,0.403 (0.290 to 0.499),0.262 (0.193 to 0.337),0.174 (0.094 to 0.272),0.305,0.315,9.62,9.0,0.025,0.177,0.409
+A1 + A1_repeat + A1_bigspec,A1 + A1_repeat + specialist,0.409 (0.298 to 0.502),0.277 (0.210 to 0.346),0.182 (0.104 to 0.279),0.325,0.33,9.62,9.0,0.039,0.184,0.409
+"ensemble 5 nnU-Nets (A1, repeat, multiwin, histeq, L)",Five (no specialist),0.412 (0.298 to 0.509),0.271 (0.202 to 0.343),0.199 (0.114 to 0.292),0.329,0.322,9.57,9.0,0.089,0.183,0.444
+ensemble 6 current-pipeline nnU-Nets (the 5 + A1_bigspec),Six current-pipeline networks,0.416 (0.304 to 0.510),0.284 (0.218 to 0.353),0.196 (0.114 to 0.291),0.345,0.333,9.6,9.0,0.079,0.187,0.428
+"ensemble all 7 available nnU-Nets (A1, A1_repeat, A1_multiwin, A1_histeq, A1_L, A1_pnorm_v2, A1_pnormct)",Previous 7-network ensemble,0.414 (0.302 to 0.508),0.279 (0.210 to 0.347),0.203 (0.119 to 0.296),0.336,0.336,9.6,9.0,0.118,0.179,0.444
+ensemble all 8 nnU-Nets (the 7 above + A1_bigspec),All 8 networks,0.416 (0.305 to 0.509),0.287 (0.222 to 0.354),0.202 (0.120 to 0.295),0.346,0.343,9.47,9.0,0.118,0.18,0.428
+ensemble 6 current-pipeline nnU-Nets + tree,Six networks + tree,0.416 (0.304 to 0.510),0.283 (0.215 to 0.353),0.200 (0.118 to 0.290),0.341,0.338,9.4,9.0,0.107,0.178,0.444
+A1_repeat alone,A1_repeat alone,0.400 (0.288 to 0.496),0.260 (0.189 to 0.333),0.162 (0.089 to 0.248),0.301,0.313,9.7,9.0,0.029,0.151,0.428
+A1_multiwin alone,A1_multiwin alone,0.397 (0.281 to 0.496),0.245 (0.173 to 0.318),0.171 (0.094 to 0.257),0.288,0.299,9.5,9.0,0.079,0.141,0.444
+A1_histeq alone,A1_histeq alone,0.397 (0.280 to 0.494),0.258 (0.191 to 0.326),0.183 (0.103 to 0.272),0.318,0.296,9.72,9.0,0.079,0.166,0.428
+A1_L alone,A1_L alone,0.393 (0.280 to 0.489),0.243 (0.171 to 0.315),0.181 (0.099 to 0.277),0.295,0.292,9.97,9.0,0.054,0.175,0.417
+A1_pnorm_v2 alone,A1_pnorm_v2 alone,0.388 (0.273 to 0.484),0.238 (0.168 to 0.310),0.154 (0.081 to 0.238),0.281,0.296,9.78,9.0,0.057,0.126,0.428
+A1_pnormct alone,A1_pnormct alone,0.389 (0.275 to 0.484),0.238 (0.175 to 0.307),0.156 (0.084 to 0.243),0.287,0.286,9.65,9.0,0.061,0.134,0.403
+A1_bigspec alone,A1_bigspec alone,0.394 (0.287 to 0.486),0.260 (0.194 to 0.329),0.155 (0.082 to 0.241),0.311,0.318,9.75,9.0,0.029,0.139,0.428

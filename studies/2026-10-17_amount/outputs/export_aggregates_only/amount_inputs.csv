@@ -1,0 +1,10 @@
+input,recorded,median
+nihss,97/99,10.0
+age,99/99,76.0
+wake_up,98/99,0.0
+lowrcbf_ml,99/99,77.792
+tmax6_ml,99/99,131.632
+tmax10_ml,99/99,48.528
+hir,99/99,0.351
+HIR undefined (no tissue with Tmax > 6 s),0 patients,
+perfusion unavailable inside the region (all four maps 0),0 patients,0.0

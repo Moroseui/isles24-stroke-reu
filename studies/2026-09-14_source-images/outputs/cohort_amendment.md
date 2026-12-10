@@ -1,0 +1,3 @@
+# Cohort amendment (2026-09-14)
+Roles: 69 development-training, 30 development-validation (formerly 'pseudo-test'; they informed earlier designs), 25 fresh test (final evaluation only; labels locked until FINAL_EVAL scoring), 24 reserve (never referenced), 1 excluded (corrupt CBF member).
+Fresh test selection: seeded shuffle of the 49 reserved patients; first n become the fresh test group (seed 20260908). Freshness scan of earlier run folders: hits none; folders missing none; unreadable files 0. Verified clean history is limited to the folders that were present and readable.

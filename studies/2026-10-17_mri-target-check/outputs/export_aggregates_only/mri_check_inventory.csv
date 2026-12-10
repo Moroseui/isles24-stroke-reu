@@ -1,0 +1,6 @@
+image,present and single-volume,missing,multivolume (needs explicit volume selection; not used),on the NCCT grid (shape and affine)
+ncct,99/99,0,0,reference
+dwi,99/99,0,0,99/99
+adc,99/99,0,0,99/99
+lesion,99/99,0,0,99/99
+brain,99/99,0,0,99/99

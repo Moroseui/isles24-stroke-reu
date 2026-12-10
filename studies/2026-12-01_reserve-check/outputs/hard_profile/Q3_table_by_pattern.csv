@@ -1,0 +1,5 @@
+pattern,patients,note,lesion_patients_scored,mean_dice_A1_at_S,median_volume_ct_ml,median_pieces_ct,median_largest_share_ct,median_relative_cbf_in_eligible_infarct_tissue,relative_cbf_available
+no infarct,1,fewer than 5 patients: count only,,,,,,,
+single-lesion-dominant,9,,9.0,0.3071423952765387,14.919853210449219,2.0,0.994208864400496,0.48906710743904114,9.0
+scattered,8,,8.0,0.12857336835113314,3.93246401307988,8.5,0.6660111280752525,0.6607968211174011,8.0
+mixed,6,,6.0,0.4277053554164254,17.76685033447575,13.5,0.8408096193997027,0.5350487232208252,6.0

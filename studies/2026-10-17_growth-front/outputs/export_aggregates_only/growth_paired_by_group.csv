@@ -1,0 +1,29 @@
+role,amount,comparison,true group,patients,Dice (95% CI),mean Dice change,better / worse / tied,lesion F1 change,false-positive ml change (mean)
+PRIMARY,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+PRIMARY,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",under 5 ml,28,-0.000 (-0.001 to +0.000),-0.0003268602191886169,0 / 1 / 27,0.0,0.0
+PRIMARY,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",5 to 50 ml,50,+0.002 (-0.004 to +0.009),0.0021243247538309733,11 / 9 / 30,0.016,-0.07
+PRIMARY,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",50 ml or more,20,-0.037 (-0.054 to -0.021),-0.03682735398278243,2 / 16 / 2,-0.002,2.88
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus nnU-Net + CTA (smoothed)",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus nnU-Net + CTA (smoothed)",under 5 ml,28,-0.007 (-0.027 to +0.008),-0.007194604776693369,11 / 10 / 7,-0.002,0.03
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus nnU-Net + CTA (smoothed)",5 to 50 ml,50,+0.017 (-0.002 to +0.039),0.01688922272684101,28 / 20 / 2,0.004,-0.1
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus nnU-Net + CTA (smoothed)",50 ml or more,20,-0.015 (-0.037 to +0.011),-0.01453486287275238,7 / 13 / 0,0.029,0.73
+secondary,tree's predicted voxel count (PRIMARY),"distance growth from the same seeds minus average, probability ranking",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+secondary,tree's predicted voxel count (PRIMARY),"distance growth from the same seeds minus average, probability ranking",under 5 ml,28,-0.002 (-0.006 to +0.000),-0.0021534320323014808,0 / 1 / 27,0.0,0.03
+secondary,tree's predicted voxel count (PRIMARY),"distance growth from the same seeds minus average, probability ranking",5 to 50 ml,50,-0.014 (-0.027 to -0.003),-0.013889992706046642,6 / 14 / 30,0.008,0.45
+secondary,tree's predicted voxel count (PRIMARY),"distance growth from the same seeds minus average, probability ranking",50 ml or more,20,-0.070 (-0.098 to -0.044),-0.06981351933902936,1 / 17 / 2,-0.027,5.5
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus distance growth from the same seeds",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus distance growth from the same seeds",under 5 ml,28,+0.002 (+0.000 to +0.005),0.0018265718131128639,1 / 0 / 27,0.0,-0.03
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus distance growth from the same seeds",5 to 50 ml,50,+0.016 (+0.008 to +0.026),0.016014317459877615,17 / 3 / 30,0.008,-0.53
+secondary,tree's predicted voxel count (PRIMARY),"FRONT: geodesic, cost 1/(0.05 + p) minus distance growth from the same seeds",50 ml or more,20,+0.033 (+0.021 to +0.046),0.03298616535624694,18 / 0 / 2,0.025,-2.62
+secondary,tree's predicted voxel count (PRIMARY),"geodesic, Tmax-based cost (secondary) minus average, probability ranking",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+secondary,tree's predicted voxel count (PRIMARY),"geodesic, Tmax-based cost (secondary) minus average, probability ranking",under 5 ml,28,-0.000 (-0.001 to +0.000),-0.000499903864641415,0 / 1 / 27,0.0,0.01
+secondary,tree's predicted voxel count (PRIMARY),"geodesic, Tmax-based cost (secondary) minus average, probability ranking",5 to 50 ml,50,-0.030 (-0.058 to -0.008),-0.029812044746275846,4 / 16 / 30,-0.011,0.98
+secondary,tree's predicted voxel count (PRIMARY),"geodesic, Tmax-based cost (secondary) minus average, probability ranking",50 ml or more,20,-0.064 (-0.089 to -0.041),-0.06424953802990958,2 / 16 / 2,-0.061,5.15
+secondary (other amount),average's own summed probability (secondary),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+secondary (other amount),average's own summed probability (secondary),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",under 5 ml,28,-0.002 (-0.005 to +0.000),-0.0015598328330095948,0 / 1 / 27,0.0,0.02
+secondary (other amount),average's own summed probability (secondary),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",5 to 50 ml,50,-0.002 (-0.009 to +0.004),-0.0023956190194420416,8 / 12 / 30,0.009,0.1
+secondary (other amount),average's own summed probability (secondary),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",50 ml or more,20,-0.030 (-0.043 to -0.018),-0.030131009810497923,2 / 16 / 2,0.017,2.37
+ORACLE (true amount; not deployable),true volume (ORACLE),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",no infarct,1,+0.000 (+0.000 to +0.000),0.0,0 / 0 / 1,0.0,0.0
+ORACLE (true amount; not deployable),true volume (ORACLE),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",under 5 ml,28,-0.003 (-0.009 to +0.000),-0.0028409090909090923,0 / 1 / 27,0.0,0.01
+ORACLE (true amount; not deployable),true volume (ORACLE),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",5 to 50 ml,50,-0.005 (-0.014 to +0.006),-0.004513688900224597,8 / 12 / 30,0.014,0.01
+ORACLE (true amount; not deployable),true volume (ORACLE),"FRONT: geodesic, cost 1/(0.05 + p) minus average, probability ranking",50 ml or more,20,-0.042 (-0.065 to -0.017),-0.042332016197104375,2 / 16 / 2,0.024,4.47

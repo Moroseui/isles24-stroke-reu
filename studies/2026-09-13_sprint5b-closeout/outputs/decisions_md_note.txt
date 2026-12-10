@@ -1,0 +1,3 @@
+2026-09-13: exploratory sprint 5b closeout 'sprint5b-closeout-r1' on cached features and saved scores (no training, no download); formulated after inspecting sprint 5 r1 results. 69 dev / 30 pseudo-test census cases (seed 20260908); reserved 49 untouched.
+Added: the matched comparison (sprint-5 CNN scores, 2 mm smoothed, at the reference's fixed volume) and a development-fitted isotonic volume correction of the smoothed tree (LOO on frozen OOF predictions = exploratory second-stage diagnostic, not nested validation; applied once to the 30). Sprint-5 rows copied unchanged. Last planned cached-feature round.
+Stages completed ['preflight', 'S0_carry', 'S1_matched', 'S2_calibration']; failed {}; skipped {}. Zero-prediction baseline 13.9 ml.

@@ -1,0 +1,15 @@
+{
+ "primary": {
+  "comparison": "T2 alone [S] minus T0 alone [S]",
+  "pooled_dice": "-0.002 (-0.012 to +0.008)",
+  "mean_dice": "+0.003 (-0.010 to +0.016)",
+  "ge_50ml_pooled": "+0.000 (-0.009 to +0.010)"
+ },
+ "criteria": {
+  "pooled Dice gain >= +0.01": false,
+  "lower 95% bound > -0.005": false,
+  "guardrail: per-patient mean Dice change >= -0.01": true
+ },
+ "reading": "NOT PROMISING",
+ "t0_role": "T0 reproduces the saved Sprint 8 tree exactly (max |diff| <= 1e-5 for every patient)"
+}

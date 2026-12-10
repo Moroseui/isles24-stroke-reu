@@ -1,0 +1,106 @@
+{
+ "attempt": "20261204-221611-a11d5f",
+ "caveats": [
+  "The clinical model used no imaging; a pattern could reflect shared characteristics, outcome mix, selection or chance."
+ ],
+ "checks": {
+  "completion": "this attempt is complete only if COMPLETE.json in its folder exists and verifies; without it nothing here may be copied",
+  "failed": 0,
+  "passed_before_writing": 183
+ },
+ "code_sha256": "74d73f48c0f55ddd20cb4f2210fbf476c83bea16f655f0f670662585fa6cc455",
+ "cohort": {
+  "analysed": 85,
+  "analysed_others": 71,
+  "analysed_shared_hard": 14,
+  "development": 99,
+  "with_3m_mrs": 85,
+  "with_3m_mrs_but_no_reference_infarct": 0,
+  "with_reference_infarct": 98,
+  "with_reference_infarct_but_no_3m_mrs": 13
+ },
+ "inputs_bound": "Each input matched Drive's record of its one stored version (revision, file time, size and checksum). That attests to these saved files, not that the original runs assigned every value to the right patient; the reproduced aggregates corroborate the files but cannot prove which patient each row belongs to.",
+ "interval_note": "95% percentile bootstrap, 10000 resamples drawn within each group, seed 20261203. It treats O3's saved held-out predictions as fixed: it leaves out the uncertainty from refitting the models, the correlation that cross-validation creates between patients, and the choice of the shared-hard rule. It describes these patients; it is not a confirmatory test.",
+ "notebook": "hard-outcome-overlap-cpu-r5",
+ "population": "development patients only",
+ "post_hoc_exploratory": true,
+ "prespec_sha256": "deade1f05ff73c92dcb2d9c89a0efbfac651cd71ef703f2f59a19e0bb025a59b",
+ "primary": {
+  "measure": "per-patient Brier loss (p - y)^2 of O3's averaged held-out probability of a good outcome (mRS 0 to 2)",
+  "result": {
+   "ci95": [
+    "-0.1382",
+    "0.0805"
+   ],
+   "class": "includes 0",
+   "difference": "-0.0422",
+   "mean_others": "0.1984",
+   "mean_shared_hard": "0.1562",
+   "n_others": 71,
+   "n_shared_hard": 14,
+   "reading": "Inconclusive: the interval includes 0.",
+   "shown": true
+  },
+  "statistic": "mean Brier loss in shared-hard patients minus the mean in the other patients"
+ },
+ "secondary": {
+  "abs_error_0_6": {
+   "ci95": [
+    "-0.5775",
+    "0.4338"
+   ],
+   "difference": "-0.0664",
+   "mean_others": "1.3521",
+   "mean_shared_hard": "1.2857",
+   "n_others": 71,
+   "n_shared_hard": 14,
+   "shown": true
+  },
+  "outcome_mix_and_calibration_others": {
+   "shown": false,
+   "why": "not shown: fewer than 5 good or 5 poor outcomes in a group"
+  },
+  "outcome_mix_and_calibration_shared_hard": {
+   "shown": false,
+   "why": "not shown: fewer than 5 good or 5 poor outcomes in a group"
+  },
+  "predicted_minus_true_0_6_by_group": {
+   "n_others": 71,
+   "n_shared_hard": 14,
+   "others": "-0.1408",
+   "shared_hard": "0.5714",
+   "shown": true
+  },
+  "primary_infarcts_under_5_ml": {
+   "ci95": [
+    "-0.1095",
+    "0.1975"
+   ],
+   "difference": "0.0232",
+   "mean_others": "0.1408",
+   "mean_shared_hard": "0.1641",
+   "n_others": 15,
+   "n_shared_hard": 9,
+   "shown": true
+  },
+  "primary_within_good_outcome": {
+   "shown": false,
+   "why": "not shown: fewer than 5 good or 5 poor outcomes in a group"
+  },
+  "primary_within_poor_outcome": {
+   "shown": false,
+   "why": "not shown: fewer than 5 good or 5 poor outcomes in a group"
+  },
+  "shuffle_sensitivity": {
+   "n_others": 71,
+   "n_shared_hard": 14,
+   "note": "10000 shuffles of the shared-hard label among the analysed patients: a descriptive sensitivity check, not a confirmatory p-value.",
+   "share_of_shuffles_at_least_as_far_from_0": "0.4636",
+   "shown": true
+  }
+ },
+ "secondary_note": "Secondary results are small, unstable and not adjusted for confounders or for multiple comparisons. No reading rule applies to them.",
+ "status": "PRIVATE provisional aggregates with exact counts and secondary results, awaiting review. They stay in this attempt's private/ folder and are never circulated. Nothing from this check is prepared for release; any release would be a later, separate step with its own review.",
+ "test_mode": false,
+ "what_this_is": "This compares the mean per-patient Brier loss of O3's saved held-out predictions between development patients whom at least four of the five single infarct models found hard (shared-hard) and the other development patients. It is not an overlap of two lists of hard patients, it does not show a mechanism, and it does not explain any difference in O3's accuracy between development and test patients."
+}

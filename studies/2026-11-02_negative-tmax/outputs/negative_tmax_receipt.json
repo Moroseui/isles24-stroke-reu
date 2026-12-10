@@ -1,0 +1,476 @@
+{
+ "checks": {
+  "a completed follow-up r1b run exists (0 failed checks, all sections, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "a completed map-quality r1b run exists (0 failed checks, all sections, approved code)": {
+   "failed": 0,
+   "passed": 1
+  },
+  "cache rows equal eligible-mask voxels": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cache: schema, feature configuration, patient": {
+   "failed": 0,
+   "passed": 99
+  },
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  },
+  "every patient with all inputs was measured or explicitly excluded": {
+   "failed": 0,
+   "passed": 1
+  },
+  "follow-up table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "infarct partition: the five parts add up to the whole infarct": {
+   "failed": 0,
+   "passed": 98
+  },
+  "its predictability run is the approved r1b": {
+   "failed": 0,
+   "passed": 1
+  },
+  "map-quality table: exactly the development patients": {
+   "failed": 0,
+   "passed": 1
+  },
+  "negative share reproduces map quality r1b exactly": {
+   "failed": 0,
+   "passed": 99
+  },
+  "the five single-model scores are finite for every development patient": {
+   "failed": 0,
+   "passed": 1
+  },
+  "the follow-up's in-mask 'outside both regions' share is reproduced exactly": {
+   "failed": 0,
+   "passed": 97
+  },
+  "the rebuilt shared-hard group matches the follow-up run (17 patients)": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "4e880d4986a36a32ab922319d1fac0cc7e92f8585c3509644e357cf894b493d2",
+ "fixed_settings": {
+  "blank_slice_fraction": 0.95,
+  "csf_like_hu": [
+   -10.0,
+   15.0
+  ],
+  "deep_mm": 15.0,
+  "min_slice_area_mm2": 500.0,
+  "rim_mm": 5.0,
+  "sentinel_fraction": 0.9,
+  "tissue_like_hu": [
+   15.0,
+   60.0
+  ]
+ },
+ "notebook": "negative-tmax-cpu-r1b",
+ "results": {
+  "N2": {
+   "flags": [
+    {
+     "all_measured": 0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "flag": "negative values are mostly one repeated value (at least 90% share one value)",
+     "measured": 99,
+     "others": "0/81",
+     "share_difference_hard_minus_others": 0.0,
+     "shared_hard": "0/17"
+    },
+    {
+     "all_measured": 99,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "flag": "at least one brain slice is at least 95% negative",
+     "measured": 99,
+     "others": "81/81",
+     "share_difference_hard_minus_others": 0.0,
+     "shared_hard": "17/17"
+    },
+    {
+     "all_measured": 50,
+     "ci95": [
+      -0.419,
+      0.057
+     ],
+     "flag": "an infarct-bearing slice is at least 95% negative",
+     "measured": 99,
+     "others": "44/81",
+     "share_difference_hard_minus_others": -0.19,
+     "shared_hard": "6/17"
+    },
+    {
+     "all_measured": 32,
+     "ci95": [
+      -0.157,
+      0.36
+     ],
+     "flag": "at least 10% of the infarct in negative Tmax",
+     "measured": 99,
+     "others": "25/81",
+     "share_difference_hard_minus_others": 0.103,
+     "shared_hard": "7/17"
+    },
+    {
+     "all_measured": 5,
+     "ci95": [
+      -0.123,
+      -0.012
+     ],
+     "flag": "at least half the in-mask 'outside both regions' infarct is native-negative tissue",
+     "measured": 99,
+     "others": "5/81",
+     "share_difference_hard_minus_others": -0.062,
+     "shared_hard": "0/17"
+    }
+   ],
+   "hard_vs_others": [
+    {
+     "ci95": [
+      -0.012,
+      0.055
+     ],
+     "hard_median": 0.289,
+     "hard_n": 17,
+     "measure": "tmax_negative_share",
+     "median_difference": 0.022,
+     "others_median": 0.267,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      -0.066,
+      0.066
+     ],
+     "hard_median": 0.014,
+     "hard_n": 17,
+     "measure": "infarct_share_negative_tmax",
+     "median_difference": -0.035,
+     "others_median": 0.049,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      -0.067,
+      0.069
+     ],
+     "hard_median": 0.014,
+     "hard_n": 17,
+     "measure": "inbrain_infarct_share_in_negative_tmax",
+     "median_difference": -0.035,
+     "others_median": 0.049,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      -0.259,
+      0.228
+     ],
+     "hard_median": 0.043,
+     "hard_n": 17,
+     "measure": "infarct_negative_enrichment",
+     "median_difference": -0.189,
+     "others_median": 0.231,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      0.054,
+      0.504
+     ],
+     "hard_median": 0.536,
+     "hard_n": 17,
+     "measure": "infarct_share_tmax_0_to_6",
+     "median_difference": 0.21,
+     "others_median": 0.325,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      -0.521,
+      -0.114
+     ],
+     "hard_median": 0.213,
+     "hard_n": 17,
+     "measure": "infarct_share_tmax_over_6",
+     "median_difference": -0.347,
+     "others_median": 0.56,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      0.124,
+      0.552
+     ],
+     "hard_median": 0.716,
+     "hard_n": 16,
+     "measure": "inmask_infarct_share_outside_both_regions",
+     "median_difference": 0.37,
+     "others_median": 0.346,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      -0.025,
+      0.007
+     ],
+     "hard_median": 0.007,
+     "hard_n": 16,
+     "measure": "inmask_infarct_share_outside_both_and_native_negative",
+     "median_difference": -0.015,
+     "others_median": 0.023,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      0.17,
+      0.552
+     ],
+     "hard_median": 0.629,
+     "hard_n": 16,
+     "measure": "inmask_infarct_share_outside_both_and_not_negative",
+     "median_difference": 0.36,
+     "others_median": 0.269,
+     "others_n": 81
+    },
+    {
+     "ci95": [
+      -0.027,
+      0.063
+     ],
+     "hard_median": 0.0,
+     "hard_n": 17,
+     "measure": "infarct_outside_eligible_mask_and_negative_share_2mm",
+     "median_difference": -0.02,
+     "others_median": 0.02,
+     "others_n": 81
+    }
+   ],
+   "key_medians": {
+    "cache_tmax_exact_zero_share": 7.861738230322724e-05,
+    "cache_tmax_in_native_negative_median": -12.605546951293945,
+    "cache_tmax_negative_share": 0.12581237097637435,
+    "cbf_nonpositive_share_in_negative_tmax": 0.43873982901530034,
+    "cbf_nonpositive_share_in_nonnegative_brain": 0.0,
+    "cbv_nonpositive_share_in_negative_tmax": 0.6259105063785999,
+    "infarct_negative_enrichment": 0.21038099407682082,
+    "infarct_outside_eligible_mask_and_negative_share_2mm": 0.017789841057909542,
+    "infarct_share_negative_tmax": 0.04608428229226387,
+    "inmask_infarct_share_outside_both_and_native_negative": 0.020537124802527645,
+    "inmask_infarct_share_outside_both_regions": 0.3699327986126165,
+    "mtt_nonpositive_share_in_negative_tmax": 0.6307999313902265,
+    "native_negative_share_inside_eligible_mask": 0.3427537890026682,
+    "negative_blank_slices": 18.0,
+    "negative_largest_component_share": 0.9863642506038749,
+    "negative_median": -30.0,
+    "negative_median_hu": 38.0,
+    "negative_most_common_value_share": 0.5277261521722864,
+    "negative_share_of_csf_like": 0.27681432228480907,
+    "negative_share_of_deep_brain": 0.058172793768851205,
+    "negative_share_of_rim": 0.6820089402191442,
+    "negative_share_of_tissue_like_15_60hu": 0.184200159037582,
+    "negative_unique_values": 11786.0,
+    "nonnegative_brain_median_hu": 28.0,
+    "outside_brain_negative_share": 0.9989392190682843,
+    "tmax_negative_share": 0.27129239150619394
+   },
+   "lesion_patients": 98,
+   "relation_to_difficulty": [
+    {
+     "ci95": [
+      -0.269,
+      0.169
+     ],
+     "ci95_size_adjusted": [
+      -0.178,
+      0.274
+     ],
+     "measure": "tmax_negative_share",
+     "n": 98,
+     "source": "negative-tmax r1b",
+     "spearman_with_log_volume": -0.069,
+     "spearman_with_mean_dice": -0.054,
+     "spearman_with_size_adjusted_mean_dice": 0.047
+    },
+    {
+     "ci95": [
+      -0.011,
+      0.403
+     ],
+     "ci95_size_adjusted": [
+      -0.172,
+      0.241
+     ],
+     "measure": "infarct_share_negative_tmax",
+     "n": 98,
+     "source": "negative-tmax r1b",
+     "spearman_with_log_volume": 0.35,
+     "spearman_with_mean_dice": 0.197,
+     "spearman_with_size_adjusted_mean_dice": 0.039
+    },
+    {
+     "ci95": [
+      -0.023,
+      0.417
+     ],
+     "ci95_size_adjusted": [
+      -0.168,
+      0.236
+     ],
+     "measure": "infarct_negative_enrichment",
+     "n": 98,
+     "source": "negative-tmax r1b",
+     "spearman_with_log_volume": 0.358,
+     "spearman_with_mean_dice": 0.204,
+     "spearman_with_size_adjusted_mean_dice": 0.04
+    },
+    {
+     "ci95": [
+      -0.0,
+      0.399
+     ],
+     "ci95_size_adjusted": [
+      -0.25,
+      0.154
+     ],
+     "measure": "inmask_infarct_share_outside_both_and_native_negative",
+     "n": 97,
+     "source": "negative-tmax r1b",
+     "spearman_with_log_volume": 0.369,
+     "spearman_with_mean_dice": 0.206,
+     "spearman_with_size_adjusted_mean_dice": -0.048
+    },
+    {
+     "ci95": [
+      -0.655,
+      -0.372
+     ],
+     "ci95_size_adjusted": [
+      -0.515,
+      -0.178
+     ],
+     "measure": "inmask_infarct_share_outside_both_and_not_negative",
+     "n": 97,
+     "source": "negative-tmax r1b",
+     "spearman_with_log_volume": -0.377,
+     "spearman_with_mean_dice": -0.528,
+     "spearman_with_size_adjusted_mean_dice": -0.369
+    },
+    {
+     "ci95": [
+      -0.276,
+      0.154
+     ],
+     "ci95_size_adjusted": [
+      -0.254,
+      0.2
+     ],
+     "measure": "negative_blank_slices",
+     "n": 98,
+     "source": "negative-tmax r1b",
+     "spearman_with_log_volume": -0.08,
+     "spearman_with_mean_dice": -0.066,
+     "spearman_with_size_adjusted_mean_dice": -0.025
+    },
+    {
+     "ci95": [
+      -0.58,
+      -0.24
+     ],
+     "ci95_size_adjusted": [
+      -0.408,
+      -0.06
+     ],
+     "measure": "tmax6_csf_enrichment",
+     "n": 98,
+     "source": "map-quality r1b",
+     "spearman_with_log_volume": -0.413,
+     "spearman_with_mean_dice": -0.423,
+     "spearman_with_size_adjusted_mean_dice": -0.242
+    },
+    {
+     "ci95": [
+      0.219,
+      0.556
+     ],
+     "ci95_size_adjusted": [
+      0.167,
+      0.533
+     ],
+     "measure": "core_rule_share_in_tmax6",
+     "n": 98,
+     "source": "map-quality r1b",
+     "spearman_with_log_volume": 0.284,
+     "spearman_with_mean_dice": 0.399,
+     "spearman_with_size_adjusted_mean_dice": 0.37
+    },
+    {
+     "ci95": [
+      -0.434,
+      -0.029
+     ],
+     "ci95_size_adjusted": [
+      -0.384,
+      0.042
+     ],
+     "measure": "core_rule_share_outside_brainmask",
+     "n": 98,
+     "source": "map-quality r1b",
+     "spearman_with_log_volume": -0.097,
+     "spearman_with_mean_dice": -0.235,
+     "spearman_with_size_adjusted_mean_dice": -0.177
+    },
+    {
+     "ci95": [
+      0.26,
+      0.571
+     ],
+     "ci95_size_adjusted": [
+      0.075,
+      0.45
+     ],
+     "measure": "cache_vs_native_tmax6_dice_shared_region",
+     "n": 98,
+     "source": "map-quality r1b",
+     "spearman_with_log_volume": 0.354,
+     "spearman_with_mean_dice": 0.429,
+     "spearman_with_size_adjusted_mean_dice": 0.281
+    }
+   ],
+   "shared_hard": 17
+  },
+  "excluded_missing_inputs": {},
+  "followup_run": "20261101-233757",
+  "inputs_note": {},
+  "map_quality_run": "20261102-030020",
+  "measured_patients": 99,
+  "optional_inputs_found": {
+   "cbf": 99,
+   "cbv": 99,
+   "mtt": 99,
+   "native_space_tmax": 0
+  },
+  "sections": {
+   "N0 inputs": "completed",
+   "N1 per-patient negative-value measurements": "completed",
+   "N2 summaries, flags, hard against others, relation to difficulty": "completed"
+  }
+ },
+ "stamp": "20261102-041426",
+ "test_mode": false,
+ "warnings": []
+}

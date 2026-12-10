@@ -1,0 +1,2137 @@
+
+=== 2026-09-14T18:23:31.771819 $ nnUNetv2_plan_and_preprocess -d 601 -pl nnUNetPlannerResEncM -c 3d_fullres --verify_dataset_integrity -np 6
+Fingerprint extraction...
+Dataset601_ISLES24_R0_maps
+Using <class 'nnunetv2.imageio.simpleitk_reader_writer.SimpleITKIO'> as reader/writer
+Warning: Direction mismatch between segmentation and corresponding images. 
+Direction images: (0.9929564149037652, 0.10473282628170819, 0.05539207166985417, -0.10401406991712163, 0.9944517289362603, -0.0157095105127782, -0.056732983005813094, 0.009838389844290887, 0.9983410888446747). 
+Direction seg: (0.9929564224250677, 0.10473350017849689, 0.055393474474881854, -0.10401479546715126, 0.994451663530201, -0.015710223444767153, -0.05673152112130758, 0.009837827116631523, 0.9983409997916123). 
+Image files: ['/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0157_0000.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0157_0001.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0157_0002.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0157_0003.nii.gz']. 
+Seg file: /content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/labelsTr/sub-stroke0157.nii.gz
+This is a warning only and will not cause a crash. Please verify that your segmentation and image are correctly aligned by running: nnUNetv2_plot_overlay_pngs
+
+Warning: Direction mismatch between segmentation and corresponding images. 
+Direction images: (0.9938975087081011, -0.014280122572631452, -0.10938113336876515, 0.008354271873070541, 0.9984818222548, -0.05444651878923768, 0.10999067381055894, 0.05319895418187104, 0.992507604129408). 
+Direction seg: (0.9938974960281616, -0.014272110875058565, -0.10938040621509697, 0.008346125775739347, 0.9984818729124106, -0.054445309563384815, 0.10999140681655986, 0.05320015335029162, 0.9925077506008543). 
+Image files: ['/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0141_0000.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0141_0001.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0141_0002.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0141_0003.nii.gz']. 
+Seg file: /content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/labelsTr/sub-stroke0141.nii.gz
+This is a warning only and will not cause a crash. Please verify that your segmentation and image are correctly aligned by running: nnUNetv2_plot_overlay_pngs
+
+Warning: Direction mismatch between segmentation and corresponding images. 
+Direction images: (0.9753314835145878, 0.15692863791431164, 0.15525026960981014, -0.15355108967009334, 0.9875696369387583, -0.03358726864690805, -0.15858928124674918, 0.008922712536439639, 0.9873040307680921). 
+Direction seg: (0.9753314020040839, 0.15692791365837355, 0.15524908697045617, -0.15355056446019863, 0.9875697645055946, -0.03358849681669809, -0.1585902910606525, 0.008921331133545615, 0.9873041749513847). 
+Image files: ['/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0153_0000.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0153_0001.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0153_0002.nii.gz', '/content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/imagesTr/sub-stroke0153_0003.nii.gz']. 
+Seg file: /content/work-sprint6-full/nnunet/raw/Dataset601_ISLES24_R0_maps/labelsTr/sub-stroke0153.nii.gz
+This is a warning only and will not cause a crash. Please verify that your segmentation and image are correctly aligned by running: nnUNetv2_plot_overlay_pngs
+
+
+####################
+verify_dataset_integrity Done. 
+If you didn't see any error messages then your dataset is most likely OK!
+####################
+
+Using <class 'nnunetv2.imageio.simpleitk_reader_writer.SimpleITKIO'> as reader/writer
+Extracting dataset fingerprint:   0%|          | 0/99 [00:00<?, ?it/s]Extracting dataset fingerprint:   1%|          | 1/99 [00:05<09:40,  5.92s/it]Extracting dataset fingerprint:   2%|▏         | 2/99 [00:06<04:02,  2.50s/it]Extracting dataset fingerprint:   3%|▎         | 3/99 [00:06<02:27,  1.54s/it]Extracting dataset fingerprint:   4%|▍         | 4/99 [00:06<01:39,  1.05s/it]Extracting dataset fingerprint:   5%|▌         | 5/99 [00:07<01:43,  1.11s/it]Extracting dataset fingerprint:   6%|▌         | 6/99 [00:08<01:30,  1.03it/s]Extracting dataset fingerprint:   7%|▋         | 7/99 [00:08<01:09,  1.33it/s]Extracting dataset fingerprint:   9%|▉         | 9/99 [00:09<00:37,  2.42it/s]Extracting dataset fingerprint:  10%|█         | 10/99 [00:09<00:34,  2.60it/s]Extracting dataset fingerprint:  11%|█         | 11/99 [00:09<00:27,  3.25it/s]Extracting dataset fingerprint:  12%|█▏        | 12/99 [00:09<00:26,  3.27it/s]Extracting dataset fingerprint:  13%|█▎        | 13/99 [00:12<01:17,  1.11it/s]Extracting dataset fingerprint:  14%|█▍        | 14/99 [00:12<00:59,  1.43it/s]Extracting dataset fingerprint:  15%|█▌        | 15/99 [00:12<00:44,  1.90it/s]Extracting dataset fingerprint:  17%|█▋        | 17/99 [00:12<00:25,  3.22it/s]Extracting dataset fingerprint:  19%|█▉        | 19/99 [00:13<00:23,  3.48it/s]Extracting dataset fingerprint:  20%|██        | 20/99 [00:13<00:29,  2.64it/s]Extracting dataset fingerprint:  21%|██        | 21/99 [00:15<00:54,  1.44it/s]Extracting dataset fingerprint:  22%|██▏       | 22/99 [00:15<00:41,  1.84it/s]Extracting dataset fingerprint:  23%|██▎       | 23/99 [00:15<00:38,  1.97it/s]Extracting dataset fingerprint:  24%|██▍       | 24/99 [00:16<00:37,  1.98it/s]Extracting dataset fingerprint:  25%|██▌       | 25/99 [00:16<00:31,  2.39it/s]Extracting dataset fingerprint:  26%|██▋       | 26/99 [00:17<00:30,  2.41it/s]Extracting dataset fingerprint:  27%|██▋       | 27/99 [00:17<00:27,  2.61it/s]Extracting dataset fingerprint:  28%|██▊       | 28/99 [00:17<00:21,  3.33it/s]Extracting dataset fingerprint:  29%|██▉       | 29/99 [00:18<00:37,  1.86it/s]Extracting dataset fingerprint:  30%|███       | 30/99 [00:18<00:30,  2.28it/s]Extracting dataset fingerprint:  31%|███▏      | 31/99 [00:19<00:31,  2.19it/s]Extracting dataset fingerprint:  32%|███▏      | 32/99 [00:19<00:23,  2.85it/s]Extracting dataset fingerprint:  33%|███▎      | 33/99 [00:20<00:30,  2.19it/s]Extracting dataset fingerprint:  34%|███▍      | 34/99 [00:20<00:28,  2.28it/s]Extracting dataset fingerprint:  35%|███▌      | 35/99 [00:21<00:38,  1.64it/s]Extracting dataset fingerprint:  36%|███▋      | 36/99 [00:22<00:36,  1.74it/s]Extracting dataset fingerprint:  37%|███▋      | 37/99 [00:22<00:26,  2.30it/s]Extracting dataset fingerprint:  38%|███▊      | 38/99 [00:22<00:20,  2.99it/s]Extracting dataset fingerprint:  40%|████      | 40/99 [00:22<00:11,  4.92it/s]Extracting dataset fingerprint:  42%|████▏     | 42/99 [00:23<00:22,  2.48it/s]Extracting dataset fingerprint:  43%|████▎     | 43/99 [00:24<00:32,  1.73it/s]Extracting dataset fingerprint:  44%|████▍     | 44/99 [00:25<00:25,  2.15it/s]Extracting dataset fingerprint:  45%|████▌     | 45/99 [00:25<00:24,  2.23it/s]Extracting dataset fingerprint:  47%|████▋     | 47/99 [00:26<00:24,  2.12it/s]Extracting dataset fingerprint:  48%|████▊     | 48/99 [00:26<00:20,  2.45it/s]Extracting dataset fingerprint:  49%|████▉     | 49/99 [00:26<00:16,  3.01it/s]Extracting dataset fingerprint:  51%|█████     | 50/99 [00:27<00:21,  2.33it/s]Extracting dataset fingerprint:  52%|█████▏    | 51/99 [00:28<00:26,  1.79it/s]Extracting dataset fingerprint:  53%|█████▎    | 52/99 [00:28<00:25,  1.84it/s]Extracting dataset fingerprint:  55%|█████▍    | 54/99 [00:29<00:18,  2.42it/s]Extracting dataset fingerprint:  56%|█████▌    | 55/99 [00:29<00:15,  2.76it/s]Extracting dataset fingerprint:  57%|█████▋    | 56/99 [00:29<00:14,  2.89it/s]Extracting dataset fingerprint:  58%|█████▊    | 57/99 [00:30<00:14,  2.99it/s]Extracting dataset fingerprint:  59%|█████▊    | 58/99 [00:31<00:20,  2.03it/s]Extracting dataset fingerprint:  60%|█████▉    | 59/99 [00:31<00:19,  2.02it/s]Extracting dataset fingerprint:  61%|██████    | 60/99 [00:31<00:14,  2.62it/s]Extracting dataset fingerprint:  62%|██████▏   | 61/99 [00:31<00:13,  2.80it/s]Extracting dataset fingerprint:  63%|██████▎   | 62/99 [00:32<00:10,  3.54it/s]Extracting dataset fingerprint:  64%|██████▎   | 63/99 [00:32<00:10,  3.47it/s]Extracting dataset fingerprint:  65%|██████▍   | 64/99 [00:32<00:08,  4.30it/s]Extracting dataset fingerprint:  66%|██████▌   | 65/99 [00:33<00:15,  2.17it/s]Extracting dataset fingerprint:  67%|██████▋   | 66/99 [00:33<00:12,  2.60it/s]Extracting dataset fingerprint:  68%|██████▊   | 67/99 [00:33<00:11,  2.78it/s]Extracting dataset fingerprint:  69%|██████▊   | 68/99 [00:34<00:10,  2.92it/s]Extracting dataset fingerprint:  70%|██████▉   | 69/99 [00:34<00:08,  3.70it/s]Extracting dataset fingerprint:  71%|███████   | 70/99 [00:34<00:06,  4.56it/s]Extracting dataset fingerprint:  72%|███████▏  | 71/99 [00:34<00:05,  5.44it/s]Extracting dataset fingerprint:  73%|███████▎  | 72/99 [00:34<00:05,  4.51it/s]Extracting dataset fingerprint:  74%|███████▎  | 73/99 [00:35<00:11,  2.19it/s]Extracting dataset fingerprint:  75%|███████▍  | 74/99 [00:35<00:08,  2.86it/s]Extracting dataset fingerprint:  76%|███████▌  | 75/99 [00:36<00:06,  3.64it/s]Extracting dataset fingerprint:  77%|███████▋  | 76/99 [00:36<00:07,  3.20it/s]Extracting dataset fingerprint:  78%|███████▊  | 77/99 [00:36<00:06,  3.23it/s]Extracting dataset fingerprint:  80%|███████▉  | 79/99 [00:37<00:06,  3.04it/s]Extracting dataset fingerprint:  81%|████████  | 80/99 [00:37<00:06,  3.11it/s]Extracting dataset fingerprint:  82%|████████▏ | 81/99 [00:37<00:04,  3.79it/s]Extracting dataset fingerprint:  84%|████████▍ | 83/99 [00:38<00:03,  4.22it/s]Extracting dataset fingerprint:  85%|████████▍ | 84/99 [00:38<00:04,  3.35it/s]Extracting dataset fingerprint:  86%|████████▌ | 85/99 [00:39<00:04,  3.08it/s]Extracting dataset fingerprint:  87%|████████▋ | 86/99 [00:39<00:04,  3.14it/s]Extracting dataset fingerprint:  88%|████████▊ | 87/99 [00:39<00:04,  2.92it/s]Extracting dataset fingerprint:  89%|████████▉ | 88/99 [00:40<00:03,  3.31it/s]Extracting dataset fingerprint:  90%|████████▉ | 89/99 [00:40<00:04,  2.11it/s]Extracting dataset fingerprint:  92%|█████████▏| 91/99 [00:41<00:02,  3.27it/s]Extracting dataset fingerprint:  93%|█████████▎| 92/99 [00:41<00:02,  2.83it/s]Extracting dataset fingerprint:  94%|█████████▍| 93/99 [00:42<00:02,  2.25it/s]Extracting dataset fingerprint:  95%|█████████▍| 94/99 [00:42<00:01,  2.85it/s]Extracting dataset fingerprint:  96%|█████████▌| 95/99 [00:43<00:02,  1.88it/s]Extracting dataset fingerprint:  97%|█████████▋| 96/99 [00:43<00:01,  2.28it/s]Extracting dataset fingerprint:  98%|█████████▊| 97/99 [00:44<00:00,  2.51it/s]Extracting dataset fingerprint:  99%|█████████▉| 98/99 [00:44<00:00,  3.21it/s]Extracting dataset fingerprint: 100%|██████████| 99/99 [00:44<00:00,  2.52it/s]Extracting dataset fingerprint: 100%|██████████| 99/99 [00:44<00:00,  2.21it/s]
+Experiment planning...
+Attempting to find 3d_lowres config. 
+Current spacing: [2.         0.42246094 0.42246094]. 
+Current patch size: (np.int64(32), np.int64(256), np.int64(192)). 
+Current median shape: [ 49.         395.14563107 331.06796117]
+Attempting to find 3d_lowres config. 
+Current spacing: [2.         0.43513477 0.43513477]. 
+Current patch size: (np.int64(32), np.int64(256), np.int64(192)). 
+Current median shape: [ 49.         383.63653502 321.42520501]
+Dropping 3d_lowres config because the image size difference to 3d_fullres is too small. 3d_fullres: [ 49. 407. 341.], 3d_lowres: [49, 384, 321]
+2D U-Net configuration:
+{'data_identifier': 'nnUNetPlans_2d', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 19, 'patch_size': (np.int64(448), np.int64(384)), 'median_image_size_in_voxels': array([407., 341.]), 'spacing': array([0.41015625, 0.41015625]), 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 7, 'features_per_stage': (32, 64, 128, 256, 512, 512, 512), 'conv_op': 'torch.nn.modules.conv.Conv2d', 'kernel_sizes': ((3, 3), (3, 3), (3, 3), (3, 3), (3, 3), (3, 3), (3, 3)), 'strides': ((1, 1), (2, 2), (2, 2), (2, 2), (2, 2), (2, 2), (2, 2)), 'n_blocks_per_stage': (1, 3, 4, 6, 6, 6, 6), 'n_conv_per_stage_decoder': (1, 1, 1, 1, 1, 1), 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm2d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ('conv_op', 'norm_op', 'dropout_op', 'nonlin')}, 'batch_dice': True}
+
+Using <class 'nnunetv2.imageio.simpleitk_reader_writer.SimpleITKIO'> as reader/writer
+3D fullres U-Net configuration:
+{'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': (np.int64(32), np.int64(256), np.int64(192)), 'median_image_size_in_voxels': array([ 49., 407., 341.]), 'spacing': array([2.        , 0.41015625, 0.41015625]), 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': (32, 64, 128, 256, 320, 320), 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': ((1, 3, 3), (1, 3, 3), (3, 3, 3), (3, 3, 3), (3, 3, 3), (3, 3, 3)), 'strides': ((1, 1, 1), (1, 2, 2), (1, 2, 2), (2, 2, 2), (2, 2, 2), (2, 2, 2)), 'n_blocks_per_stage': (1, 3, 4, 6, 6, 6), 'n_conv_per_stage_decoder': (1, 1, 1, 1, 1), 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ('conv_op', 'norm_op', 'dropout_op', 'nonlin')}, 'batch_dice': False}
+
+Plans were saved to /content/work-sprint6-full/nnunet/preprocessed/Dataset601_ISLES24_R0_maps/nnUNetResEncUNetMPlans.json
+Preprocessing...
+Preprocessing dataset Dataset601_ISLES24_R0_maps
+Configuration: 3d_fullres...
+{'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [32, 256, 192], 'median_image_size_in_voxels': [49.0, 407.0, 341.0], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False}
+Preprocessing cases:   0%|          | 0/99 [00:00<?, ?it/s]Preprocessing cases:   1%|          | 1/99 [00:06<10:39,  6.53s/it]Preprocessing cases:   2%|▏         | 2/99 [00:06<04:38,  2.87s/it]Preprocessing cases:   3%|▎         | 3/99 [00:07<02:56,  1.83s/it]Preprocessing cases:   4%|▍         | 4/99 [00:07<02:00,  1.27s/it]Preprocessing cases:   5%|▌         | 5/99 [00:10<03:01,  1.93s/it]Preprocessing cases:   6%|▌         | 6/99 [00:12<02:43,  1.76s/it]Preprocessing cases:   7%|▋         | 7/99 [00:12<01:54,  1.25s/it]Preprocessing cases:   8%|▊         | 8/99 [00:12<01:29,  1.02it/s]Preprocessing cases:   9%|▉         | 9/99 [00:15<02:11,  1.46s/it]Preprocessing cases:  10%|█         | 10/99 [00:16<01:51,  1.25s/it]Preprocessing cases:  11%|█         | 11/99 [00:17<01:49,  1.24s/it]Preprocessing cases:  12%|█▏        | 12/99 [00:19<02:02,  1.41s/it]Preprocessing cases:  13%|█▎        | 13/99 [00:20<02:09,  1.50s/it]Preprocessing cases:  14%|█▍        | 14/99 [00:22<02:12,  1.56s/it]Preprocessing cases:  16%|█▌        | 16/99 [00:23<01:27,  1.05s/it]Preprocessing cases:  17%|█▋        | 17/99 [00:24<01:27,  1.07s/it]Preprocessing cases:  18%|█▊        | 18/99 [00:24<01:05,  1.23it/s]Preprocessing cases:  19%|█▉        | 19/99 [00:27<01:46,  1.33s/it]Preprocessing cases:  20%|██        | 20/99 [00:28<01:28,  1.13s/it]Preprocessing cases:  21%|██        | 21/99 [00:29<01:25,  1.09s/it]Preprocessing cases:  22%|██▏       | 22/99 [00:29<01:08,  1.12it/s]Preprocessing cases:  23%|██▎       | 23/99 [00:30<01:16,  1.01s/it]Preprocessing cases:  24%|██▍       | 24/99 [00:32<01:35,  1.28s/it]Preprocessing cases:  25%|██▌       | 25/99 [00:32<01:08,  1.08it/s]Preprocessing cases:  26%|██▋       | 26/99 [00:35<01:48,  1.49s/it]Preprocessing cases:  27%|██▋       | 27/99 [00:37<01:54,  1.58s/it]Preprocessing cases:  28%|██▊       | 28/99 [00:37<01:25,  1.20s/it]Preprocessing cases:  29%|██▉       | 29/99 [00:37<01:03,  1.11it/s]Preprocessing cases:  30%|███       | 30/99 [00:39<01:25,  1.23s/it]Preprocessing cases:  31%|███▏      | 31/99 [00:42<01:43,  1.53s/it]Preprocessing cases:  32%|███▏      | 32/99 [00:42<01:17,  1.16s/it]Preprocessing cases:  33%|███▎      | 33/99 [00:42<00:59,  1.11it/s]Preprocessing cases:  34%|███▍      | 34/99 [00:44<01:12,  1.11s/it]Preprocessing cases:  35%|███▌      | 35/99 [00:46<01:30,  1.41s/it]Preprocessing cases:  37%|███▋      | 37/99 [00:46<00:48,  1.28it/s]Preprocessing cases:  38%|███▊      | 38/99 [00:47<00:45,  1.35it/s]Preprocessing cases:  39%|███▉      | 39/99 [00:50<01:24,  1.41s/it]Preprocessing cases:  40%|████      | 40/99 [00:50<01:03,  1.08s/it]Preprocessing cases:  41%|████▏     | 41/99 [00:52<01:12,  1.26s/it]Preprocessing cases:  42%|████▏     | 42/99 [00:53<01:10,  1.24s/it]Preprocessing cases:  43%|████▎     | 43/99 [00:53<00:54,  1.03it/s]Preprocessing cases:  44%|████▍     | 44/99 [00:55<01:09,  1.27s/it]Preprocessing cases:  45%|████▌     | 45/99 [00:58<01:21,  1.52s/it]Preprocessing cases:  46%|████▋     | 46/99 [00:59<01:21,  1.54s/it]Preprocessing cases:  47%|████▋     | 47/99 [01:00<01:10,  1.36s/it]Preprocessing cases:  48%|████▊     | 48/99 [01:01<01:06,  1.31s/it]Preprocessing cases:  49%|████▉     | 49/99 [01:03<01:05,  1.31s/it]Preprocessing cases:  51%|█████     | 50/99 [01:04<01:09,  1.43s/it]Preprocessing cases:  52%|█████▏    | 51/99 [01:04<00:50,  1.06s/it]Preprocessing cases:  53%|█████▎    | 52/99 [01:06<00:56,  1.19s/it]Preprocessing cases:  54%|█████▎    | 53/99 [01:07<00:56,  1.23s/it]Preprocessing cases:  55%|█████▍    | 54/99 [01:08<00:48,  1.07s/it]Preprocessing cases:  56%|█████▌    | 55/99 [01:09<00:50,  1.14s/it]Preprocessing cases:  57%|█████▋    | 56/99 [01:10<00:47,  1.10s/it]Preprocessing cases:  58%|█████▊    | 57/99 [01:12<00:49,  1.19s/it]Preprocessing cases:  59%|█████▊    | 58/99 [01:14<01:01,  1.49s/it]Preprocessing cases:  60%|█████▉    | 59/99 [01:16<01:05,  1.65s/it]Preprocessing cases:  61%|██████    | 60/99 [01:17<00:56,  1.45s/it]Preprocessing cases:  62%|██████▏   | 61/99 [01:18<00:45,  1.20s/it]Preprocessing cases:  63%|██████▎   | 62/99 [01:22<01:25,  2.31s/it]Preprocessing cases:  64%|██████▎   | 63/99 [01:23<01:02,  1.74s/it]Preprocessing cases:  65%|██████▍   | 64/99 [01:25<01:05,  1.88s/it]Preprocessing cases:  66%|██████▌   | 65/99 [01:26<00:52,  1.56s/it]Preprocessing cases:  67%|██████▋   | 66/99 [01:27<00:44,  1.36s/it]Preprocessing cases:  68%|██████▊   | 67/99 [01:28<00:41,  1.28s/it]Preprocessing cases:  69%|██████▊   | 68/99 [01:33<01:13,  2.37s/it]Preprocessing cases:  70%|██████▉   | 69/99 [01:33<00:54,  1.81s/it]Preprocessing cases:  71%|███████   | 70/99 [01:35<00:55,  1.90s/it]Preprocessing cases:  72%|███████▏  | 71/99 [01:36<00:44,  1.60s/it]Preprocessing cases:  73%|███████▎  | 72/99 [01:36<00:31,  1.15s/it]Preprocessing cases:  74%|███████▎  | 73/99 [01:39<00:38,  1.50s/it]Preprocessing cases:  75%|███████▍  | 74/99 [01:43<01:01,  2.46s/it]Preprocessing cases:  76%|███████▌  | 75/99 [01:44<00:44,  1.84s/it]Preprocessing cases:  77%|███████▋  | 76/99 [01:46<00:42,  1.83s/it]Preprocessing cases:  78%|███████▊  | 77/99 [01:46<00:28,  1.31s/it]Preprocessing cases:  79%|███████▉  | 78/99 [01:46<00:22,  1.07s/it]Preprocessing cases:  80%|███████▉  | 79/99 [01:48<00:23,  1.17s/it]Preprocessing cases:  81%|████████  | 80/99 [01:53<00:47,  2.50s/it]Preprocessing cases:  82%|████████▏ | 81/99 [01:55<00:41,  2.29s/it]Preprocessing cases:  83%|████████▎ | 82/99 [01:56<00:29,  1.76s/it]Preprocessing cases:  84%|████████▍ | 83/99 [01:56<00:20,  1.26s/it]Preprocessing cases:  85%|████████▍ | 84/99 [01:56<00:14,  1.06it/s]Preprocessing cases:  86%|████████▌ | 85/99 [01:58<00:17,  1.23s/it]Preprocessing cases:  87%|████████▋ | 86/99 [02:04<00:35,  2.73s/it]Preprocessing cases:  89%|████████▉ | 88/99 [02:06<00:21,  1.95s/it]Preprocessing cases:  90%|████████▉ | 89/99 [02:06<00:15,  1.52s/it]Preprocessing cases:  91%|█████████ | 90/99 [02:06<00:10,  1.15s/it]Preprocessing cases:  92%|█████████▏| 91/99 [02:08<00:11,  1.41s/it]Preprocessing cases:  93%|█████████▎| 92/99 [02:09<00:08,  1.21s/it]Preprocessing cases:  94%|█████████▍| 93/99 [02:10<00:07,  1.24s/it]Preprocessing cases:  95%|█████████▍| 94/99 [02:11<00:05,  1.08s/it]Preprocessing cases:  96%|█████████▌| 95/99 [02:15<00:07,  1.97s/it]Preprocessing cases:  97%|█████████▋| 96/99 [02:15<00:04,  1.45s/it]Preprocessing cases:  98%|█████████▊| 97/99 [02:16<00:02,  1.08s/it]Preprocessing cases:  99%|█████████▉| 98/99 [02:17<00:01,  1.17s/it]Preprocessing cases: 100%|██████████| 99/99 [02:18<00:00,  1.03s/it]Preprocessing cases: 100%|██████████| 99/99 [02:18<00:00,  1.40s/it]
+
+=== 2026-09-14T18:29:31.909558 $ nnUNetv2_train 601 3d_fullres 0 -p nnUNetResEncUNetMPlans -tr nnUNetTrainer_250epochs_ckpt10 --npz
+Using device: cuda:0
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+2026-09-14 18:29:40.998358: Using torch.compile...
+2026-09-14 18:29:42.225809: do_dummy_2d_data_aug: True
+2026-09-14 18:29:42.226400: Using splits from existing split file: /content/work-sprint6-full/nnunet/preprocessed/Dataset601_ISLES24_R0_maps/splits_final.json
+2026-09-14 18:29:42.226636: The split file contains 1 splits.
+2026-09-14 18:29:42.226727: Desired fold for training: 0
+2026-09-14 18:29:42.226806: This split has 69 training and 30 validation cases.
+using pin_memory on device 0
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+/usr/local/lib/python3.13/dist-packages/torch/_inductor/lowering.py:7836: UserWarning: 
+Online softmax is disabled on the fly since Inductor decides to
+split the reduction. Cut an issue to PyTorch if this is an
+important use case and you want to speed it up with online
+softmax.
+
+  warnings.warn(
+using pin_memory on device 0
+
+This is the configuration used by this training:
+Configuration name: 3d_fullres
+ {'data_identifier': 'nnUNetPlans_3d_fullres', 'preprocessor_name': 'DefaultPreprocessor', 'batch_size': 2, 'patch_size': [32, 256, 192], 'median_image_size_in_voxels': [49.0, 407.0, 341.0], 'spacing': [2.0, 0.41015625, 0.41015625], 'normalization_schemes': ['NoNormalization', 'NoNormalization', 'NoNormalization', 'NoNormalization'], 'use_mask_for_norm': [False, False, False, False], 'resampling_fn_data': 'resample_data_or_seg_to_shape', 'resampling_fn_seg': 'resample_data_or_seg_to_shape', 'resampling_fn_data_kwargs': {'is_seg': False, 'order': 3, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_seg_kwargs': {'is_seg': True, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'resampling_fn_probabilities': 'resample_data_or_seg_to_shape', 'resampling_fn_probabilities_kwargs': {'is_seg': False, 'order': 1, 'order_z': 0, 'force_separate_z': None}, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False} 
+
+These are the global plan.json settings:
+ {'dataset_name': 'Dataset601_ISLES24_R0_maps', 'plans_name': 'nnUNetResEncUNetMPlans', 'original_median_spacing_after_transp': [2.0, 0.41015625, 0.41015625], 'original_median_shape_after_transp': [44, 408, 344], 'image_reader_writer': 'SimpleITKIO', 'transpose_forward': [0, 1, 2], 'transpose_backward': [0, 1, 2], 'experiment_planner_used': 'nnUNetPlannerResEncM', 'label_manager': 'LabelManager', 'foreground_intensity_properties_per_channel': {'0': {'max': 1.0, 'mean': 0.3299566617053891, 'median': 0.27767857909202576, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.23862695057008593}, '1': {'max': 1.0, 'mean': 0.30121189549874905, 'median': 0.2564453184604645, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.23263076106543945}, '2': {'max': 1.0, 'mean': 0.7078489429388046, 'median': 0.7699218988418579, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.29878835635218215}, '3': {'max': 1.0, 'mean': 0.6940234974587448, 'median': 0.8173737525939941, 'min': 0.0, 'percentile_00_5': 0.0, 'percentile_99_5': 1.0, 'std': 0.34218694962397034}}} 
+
+2026-09-14 18:29:45.209706: Unable to plot network architecture: nnUNet_compile is enabled!
+2026-09-14 18:29:45.281347: 
+2026-09-14 18:29:45.281791: Epoch 0
+2026-09-14 18:29:45.282538: Current learning rate: 0.01
+2026-09-14 18:32:37.122536: train_loss 0.108
+2026-09-14 18:32:37.122947: val_loss 0.0421
+2026-09-14 18:32:37.123679: Pseudo dice [np.float32(0.195)]
+2026-09-14 18:32:37.124039: Epoch time: 171.89 s
+2026-09-14 18:32:37.124327: Yayy! New best EMA pseudo Dice: 0.19499999284744263
+2026-09-14 18:32:39.136838: 
+2026-09-14 18:32:39.137327: Epoch 1
+2026-09-14 18:32:39.137525: Current learning rate: 0.00996
+2026-09-14 18:33:15.830153: train_loss -0.0091
+2026-09-14 18:33:15.830691: val_loss 0.0088
+2026-09-14 18:33:15.830986: Pseudo dice [np.float32(0.2101)]
+2026-09-14 18:33:15.831290: Epoch time: 36.7 s
+2026-09-14 18:33:15.831532: Yayy! New best EMA pseudo Dice: 0.1965000033378601
+2026-09-14 18:33:19.713795: 
+2026-09-14 18:33:19.714200: Epoch 2
+2026-09-14 18:33:19.714511: Current learning rate: 0.00993
+2026-09-14 18:33:56.568699: train_loss -0.0091
+2026-09-14 18:33:56.569133: val_loss -0.0005
+2026-09-14 18:33:56.569359: Pseudo dice [np.float32(0.2572)]
+2026-09-14 18:33:56.569535: Epoch time: 36.86 s
+2026-09-14 18:33:56.569660: Yayy! New best EMA pseudo Dice: 0.20260000228881836
+2026-09-14 18:33:59.393931: 
+2026-09-14 18:33:59.394433: Epoch 3
+2026-09-14 18:33:59.394647: Current learning rate: 0.00989
+2026-09-14 18:34:36.137375: train_loss -0.018
+2026-09-14 18:34:36.139451: val_loss -0.0153
+2026-09-14 18:34:36.140039: Pseudo dice [np.float32(0.3289)]
+2026-09-14 18:34:36.140359: Epoch time: 36.75 s
+2026-09-14 18:34:36.141230: Yayy! New best EMA pseudo Dice: 0.2152000069618225
+2026-09-14 18:34:38.874364: 
+2026-09-14 18:34:38.874748: Epoch 4
+2026-09-14 18:34:38.874990: Current learning rate: 0.00986
+2026-09-14 18:35:15.638371: train_loss -0.0128
+2026-09-14 18:35:15.638760: val_loss -0.0146
+2026-09-14 18:35:15.638938: Pseudo dice [np.float32(0.2649)]
+2026-09-14 18:35:15.639117: Epoch time: 36.77 s
+2026-09-14 18:35:15.639395: Yayy! New best EMA pseudo Dice: 0.22020000219345093
+2026-09-14 18:35:18.473074: 
+2026-09-14 18:35:18.473424: Epoch 5
+2026-09-14 18:35:18.473627: Current learning rate: 0.00982
+2026-09-14 18:35:55.327933: train_loss -0.0557
+2026-09-14 18:35:55.328752: val_loss -0.0419
+2026-09-14 18:35:55.329094: Pseudo dice [np.float32(0.3539)]
+2026-09-14 18:35:55.329425: Epoch time: 36.86 s
+2026-09-14 18:35:55.329672: Yayy! New best EMA pseudo Dice: 0.23360000550746918
+2026-09-14 18:35:58.200384: 
+2026-09-14 18:35:58.200736: Epoch 6
+2026-09-14 18:35:58.200986: Current learning rate: 0.00978
+2026-09-14 18:36:34.869567: train_loss -0.0551
+2026-09-14 18:36:34.869917: val_loss -0.0344
+2026-09-14 18:36:34.871964: Pseudo dice [np.float32(0.3452)]
+2026-09-14 18:36:34.872279: Epoch time: 36.67 s
+2026-09-14 18:36:34.872430: Yayy! New best EMA pseudo Dice: 0.24469999969005585
+2026-09-14 18:36:37.711452: 
+2026-09-14 18:36:37.711884: Epoch 7
+2026-09-14 18:36:37.712062: Current learning rate: 0.00975
+2026-09-14 18:37:14.793214: train_loss -0.0548
+2026-09-14 18:37:14.793649: val_loss -0.0418
+2026-09-14 18:37:14.793833: Pseudo dice [np.float32(0.3204)]
+2026-09-14 18:37:14.793995: Epoch time: 37.09 s
+2026-09-14 18:37:14.795938: Yayy! New best EMA pseudo Dice: 0.2522999942302704
+2026-09-14 18:37:17.662898: 
+2026-09-14 18:37:17.663316: Epoch 8
+2026-09-14 18:37:17.663508: Current learning rate: 0.00971
+2026-09-14 18:37:54.471869: train_loss -0.074
+2026-09-14 18:37:54.472196: val_loss -0.0331
+2026-09-14 18:37:54.472419: Pseudo dice [np.float32(0.3347)]
+2026-09-14 18:37:54.472591: Epoch time: 36.81 s
+2026-09-14 18:37:54.472710: Yayy! New best EMA pseudo Dice: 0.2605000138282776
+2026-09-14 18:37:57.331614: 
+2026-09-14 18:37:57.331994: Epoch 9
+2026-09-14 18:37:57.332311: Current learning rate: 0.00968
+2026-09-14 18:38:34.138178: train_loss -0.0836
+2026-09-14 18:38:34.138738: val_loss -0.054
+2026-09-14 18:38:34.139133: Pseudo dice [np.float32(0.3829)]
+2026-09-14 18:38:34.139558: Epoch time: 36.81 s
+2026-09-14 18:38:35.024171: Yayy! New best EMA pseudo Dice: 0.2727999985218048
+2026-09-14 18:38:37.880557: 
+2026-09-14 18:38:37.880951: Epoch 10
+2026-09-14 18:38:37.881255: Current learning rate: 0.00964
+2026-09-14 18:39:14.726682: train_loss -0.0956
+2026-09-14 18:39:14.727278: val_loss -0.0634
+2026-09-14 18:39:14.727751: Pseudo dice [np.float32(0.3464)]
+2026-09-14 18:39:14.728065: Epoch time: 36.85 s
+2026-09-14 18:39:14.728314: Yayy! New best EMA pseudo Dice: 0.2800999879837036
+2026-09-14 18:39:17.656213: 
+2026-09-14 18:39:17.656624: Epoch 11
+2026-09-14 18:39:17.656797: Current learning rate: 0.0096
+2026-09-14 18:39:54.730329: train_loss -0.1071
+2026-09-14 18:39:54.730780: val_loss -0.0259
+2026-09-14 18:39:54.731065: Pseudo dice [np.float32(0.2883)]
+2026-09-14 18:39:54.733029: Epoch time: 37.08 s
+2026-09-14 18:39:54.733275: Yayy! New best EMA pseudo Dice: 0.2809999883174896
+2026-09-14 18:39:57.745506: 
+2026-09-14 18:39:57.745950: Epoch 12
+2026-09-14 18:39:57.746187: Current learning rate: 0.00957
+2026-09-14 18:40:34.710113: train_loss -0.097
+2026-09-14 18:40:34.710840: val_loss -0.0822
+2026-09-14 18:40:34.711275: Pseudo dice [np.float32(0.39)]
+2026-09-14 18:40:34.711688: Epoch time: 36.97 s
+2026-09-14 18:40:34.712132: Yayy! New best EMA pseudo Dice: 0.29190000891685486
+2026-09-14 18:40:37.617275: 
+2026-09-14 18:40:37.617796: Epoch 13
+2026-09-14 18:40:37.617998: Current learning rate: 0.00953
+2026-09-14 18:41:14.673825: train_loss -0.1262
+2026-09-14 18:41:14.674339: val_loss -0.0662
+2026-09-14 18:41:14.675967: Pseudo dice [np.float32(0.3801)]
+2026-09-14 18:41:14.676796: Epoch time: 37.06 s
+2026-09-14 18:41:14.677192: Yayy! New best EMA pseudo Dice: 0.30070000886917114
+2026-09-14 18:41:17.522635: 
+2026-09-14 18:41:17.523085: Epoch 14
+2026-09-14 18:41:17.523283: Current learning rate: 0.00949
+2026-09-14 18:41:54.567380: train_loss -0.1466
+2026-09-14 18:41:54.567940: val_loss -0.0801
+2026-09-14 18:41:54.568221: Pseudo dice [np.float32(0.4158)]
+2026-09-14 18:41:54.568547: Epoch time: 37.05 s
+2026-09-14 18:41:54.568764: Yayy! New best EMA pseudo Dice: 0.31220000982284546
+2026-09-14 18:41:57.450557: 
+2026-09-14 18:41:57.450900: Epoch 15
+2026-09-14 18:41:57.451171: Current learning rate: 0.00946
+2026-09-14 18:42:34.310746: train_loss -0.1369
+2026-09-14 18:42:34.311157: val_loss -0.128
+2026-09-14 18:42:34.311629: Pseudo dice [np.float32(0.4343)]
+2026-09-14 18:42:34.312196: Epoch time: 36.86 s
+2026-09-14 18:42:34.312649: Yayy! New best EMA pseudo Dice: 0.32440000772476196
+2026-09-14 18:42:37.345988: 
+2026-09-14 18:42:37.346435: Epoch 16
+2026-09-14 18:42:37.346688: Current learning rate: 0.00942
+2026-09-14 18:43:14.027091: train_loss -0.1433
+2026-09-14 18:43:14.027683: val_loss -0.0511
+2026-09-14 18:43:14.027990: Pseudo dice [np.float32(0.3258)]
+2026-09-14 18:43:14.028587: Epoch time: 36.68 s
+2026-09-14 18:43:14.028827: Yayy! New best EMA pseudo Dice: 0.3246000111103058
+2026-09-14 18:43:16.894627: 
+2026-09-14 18:43:16.895033: Epoch 17
+2026-09-14 18:43:16.895308: Current learning rate: 0.00939
+2026-09-14 18:43:53.630683: train_loss -0.1205
+2026-09-14 18:43:53.631228: val_loss -0.0456
+2026-09-14 18:43:53.633687: Pseudo dice [np.float32(0.3302)]
+2026-09-14 18:43:53.634018: Epoch time: 36.74 s
+2026-09-14 18:43:53.634807: Yayy! New best EMA pseudo Dice: 0.32510000467300415
+2026-09-14 18:43:56.533810: 
+2026-09-14 18:43:56.534255: Epoch 18
+2026-09-14 18:43:56.534445: Current learning rate: 0.00935
+2026-09-14 18:44:33.475157: train_loss -0.1635
+2026-09-14 18:44:33.475583: val_loss -0.0684
+2026-09-14 18:44:33.475782: Pseudo dice [np.float32(0.3975)]
+2026-09-14 18:44:33.475937: Epoch time: 36.94 s
+2026-09-14 18:44:33.476052: Yayy! New best EMA pseudo Dice: 0.33239999413490295
+2026-09-14 18:44:36.345161: 
+2026-09-14 18:44:36.345591: Epoch 19
+2026-09-14 18:44:36.345773: Current learning rate: 0.00931
+2026-09-14 18:45:13.673405: train_loss -0.1559
+2026-09-14 18:45:13.674321: val_loss -0.0595
+2026-09-14 18:45:13.674823: Pseudo dice [np.float32(0.2944)]
+2026-09-14 18:45:13.675148: Epoch time: 37.33 s
+2026-09-14 18:45:16.573730: 
+2026-09-14 18:45:16.574154: Epoch 20
+2026-09-14 18:45:16.574412: Current learning rate: 0.00928
+2026-09-14 18:45:53.776706: train_loss -0.1702
+2026-09-14 18:45:53.777374: val_loss -0.0255
+2026-09-14 18:45:53.777740: Pseudo dice [np.float32(0.2456)]
+2026-09-14 18:45:53.778156: Epoch time: 37.21 s
+2026-09-14 18:45:55.297602: 
+2026-09-14 18:45:55.297917: Epoch 21
+2026-09-14 18:45:55.298264: Current learning rate: 0.00924
+2026-09-14 18:46:32.162120: train_loss -0.141
+2026-09-14 18:46:32.162915: val_loss -0.0724
+2026-09-14 18:46:32.163366: Pseudo dice [np.float32(0.3187)]
+2026-09-14 18:46:32.163843: Epoch time: 36.87 s
+2026-09-14 18:46:33.600549: 
+2026-09-14 18:46:33.601012: Epoch 22
+2026-09-14 18:46:33.601200: Current learning rate: 0.0092
+2026-09-14 18:47:10.367710: train_loss -0.1398
+2026-09-14 18:47:10.368013: val_loss -0.0783
+2026-09-14 18:47:10.368160: Pseudo dice [np.float32(0.3944)]
+2026-09-14 18:47:10.377756: Epoch time: 36.77 s
+2026-09-14 18:47:11.783607: 
+2026-09-14 18:47:11.784049: Epoch 23
+2026-09-14 18:47:11.784265: Current learning rate: 0.00917
+2026-09-14 18:47:48.379883: train_loss -0.1726
+2026-09-14 18:47:48.380315: val_loss -0.0318
+2026-09-14 18:47:48.380552: Pseudo dice [np.float32(0.3465)]
+2026-09-14 18:47:48.380711: Epoch time: 36.6 s
+2026-09-14 18:47:49.778248: 
+2026-09-14 18:47:49.778669: Epoch 24
+2026-09-14 18:47:49.778848: Current learning rate: 0.00913
+2026-09-14 18:48:26.579215: train_loss -0.1983
+2026-09-14 18:48:26.579559: val_loss -0.1031
+2026-09-14 18:48:26.579843: Pseudo dice [np.float32(0.3766)]
+2026-09-14 18:48:26.580032: Epoch time: 36.8 s
+2026-09-14 18:48:26.580162: Yayy! New best EMA pseudo Dice: 0.334199994802475
+2026-09-14 18:48:29.370425: 
+2026-09-14 18:48:29.370846: Epoch 25
+2026-09-14 18:48:29.371017: Current learning rate: 0.0091
+2026-09-14 18:49:06.072170: train_loss -0.2007
+2026-09-14 18:49:06.072747: val_loss -0.0356
+2026-09-14 18:49:06.073063: Pseudo dice [np.float32(0.3423)]
+2026-09-14 18:49:06.073397: Epoch time: 36.71 s
+2026-09-14 18:49:06.073727: Yayy! New best EMA pseudo Dice: 0.33500000834465027
+2026-09-14 18:49:08.900164: 
+2026-09-14 18:49:08.900556: Epoch 26
+2026-09-14 18:49:08.900769: Current learning rate: 0.00906
+2026-09-14 18:49:45.672625: train_loss -0.2209
+2026-09-14 18:49:45.672954: val_loss -0.0098
+2026-09-14 18:49:45.673122: Pseudo dice [np.float32(0.2774)]
+2026-09-14 18:49:45.673313: Epoch time: 36.78 s
+2026-09-14 18:49:47.039047: 
+2026-09-14 18:49:47.039526: Epoch 27
+2026-09-14 18:49:47.039719: Current learning rate: 0.00902
+2026-09-14 18:50:24.200095: train_loss -0.2028
+2026-09-14 18:50:24.201700: val_loss -0.0717
+2026-09-14 18:50:24.201912: Pseudo dice [np.float32(0.4176)]
+2026-09-14 18:50:24.202433: Epoch time: 37.16 s
+2026-09-14 18:50:24.202562: Yayy! New best EMA pseudo Dice: 0.33799999952316284
+2026-09-14 18:50:27.029007: 
+2026-09-14 18:50:27.029493: Epoch 28
+2026-09-14 18:50:27.029717: Current learning rate: 0.00899
+2026-09-14 18:51:04.174682: train_loss -0.2125
+2026-09-14 18:51:04.175336: val_loss -0.003
+2026-09-14 18:51:04.175945: Pseudo dice [np.float32(0.3064)]
+2026-09-14 18:51:04.176189: Epoch time: 37.15 s
+2026-09-14 18:51:05.632365: 
+2026-09-14 18:51:05.632751: Epoch 29
+2026-09-14 18:51:05.632983: Current learning rate: 0.00895
+2026-09-14 18:51:42.504796: train_loss -0.1956
+2026-09-14 18:51:42.505779: val_loss -0.0591
+2026-09-14 18:51:42.506304: Pseudo dice [np.float32(0.3857)]
+2026-09-14 18:51:42.506711: Epoch time: 36.88 s
+2026-09-14 18:51:43.965612: Yayy! New best EMA pseudo Dice: 0.3400000035762787
+2026-09-14 18:51:47.044591: 
+2026-09-14 18:51:47.045003: Epoch 30
+2026-09-14 18:51:47.045173: Current learning rate: 0.00891
+2026-09-14 18:52:24.139386: train_loss -0.2163
+2026-09-14 18:52:24.139741: val_loss -0.0792
+2026-09-14 18:52:24.139915: Pseudo dice [np.float32(0.4175)]
+2026-09-14 18:52:24.140061: Epoch time: 37.1 s
+2026-09-14 18:52:24.140174: Yayy! New best EMA pseudo Dice: 0.34769999980926514
+2026-09-14 18:52:27.036872: 
+2026-09-14 18:52:27.037300: Epoch 31
+2026-09-14 18:52:27.037620: Current learning rate: 0.00888
+2026-09-14 18:53:04.100217: train_loss -0.2357
+2026-09-14 18:53:04.100902: val_loss -0.0792
+2026-09-14 18:53:04.101282: Pseudo dice [np.float32(0.3471)]
+2026-09-14 18:53:04.101634: Epoch time: 37.07 s
+2026-09-14 18:53:05.562476: 
+2026-09-14 18:53:05.562993: Epoch 32
+2026-09-14 18:53:05.563218: Current learning rate: 0.00884
+2026-09-14 18:53:42.342326: train_loss -0.2152
+2026-09-14 18:53:42.342767: val_loss 0.0083
+2026-09-14 18:53:42.342929: Pseudo dice [np.float32(0.3105)]
+2026-09-14 18:53:42.343103: Epoch time: 36.78 s
+2026-09-14 18:53:43.743308: 
+2026-09-14 18:53:43.743800: Epoch 33
+2026-09-14 18:53:43.744045: Current learning rate: 0.0088
+2026-09-14 18:54:20.455476: train_loss -0.2386
+2026-09-14 18:54:20.455914: val_loss -0.0052
+2026-09-14 18:54:20.456121: Pseudo dice [np.float32(0.342)]
+2026-09-14 18:54:20.456358: Epoch time: 36.72 s
+2026-09-14 18:54:21.930262: 
+2026-09-14 18:54:21.930711: Epoch 34
+2026-09-14 18:54:21.930888: Current learning rate: 0.00877
+2026-09-14 18:54:58.703007: train_loss -0.2283
+2026-09-14 18:54:58.704847: val_loss -0.0535
+2026-09-14 18:54:58.705129: Pseudo dice [np.float32(0.3959)]
+2026-09-14 18:54:58.705741: Epoch time: 36.78 s
+2026-09-14 18:54:58.706062: Yayy! New best EMA pseudo Dice: 0.3490000069141388
+2026-09-14 18:55:01.591958: 
+2026-09-14 18:55:01.592416: Epoch 35
+2026-09-14 18:55:01.592708: Current learning rate: 0.00873
+2026-09-14 18:55:38.857591: train_loss -0.2442
+2026-09-14 18:55:38.858001: val_loss -0.0768
+2026-09-14 18:55:38.859915: Pseudo dice [np.float32(0.4155)]
+2026-09-14 18:55:38.860376: Epoch time: 37.27 s
+2026-09-14 18:55:38.860537: Yayy! New best EMA pseudo Dice: 0.3555999994277954
+2026-09-14 18:55:42.781734: 
+2026-09-14 18:55:42.782195: Epoch 36
+2026-09-14 18:55:42.782409: Current learning rate: 0.00869
+2026-09-14 18:56:20.050203: train_loss -0.2519
+2026-09-14 18:56:20.050889: val_loss 0.0191
+2026-09-14 18:56:20.051263: Pseudo dice [np.float32(0.3168)]
+2026-09-14 18:56:20.051640: Epoch time: 37.27 s
+2026-09-14 18:56:21.512986: 
+2026-09-14 18:56:21.513432: Epoch 37
+2026-09-14 18:56:21.513695: Current learning rate: 0.00866
+2026-09-14 18:56:58.842452: train_loss -0.2508
+2026-09-14 18:56:58.842925: val_loss -0.0304
+2026-09-14 18:56:58.845175: Pseudo dice [np.float32(0.3225)]
+2026-09-14 18:56:58.845640: Epoch time: 37.33 s
+2026-09-14 18:57:00.287668: 
+2026-09-14 18:57:00.288033: Epoch 38
+2026-09-14 18:57:00.288246: Current learning rate: 0.00862
+2026-09-14 18:57:37.228332: train_loss -0.2585
+2026-09-14 18:57:37.238364: val_loss -0.0322
+2026-09-14 18:57:37.238868: Pseudo dice [np.float32(0.3835)]
+2026-09-14 18:57:37.239269: Epoch time: 36.94 s
+2026-09-14 18:57:38.675202: 
+2026-09-14 18:57:38.675655: Epoch 39
+2026-09-14 18:57:38.675920: Current learning rate: 0.00858
+2026-09-14 18:58:15.937429: train_loss -0.2131
+2026-09-14 18:58:15.937809: val_loss -0.028
+2026-09-14 18:58:15.937984: Pseudo dice [np.float32(0.3437)]
+2026-09-14 18:58:15.938139: Epoch time: 37.27 s
+2026-09-14 18:58:18.807977: 
+2026-09-14 18:58:18.808484: Epoch 40
+2026-09-14 18:58:18.808678: Current learning rate: 0.00855
+2026-09-14 18:58:56.587563: train_loss -0.2438
+2026-09-14 18:58:56.587895: val_loss -0.0443
+2026-09-14 18:58:56.588097: Pseudo dice [np.float32(0.406)]
+2026-09-14 18:58:56.588305: Epoch time: 37.78 s
+2026-09-14 18:58:56.589961: Yayy! New best EMA pseudo Dice: 0.35690000653266907
+2026-09-14 18:58:59.532386: 
+2026-09-14 18:58:59.532806: Epoch 41
+2026-09-14 18:58:59.533092: Current learning rate: 0.00851
+2026-09-14 18:59:36.519861: train_loss -0.2835
+2026-09-14 18:59:36.520170: val_loss -0.0537
+2026-09-14 18:59:36.520348: Pseudo dice [np.float32(0.3137)]
+2026-09-14 18:59:36.520704: Epoch time: 36.99 s
+2026-09-14 18:59:37.977624: 
+2026-09-14 18:59:37.978066: Epoch 42
+2026-09-14 18:59:37.978269: Current learning rate: 0.00847
+2026-09-14 19:00:14.825658: train_loss -0.2721
+2026-09-14 19:00:14.826677: val_loss -0.0559
+2026-09-14 19:00:14.827231: Pseudo dice [np.float32(0.3398)]
+2026-09-14 19:00:14.827777: Epoch time: 36.85 s
+2026-09-14 19:00:16.227350: 
+2026-09-14 19:00:16.227674: Epoch 43
+2026-09-14 19:00:16.227850: Current learning rate: 0.00844
+2026-09-14 19:00:53.047939: train_loss -0.2822
+2026-09-14 19:00:53.048405: val_loss -0.0312
+2026-09-14 19:00:53.048599: Pseudo dice [np.float32(0.3453)]
+2026-09-14 19:00:53.048753: Epoch time: 36.82 s
+2026-09-14 19:00:54.480931: 
+2026-09-14 19:00:54.481322: Epoch 44
+2026-09-14 19:00:54.481524: Current learning rate: 0.0084
+2026-09-14 19:01:31.741985: train_loss -0.2972
+2026-09-14 19:01:31.743287: val_loss -0.0905
+2026-09-14 19:01:31.743721: Pseudo dice [np.float32(0.4117)]
+2026-09-14 19:01:31.743992: Epoch time: 37.26 s
+2026-09-14 19:01:33.187773: 
+2026-09-14 19:01:33.188112: Epoch 45
+2026-09-14 19:01:33.188339: Current learning rate: 0.00836
+2026-09-14 19:02:10.246557: train_loss -0.2968
+2026-09-14 19:02:10.246948: val_loss -0.0215
+2026-09-14 19:02:10.247176: Pseudo dice [np.float32(0.352)]
+2026-09-14 19:02:10.249019: Epoch time: 37.06 s
+2026-09-14 19:02:11.719329: 
+2026-09-14 19:02:11.719737: Epoch 46
+2026-09-14 19:02:11.719917: Current learning rate: 0.00833
+2026-09-14 19:02:48.811376: train_loss -0.2914
+2026-09-14 19:02:48.811908: val_loss 0.0615
+2026-09-14 19:02:48.814003: Pseudo dice [np.float32(0.2671)]
+2026-09-14 19:02:48.814859: Epoch time: 37.1 s
+2026-09-14 19:02:50.285202: 
+2026-09-14 19:02:50.285609: Epoch 47
+2026-09-14 19:02:50.285835: Current learning rate: 0.00829
+2026-09-14 19:03:27.450863: train_loss -0.2834
+2026-09-14 19:03:27.451304: val_loss -0.038
+2026-09-14 19:03:27.452724: Pseudo dice [np.float32(0.3713)]
+2026-09-14 19:03:27.453110: Epoch time: 37.17 s
+2026-09-14 19:03:28.983658: 
+2026-09-14 19:03:28.984096: Epoch 48
+2026-09-14 19:03:28.984334: Current learning rate: 0.00825
+2026-09-14 19:04:06.247310: train_loss -0.2704
+2026-09-14 19:04:06.247674: val_loss 0.0277
+2026-09-14 19:04:06.247871: Pseudo dice [np.float32(0.2597)]
+2026-09-14 19:04:06.248023: Epoch time: 37.27 s
+2026-09-14 19:04:07.719697: 
+2026-09-14 19:04:07.720165: Epoch 49
+2026-09-14 19:04:07.720403: Current learning rate: 0.00822
+2026-09-14 19:04:44.702011: train_loss -0.2961
+2026-09-14 19:04:44.702439: val_loss 0.1032
+2026-09-14 19:04:44.702633: Pseudo dice [np.float32(0.2286)]
+2026-09-14 19:04:44.702832: Epoch time: 36.99 s
+2026-09-14 19:04:47.580368: 
+2026-09-14 19:04:47.580768: Epoch 50
+2026-09-14 19:04:47.580967: Current learning rate: 0.00818
+2026-09-14 19:05:24.384327: train_loss -0.3108
+2026-09-14 19:05:24.384765: val_loss -0.0496
+2026-09-14 19:05:24.385077: Pseudo dice [np.float32(0.4094)]
+2026-09-14 19:05:24.385363: Epoch time: 36.81 s
+2026-09-14 19:05:25.768633: 
+2026-09-14 19:05:25.769144: Epoch 51
+2026-09-14 19:05:25.769425: Current learning rate: 0.00814
+2026-09-14 19:06:02.597314: train_loss -0.3243
+2026-09-14 19:06:02.597895: val_loss -0.0085
+2026-09-14 19:06:02.598727: Pseudo dice [np.float32(0.3407)]
+2026-09-14 19:06:02.599164: Epoch time: 36.83 s
+2026-09-14 19:06:04.047918: 
+2026-09-14 19:06:04.048345: Epoch 52
+2026-09-14 19:06:04.048536: Current learning rate: 0.00811
+2026-09-14 19:06:40.900791: train_loss -0.3417
+2026-09-14 19:06:40.901182: val_loss -0.0003
+2026-09-14 19:06:40.901408: Pseudo dice [np.float32(0.3779)]
+2026-09-14 19:06:40.901571: Epoch time: 36.86 s
+2026-09-14 19:06:42.299837: 
+2026-09-14 19:06:42.300216: Epoch 53
+2026-09-14 19:06:42.300406: Current learning rate: 0.00807
+2026-09-14 19:07:19.313197: train_loss -0.3468
+2026-09-14 19:07:19.313615: val_loss -0.0765
+2026-09-14 19:07:19.313814: Pseudo dice [np.float32(0.4072)]
+2026-09-14 19:07:19.313981: Epoch time: 37.02 s
+2026-09-14 19:07:20.777454: 
+2026-09-14 19:07:20.777824: Epoch 54
+2026-09-14 19:07:20.778096: Current learning rate: 0.00803
+2026-09-14 19:07:58.161971: train_loss -0.3448
+2026-09-14 19:07:58.162951: val_loss -0.0741
+2026-09-14 19:07:58.163147: Pseudo dice [np.float32(0.4364)]
+2026-09-14 19:07:58.163340: Epoch time: 37.39 s
+2026-09-14 19:07:58.163480: Yayy! New best EMA pseudo Dice: 0.3571999967098236
+2026-09-14 19:08:01.037443: 
+2026-09-14 19:08:01.037806: Epoch 55
+2026-09-14 19:08:01.037981: Current learning rate: 0.008
+2026-09-14 19:08:38.435925: train_loss -0.3506
+2026-09-14 19:08:38.436472: val_loss -0.0515
+2026-09-14 19:08:38.450011: Pseudo dice [np.float32(0.4212)]
+2026-09-14 19:08:38.450390: Epoch time: 37.4 s
+2026-09-14 19:08:38.450635: Yayy! New best EMA pseudo Dice: 0.3635999858379364
+2026-09-14 19:08:41.481752: 
+2026-09-14 19:08:41.482274: Epoch 56
+2026-09-14 19:08:41.482634: Current learning rate: 0.00796
+2026-09-14 19:09:18.490867: train_loss -0.3523
+2026-09-14 19:09:18.491199: val_loss 0.0194
+2026-09-14 19:09:18.491412: Pseudo dice [np.float32(0.3529)]
+2026-09-14 19:09:18.491588: Epoch time: 37.01 s
+2026-09-14 19:09:19.877887: 
+2026-09-14 19:09:19.878338: Epoch 57
+2026-09-14 19:09:19.878531: Current learning rate: 0.00792
+2026-09-14 19:09:56.857715: train_loss -0.3369
+2026-09-14 19:09:56.858185: val_loss 0.007
+2026-09-14 19:09:56.858492: Pseudo dice [np.float32(0.3218)]
+2026-09-14 19:09:56.858779: Epoch time: 36.98 s
+2026-09-14 19:09:58.309729: 
+2026-09-14 19:09:58.310176: Epoch 58
+2026-09-14 19:09:58.310384: Current learning rate: 0.00789
+2026-09-14 19:10:35.251534: train_loss -0.3506
+2026-09-14 19:10:35.251901: val_loss -0.0172
+2026-09-14 19:10:35.252103: Pseudo dice [np.float32(0.3546)]
+2026-09-14 19:10:35.252299: Epoch time: 36.95 s
+2026-09-14 19:10:36.721095: 
+2026-09-14 19:10:36.721590: Epoch 59
+2026-09-14 19:10:36.721888: Current learning rate: 0.00785
+2026-09-14 19:11:13.776996: train_loss -0.3533
+2026-09-14 19:11:13.777336: val_loss 0.0259
+2026-09-14 19:11:13.777506: Pseudo dice [np.float32(0.3435)]
+2026-09-14 19:11:13.777669: Epoch time: 37.06 s
+2026-09-14 19:11:16.697751: 
+2026-09-14 19:11:16.698094: Epoch 60
+2026-09-14 19:11:16.698306: Current learning rate: 0.00781
+2026-09-14 19:11:53.702439: train_loss -0.3654
+2026-09-14 19:11:53.703005: val_loss 0.0139
+2026-09-14 19:11:53.703313: Pseudo dice [np.float32(0.2551)]
+2026-09-14 19:11:53.703583: Epoch time: 37.01 s
+2026-09-14 19:11:55.219812: 
+2026-09-14 19:11:55.220177: Epoch 61
+2026-09-14 19:11:55.220414: Current learning rate: 0.00777
+2026-09-14 19:12:32.503389: train_loss -0.3505
+2026-09-14 19:12:32.503903: val_loss -0.0143
+2026-09-14 19:12:32.504117: Pseudo dice [np.float32(0.3678)]
+2026-09-14 19:12:32.504299: Epoch time: 37.29 s
+2026-09-14 19:12:33.939010: 
+2026-09-14 19:12:33.939489: Epoch 62
+2026-09-14 19:12:33.939771: Current learning rate: 0.00774
+2026-09-14 19:13:11.001021: train_loss -0.3691
+2026-09-14 19:13:11.001530: val_loss -0.0254
+2026-09-14 19:13:11.001848: Pseudo dice [np.float32(0.2939)]
+2026-09-14 19:13:11.002100: Epoch time: 37.07 s
+2026-09-14 19:13:12.391752: 
+2026-09-14 19:13:12.392131: Epoch 63
+2026-09-14 19:13:12.392360: Current learning rate: 0.0077
+2026-09-14 19:13:49.908501: train_loss -0.391
+2026-09-14 19:13:49.909376: val_loss 0.0572
+2026-09-14 19:13:49.909746: Pseudo dice [np.float32(0.3025)]
+2026-09-14 19:13:49.910207: Epoch time: 37.52 s
+2026-09-14 19:13:51.393187: 
+2026-09-14 19:13:51.393641: Epoch 64
+2026-09-14 19:13:51.393845: Current learning rate: 0.00766
+2026-09-14 19:14:28.874915: train_loss -0.391
+2026-09-14 19:14:28.875279: val_loss 0.0685
+2026-09-14 19:14:28.875517: Pseudo dice [np.float32(0.2647)]
+2026-09-14 19:14:28.875718: Epoch time: 37.49 s
+2026-09-14 19:14:30.305474: 
+2026-09-14 19:14:30.305895: Epoch 65
+2026-09-14 19:14:30.306092: Current learning rate: 0.00763
+2026-09-14 19:15:07.525370: train_loss -0.3863
+2026-09-14 19:15:07.525719: val_loss 0.0146
+2026-09-14 19:15:07.525891: Pseudo dice [np.float32(0.3115)]
+2026-09-14 19:15:07.526043: Epoch time: 37.22 s
+2026-09-14 19:15:08.970303: 
+2026-09-14 19:15:08.970740: Epoch 66
+2026-09-14 19:15:08.970957: Current learning rate: 0.00759
+2026-09-14 19:15:45.952529: train_loss -0.3919
+2026-09-14 19:15:45.952923: val_loss 0.0014
+2026-09-14 19:15:45.953086: Pseudo dice [np.float32(0.2509)]
+2026-09-14 19:15:45.953255: Epoch time: 36.99 s
+2026-09-14 19:15:47.435182: 
+2026-09-14 19:15:47.435619: Epoch 67
+2026-09-14 19:15:47.435860: Current learning rate: 0.00755
+2026-09-14 19:16:24.249723: train_loss -0.3926
+2026-09-14 19:16:24.250135: val_loss 0.0171
+2026-09-14 19:16:24.250406: Pseudo dice [np.float32(0.2906)]
+2026-09-14 19:16:24.250882: Epoch time: 36.82 s
+2026-09-14 19:16:26.783214: 
+2026-09-14 19:16:26.783645: Epoch 68
+2026-09-14 19:16:26.783839: Current learning rate: 0.00751
+2026-09-14 19:17:03.759857: train_loss -0.3867
+2026-09-14 19:17:03.760994: val_loss -0.0317
+2026-09-14 19:17:03.761346: Pseudo dice [np.float32(0.3813)]
+2026-09-14 19:17:03.761619: Epoch time: 36.98 s
+2026-09-14 19:17:05.244973: 
+2026-09-14 19:17:05.245444: Epoch 69
+2026-09-14 19:17:05.245821: Current learning rate: 0.00748
+2026-09-14 19:17:42.027534: train_loss -0.4005
+2026-09-14 19:17:42.027971: val_loss -0.0786
+2026-09-14 19:17:42.028146: Pseudo dice [np.float32(0.4039)]
+2026-09-14 19:17:42.028328: Epoch time: 36.79 s
+2026-09-14 19:17:44.953546: 
+2026-09-14 19:17:44.953897: Epoch 70
+2026-09-14 19:17:44.954072: Current learning rate: 0.00744
+2026-09-14 19:18:21.792483: train_loss -0.3943
+2026-09-14 19:18:21.793345: val_loss -0.0177
+2026-09-14 19:18:21.793860: Pseudo dice [np.float32(0.392)]
+2026-09-14 19:18:21.794223: Epoch time: 36.84 s
+2026-09-14 19:18:23.220764: 
+2026-09-14 19:18:23.221263: Epoch 71
+2026-09-14 19:18:23.221452: Current learning rate: 0.0074
+2026-09-14 19:19:00.292673: train_loss -0.391
+2026-09-14 19:19:00.293010: val_loss 0.0764
+2026-09-14 19:19:00.293205: Pseudo dice [np.float32(0.2649)]
+2026-09-14 19:19:00.293451: Epoch time: 37.08 s
+2026-09-14 19:19:01.796024: 
+2026-09-14 19:19:01.796491: Epoch 72
+2026-09-14 19:19:01.796693: Current learning rate: 0.00737
+2026-09-14 19:19:38.716344: train_loss -0.3765
+2026-09-14 19:19:38.716802: val_loss 0.1006
+2026-09-14 19:19:38.718894: Pseudo dice [np.float32(0.2623)]
+2026-09-14 19:19:38.719754: Epoch time: 36.92 s
+2026-09-14 19:19:40.147088: 
+2026-09-14 19:19:40.147507: Epoch 73
+2026-09-14 19:19:40.147728: Current learning rate: 0.00733
+2026-09-14 19:20:17.153479: train_loss -0.4167
+2026-09-14 19:20:17.153803: val_loss -0.0342
+2026-09-14 19:20:17.153951: Pseudo dice [np.float32(0.3988)]
+2026-09-14 19:20:17.154262: Epoch time: 37.01 s
+2026-09-14 19:20:18.599267: 
+2026-09-14 19:20:18.599674: Epoch 74
+2026-09-14 19:20:18.599870: Current learning rate: 0.00729
+2026-09-14 19:20:55.493124: train_loss -0.4188
+2026-09-14 19:20:55.493515: val_loss -0.007
+2026-09-14 19:20:55.493705: Pseudo dice [np.float32(0.3794)]
+2026-09-14 19:20:55.493861: Epoch time: 36.9 s
+2026-09-14 19:20:56.942107: 
+2026-09-14 19:20:56.942562: Epoch 75
+2026-09-14 19:20:56.942738: Current learning rate: 0.00725
+2026-09-14 19:21:33.842419: train_loss -0.3901
+2026-09-14 19:21:33.842771: val_loss -0.0306
+2026-09-14 19:21:33.842952: Pseudo dice [np.float32(0.3769)]
+2026-09-14 19:21:33.844308: Epoch time: 36.9 s
+2026-09-14 19:21:35.265861: 
+2026-09-14 19:21:35.266274: Epoch 76
+2026-09-14 19:21:35.266508: Current learning rate: 0.00722
+2026-09-14 19:22:12.218910: train_loss -0.3873
+2026-09-14 19:22:12.219368: val_loss 0.0128
+2026-09-14 19:22:12.219625: Pseudo dice [np.float32(0.3463)]
+2026-09-14 19:22:12.219788: Epoch time: 36.96 s
+2026-09-14 19:22:13.634318: 
+2026-09-14 19:22:13.634707: Epoch 77
+2026-09-14 19:22:13.635076: Current learning rate: 0.00718
+2026-09-14 19:22:51.000315: train_loss -0.4105
+2026-09-14 19:22:51.000878: val_loss 0.0221
+2026-09-14 19:22:51.001173: Pseudo dice [np.float32(0.308)]
+2026-09-14 19:22:51.001496: Epoch time: 37.37 s
+2026-09-14 19:22:52.488840: 
+2026-09-14 19:22:52.489231: Epoch 78
+2026-09-14 19:22:52.489433: Current learning rate: 0.00714
+2026-09-14 19:23:29.976877: train_loss -0.427
+2026-09-14 19:23:29.977567: val_loss 0.0329
+2026-09-14 19:23:29.977981: Pseudo dice [np.float32(0.3052)]
+2026-09-14 19:23:29.978373: Epoch time: 37.49 s
+2026-09-14 19:23:31.481835: 
+2026-09-14 19:23:31.482195: Epoch 79
+2026-09-14 19:23:31.482389: Current learning rate: 0.0071
+2026-09-14 19:24:08.832390: train_loss -0.4177
+2026-09-14 19:24:08.834428: val_loss 0.0295
+2026-09-14 19:24:08.835056: Pseudo dice [np.float32(0.3325)]
+2026-09-14 19:24:08.835386: Epoch time: 37.35 s
+2026-09-14 19:24:11.880976: 
+2026-09-14 19:24:11.881433: Epoch 80
+2026-09-14 19:24:11.881696: Current learning rate: 0.00707
+2026-09-14 19:24:48.859448: train_loss -0.4488
+2026-09-14 19:24:48.860176: val_loss -0.0046
+2026-09-14 19:24:48.860579: Pseudo dice [np.float32(0.3337)]
+2026-09-14 19:24:48.860874: Epoch time: 36.98 s
+2026-09-14 19:24:50.346613: 
+2026-09-14 19:24:50.346973: Epoch 81
+2026-09-14 19:24:50.347268: Current learning rate: 0.00703
+2026-09-14 19:25:27.097906: train_loss -0.4454
+2026-09-14 19:25:27.098409: val_loss 0.0294
+2026-09-14 19:25:27.099975: Pseudo dice [np.float32(0.3227)]
+2026-09-14 19:25:27.100287: Epoch time: 36.76 s
+2026-09-14 19:25:28.552691: 
+2026-09-14 19:25:28.553216: Epoch 82
+2026-09-14 19:25:28.553427: Current learning rate: 0.00699
+2026-09-14 19:26:05.300813: train_loss -0.4465
+2026-09-14 19:26:05.301236: val_loss 0.0421
+2026-09-14 19:26:05.301614: Pseudo dice [np.float32(0.317)]
+2026-09-14 19:26:05.301877: Epoch time: 36.75 s
+2026-09-14 19:26:06.686028: 
+2026-09-14 19:26:06.686517: Epoch 83
+2026-09-14 19:26:06.686733: Current learning rate: 0.00696
+2026-09-14 19:26:43.442405: train_loss -0.4115
+2026-09-14 19:26:43.442762: val_loss -0.011
+2026-09-14 19:26:43.442934: Pseudo dice [np.float32(0.3393)]
+2026-09-14 19:26:43.443093: Epoch time: 36.76 s
+2026-09-14 19:26:44.854641: 
+2026-09-14 19:26:44.854997: Epoch 84
+2026-09-14 19:26:44.855227: Current learning rate: 0.00692
+2026-09-14 19:27:21.766478: train_loss -0.4332
+2026-09-14 19:27:21.766976: val_loss 0.0329
+2026-09-14 19:27:21.767177: Pseudo dice [np.float32(0.3845)]
+2026-09-14 19:27:21.767360: Epoch time: 36.92 s
+2026-09-14 19:27:23.224428: 
+2026-09-14 19:27:23.224977: Epoch 85
+2026-09-14 19:27:23.225209: Current learning rate: 0.00688
+2026-09-14 19:28:00.473006: train_loss -0.3938
+2026-09-14 19:28:00.475004: val_loss 0.086
+2026-09-14 19:28:00.475294: Pseudo dice [np.float32(0.2823)]
+2026-09-14 19:28:00.476076: Epoch time: 37.25 s
+2026-09-14 19:28:01.960079: 
+2026-09-14 19:28:01.960478: Epoch 86
+2026-09-14 19:28:01.960758: Current learning rate: 0.00684
+2026-09-14 19:28:39.134044: train_loss -0.4174
+2026-09-14 19:28:39.134401: val_loss 0.0639
+2026-09-14 19:28:39.134688: Pseudo dice [np.float32(0.3537)]
+2026-09-14 19:28:39.134916: Epoch time: 37.18 s
+2026-09-14 19:28:40.634466: 
+2026-09-14 19:28:40.634900: Epoch 87
+2026-09-14 19:28:40.635268: Current learning rate: 0.0068
+2026-09-14 19:29:17.680731: train_loss -0.4268
+2026-09-14 19:29:17.681146: val_loss 0.0491
+2026-09-14 19:29:17.681534: Pseudo dice [np.float32(0.2584)]
+2026-09-14 19:29:17.681722: Epoch time: 37.05 s
+2026-09-14 19:29:19.106753: 
+2026-09-14 19:29:19.107104: Epoch 88
+2026-09-14 19:29:19.107337: Current learning rate: 0.00677
+2026-09-14 19:29:55.801874: train_loss -0.4296
+2026-09-14 19:29:55.802301: val_loss -0.0042
+2026-09-14 19:29:55.802478: Pseudo dice [np.float32(0.3593)]
+2026-09-14 19:29:55.802737: Epoch time: 36.7 s
+2026-09-14 19:29:57.225282: 
+2026-09-14 19:29:57.225706: Epoch 89
+2026-09-14 19:29:57.225892: Current learning rate: 0.00673
+2026-09-14 19:30:34.109630: train_loss -0.44
+2026-09-14 19:30:34.110899: val_loss 0.0063
+2026-09-14 19:30:34.111316: Pseudo dice [np.float32(0.2045)]
+2026-09-14 19:30:34.111943: Epoch time: 36.89 s
+2026-09-14 19:30:38.202171: 
+2026-09-14 19:30:38.202606: Epoch 90
+2026-09-14 19:30:38.202784: Current learning rate: 0.00669
+2026-09-14 19:31:14.987374: train_loss -0.4425
+2026-09-14 19:31:14.987851: val_loss 0.0169
+2026-09-14 19:31:14.988029: Pseudo dice [np.float32(0.3661)]
+2026-09-14 19:31:14.988180: Epoch time: 36.79 s
+2026-09-14 19:31:16.419789: 
+2026-09-14 19:31:16.420223: Epoch 91
+2026-09-14 19:31:16.420428: Current learning rate: 0.00665
+2026-09-14 19:31:53.223863: train_loss -0.4492
+2026-09-14 19:31:53.224224: val_loss -0.0064
+2026-09-14 19:31:53.224469: Pseudo dice [np.float32(0.3546)]
+2026-09-14 19:31:53.224638: Epoch time: 36.81 s
+2026-09-14 19:31:54.612688: 
+2026-09-14 19:31:54.613089: Epoch 92
+2026-09-14 19:31:54.613301: Current learning rate: 0.00662
+2026-09-14 19:32:31.348781: train_loss -0.4624
+2026-09-14 19:32:31.349123: val_loss -0.0025
+2026-09-14 19:32:31.349364: Pseudo dice [np.float32(0.3875)]
+2026-09-14 19:32:31.349530: Epoch time: 36.74 s
+2026-09-14 19:32:32.813005: 
+2026-09-14 19:32:32.813438: Epoch 93
+2026-09-14 19:32:32.813649: Current learning rate: 0.00658
+2026-09-14 19:33:09.872976: train_loss -0.4465
+2026-09-14 19:33:09.873354: val_loss -0.0134
+2026-09-14 19:33:09.873540: Pseudo dice [np.float32(0.3591)]
+2026-09-14 19:33:09.875192: Epoch time: 37.06 s
+2026-09-14 19:33:11.291769: 
+2026-09-14 19:33:11.292274: Epoch 94
+2026-09-14 19:33:11.292466: Current learning rate: 0.00654
+2026-09-14 19:33:48.993182: train_loss -0.478
+2026-09-14 19:33:48.993537: val_loss 0.0106
+2026-09-14 19:33:48.993794: Pseudo dice [np.float32(0.4119)]
+2026-09-14 19:33:48.994131: Epoch time: 37.71 s
+2026-09-14 19:33:50.457584: 
+2026-09-14 19:33:50.457985: Epoch 95
+2026-09-14 19:33:50.458200: Current learning rate: 0.0065
+2026-09-14 19:34:27.634624: train_loss -0.4606
+2026-09-14 19:34:27.634983: val_loss -0.0728
+2026-09-14 19:34:27.635176: Pseudo dice [np.float32(0.455)]
+2026-09-14 19:34:27.635513: Epoch time: 37.18 s
+2026-09-14 19:34:29.077643: 
+2026-09-14 19:34:29.078111: Epoch 96
+2026-09-14 19:34:29.078395: Current learning rate: 0.00647
+2026-09-14 19:35:06.112496: train_loss -0.4492
+2026-09-14 19:35:06.112955: val_loss 0.0354
+2026-09-14 19:35:06.113267: Pseudo dice [np.float32(0.3592)]
+2026-09-14 19:35:06.113541: Epoch time: 37.04 s
+2026-09-14 19:35:07.568957: 
+2026-09-14 19:35:07.569440: Epoch 97
+2026-09-14 19:35:07.569726: Current learning rate: 0.00643
+2026-09-14 19:35:44.508652: train_loss -0.4809
+2026-09-14 19:35:44.509100: val_loss 0.0892
+2026-09-14 19:35:44.509295: Pseudo dice [np.float32(0.255)]
+2026-09-14 19:35:44.509453: Epoch time: 36.94 s
+2026-09-14 19:35:45.964578: 
+2026-09-14 19:35:45.965132: Epoch 98
+2026-09-14 19:35:45.965350: Current learning rate: 0.00639
+2026-09-14 19:36:22.868880: train_loss -0.4819
+2026-09-14 19:36:22.869204: val_loss 0.0636
+2026-09-14 19:36:22.869448: Pseudo dice [np.float32(0.2993)]
+2026-09-14 19:36:22.869620: Epoch time: 36.91 s
+2026-09-14 19:36:24.373108: 
+2026-09-14 19:36:24.373611: Epoch 99
+2026-09-14 19:36:24.373809: Current learning rate: 0.00635
+2026-09-14 19:37:01.152241: train_loss -0.4518
+2026-09-14 19:37:01.152603: val_loss 0.0611
+2026-09-14 19:37:01.152774: Pseudo dice [np.float32(0.2978)]
+2026-09-14 19:37:01.152973: Epoch time: 36.78 s
+2026-09-14 19:37:04.147581: 
+2026-09-14 19:37:04.147972: Epoch 100
+2026-09-14 19:37:04.148227: Current learning rate: 0.00631
+2026-09-14 19:37:41.083619: train_loss -0.4698
+2026-09-14 19:37:41.083975: val_loss 0.0594
+2026-09-14 19:37:41.084216: Pseudo dice [np.float32(0.2621)]
+2026-09-14 19:37:41.084438: Epoch time: 36.94 s
+2026-09-14 19:37:42.579623: 
+2026-09-14 19:37:42.580047: Epoch 101
+2026-09-14 19:37:42.580296: Current learning rate: 0.00628
+2026-09-14 19:38:20.074321: train_loss -0.4556
+2026-09-14 19:38:20.074869: val_loss 0.0556
+2026-09-14 19:38:20.075137: Pseudo dice [np.float32(0.2745)]
+2026-09-14 19:38:20.075426: Epoch time: 37.5 s
+2026-09-14 19:38:22.674016: 
+2026-09-14 19:38:22.674498: Epoch 102
+2026-09-14 19:38:22.674773: Current learning rate: 0.00624
+2026-09-14 19:39:00.287868: train_loss -0.4639
+2026-09-14 19:39:00.288254: val_loss -0.0106
+2026-09-14 19:39:00.288464: Pseudo dice [np.float32(0.3826)]
+2026-09-14 19:39:00.288634: Epoch time: 37.62 s
+2026-09-14 19:39:01.787187: 
+2026-09-14 19:39:01.787579: Epoch 103
+2026-09-14 19:39:01.787932: Current learning rate: 0.0062
+2026-09-14 19:39:39.203586: train_loss -0.4709
+2026-09-14 19:39:39.204458: val_loss 0.0804
+2026-09-14 19:39:39.205069: Pseudo dice [np.float32(0.2945)]
+2026-09-14 19:39:39.205538: Epoch time: 37.42 s
+2026-09-14 19:39:40.672077: 
+2026-09-14 19:39:40.672528: Epoch 104
+2026-09-14 19:39:40.672704: Current learning rate: 0.00616
+2026-09-14 19:40:17.720184: train_loss -0.4801
+2026-09-14 19:40:17.721003: val_loss -0.0294
+2026-09-14 19:40:17.721395: Pseudo dice [np.float32(0.3737)]
+2026-09-14 19:40:17.721700: Epoch time: 37.05 s
+2026-09-14 19:40:19.184882: 
+2026-09-14 19:40:19.185298: Epoch 105
+2026-09-14 19:40:19.185480: Current learning rate: 0.00612
+2026-09-14 19:40:56.289912: train_loss -0.4607
+2026-09-14 19:40:56.291636: val_loss 0.0096
+2026-09-14 19:40:56.292357: Pseudo dice [np.float32(0.3524)]
+2026-09-14 19:40:56.292672: Epoch time: 37.11 s
+2026-09-14 19:40:57.758885: 
+2026-09-14 19:40:57.759415: Epoch 106
+2026-09-14 19:40:57.759593: Current learning rate: 0.00609
+2026-09-14 19:41:34.766669: train_loss -0.4619
+2026-09-14 19:41:34.766986: val_loss 0.0439
+2026-09-14 19:41:34.767189: Pseudo dice [np.float32(0.2737)]
+2026-09-14 19:41:34.767421: Epoch time: 37.01 s
+2026-09-14 19:41:36.228094: 
+2026-09-14 19:41:36.228567: Epoch 107
+2026-09-14 19:41:36.228745: Current learning rate: 0.00605
+2026-09-14 19:42:13.137719: train_loss -0.4619
+2026-09-14 19:42:13.138778: val_loss 0.0308
+2026-09-14 19:42:13.139114: Pseudo dice [np.float32(0.2916)]
+2026-09-14 19:42:13.139462: Epoch time: 36.91 s
+2026-09-14 19:42:14.566196: 
+2026-09-14 19:42:14.566590: Epoch 108
+2026-09-14 19:42:14.566799: Current learning rate: 0.00601
+2026-09-14 19:42:51.709583: train_loss -0.4736
+2026-09-14 19:42:51.709916: val_loss -0.0237
+2026-09-14 19:42:51.711983: Pseudo dice [np.float32(0.4111)]
+2026-09-14 19:42:51.712166: Epoch time: 37.15 s
+2026-09-14 19:42:53.200784: 
+2026-09-14 19:42:53.201202: Epoch 109
+2026-09-14 19:42:53.201417: Current learning rate: 0.00597
+2026-09-14 19:43:30.193290: train_loss -0.4931
+2026-09-14 19:43:30.193865: val_loss 0.0152
+2026-09-14 19:43:30.194306: Pseudo dice [np.float32(0.3331)]
+2026-09-14 19:43:30.194711: Epoch time: 37.0 s
+2026-09-14 19:43:33.386182: 
+2026-09-14 19:43:33.386647: Epoch 110
+2026-09-14 19:43:33.386891: Current learning rate: 0.00593
+2026-09-14 19:44:10.321571: train_loss -0.4741
+2026-09-14 19:44:10.321981: val_loss 0.1076
+2026-09-14 19:44:10.322209: Pseudo dice [np.float32(0.2282)]
+2026-09-14 19:44:10.322485: Epoch time: 36.94 s
+2026-09-14 19:44:11.795469: 
+2026-09-14 19:44:11.795774: Epoch 111
+2026-09-14 19:44:11.795991: Current learning rate: 0.0059
+2026-09-14 19:44:48.757601: train_loss -0.4982
+2026-09-14 19:44:48.758044: val_loss 0.0299
+2026-09-14 19:44:48.758338: Pseudo dice [np.float32(0.3145)]
+2026-09-14 19:44:48.758534: Epoch time: 36.97 s
+2026-09-14 19:44:50.236408: 
+2026-09-14 19:44:50.236781: Epoch 112
+2026-09-14 19:44:50.236956: Current learning rate: 0.00586
+2026-09-14 19:45:27.130598: train_loss -0.4908
+2026-09-14 19:45:27.131120: val_loss -0.021
+2026-09-14 19:45:27.131429: Pseudo dice [np.float32(0.4172)]
+2026-09-14 19:45:27.131727: Epoch time: 36.9 s
+2026-09-14 19:45:28.580338: 
+2026-09-14 19:45:28.580772: Epoch 113
+2026-09-14 19:45:28.581022: Current learning rate: 0.00582
+2026-09-14 19:46:05.339888: train_loss -0.5007
+2026-09-14 19:46:05.340284: val_loss 0.0928
+2026-09-14 19:46:05.340498: Pseudo dice [np.float32(0.2677)]
+2026-09-14 19:46:05.340689: Epoch time: 36.76 s
+2026-09-14 19:46:06.801378: 
+2026-09-14 19:46:06.801776: Epoch 114
+2026-09-14 19:46:06.802016: Current learning rate: 0.00578
+2026-09-14 19:46:43.507271: train_loss -0.4909
+2026-09-14 19:46:43.507759: val_loss -0.0259
+2026-09-14 19:46:43.508060: Pseudo dice [np.float32(0.3587)]
+2026-09-14 19:46:43.508317: Epoch time: 36.71 s
+2026-09-14 19:46:44.942252: 
+2026-09-14 19:46:44.942619: Epoch 115
+2026-09-14 19:46:44.942868: Current learning rate: 0.00574
+2026-09-14 19:47:21.630100: train_loss -0.4962
+2026-09-14 19:47:21.630625: val_loss 0.0555
+2026-09-14 19:47:21.632560: Pseudo dice [np.float32(0.3053)]
+2026-09-14 19:47:21.632797: Epoch time: 36.69 s
+2026-09-14 19:47:23.150964: 
+2026-09-14 19:47:23.151417: Epoch 116
+2026-09-14 19:47:23.151604: Current learning rate: 0.0057
+2026-09-14 19:48:00.015154: train_loss -0.5099
+2026-09-14 19:48:00.015558: val_loss -0.0146
+2026-09-14 19:48:00.015743: Pseudo dice [np.float32(0.3954)]
+2026-09-14 19:48:00.015923: Epoch time: 36.87 s
+2026-09-14 19:48:01.400836: 
+2026-09-14 19:48:01.401306: Epoch 117
+2026-09-14 19:48:01.401483: Current learning rate: 0.00567
+2026-09-14 19:48:38.844593: train_loss -0.4849
+2026-09-14 19:48:38.845154: val_loss -0.0548
+2026-09-14 19:48:38.845454: Pseudo dice [np.float32(0.4195)]
+2026-09-14 19:48:38.845736: Epoch time: 37.45 s
+2026-09-14 19:48:40.361264: 
+2026-09-14 19:48:40.361643: Epoch 118
+2026-09-14 19:48:40.361830: Current learning rate: 0.00563
+2026-09-14 19:49:17.755158: train_loss -0.4961
+2026-09-14 19:49:17.755693: val_loss 0.0449
+2026-09-14 19:49:17.757320: Pseudo dice [np.float32(0.2687)]
+2026-09-14 19:49:17.757715: Epoch time: 37.4 s
+2026-09-14 19:49:19.216305: 
+2026-09-14 19:49:19.216782: Epoch 119
+2026-09-14 19:49:19.216958: Current learning rate: 0.00559
+2026-09-14 19:49:56.780203: train_loss -0.5202
+2026-09-14 19:49:56.780724: val_loss 0.0541
+2026-09-14 19:49:56.781025: Pseudo dice [np.float32(0.3299)]
+2026-09-14 19:49:56.781345: Epoch time: 37.57 s
+2026-09-14 19:49:59.688073: 
+2026-09-14 19:49:59.688525: Epoch 120
+2026-09-14 19:49:59.688703: Current learning rate: 0.00555
+2026-09-14 19:50:36.704707: train_loss -0.5146
+2026-09-14 19:50:36.705112: val_loss 0.0467
+2026-09-14 19:50:36.705503: Pseudo dice [np.float32(0.2941)]
+2026-09-14 19:50:36.705726: Epoch time: 37.02 s
+2026-09-14 19:50:38.182839: 
+2026-09-14 19:50:38.183257: Epoch 121
+2026-09-14 19:50:38.183462: Current learning rate: 0.00551
+2026-09-14 19:51:15.260622: train_loss -0.4991
+2026-09-14 19:51:15.261081: val_loss 0.012
+2026-09-14 19:51:15.261274: Pseudo dice [np.float32(0.3566)]
+2026-09-14 19:51:15.261443: Epoch time: 37.08 s
+2026-09-14 19:51:16.798139: 
+2026-09-14 19:51:16.798593: Epoch 122
+2026-09-14 19:51:16.798822: Current learning rate: 0.00547
+2026-09-14 19:51:53.908697: train_loss -0.5156
+2026-09-14 19:51:53.909023: val_loss 0.0463
+2026-09-14 19:51:53.909184: Pseudo dice [np.float32(0.2909)]
+2026-09-14 19:51:53.909392: Epoch time: 37.11 s
+2026-09-14 19:51:55.367863: 
+2026-09-14 19:51:55.368358: Epoch 123
+2026-09-14 19:51:55.368545: Current learning rate: 0.00544
+2026-09-14 19:52:32.235454: train_loss -0.5035
+2026-09-14 19:52:32.235888: val_loss 0.0796
+2026-09-14 19:52:32.236093: Pseudo dice [np.float32(0.2194)]
+2026-09-14 19:52:32.236282: Epoch time: 36.87 s
+2026-09-14 19:52:33.705534: 
+2026-09-14 19:52:33.705979: Epoch 124
+2026-09-14 19:52:33.706170: Current learning rate: 0.0054
+2026-09-14 19:53:10.656331: train_loss -0.5193
+2026-09-14 19:53:10.656794: val_loss 0.1017
+2026-09-14 19:53:10.657007: Pseudo dice [np.float32(0.3071)]
+2026-09-14 19:53:10.657161: Epoch time: 36.95 s
+2026-09-14 19:53:12.121382: 
+2026-09-14 19:53:12.121762: Epoch 125
+2026-09-14 19:53:12.121957: Current learning rate: 0.00536
+2026-09-14 19:53:49.583946: train_loss -0.4917
+2026-09-14 19:53:49.585732: val_loss -0.0954
+2026-09-14 19:53:49.586565: Pseudo dice [np.float32(0.4594)]
+2026-09-14 19:53:49.586883: Epoch time: 37.47 s
+2026-09-14 19:53:51.062003: 
+2026-09-14 19:53:51.062408: Epoch 126
+2026-09-14 19:53:51.062677: Current learning rate: 0.00532
+2026-09-14 19:54:28.797735: train_loss -0.4891
+2026-09-14 19:54:28.798114: val_loss 0.0523
+2026-09-14 19:54:28.798352: Pseudo dice [np.float32(0.3528)]
+2026-09-14 19:54:28.798530: Epoch time: 37.74 s
+2026-09-14 19:54:30.275552: 
+2026-09-14 19:54:30.275973: Epoch 127
+2026-09-14 19:54:30.276145: Current learning rate: 0.00528
+2026-09-14 19:55:07.543293: train_loss -0.5229
+2026-09-14 19:55:07.543606: val_loss 0.2031
+2026-09-14 19:55:07.543755: Pseudo dice [np.float32(0.2063)]
+2026-09-14 19:55:07.543899: Epoch time: 37.27 s
+2026-09-14 19:55:09.009022: 
+2026-09-14 19:55:09.009437: Epoch 128
+2026-09-14 19:55:09.009674: Current learning rate: 0.00524
+2026-09-14 19:55:46.023223: train_loss -0.5202
+2026-09-14 19:55:46.024774: val_loss 0.0121
+2026-09-14 19:55:46.024953: Pseudo dice [np.float32(0.3695)]
+2026-09-14 19:55:46.025533: Epoch time: 37.02 s
+2026-09-14 19:55:47.463362: 
+2026-09-14 19:55:47.463749: Epoch 129
+2026-09-14 19:55:47.463930: Current learning rate: 0.0052
+2026-09-14 19:56:24.215067: train_loss -0.5248
+2026-09-14 19:56:24.215713: val_loss 0.0368
+2026-09-14 19:56:24.215991: Pseudo dice [np.float32(0.3864)]
+2026-09-14 19:56:24.216351: Epoch time: 36.76 s
+2026-09-14 19:56:27.145169: 
+2026-09-14 19:56:27.145693: Epoch 130
+2026-09-14 19:56:27.145938: Current learning rate: 0.00517
+2026-09-14 19:57:04.152186: train_loss -0.5258
+2026-09-14 19:57:04.152628: val_loss 0.0332
+2026-09-14 19:57:04.152862: Pseudo dice [np.float32(0.2493)]
+2026-09-14 19:57:04.153075: Epoch time: 37.01 s
+2026-09-14 19:57:05.640945: 
+2026-09-14 19:57:05.641344: Epoch 131
+2026-09-14 19:57:05.641662: Current learning rate: 0.00513
+2026-09-14 19:57:42.452276: train_loss -0.5127
+2026-09-14 19:57:42.452994: val_loss -0.0016
+2026-09-14 19:57:42.453347: Pseudo dice [np.float32(0.367)]
+2026-09-14 19:57:42.453681: Epoch time: 36.81 s
+2026-09-14 19:57:43.966509: 
+2026-09-14 19:57:43.966911: Epoch 132
+2026-09-14 19:57:43.967178: Current learning rate: 0.00509
+2026-09-14 19:58:20.812552: train_loss -0.5317
+2026-09-14 19:58:20.813181: val_loss 0.0809
+2026-09-14 19:58:20.813572: Pseudo dice [np.float32(0.2708)]
+2026-09-14 19:58:20.813978: Epoch time: 36.85 s
+2026-09-14 19:58:22.330433: 
+2026-09-14 19:58:22.330883: Epoch 133
+2026-09-14 19:58:22.331132: Current learning rate: 0.00505
+2026-09-14 19:58:59.615622: train_loss -0.5172
+2026-09-14 19:58:59.616096: val_loss 0.0388
+2026-09-14 19:58:59.616402: Pseudo dice [np.float32(0.2686)]
+2026-09-14 19:58:59.617095: Epoch time: 37.29 s
+2026-09-14 19:59:01.162642: 
+2026-09-14 19:59:01.163119: Epoch 134
+2026-09-14 19:59:01.163402: Current learning rate: 0.00501
+2026-09-14 19:59:38.415588: train_loss -0.5131
+2026-09-14 19:59:38.415947: val_loss 0.0086
+2026-09-14 19:59:38.416110: Pseudo dice [np.float32(0.3509)]
+2026-09-14 19:59:38.416463: Epoch time: 37.26 s
+2026-09-14 19:59:41.001910: 
+2026-09-14 19:59:41.002373: Epoch 135
+2026-09-14 19:59:41.002606: Current learning rate: 0.00497
+2026-09-14 20:00:18.305718: train_loss -0.5336
+2026-09-14 20:00:18.306067: val_loss 0.0394
+2026-09-14 20:00:18.306230: Pseudo dice [np.float32(0.3841)]
+2026-09-14 20:00:18.306539: Epoch time: 37.31 s
+2026-09-14 20:00:19.826792: 
+2026-09-14 20:00:19.827191: Epoch 136
+2026-09-14 20:00:19.827451: Current learning rate: 0.00493
+2026-09-14 20:00:56.697717: train_loss -0.5272
+2026-09-14 20:00:56.698427: val_loss -0.0218
+2026-09-14 20:00:56.698743: Pseudo dice [np.float32(0.4411)]
+2026-09-14 20:00:56.699027: Epoch time: 36.87 s
+2026-09-14 20:00:58.189084: 
+2026-09-14 20:00:58.189527: Epoch 137
+2026-09-14 20:00:58.189823: Current learning rate: 0.00489
+2026-09-14 20:01:35.281183: train_loss -0.5399
+2026-09-14 20:01:35.283455: val_loss 0.1076
+2026-09-14 20:01:35.283656: Pseudo dice [np.float32(0.2618)]
+2026-09-14 20:01:35.283831: Epoch time: 37.1 s
+2026-09-14 20:01:36.826440: 
+2026-09-14 20:01:36.826885: Epoch 138
+2026-09-14 20:01:36.827100: Current learning rate: 0.00485
+2026-09-14 20:02:13.803228: train_loss -0.5409
+2026-09-14 20:02:13.803846: val_loss 0.0335
+2026-09-14 20:02:13.804088: Pseudo dice [np.float32(0.3162)]
+2026-09-14 20:02:13.804356: Epoch time: 36.98 s
+2026-09-14 20:02:15.235485: 
+2026-09-14 20:02:15.235983: Epoch 139
+2026-09-14 20:02:15.236183: Current learning rate: 0.00482
+2026-09-14 20:02:52.292709: train_loss -0.5091
+2026-09-14 20:02:52.293039: val_loss 0.0307
+2026-09-14 20:02:52.293281: Pseudo dice [np.float32(0.38)]
+2026-09-14 20:02:52.293484: Epoch time: 37.06 s
+2026-09-14 20:02:55.253848: 
+2026-09-14 20:02:55.254289: Epoch 140
+2026-09-14 20:02:55.254514: Current learning rate: 0.00478
+2026-09-14 20:03:32.421907: train_loss -0.527
+2026-09-14 20:03:32.424112: val_loss 0.0298
+2026-09-14 20:03:32.424940: Pseudo dice [np.float32(0.29)]
+2026-09-14 20:03:32.425266: Epoch time: 37.17 s
+2026-09-14 20:03:33.924952: 
+2026-09-14 20:03:33.925366: Epoch 141
+2026-09-14 20:03:33.925576: Current learning rate: 0.00474
+2026-09-14 20:04:11.531346: train_loss -0.5209
+2026-09-14 20:04:11.531964: val_loss 0.0476
+2026-09-14 20:04:11.532432: Pseudo dice [np.float32(0.3196)]
+2026-09-14 20:04:11.532840: Epoch time: 37.61 s
+2026-09-14 20:04:13.099919: 
+2026-09-14 20:04:13.100375: Epoch 142
+2026-09-14 20:04:13.100561: Current learning rate: 0.0047
+2026-09-14 20:04:50.582857: train_loss -0.4977
+2026-09-14 20:04:50.584749: val_loss 0.1243
+2026-09-14 20:04:50.585386: Pseudo dice [np.float32(0.2601)]
+2026-09-14 20:04:50.585892: Epoch time: 37.49 s
+2026-09-14 20:04:52.044361: 
+2026-09-14 20:04:52.044786: Epoch 143
+2026-09-14 20:04:52.045002: Current learning rate: 0.00466
+2026-09-14 20:05:29.327161: train_loss -0.5345
+2026-09-14 20:05:29.327592: val_loss 0.0401
+2026-09-14 20:05:29.327816: Pseudo dice [np.float32(0.3232)]
+2026-09-14 20:05:29.327973: Epoch time: 37.29 s
+2026-09-14 20:05:30.844143: 
+2026-09-14 20:05:30.844705: Epoch 144
+2026-09-14 20:05:30.844891: Current learning rate: 0.00462
+2026-09-14 20:06:07.832456: train_loss -0.5494
+2026-09-14 20:06:07.832796: val_loss 0.0875
+2026-09-14 20:06:07.832951: Pseudo dice [np.float32(0.3127)]
+2026-09-14 20:06:07.833097: Epoch time: 36.99 s
+2026-09-14 20:06:09.327208: 
+2026-09-14 20:06:09.327678: Epoch 145
+2026-09-14 20:06:09.327962: Current learning rate: 0.00458
+2026-09-14 20:06:46.299681: train_loss -0.5267
+2026-09-14 20:06:46.300027: val_loss 0.081
+2026-09-14 20:06:46.300189: Pseudo dice [np.float32(0.2982)]
+2026-09-14 20:06:46.301417: Epoch time: 36.98 s
+2026-09-14 20:06:47.765649: 
+2026-09-14 20:06:47.766114: Epoch 146
+2026-09-14 20:06:47.766319: Current learning rate: 0.00454
+2026-09-14 20:07:24.735689: train_loss -0.5474
+2026-09-14 20:07:24.736103: val_loss 0.0908
+2026-09-14 20:07:24.736425: Pseudo dice [np.float32(0.3394)]
+2026-09-14 20:07:24.736634: Epoch time: 36.97 s
+2026-09-14 20:07:26.176170: 
+2026-09-14 20:07:26.176643: Epoch 147
+2026-09-14 20:07:26.176834: Current learning rate: 0.0045
+2026-09-14 20:08:03.131338: train_loss -0.5448
+2026-09-14 20:08:03.131805: val_loss 0.0203
+2026-09-14 20:08:03.132029: Pseudo dice [np.float32(0.3627)]
+2026-09-14 20:08:03.132210: Epoch time: 36.96 s
+2026-09-14 20:08:04.646779: 
+2026-09-14 20:08:04.647200: Epoch 148
+2026-09-14 20:08:04.647395: Current learning rate: 0.00446
+2026-09-14 20:08:41.768567: train_loss -0.5529
+2026-09-14 20:08:41.770060: val_loss 0.0233
+2026-09-14 20:08:41.770832: Pseudo dice [np.float32(0.3078)]
+2026-09-14 20:08:41.771290: Epoch time: 37.13 s
+2026-09-14 20:08:43.267588: 
+2026-09-14 20:08:43.268067: Epoch 149
+2026-09-14 20:08:43.268282: Current learning rate: 0.00442
+2026-09-14 20:09:20.236005: train_loss -0.5441
+2026-09-14 20:09:20.237786: val_loss 0.0709
+2026-09-14 20:09:20.238462: Pseudo dice [np.float32(0.3097)]
+2026-09-14 20:09:20.238887: Epoch time: 36.97 s
+2026-09-14 20:09:23.128753: 
+2026-09-14 20:09:23.129154: Epoch 150
+2026-09-14 20:09:23.129352: Current learning rate: 0.00438
+2026-09-14 20:10:00.013968: train_loss -0.5483
+2026-09-14 20:10:00.014510: val_loss 0.0072
+2026-09-14 20:10:00.014854: Pseudo dice [np.float32(0.3866)]
+2026-09-14 20:10:00.015031: Epoch time: 36.89 s
+2026-09-14 20:10:01.501407: 
+2026-09-14 20:10:01.501821: Epoch 151
+2026-09-14 20:10:01.501998: Current learning rate: 0.00434
+2026-09-14 20:10:38.485389: train_loss -0.5328
+2026-09-14 20:10:38.486100: val_loss 0.0346
+2026-09-14 20:10:38.486549: Pseudo dice [np.float32(0.3775)]
+2026-09-14 20:10:38.486941: Epoch time: 36.99 s
+2026-09-14 20:10:39.931367: 
+2026-09-14 20:10:39.931795: Epoch 152
+2026-09-14 20:10:39.931996: Current learning rate: 0.0043
+2026-09-14 20:11:17.103846: train_loss -0.552
+2026-09-14 20:11:17.104168: val_loss 0.0253
+2026-09-14 20:11:17.104409: Pseudo dice [np.float32(0.3409)]
+2026-09-14 20:11:17.104589: Epoch time: 37.18 s
+2026-09-14 20:11:18.632761: 
+2026-09-14 20:11:18.633145: Epoch 153
+2026-09-14 20:11:18.633368: Current learning rate: 0.00427
+2026-09-14 20:11:55.639675: train_loss -0.5346
+2026-09-14 20:11:55.640168: val_loss 0.1343
+2026-09-14 20:11:55.640415: Pseudo dice [np.float32(0.2071)]
+2026-09-14 20:11:55.640653: Epoch time: 37.01 s
+2026-09-14 20:11:57.170151: 
+2026-09-14 20:11:57.170595: Epoch 154
+2026-09-14 20:11:57.170771: Current learning rate: 0.00423
+2026-09-14 20:12:34.164498: train_loss -0.5478
+2026-09-14 20:12:34.164850: val_loss 0.1238
+2026-09-14 20:12:34.165117: Pseudo dice [np.float32(0.217)]
+2026-09-14 20:12:34.165317: Epoch time: 37.0 s
+2026-09-14 20:12:35.713540: 
+2026-09-14 20:12:35.713957: Epoch 155
+2026-09-14 20:12:35.714136: Current learning rate: 0.00419
+2026-09-14 20:13:12.503017: train_loss -0.5324
+2026-09-14 20:13:12.503675: val_loss 0.1014
+2026-09-14 20:13:12.503954: Pseudo dice [np.float32(0.2703)]
+2026-09-14 20:13:12.504221: Epoch time: 36.79 s
+2026-09-14 20:13:13.961532: 
+2026-09-14 20:13:13.961966: Epoch 156
+2026-09-14 20:13:13.962226: Current learning rate: 0.00415
+2026-09-14 20:13:50.883934: train_loss -0.5338
+2026-09-14 20:13:50.884429: val_loss 0.0421
+2026-09-14 20:13:50.884762: Pseudo dice [np.float32(0.3185)]
+2026-09-14 20:13:50.884962: Epoch time: 36.93 s
+2026-09-14 20:13:52.403175: 
+2026-09-14 20:13:52.403615: Epoch 157
+2026-09-14 20:13:52.403904: Current learning rate: 0.00411
+2026-09-14 20:14:29.673112: train_loss -0.5495
+2026-09-14 20:14:29.673973: val_loss 0.0559
+2026-09-14 20:14:29.674340: Pseudo dice [np.float32(0.2892)]
+2026-09-14 20:14:29.674868: Epoch time: 37.28 s
+2026-09-14 20:14:31.169460: 
+2026-09-14 20:14:31.169944: Epoch 158
+2026-09-14 20:14:31.170183: Current learning rate: 0.00407
+2026-09-14 20:15:08.718799: train_loss -0.5326
+2026-09-14 20:15:08.720172: val_loss 0.0125
+2026-09-14 20:15:08.720704: Pseudo dice [np.float32(0.321)]
+2026-09-14 20:15:08.721093: Epoch time: 37.55 s
+2026-09-14 20:15:10.242454: 
+2026-09-14 20:15:10.242892: Epoch 159
+2026-09-14 20:15:10.243229: Current learning rate: 0.00403
+2026-09-14 20:15:47.448914: train_loss -0.5562
+2026-09-14 20:15:47.449389: val_loss 0.1014
+2026-09-14 20:15:47.449747: Pseudo dice [np.float32(0.2161)]
+2026-09-14 20:15:47.450027: Epoch time: 37.21 s
+2026-09-14 20:15:50.464792: 
+2026-09-14 20:15:50.465306: Epoch 160
+2026-09-14 20:15:50.465501: Current learning rate: 0.00399
+2026-09-14 20:16:27.757458: train_loss -0.551
+2026-09-14 20:16:27.757913: val_loss 0.0486
+2026-09-14 20:16:27.759425: Pseudo dice [np.float32(0.3939)]
+2026-09-14 20:16:27.760092: Epoch time: 37.3 s
+2026-09-14 20:16:29.235099: 
+2026-09-14 20:16:29.235549: Epoch 161
+2026-09-14 20:16:29.235846: Current learning rate: 0.00395
+2026-09-14 20:17:06.025311: train_loss -0.5506
+2026-09-14 20:17:06.025802: val_loss 0.0361
+2026-09-14 20:17:06.026107: Pseudo dice [np.float32(0.341)]
+2026-09-14 20:17:06.026326: Epoch time: 36.79 s
+2026-09-14 20:17:07.484380: 
+2026-09-14 20:17:07.484766: Epoch 162
+2026-09-14 20:17:07.485001: Current learning rate: 0.00391
+2026-09-14 20:17:44.796206: train_loss -0.5808
+2026-09-14 20:17:44.796662: val_loss 0.0667
+2026-09-14 20:17:44.796915: Pseudo dice [np.float32(0.2714)]
+2026-09-14 20:17:44.797083: Epoch time: 37.32 s
+2026-09-14 20:17:46.313478: 
+2026-09-14 20:17:46.313933: Epoch 163
+2026-09-14 20:17:46.314142: Current learning rate: 0.00387
+2026-09-14 20:18:23.289976: train_loss -0.5594
+2026-09-14 20:18:23.290437: val_loss 0.0959
+2026-09-14 20:18:23.290645: Pseudo dice [np.float32(0.2692)]
+2026-09-14 20:18:23.290800: Epoch time: 36.98 s
+2026-09-14 20:18:24.860437: 
+2026-09-14 20:18:24.860858: Epoch 164
+2026-09-14 20:18:24.861077: Current learning rate: 0.00383
+2026-09-14 20:19:01.924006: train_loss -0.5496
+2026-09-14 20:19:01.924420: val_loss 0.0522
+2026-09-14 20:19:01.924638: Pseudo dice [np.float32(0.3236)]
+2026-09-14 20:19:01.926561: Epoch time: 37.07 s
+2026-09-14 20:19:04.831586: 
+2026-09-14 20:19:04.831986: Epoch 165
+2026-09-14 20:19:04.832200: Current learning rate: 0.00379
+2026-09-14 20:19:42.129757: train_loss -0.5716
+2026-09-14 20:19:42.130186: val_loss 0.0844
+2026-09-14 20:19:42.130571: Pseudo dice [np.float32(0.2849)]
+2026-09-14 20:19:42.130864: Epoch time: 37.3 s
+2026-09-14 20:19:43.680133: 
+2026-09-14 20:19:43.680646: Epoch 166
+2026-09-14 20:19:43.680934: Current learning rate: 0.00375
+2026-09-14 20:20:21.249889: train_loss -0.5702
+2026-09-14 20:20:21.250771: val_loss 0.0437
+2026-09-14 20:20:21.251148: Pseudo dice [np.float32(0.3462)]
+2026-09-14 20:20:21.251407: Epoch time: 37.57 s
+2026-09-14 20:20:22.813661: 
+2026-09-14 20:20:22.814233: Epoch 167
+2026-09-14 20:20:22.814529: Current learning rate: 0.00371
+2026-09-14 20:20:59.860440: train_loss -0.5532
+2026-09-14 20:20:59.861386: val_loss 0.0142
+2026-09-14 20:20:59.861679: Pseudo dice [np.float32(0.3228)]
+2026-09-14 20:20:59.861919: Epoch time: 37.05 s
+2026-09-14 20:21:01.384418: 
+2026-09-14 20:21:01.384851: Epoch 168
+2026-09-14 20:21:01.385056: Current learning rate: 0.00367
+2026-09-14 20:21:38.498851: train_loss -0.5901
+2026-09-14 20:21:38.499233: val_loss 0.0356
+2026-09-14 20:21:38.499477: Pseudo dice [np.float32(0.3965)]
+2026-09-14 20:21:38.499652: Epoch time: 37.12 s
+2026-09-14 20:21:40.007649: 
+2026-09-14 20:21:40.008059: Epoch 169
+2026-09-14 20:21:40.008269: Current learning rate: 0.00363
+2026-09-14 20:22:17.066351: train_loss -0.5602
+2026-09-14 20:22:17.066889: val_loss 0.0075
+2026-09-14 20:22:17.067230: Pseudo dice [np.float32(0.3834)]
+2026-09-14 20:22:17.067439: Epoch time: 37.06 s
+2026-09-14 20:22:20.027956: 
+2026-09-14 20:22:20.028527: Epoch 170
+2026-09-14 20:22:20.028739: Current learning rate: 0.00359
+2026-09-14 20:22:57.348766: train_loss -0.5587
+2026-09-14 20:22:57.349090: val_loss -0.0114
+2026-09-14 20:22:57.349262: Pseudo dice [np.float32(0.4014)]
+2026-09-14 20:22:57.349670: Epoch time: 37.32 s
+2026-09-14 20:22:58.833289: 
+2026-09-14 20:22:58.833718: Epoch 171
+2026-09-14 20:22:58.833992: Current learning rate: 0.00355
+2026-09-14 20:23:36.129153: train_loss -0.5788
+2026-09-14 20:23:36.131016: val_loss -0.0021
+2026-09-14 20:23:36.131294: Pseudo dice [np.float32(0.435)]
+2026-09-14 20:23:36.131589: Epoch time: 37.3 s
+2026-09-14 20:23:37.664643: 
+2026-09-14 20:23:37.665000: Epoch 172
+2026-09-14 20:23:37.665221: Current learning rate: 0.00351
+2026-09-14 20:24:14.950943: train_loss -0.5572
+2026-09-14 20:24:14.951303: val_loss 0.0552
+2026-09-14 20:24:14.951520: Pseudo dice [np.float32(0.3455)]
+2026-09-14 20:24:14.951701: Epoch time: 37.29 s
+2026-09-14 20:24:16.596992: 
+2026-09-14 20:24:16.597404: Epoch 173
+2026-09-14 20:24:16.597682: Current learning rate: 0.00346
+2026-09-14 20:24:54.025281: train_loss -0.5784
+2026-09-14 20:24:54.026079: val_loss 0.0689
+2026-09-14 20:24:54.026644: Pseudo dice [np.float32(0.3848)]
+2026-09-14 20:24:54.027058: Epoch time: 37.43 s
+2026-09-14 20:24:55.573314: 
+2026-09-14 20:24:55.573922: Epoch 174
+2026-09-14 20:24:55.574127: Current learning rate: 0.00342
+2026-09-14 20:25:33.328491: train_loss -0.5645
+2026-09-14 20:25:33.328817: val_loss 0.0813
+2026-09-14 20:25:33.329125: Pseudo dice [np.float32(0.3418)]
+2026-09-14 20:25:33.329317: Epoch time: 37.76 s
+2026-09-14 20:25:34.931477: 
+2026-09-14 20:25:34.931948: Epoch 175
+2026-09-14 20:25:34.932155: Current learning rate: 0.00338
+2026-09-14 20:26:12.468888: train_loss -0.5695
+2026-09-14 20:26:12.469297: val_loss 0.0773
+2026-09-14 20:26:12.469509: Pseudo dice [np.float32(0.3546)]
+2026-09-14 20:26:12.469680: Epoch time: 37.54 s
+2026-09-14 20:26:13.929100: 
+2026-09-14 20:26:13.929588: Epoch 176
+2026-09-14 20:26:13.929780: Current learning rate: 0.00334
+2026-09-14 20:26:50.822321: train_loss -0.587
+2026-09-14 20:26:50.822789: val_loss 0.0155
+2026-09-14 20:26:50.822962: Pseudo dice [np.float32(0.4011)]
+2026-09-14 20:26:50.823152: Epoch time: 36.9 s
+2026-09-14 20:26:52.341430: 
+2026-09-14 20:26:52.341839: Epoch 177
+2026-09-14 20:26:52.342031: Current learning rate: 0.0033
+2026-09-14 20:27:29.417157: train_loss -0.5704
+2026-09-14 20:27:29.417821: val_loss 0.0294
+2026-09-14 20:27:29.419837: Pseudo dice [np.float32(0.3707)]
+2026-09-14 20:27:29.420094: Epoch time: 37.08 s
+2026-09-14 20:27:30.967913: 
+2026-09-14 20:27:30.968363: Epoch 178
+2026-09-14 20:27:30.968546: Current learning rate: 0.00326
+2026-09-14 20:28:07.866211: train_loss -0.5596
+2026-09-14 20:28:07.866614: val_loss 0.0342
+2026-09-14 20:28:07.868637: Pseudo dice [np.float32(0.3368)]
+2026-09-14 20:28:07.868889: Epoch time: 36.9 s
+2026-09-14 20:28:09.402963: 
+2026-09-14 20:28:09.403539: Epoch 179
+2026-09-14 20:28:09.403725: Current learning rate: 0.00322
+2026-09-14 20:28:46.375024: train_loss -0.5662
+2026-09-14 20:28:46.375589: val_loss 0.0843
+2026-09-14 20:28:46.375863: Pseudo dice [np.float32(0.3109)]
+2026-09-14 20:28:46.376117: Epoch time: 36.98 s
+2026-09-14 20:28:49.339153: 
+2026-09-14 20:28:49.339608: Epoch 180
+2026-09-14 20:28:49.339811: Current learning rate: 0.00318
+2026-09-14 20:29:26.693551: train_loss -0.5926
+2026-09-14 20:29:26.694099: val_loss 0.0662
+2026-09-14 20:29:26.694739: Pseudo dice [np.float32(0.4107)]
+2026-09-14 20:29:26.695095: Epoch time: 37.36 s
+2026-09-14 20:29:28.252227: 
+2026-09-14 20:29:28.252717: Epoch 181
+2026-09-14 20:29:28.252917: Current learning rate: 0.00314
+2026-09-14 20:30:05.661032: train_loss -0.5761
+2026-09-14 20:30:05.661441: val_loss 0.0729
+2026-09-14 20:30:05.661645: Pseudo dice [np.float32(0.3124)]
+2026-09-14 20:30:05.661799: Epoch time: 37.41 s
+2026-09-14 20:30:07.137160: 
+2026-09-14 20:30:07.137569: Epoch 182
+2026-09-14 20:30:07.137773: Current learning rate: 0.0031
+2026-09-14 20:30:44.526408: train_loss -0.5761
+2026-09-14 20:30:44.527283: val_loss 0.0413
+2026-09-14 20:30:44.527714: Pseudo dice [np.float32(0.3561)]
+2026-09-14 20:30:44.528152: Epoch time: 37.39 s
+2026-09-14 20:30:46.023726: 
+2026-09-14 20:30:46.024138: Epoch 183
+2026-09-14 20:30:46.024436: Current learning rate: 0.00306
+2026-09-14 20:31:23.247302: train_loss -0.5827
+2026-09-14 20:31:23.247638: val_loss 0.017
+2026-09-14 20:31:23.247805: Pseudo dice [np.float32(0.3033)]
+2026-09-14 20:31:23.247967: Epoch time: 37.23 s
+2026-09-14 20:31:24.730649: 
+2026-09-14 20:31:24.731119: Epoch 184
+2026-09-14 20:31:24.731319: Current learning rate: 0.00302
+2026-09-14 20:32:01.716226: train_loss -0.5942
+2026-09-14 20:32:01.716834: val_loss 0.0942
+2026-09-14 20:32:01.717104: Pseudo dice [np.float32(0.3603)]
+2026-09-14 20:32:01.717372: Epoch time: 36.99 s
+2026-09-14 20:32:03.205793: 
+2026-09-14 20:32:03.206232: Epoch 185
+2026-09-14 20:32:03.206447: Current learning rate: 0.00297
+2026-09-14 20:32:40.275190: train_loss -0.5749
+2026-09-14 20:32:40.275601: val_loss 0.0814
+2026-09-14 20:32:40.275770: Pseudo dice [np.float32(0.3497)]
+2026-09-14 20:32:40.275922: Epoch time: 37.07 s
+2026-09-14 20:32:41.798523: 
+2026-09-14 20:32:41.798954: Epoch 186
+2026-09-14 20:32:41.799128: Current learning rate: 0.00293
+2026-09-14 20:33:18.847922: train_loss -0.5722
+2026-09-14 20:33:18.848393: val_loss 0.0103
+2026-09-14 20:33:18.848736: Pseudo dice [np.float32(0.3702)]
+2026-09-14 20:33:18.850652: Epoch time: 37.05 s
+2026-09-14 20:33:20.316608: 
+2026-09-14 20:33:20.317005: Epoch 187
+2026-09-14 20:33:20.317215: Current learning rate: 0.00289
+2026-09-14 20:33:57.207210: train_loss -0.5934
+2026-09-14 20:33:57.207856: val_loss 0.0955
+2026-09-14 20:33:57.208297: Pseudo dice [np.float32(0.3209)]
+2026-09-14 20:33:57.208890: Epoch time: 36.89 s
+2026-09-14 20:33:58.701257: 
+2026-09-14 20:33:58.701650: Epoch 188
+2026-09-14 20:33:58.701852: Current learning rate: 0.00285
+2026-09-14 20:34:35.706120: train_loss -0.5728
+2026-09-14 20:34:35.706799: val_loss 0.0325
+2026-09-14 20:34:35.707214: Pseudo dice [np.float32(0.3261)]
+2026-09-14 20:34:35.707594: Epoch time: 37.01 s
+2026-09-14 20:34:37.243613: 
+2026-09-14 20:34:37.243992: Epoch 189
+2026-09-14 20:34:37.244262: Current learning rate: 0.00281
+2026-09-14 20:35:14.207549: train_loss -0.5882
+2026-09-14 20:35:14.208437: val_loss 0.078
+2026-09-14 20:35:14.209059: Pseudo dice [np.float32(0.3154)]
+2026-09-14 20:35:14.209359: Epoch time: 36.97 s
+2026-09-14 20:35:17.170957: 
+2026-09-14 20:35:17.171383: Epoch 190
+2026-09-14 20:35:17.171616: Current learning rate: 0.00277
+2026-09-14 20:35:54.023719: train_loss -0.5879
+2026-09-14 20:35:54.024325: val_loss 0.1721
+2026-09-14 20:35:54.024627: Pseudo dice [np.float32(0.2448)]
+2026-09-14 20:35:54.024871: Epoch time: 36.86 s
+2026-09-14 20:35:55.542372: 
+2026-09-14 20:35:55.542866: Epoch 191
+2026-09-14 20:35:55.543147: Current learning rate: 0.00273
+2026-09-14 20:36:32.384088: train_loss -0.5834
+2026-09-14 20:36:32.384523: val_loss 0.0899
+2026-09-14 20:36:32.384697: Pseudo dice [np.float32(0.359)]
+2026-09-14 20:36:32.384874: Epoch time: 36.85 s
+2026-09-14 20:36:33.996473: 
+2026-09-14 20:36:33.996852: Epoch 192
+2026-09-14 20:36:33.997069: Current learning rate: 0.00268
+2026-09-14 20:37:10.854818: train_loss -0.5675
+2026-09-14 20:37:10.855127: val_loss 0.0743
+2026-09-14 20:37:10.855306: Pseudo dice [np.float32(0.3413)]
+2026-09-14 20:37:10.855464: Epoch time: 36.86 s
+2026-09-14 20:37:12.356968: 
+2026-09-14 20:37:12.357410: Epoch 193
+2026-09-14 20:37:12.357705: Current learning rate: 0.00264
+2026-09-14 20:37:49.318826: train_loss -0.5872
+2026-09-14 20:37:49.319227: val_loss 0.0542
+2026-09-14 20:37:49.319526: Pseudo dice [np.float32(0.3181)]
+2026-09-14 20:37:49.321070: Epoch time: 36.97 s
+2026-09-14 20:37:50.859109: 
+2026-09-14 20:37:50.859636: Epoch 194
+2026-09-14 20:37:50.859914: Current learning rate: 0.0026
+2026-09-14 20:38:28.029633: train_loss -0.5783
+2026-09-14 20:38:28.030469: val_loss 0.0956
+2026-09-14 20:38:28.031033: Pseudo dice [np.float32(0.2798)]
+2026-09-14 20:38:28.031669: Epoch time: 37.17 s
+2026-09-14 20:38:29.578219: 
+2026-09-14 20:38:29.578674: Epoch 195
+2026-09-14 20:38:29.578881: Current learning rate: 0.00256
+2026-09-14 20:39:06.417579: train_loss -0.6091
+2026-09-14 20:39:06.418652: val_loss 0.1128
+2026-09-14 20:39:06.419325: Pseudo dice [np.float32(0.271)]
+2026-09-14 20:39:06.419779: Epoch time: 36.84 s
+2026-09-14 20:39:07.931396: 
+2026-09-14 20:39:07.931793: Epoch 196
+2026-09-14 20:39:07.932007: Current learning rate: 0.00252
+2026-09-14 20:39:45.260969: train_loss -0.586
+2026-09-14 20:39:45.261447: val_loss 0.0562
+2026-09-14 20:39:45.261931: Pseudo dice [np.float32(0.332)]
+2026-09-14 20:39:45.262270: Epoch time: 37.33 s
+2026-09-14 20:39:47.822448: 
+2026-09-14 20:39:47.822864: Epoch 197
+2026-09-14 20:39:47.823164: Current learning rate: 0.00248
+2026-09-14 20:40:25.688679: train_loss -0.6238
+2026-09-14 20:40:25.689125: val_loss 0.0427
+2026-09-14 20:40:25.689429: Pseudo dice [np.float32(0.3075)]
+2026-09-14 20:40:25.689703: Epoch time: 37.87 s
+2026-09-14 20:40:27.239174: 
+2026-09-14 20:40:27.239652: Epoch 198
+2026-09-14 20:40:27.239841: Current learning rate: 0.00243
+2026-09-14 20:41:04.728875: train_loss -0.6089
+2026-09-14 20:41:04.729456: val_loss 0.0479
+2026-09-14 20:41:04.731221: Pseudo dice [np.float32(0.3702)]
+2026-09-14 20:41:04.731941: Epoch time: 37.49 s
+2026-09-14 20:41:06.325734: 
+2026-09-14 20:41:06.326127: Epoch 199
+2026-09-14 20:41:06.326325: Current learning rate: 0.00239
+2026-09-14 20:41:43.539428: train_loss -0.6114
+2026-09-14 20:41:43.539791: val_loss 0.0491
+2026-09-14 20:41:43.539992: Pseudo dice [np.float32(0.3465)]
+2026-09-14 20:41:43.540191: Epoch time: 37.22 s
+2026-09-14 20:41:46.505296: 
+2026-09-14 20:41:46.505716: Epoch 200
+2026-09-14 20:41:46.505903: Current learning rate: 0.00235
+2026-09-14 20:42:23.618682: train_loss -0.6164
+2026-09-14 20:42:23.619169: val_loss 0.1451
+2026-09-14 20:42:23.619552: Pseudo dice [np.float32(0.2983)]
+2026-09-14 20:42:23.619810: Epoch time: 37.12 s
+2026-09-14 20:42:25.079042: 
+2026-09-14 20:42:25.079493: Epoch 201
+2026-09-14 20:42:25.079673: Current learning rate: 0.00231
+2026-09-14 20:43:02.128031: train_loss -0.6021
+2026-09-14 20:43:02.128761: val_loss 0.0452
+2026-09-14 20:43:02.129038: Pseudo dice [np.float32(0.3327)]
+2026-09-14 20:43:02.129331: Epoch time: 37.05 s
+2026-09-14 20:43:03.698722: 
+2026-09-14 20:43:03.699176: Epoch 202
+2026-09-14 20:43:03.699393: Current learning rate: 0.00226
+2026-09-14 20:43:40.732875: train_loss -0.5986
+2026-09-14 20:43:40.733191: val_loss 0.1434
+2026-09-14 20:43:40.733404: Pseudo dice [np.float32(0.2565)]
+2026-09-14 20:43:40.733570: Epoch time: 37.04 s
+2026-09-14 20:43:42.318043: 
+2026-09-14 20:43:42.318611: Epoch 203
+2026-09-14 20:43:42.318809: Current learning rate: 0.00222
+2026-09-14 20:44:19.373679: train_loss -0.588
+2026-09-14 20:44:19.374034: val_loss 0.0691
+2026-09-14 20:44:19.374294: Pseudo dice [np.float32(0.3225)]
+2026-09-14 20:44:19.374479: Epoch time: 37.06 s
+2026-09-14 20:44:20.900700: 
+2026-09-14 20:44:20.901148: Epoch 204
+2026-09-14 20:44:20.901454: Current learning rate: 0.00218
+2026-09-14 20:44:58.421120: train_loss -0.6039
+2026-09-14 20:44:58.421514: val_loss 0.0931
+2026-09-14 20:44:58.421695: Pseudo dice [np.float32(0.3236)]
+2026-09-14 20:44:58.421847: Epoch time: 37.52 s
+2026-09-14 20:44:59.985426: 
+2026-09-14 20:44:59.985927: Epoch 205
+2026-09-14 20:44:59.986155: Current learning rate: 0.00214
+2026-09-14 20:45:37.369650: train_loss -0.5929
+2026-09-14 20:45:37.369992: val_loss 0.1179
+2026-09-14 20:45:37.370273: Pseudo dice [np.float32(0.2336)]
+2026-09-14 20:45:37.370877: Epoch time: 37.39 s
+2026-09-14 20:45:38.898540: 
+2026-09-14 20:45:38.899037: Epoch 206
+2026-09-14 20:45:38.899274: Current learning rate: 0.00209
+2026-09-14 20:46:16.444228: train_loss -0.6004
+2026-09-14 20:46:16.444634: val_loss 0.1607
+2026-09-14 20:46:16.444816: Pseudo dice [np.float32(0.2579)]
+2026-09-14 20:46:16.444966: Epoch time: 37.55 s
+2026-09-14 20:46:17.899903: 
+2026-09-14 20:46:17.900311: Epoch 207
+2026-09-14 20:46:17.900555: Current learning rate: 0.00205
+2026-09-14 20:46:55.036736: train_loss -0.6082
+2026-09-14 20:46:55.037168: val_loss 0.0496
+2026-09-14 20:46:55.037465: Pseudo dice [np.float32(0.2911)]
+2026-09-14 20:46:55.037735: Epoch time: 37.14 s
+2026-09-14 20:46:56.501787: 
+2026-09-14 20:46:56.502201: Epoch 208
+2026-09-14 20:46:56.502449: Current learning rate: 0.00201
+2026-09-14 20:47:33.503537: train_loss -0.6283
+2026-09-14 20:47:33.504132: val_loss 0.0888
+2026-09-14 20:47:33.504455: Pseudo dice [np.float32(0.3341)]
+2026-09-14 20:47:33.504632: Epoch time: 37.01 s
+2026-09-14 20:47:34.934575: 
+2026-09-14 20:47:34.934937: Epoch 209
+2026-09-14 20:47:34.935152: Current learning rate: 0.00196
+2026-09-14 20:48:11.937904: train_loss -0.5968
+2026-09-14 20:48:11.938290: val_loss 0.0789
+2026-09-14 20:48:11.938509: Pseudo dice [np.float32(0.2839)]
+2026-09-14 20:48:11.938673: Epoch time: 37.01 s
+2026-09-14 20:48:14.869917: 
+2026-09-14 20:48:14.870394: Epoch 210
+2026-09-14 20:48:14.870617: Current learning rate: 0.00192
+2026-09-14 20:48:51.906890: train_loss -0.5946
+2026-09-14 20:48:51.907374: val_loss 0.0119
+2026-09-14 20:48:51.907586: Pseudo dice [np.float32(0.3772)]
+2026-09-14 20:48:51.907775: Epoch time: 37.04 s
+2026-09-14 20:48:53.358566: 
+2026-09-14 20:48:53.359064: Epoch 211
+2026-09-14 20:48:53.359340: Current learning rate: 0.00188
+2026-09-14 20:49:30.218049: train_loss -0.5994
+2026-09-14 20:49:30.218497: val_loss 0.0342
+2026-09-14 20:49:30.218806: Pseudo dice [np.float32(0.2977)]
+2026-09-14 20:49:30.219072: Epoch time: 36.86 s
+2026-09-14 20:49:31.723154: 
+2026-09-14 20:49:31.723660: Epoch 212
+2026-09-14 20:49:31.723854: Current learning rate: 0.00184
+2026-09-14 20:50:09.331966: train_loss -0.601
+2026-09-14 20:50:09.332565: val_loss 0.0855
+2026-09-14 20:50:09.333247: Pseudo dice [np.float32(0.3237)]
+2026-09-14 20:50:09.333814: Epoch time: 37.61 s
+2026-09-14 20:50:10.901425: 
+2026-09-14 20:50:10.901868: Epoch 213
+2026-09-14 20:50:10.902104: Current learning rate: 0.00179
+2026-09-14 20:50:48.501884: train_loss -0.6037
+2026-09-14 20:50:48.504398: val_loss 0.0991
+2026-09-14 20:50:48.504611: Pseudo dice [np.float32(0.2922)]
+2026-09-14 20:50:48.504776: Epoch time: 37.6 s
+2026-09-14 20:50:50.073880: 
+2026-09-14 20:50:50.074363: Epoch 214
+2026-09-14 20:50:50.074629: Current learning rate: 0.00175
+2026-09-14 20:51:27.644467: train_loss -0.5947
+2026-09-14 20:51:27.644931: val_loss 0.0294
+2026-09-14 20:51:27.646388: Pseudo dice [np.float32(0.2967)]
+2026-09-14 20:51:27.646754: Epoch time: 37.57 s
+2026-09-14 20:51:29.169026: 
+2026-09-14 20:51:29.169458: Epoch 215
+2026-09-14 20:51:29.169662: Current learning rate: 0.0017
+2026-09-14 20:52:06.116382: train_loss -0.6005
+2026-09-14 20:52:06.116745: val_loss 0.047
+2026-09-14 20:52:06.116904: Pseudo dice [np.float32(0.3234)]
+2026-09-14 20:52:06.119048: Epoch time: 36.95 s
+2026-09-14 20:52:07.543916: 
+2026-09-14 20:52:07.544385: Epoch 216
+2026-09-14 20:52:07.544578: Current learning rate: 0.00166
+2026-09-14 20:52:44.417104: train_loss -0.6211
+2026-09-14 20:52:44.418351: val_loss 0.1068
+2026-09-14 20:52:44.419078: Pseudo dice [np.float32(0.2473)]
+2026-09-14 20:52:44.419505: Epoch time: 36.88 s
+2026-09-14 20:52:45.910310: 
+2026-09-14 20:52:45.910837: Epoch 217
+2026-09-14 20:52:45.911027: Current learning rate: 0.00162
+2026-09-14 20:53:22.935551: train_loss -0.6207
+2026-09-14 20:53:22.935963: val_loss 0.13
+2026-09-14 20:53:22.936131: Pseudo dice [np.float32(0.226)]
+2026-09-14 20:53:22.936330: Epoch time: 37.03 s
+2026-09-14 20:53:24.354890: 
+2026-09-14 20:53:24.355379: Epoch 218
+2026-09-14 20:53:24.355568: Current learning rate: 0.00157
+2026-09-14 20:54:01.452044: train_loss -0.6089
+2026-09-14 20:54:01.452569: val_loss 0.0874
+2026-09-14 20:54:01.452799: Pseudo dice [np.float32(0.3964)]
+2026-09-14 20:54:01.453016: Epoch time: 37.1 s
+2026-09-14 20:54:02.925073: 
+2026-09-14 20:54:02.925477: Epoch 219
+2026-09-14 20:54:02.925907: Current learning rate: 0.00153
+2026-09-14 20:54:40.148360: train_loss -0.6124
+2026-09-14 20:54:40.149149: val_loss 0.077
+2026-09-14 20:54:40.149420: Pseudo dice [np.float32(0.3119)]
+2026-09-14 20:54:40.149862: Epoch time: 37.23 s
+2026-09-14 20:54:43.074501: 
+2026-09-14 20:54:43.074974: Epoch 220
+2026-09-14 20:54:43.075158: Current learning rate: 0.00148
+2026-09-14 20:55:20.502034: train_loss -0.6385
+2026-09-14 20:55:20.502616: val_loss 0.087
+2026-09-14 20:55:20.502907: Pseudo dice [np.float32(0.3362)]
+2026-09-14 20:55:20.503194: Epoch time: 37.43 s
+2026-09-14 20:55:21.952707: 
+2026-09-14 20:55:21.953261: Epoch 221
+2026-09-14 20:55:21.953447: Current learning rate: 0.00144
+2026-09-14 20:55:59.337734: train_loss -0.6243
+2026-09-14 20:55:59.338159: val_loss 0.1131
+2026-09-14 20:55:59.338419: Pseudo dice [np.float32(0.32)]
+2026-09-14 20:55:59.338626: Epoch time: 37.39 s
+2026-09-14 20:56:00.757813: 
+2026-09-14 20:56:00.758197: Epoch 222
+2026-09-14 20:56:00.758420: Current learning rate: 0.00139
+2026-09-14 20:56:38.167936: train_loss -0.6223
+2026-09-14 20:56:38.168504: val_loss 0.1003
+2026-09-14 20:56:38.168796: Pseudo dice [np.float32(0.3442)]
+2026-09-14 20:56:38.168968: Epoch time: 37.41 s
+2026-09-14 20:56:39.620401: 
+2026-09-14 20:56:39.620891: Epoch 223
+2026-09-14 20:56:39.621151: Current learning rate: 0.00135
+2026-09-14 20:57:16.781931: train_loss -0.6046
+2026-09-14 20:57:16.782269: val_loss 0.0699
+2026-09-14 20:57:16.782508: Pseudo dice [np.float32(0.3715)]
+2026-09-14 20:57:16.782809: Epoch time: 37.17 s
+2026-09-14 20:57:18.286240: 
+2026-09-14 20:57:18.286691: Epoch 224
+2026-09-14 20:57:18.286947: Current learning rate: 0.0013
+2026-09-14 20:57:55.047683: train_loss -0.6348
+2026-09-14 20:57:55.048553: val_loss 0.1406
+2026-09-14 20:57:55.049160: Pseudo dice [np.float32(0.2739)]
+2026-09-14 20:57:55.049492: Epoch time: 36.76 s
+2026-09-14 20:57:56.532750: 
+2026-09-14 20:57:56.533138: Epoch 225
+2026-09-14 20:57:56.533444: Current learning rate: 0.00126
+2026-09-14 20:58:33.385550: train_loss -0.615
+2026-09-14 20:58:33.385994: val_loss 0.1326
+2026-09-14 20:58:33.387867: Pseudo dice [np.float32(0.3155)]
+2026-09-14 20:58:33.388199: Epoch time: 36.86 s
+2026-09-14 20:58:34.861985: 
+2026-09-14 20:58:34.862376: Epoch 226
+2026-09-14 20:58:34.862568: Current learning rate: 0.00121
+2026-09-14 20:59:11.759815: train_loss -0.6232
+2026-09-14 20:59:11.760258: val_loss 0.0137
+2026-09-14 20:59:11.761695: Pseudo dice [np.float32(0.3726)]
+2026-09-14 20:59:11.761876: Epoch time: 36.9 s
+2026-09-14 20:59:13.226127: 
+2026-09-14 20:59:13.226506: Epoch 227
+2026-09-14 20:59:13.226739: Current learning rate: 0.00117
+2026-09-14 20:59:50.270725: train_loss -0.6245
+2026-09-14 20:59:50.271526: val_loss 0.1014
+2026-09-14 20:59:50.271986: Pseudo dice [np.float32(0.2922)]
+2026-09-14 20:59:50.272467: Epoch time: 37.05 s
+2026-09-14 20:59:51.779071: 
+2026-09-14 20:59:51.779529: Epoch 228
+2026-09-14 20:59:51.779709: Current learning rate: 0.00112
+2026-09-14 21:00:28.727776: train_loss -0.6071
+2026-09-14 21:00:28.728222: val_loss 0.0935
+2026-09-14 21:00:28.728567: Pseudo dice [np.float32(0.3137)]
+2026-09-14 21:00:28.728739: Epoch time: 36.95 s
+2026-09-14 21:00:30.150156: 
+2026-09-14 21:00:30.150618: Epoch 229
+2026-09-14 21:00:30.150795: Current learning rate: 0.00108
+2026-09-14 21:01:06.951866: train_loss -0.6217
+2026-09-14 21:01:06.952266: val_loss 0.1527
+2026-09-14 21:01:06.952433: Pseudo dice [np.float32(0.2393)]
+2026-09-14 21:01:06.952593: Epoch time: 36.81 s
+2026-09-14 21:01:09.807649: 
+2026-09-14 21:01:09.808147: Epoch 230
+2026-09-14 21:01:09.808361: Current learning rate: 0.00103
+2026-09-14 21:01:46.718434: train_loss -0.6302
+2026-09-14 21:01:46.718765: val_loss 0.1251
+2026-09-14 21:01:46.718924: Pseudo dice [np.float32(0.3224)]
+2026-09-14 21:01:46.719089: Epoch time: 36.91 s
+2026-09-14 21:01:49.216399: 
+2026-09-14 21:01:49.216803: Epoch 231
+2026-09-14 21:01:49.217099: Current learning rate: 0.00098
+2026-09-14 21:02:26.355734: train_loss -0.609
+2026-09-14 21:02:26.356426: val_loss 0.1486
+2026-09-14 21:02:26.359480: Pseudo dice [np.float32(0.2881)]
+2026-09-14 21:02:26.360015: Epoch time: 37.14 s
+2026-09-14 21:02:27.847637: 
+2026-09-14 21:02:27.848133: Epoch 232
+2026-09-14 21:02:27.848397: Current learning rate: 0.00094
+2026-09-14 21:03:04.918853: train_loss -0.6198
+2026-09-14 21:03:04.919193: val_loss 0.1325
+2026-09-14 21:03:04.919372: Pseudo dice [np.float32(0.2732)]
+2026-09-14 21:03:04.919536: Epoch time: 37.07 s
+2026-09-14 21:03:06.346893: 
+2026-09-14 21:03:06.347260: Epoch 233
+2026-09-14 21:03:06.347511: Current learning rate: 0.00089
+2026-09-14 21:03:43.569993: train_loss -0.6174
+2026-09-14 21:03:43.570415: val_loss 0.1084
+2026-09-14 21:03:43.570623: Pseudo dice [np.float32(0.3471)]
+2026-09-14 21:03:43.570783: Epoch time: 37.23 s
+2026-09-14 21:03:45.087412: 
+2026-09-14 21:03:45.087859: Epoch 234
+2026-09-14 21:03:45.088035: Current learning rate: 0.00084
+2026-09-14 21:04:22.327649: train_loss -0.6459
+2026-09-14 21:04:22.328493: val_loss 0.0881
+2026-09-14 21:04:22.329079: Pseudo dice [np.float32(0.2797)]
+2026-09-14 21:04:22.329450: Epoch time: 37.24 s
+2026-09-14 21:04:23.777843: 
+2026-09-14 21:04:23.778298: Epoch 235
+2026-09-14 21:04:23.778499: Current learning rate: 0.00079
+2026-09-14 21:05:00.797040: train_loss -0.6382
+2026-09-14 21:05:00.797683: val_loss 0.0753
+2026-09-14 21:05:00.798602: Pseudo dice [np.float32(0.3086)]
+2026-09-14 21:05:00.799035: Epoch time: 37.02 s
+2026-09-14 21:05:02.298169: 
+2026-09-14 21:05:02.298621: Epoch 236
+2026-09-14 21:05:02.298801: Current learning rate: 0.00075
+2026-09-14 21:05:39.691525: train_loss -0.637
+2026-09-14 21:05:39.692339: val_loss 0.0917
+2026-09-14 21:05:39.692905: Pseudo dice [np.float32(0.2919)]
+2026-09-14 21:05:39.693501: Epoch time: 37.4 s
+2026-09-14 21:05:41.226725: 
+2026-09-14 21:05:41.227207: Epoch 237
+2026-09-14 21:05:41.227458: Current learning rate: 0.0007
+2026-09-14 21:06:18.821477: train_loss -0.6309
+2026-09-14 21:06:18.821897: val_loss 0.0843
+2026-09-14 21:06:18.822086: Pseudo dice [np.float32(0.3105)]
+2026-09-14 21:06:18.822235: Epoch time: 37.6 s
+2026-09-14 21:06:20.308163: 
+2026-09-14 21:06:20.308734: Epoch 238
+2026-09-14 21:06:20.308923: Current learning rate: 0.00065
+2026-09-14 21:06:57.826854: train_loss -0.6308
+2026-09-14 21:06:57.827385: val_loss 0.1276
+2026-09-14 21:06:57.827686: Pseudo dice [np.float32(0.2429)]
+2026-09-14 21:06:57.827969: Epoch time: 37.52 s
+2026-09-14 21:06:59.348706: 
+2026-09-14 21:06:59.349173: Epoch 239
+2026-09-14 21:06:59.349421: Current learning rate: 0.0006
+2026-09-14 21:07:36.571065: train_loss -0.6391
+2026-09-14 21:07:36.571430: val_loss 0.0538
+2026-09-14 21:07:36.571704: Pseudo dice [np.float32(0.2913)]
+2026-09-14 21:07:36.571943: Epoch time: 37.23 s
+2026-09-14 21:07:39.500131: 
+2026-09-14 21:07:39.500595: Epoch 240
+2026-09-14 21:07:39.500844: Current learning rate: 0.00055
+2026-09-14 21:08:16.650266: train_loss -0.6346
+2026-09-14 21:08:16.650577: val_loss 0.1217
+2026-09-14 21:08:16.650727: Pseudo dice [np.float32(0.2604)]
+2026-09-14 21:08:16.651000: Epoch time: 37.15 s
+2026-09-14 21:08:18.123270: 
+2026-09-14 21:08:18.123641: Epoch 241
+2026-09-14 21:08:18.123847: Current learning rate: 0.0005
+2026-09-14 21:08:55.159842: train_loss -0.6569
+2026-09-14 21:08:55.160215: val_loss 0.1122
+2026-09-14 21:08:55.160470: Pseudo dice [np.float32(0.2709)]
+2026-09-14 21:08:55.160636: Epoch time: 37.04 s
+2026-09-14 21:08:56.614441: 
+2026-09-14 21:08:56.614765: Epoch 242
+2026-09-14 21:08:56.614993: Current learning rate: 0.00045
+2026-09-14 21:09:34.052603: train_loss -0.6165
+2026-09-14 21:09:34.052980: val_loss 0.0957
+2026-09-14 21:09:34.053392: Pseudo dice [np.float32(0.2968)]
+2026-09-14 21:09:34.053796: Epoch time: 37.44 s
+2026-09-14 21:09:35.523605: 
+2026-09-14 21:09:35.524034: Epoch 243
+2026-09-14 21:09:35.524284: Current learning rate: 0.0004
+2026-09-14 21:10:12.584691: train_loss -0.6369
+2026-09-14 21:10:12.585062: val_loss 0.1181
+2026-09-14 21:10:12.587406: Pseudo dice [np.float32(0.3064)]
+2026-09-14 21:10:12.587726: Epoch time: 37.06 s
+2026-09-14 21:10:14.036973: 
+2026-09-14 21:10:14.037429: Epoch 244
+2026-09-14 21:10:14.037728: Current learning rate: 0.00035
+2026-09-14 21:10:51.430573: train_loss -0.6107
+2026-09-14 21:10:51.430985: val_loss 0.0963
+2026-09-14 21:10:51.431175: Pseudo dice [np.float32(0.2783)]
+2026-09-14 21:10:51.431369: Epoch time: 37.4 s
+2026-09-14 21:10:52.937275: 
+2026-09-14 21:10:52.937693: Epoch 245
+2026-09-14 21:10:52.937872: Current learning rate: 0.0003
+2026-09-14 21:11:30.291922: train_loss -0.6306
+2026-09-14 21:11:30.292279: val_loss 0.1124
+2026-09-14 21:11:30.292453: Pseudo dice [np.float32(0.3012)]
+2026-09-14 21:11:30.292626: Epoch time: 37.36 s
+2026-09-14 21:11:31.798900: 
+2026-09-14 21:11:31.799333: Epoch 246
+2026-09-14 21:11:31.799562: Current learning rate: 0.00024
+2026-09-14 21:12:09.022420: train_loss -0.6378
+2026-09-14 21:12:09.024157: val_loss 0.055
+2026-09-14 21:12:09.024485: Pseudo dice [np.float32(0.4015)]
+2026-09-14 21:12:09.025123: Epoch time: 37.23 s
+2026-09-14 21:12:10.553187: 
+2026-09-14 21:12:10.553566: Epoch 247
+2026-09-14 21:12:10.553783: Current learning rate: 0.00019
+2026-09-14 21:12:47.629873: train_loss -0.6165
+2026-09-14 21:12:47.630207: val_loss 0.0937
+2026-09-14 21:12:47.630440: Pseudo dice [np.float32(0.3345)]
+2026-09-14 21:12:47.630618: Epoch time: 37.08 s
+2026-09-14 21:12:49.165757: 
+2026-09-14 21:12:49.166167: Epoch 248
+2026-09-14 21:12:49.166390: Current learning rate: 0.00013
+2026-09-14 21:13:26.122423: train_loss -0.6457
+2026-09-14 21:13:26.122990: val_loss 0.0964
+2026-09-14 21:13:26.123305: Pseudo dice [np.float32(0.2934)]
+2026-09-14 21:13:26.123702: Epoch time: 36.96 s
+2026-09-14 21:13:27.585348: 
+2026-09-14 21:13:27.585860: Epoch 249
+2026-09-14 21:13:27.586072: Current learning rate: 7e-05
+2026-09-14 21:14:04.891129: train_loss -0.6323
+2026-09-14 21:14:04.891482: val_loss 0.0201
+2026-09-14 21:14:04.891669: Pseudo dice [np.float32(0.3927)]
+2026-09-14 21:14:04.891834: Epoch time: 37.31 s
+2026-09-14 21:14:07.581692: Training done.
+2026-09-14 21:14:07.594873: Using splits from existing split file: /content/work-sprint6-full/nnunet/preprocessed/Dataset601_ISLES24_R0_maps/splits_final.json
+2026-09-14 21:14:07.595228: The split file contains 1 splits.
+2026-09-14 21:14:07.595394: Desired fold for training: 0
+2026-09-14 21:14:07.595526: This split has 69 training and 30 validation cases.
+2026-09-14 21:14:07.595777: predicting sub-stroke0008
+2026-09-14 21:14:07.714897: sub-stroke0008, shape torch.Size([4, 49, 418, 344]), rank 0
+2026-09-14 21:14:53.568944: predicting sub-stroke0009
+2026-09-14 21:14:53.682966: sub-stroke0009, shape torch.Size([4, 49, 419, 331]), rank 0
+2026-09-14 21:14:58.064243: predicting sub-stroke0012
+2026-09-14 21:14:58.127635: sub-stroke0012, shape torch.Size([4, 28, 413, 365]), rank 0
+2026-09-14 21:14:59.662960: predicting sub-stroke0013
+2026-09-14 21:14:59.762048: sub-stroke0013, shape torch.Size([4, 47, 391, 341]), rank 0
+2026-09-14 21:15:02.695759: predicting sub-stroke0019
+2026-09-14 21:15:02.800402: sub-stroke0019, shape torch.Size([4, 43, 434, 348]), rank 0
+2026-09-14 21:15:05.739041: predicting sub-stroke0025
+2026-09-14 21:15:05.841907: sub-stroke0025, shape torch.Size([4, 44, 406, 354]), rank 0
+2026-09-14 21:15:08.780160: predicting sub-stroke0026
+2026-09-14 21:15:08.911917: sub-stroke0026, shape torch.Size([4, 59, 398, 358]), rank 0
+2026-09-14 21:15:13.328292: predicting sub-stroke0030
+2026-09-14 21:15:13.386834: sub-stroke0030, shape torch.Size([4, 22, 410, 364]), rank 0
+2026-09-14 21:15:14.917938: predicting sub-stroke0036
+2026-09-14 21:15:15.012070: sub-stroke0036, shape torch.Size([4, 43, 408, 344]), rank 0
+2026-09-14 21:15:17.976710: predicting sub-stroke0038
+2026-09-14 21:15:18.069115: sub-stroke0038, shape torch.Size([4, 45, 381, 326]), rank 0
+2026-09-14 21:15:20.049747: predicting sub-stroke0055
+2026-09-14 21:15:20.149703: sub-stroke0055, shape torch.Size([4, 44, 435, 348]), rank 0
+2026-09-14 21:15:23.088612: predicting sub-stroke0071
+2026-09-14 21:15:23.192597: sub-stroke0071, shape torch.Size([4, 43, 391, 341]), rank 0
+2026-09-14 21:15:26.124753: predicting sub-stroke0082
+2026-09-14 21:15:26.224411: sub-stroke0082, shape torch.Size([4, 43, 420, 335]), rank 0
+2026-09-14 21:15:29.167435: predicting sub-stroke0088
+2026-09-14 21:15:29.267358: sub-stroke0088, shape torch.Size([4, 46, 392, 343]), rank 0
+2026-09-14 21:15:32.207983: predicting sub-stroke0090
+2026-09-14 21:15:32.314177: sub-stroke0090, shape torch.Size([4, 43, 415, 375]), rank 0
+2026-09-14 21:15:35.252187: predicting sub-stroke0095
+2026-09-14 21:15:35.365962: sub-stroke0095, shape torch.Size([4, 51, 390, 344]), rank 0
+2026-09-14 21:15:39.783592: predicting sub-stroke0100
+2026-09-14 21:15:39.895404: sub-stroke0100, shape torch.Size([4, 49, 397, 351]), rank 0
+2026-09-14 21:15:44.294107: predicting sub-stroke0109
+2026-09-14 21:15:44.410231: sub-stroke0109, shape torch.Size([4, 43, 443, 340]), rank 0
+2026-09-14 21:15:47.343682: predicting sub-stroke0114
+2026-09-14 21:15:47.458122: sub-stroke0114, shape torch.Size([4, 53, 375, 329]), rank 0
+2026-09-14 21:15:50.402601: predicting sub-stroke0142
+2026-09-14 21:15:50.509602: sub-stroke0142, shape torch.Size([4, 56, 447, 321]), rank 0
+2026-09-14 21:15:54.914960: predicting sub-stroke0147
+2026-09-14 21:15:55.012056: sub-stroke0147, shape torch.Size([4, 54, 401, 318]), rank 0
+2026-09-14 21:15:59.403028: predicting sub-stroke0153
+2026-09-14 21:15:59.509537: sub-stroke0153, shape torch.Size([4, 54, 423, 352]), rank 0
+2026-09-14 21:16:03.941178: predicting sub-stroke0154
+2026-09-14 21:16:04.073374: sub-stroke0154, shape torch.Size([4, 50, 416, 344]), rank 0
+2026-09-14 21:16:08.469561: predicting sub-stroke0157
+2026-09-14 21:16:08.565333: sub-stroke0157, shape torch.Size([4, 52, 410, 338]), rank 0
+2026-09-14 21:16:12.955501: predicting sub-stroke0169
+2026-09-14 21:16:13.061887: sub-stroke0169, shape torch.Size([4, 58, 405, 334]), rank 0
+2026-09-14 21:16:17.467660: predicting sub-stroke0174
+2026-09-14 21:16:17.558751: sub-stroke0174, shape torch.Size([4, 56, 401, 298]), rank 0
+2026-09-14 21:16:21.958826: predicting sub-stroke0183
+2026-09-14 21:16:22.052697: sub-stroke0183, shape torch.Size([4, 44, 389, 350]), rank 0
+2026-09-14 21:16:24.991138: predicting sub-stroke0187
+2026-09-14 21:16:25.109386: sub-stroke0187, shape torch.Size([4, 50, 386, 348]), rank 0
+2026-09-14 21:16:29.501460: predicting sub-stroke0188
+2026-09-14 21:16:29.618881: sub-stroke0188, shape torch.Size([4, 50, 409, 331]), rank 0
+2026-09-14 21:16:34.014678: predicting sub-stroke0189
+2026-09-14 21:16:34.116346: sub-stroke0189, shape torch.Size([4, 45, 408, 356]), rank 0
+2026-09-14 21:16:51.633881: Validation complete
+2026-09-14 21:16:51.634076: Mean Validation Dice:  0.13790622584443263
+
+=== 2026-09-14T21:22:05.791617 $ nnUNetv2_predict -i /content/work-sprint6-full/nnunet/devval_R0_maps -o /content/work-sprint6-full/nnunet/pred_R0_maps_devval -d 601 -c 3d_fullres -f 0 -p nnUNetResEncUNetMPlans -tr nnUNetTrainer_250epochs_ckpt10 --save_probabilities
+
+#######################################################################
+Please cite the following paper when using nnU-Net:
+Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021). nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation. Nature methods, 18(2), 203-211.
+#######################################################################
+
+There are 30 cases in the source folder
+I am process 0 out of 1 (max process ID is 0, we start counting with 0!)
+There are 30 cases that I would like to predict
+
+Predicting sub-stroke0008:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:15<06:42, 15.46s/it]  7%|▋         | 2/27 [00:15<02:42,  6.50s/it] 11%|█         | 3/27 [00:15<01:27,  3.65s/it] 15%|█▍        | 4/27 [00:16<00:53,  2.31s/it] 19%|█▊        | 5/27 [00:16<00:34,  1.57s/it] 22%|██▏       | 6/27 [00:16<00:23,  1.13s/it] 26%|██▌       | 7/27 [00:17<00:16,  1.18it/s] 30%|██▉       | 8/27 [00:17<00:12,  1.52it/s] 33%|███▎      | 9/27 [00:17<00:09,  1.87it/s] 37%|███▋      | 10/27 [00:17<00:07,  2.22it/s] 41%|████      | 11/27 [00:18<00:06,  2.54it/s] 44%|████▍     | 12/27 [00:18<00:05,  2.83it/s] 48%|████▊     | 13/27 [00:18<00:04,  3.06it/s] 52%|█████▏    | 14/27 [00:18<00:03,  3.26it/s] 56%|█████▌    | 15/27 [00:19<00:03,  3.40it/s] 59%|█████▉    | 16/27 [00:19<00:03,  3.52it/s] 63%|██████▎   | 17/27 [00:19<00:02,  3.60it/s] 67%|██████▋   | 18/27 [00:19<00:02,  3.66it/s] 70%|███████   | 19/27 [00:20<00:02,  3.70it/s] 74%|███████▍  | 20/27 [00:20<00:01,  3.73it/s] 78%|███████▊  | 21/27 [00:20<00:01,  3.75it/s] 81%|████████▏ | 22/27 [00:20<00:01,  3.77it/s] 85%|████████▌ | 23/27 [00:21<00:01,  3.78it/s] 89%|████████▉ | 24/27 [00:21<00:00,  3.79it/s] 93%|█████████▎| 25/27 [00:21<00:00,  3.79it/s] 96%|█████████▋| 26/27 [00:21<00:00,  3.80it/s]100%|██████████| 27/27 [00:22<00:00,  3.80it/s]100%|██████████| 27/27 [00:22<00:00,  1.21it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0008
+
+Predicting sub-stroke0009:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.44it/s]  7%|▋         | 2/27 [00:00<00:06,  4.04it/s] 11%|█         | 3/27 [00:00<00:06,  3.93it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.88it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.81it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.81it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.81it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0009
+
+Predicting sub-stroke0012:
+perform_everything_on_device: True
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:00<00:01,  4.44it/s] 22%|██▏       | 2/9 [00:00<00:01,  4.04it/s] 33%|███▎      | 3/9 [00:00<00:01,  3.93it/s] 44%|████▍     | 4/9 [00:01<00:01,  3.88it/s] 56%|█████▌    | 5/9 [00:01<00:01,  3.85it/s] 67%|██████▋   | 6/9 [00:01<00:00,  3.83it/s] 78%|███████▊  | 7/9 [00:01<00:00,  3.81it/s] 89%|████████▉ | 8/9 [00:02<00:00,  3.82it/s]100%|██████████| 9/9 [00:02<00:00,  3.81it/s]100%|██████████| 9/9 [00:02<00:00,  3.86it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0012
+
+Predicting sub-stroke0013:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.44it/s] 11%|█         | 2/18 [00:00<00:03,  4.04it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.93it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.88it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.82it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.81it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.81it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0013
+
+Predicting sub-stroke0019:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.93it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.88it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.82it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.80it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0019
+
+Predicting sub-stroke0025:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.44it/s] 11%|█         | 2/18 [00:00<00:03,  4.04it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.93it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.88it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.81it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0025
+
+Predicting sub-stroke0026:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.44it/s]  7%|▋         | 2/27 [00:00<00:06,  4.03it/s] 11%|█         | 3/27 [00:00<00:06,  3.93it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.88it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0026
+
+Predicting sub-stroke0030:
+perform_everything_on_device: True
+  0%|          | 0/9 [00:00<?, ?it/s] 11%|█         | 1/9 [00:00<00:01,  4.43it/s] 22%|██▏       | 2/9 [00:00<00:01,  4.03it/s] 33%|███▎      | 3/9 [00:00<00:01,  3.93it/s] 44%|████▍     | 4/9 [00:01<00:01,  3.88it/s] 56%|█████▌    | 5/9 [00:01<00:01,  3.85it/s] 67%|██████▋   | 6/9 [00:01<00:00,  3.83it/s] 78%|███████▊  | 7/9 [00:01<00:00,  3.82it/s] 89%|████████▉ | 8/9 [00:02<00:00,  3.81it/s]100%|██████████| 9/9 [00:02<00:00,  3.81it/s]100%|██████████| 9/9 [00:02<00:00,  3.86it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0030
+
+Predicting sub-stroke0036:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.93it/s] 22%|██▏       | 4/18 [00:01<00:04,  3.22it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.49it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.59it/s] 39%|███▉      | 7/18 [00:01<00:03,  3.65it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.70it/s] 50%|█████     | 9/18 [00:02<00:02,  3.73it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.75it/s] 61%|██████    | 11/18 [00:02<00:01,  3.77it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.78it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.78it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.79it/s] 83%|████████▎ | 15/18 [00:04<00:00,  3.79it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.79it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.79it/s]100%|██████████| 18/18 [00:04<00:00,  3.79it/s]100%|██████████| 18/18 [00:04<00:00,  3.74it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0036
+
+Predicting sub-stroke0038:
+perform_everything_on_device: True
+  0%|          | 0/12 [00:00<?, ?it/s]  8%|▊         | 1/12 [00:00<00:02,  4.43it/s] 17%|█▋        | 2/12 [00:00<00:02,  4.04it/s] 25%|██▌       | 3/12 [00:00<00:02,  3.93it/s] 33%|███▎      | 4/12 [00:01<00:02,  3.87it/s] 42%|████▏     | 5/12 [00:01<00:01,  3.84it/s] 50%|█████     | 6/12 [00:01<00:01,  3.83it/s] 58%|█████▊    | 7/12 [00:01<00:01,  3.82it/s] 67%|██████▋   | 8/12 [00:02<00:01,  3.81it/s] 75%|███████▌  | 9/12 [00:02<00:00,  3.81it/s] 83%|████████▎ | 10/12 [00:02<00:00,  3.81it/s] 92%|█████████▏| 11/12 [00:02<00:00,  3.80it/s]100%|██████████| 12/12 [00:03<00:00,  3.80it/s]100%|██████████| 12/12 [00:03<00:00,  3.84it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0038
+
+Predicting sub-stroke0055:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.87it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.84it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.82it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0055
+
+Predicting sub-stroke0071:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.87it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.84it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.82it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.81it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.81it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0071
+
+Predicting sub-stroke0082:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.87it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.81it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0082
+
+Predicting sub-stroke0088:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.42it/s] 11%|█         | 2/18 [00:00<00:03,  4.04it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.88it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.81it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.80it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0088
+
+Predicting sub-stroke0090:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.04it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.87it/s] 28%|██▊       | 5/18 [00:01<00:04,  3.22it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.41it/s] 39%|███▉      | 7/18 [00:01<00:03,  3.53it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.61it/s] 50%|█████     | 9/18 [00:02<00:02,  3.67it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.71it/s] 61%|██████    | 11/18 [00:02<00:01,  3.73it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.75it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.77it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.78it/s] 83%|████████▎ | 15/18 [00:04<00:00,  3.78it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.79it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.79it/s]100%|██████████| 18/18 [00:04<00:00,  3.79it/s]100%|██████████| 18/18 [00:04<00:00,  3.72it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0090
+
+Predicting sub-stroke0095:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.41it/s]  7%|▋         | 2/27 [00:00<00:06,  4.03it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.81it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0095
+
+Predicting sub-stroke0100:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.43it/s]  7%|▋         | 2/27 [00:00<00:06,  4.04it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.81it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.81it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.81it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.79it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0100
+
+Predicting sub-stroke0109:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.42it/s] 11%|█         | 2/18 [00:00<00:03,  4.04it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.88it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.84it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.81it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0109
+
+Predicting sub-stroke0114:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.87it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.84it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.81it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.81it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.81it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0114
+
+Predicting sub-stroke0142:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.42it/s]  7%|▋         | 2/27 [00:00<00:06,  4.02it/s] 11%|█         | 3/27 [00:00<00:06,  3.93it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.88it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.81it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0142
+
+Predicting sub-stroke0147:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.41it/s]  7%|▋         | 2/27 [00:00<00:06,  4.03it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.84it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.81it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0147
+
+Predicting sub-stroke0153:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.42it/s]  7%|▋         | 2/27 [00:00<00:06,  4.04it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.81it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.81it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0153
+
+Predicting sub-stroke0154:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.42it/s]  7%|▋         | 2/27 [00:00<00:06,  4.03it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.81it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0154
+
+Predicting sub-stroke0157:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.43it/s]  7%|▋         | 2/27 [00:00<00:06,  4.04it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.81it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0157
+
+Predicting sub-stroke0169:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.43it/s]  7%|▋         | 2/27 [00:00<00:06,  4.03it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.88it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.81it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0169
+
+Predicting sub-stroke0174:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.42it/s]  7%|▋         | 2/27 [00:00<00:06,  4.04it/s] 11%|█         | 3/27 [00:00<00:06,  3.93it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0174
+
+Predicting sub-stroke0183:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.42it/s] 11%|█         | 2/18 [00:00<00:03,  4.04it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.87it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.82it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.80it/s] 61%|██████    | 11/18 [00:02<00:01,  3.80it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0183
+
+Predicting sub-stroke0187:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.44it/s]  7%|▋         | 2/27 [00:00<00:06,  4.04it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.88it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.84it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.82it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0187
+
+Predicting sub-stroke0188:
+perform_everything_on_device: True
+  0%|          | 0/27 [00:00<?, ?it/s]  4%|▎         | 1/27 [00:00<00:05,  4.43it/s]  7%|▋         | 2/27 [00:00<00:06,  4.03it/s] 11%|█         | 3/27 [00:00<00:06,  3.92it/s] 15%|█▍        | 4/27 [00:01<00:05,  3.87it/s] 19%|█▊        | 5/27 [00:01<00:05,  3.85it/s] 22%|██▏       | 6/27 [00:01<00:05,  3.83it/s] 26%|██▌       | 7/27 [00:01<00:05,  3.82it/s] 30%|██▉       | 8/27 [00:02<00:04,  3.81it/s] 33%|███▎      | 9/27 [00:02<00:04,  3.81it/s] 37%|███▋      | 10/27 [00:02<00:04,  3.81it/s] 41%|████      | 11/27 [00:02<00:04,  3.80it/s] 44%|████▍     | 12/27 [00:03<00:03,  3.80it/s] 48%|████▊     | 13/27 [00:03<00:03,  3.80it/s] 52%|█████▏    | 14/27 [00:03<00:03,  3.80it/s] 56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] 59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] 63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] 67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s] 70%|███████   | 19/27 [00:04<00:02,  3.80it/s] 74%|███████▍  | 20/27 [00:05<00:01,  3.80it/s] 78%|███████▊  | 21/27 [00:05<00:01,  3.80it/s] 81%|████████▏ | 22/27 [00:05<00:01,  3.80it/s] 85%|████████▌ | 23/27 [00:06<00:01,  3.80it/s] 89%|████████▉ | 24/27 [00:06<00:00,  3.80it/s] 93%|█████████▎| 25/27 [00:06<00:00,  3.80it/s] 96%|█████████▋| 26/27 [00:06<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.80it/s]100%|██████████| 27/27 [00:07<00:00,  3.82it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0188
+
+Predicting sub-stroke0189:
+perform_everything_on_device: True
+  0%|          | 0/18 [00:00<?, ?it/s]  6%|▌         | 1/18 [00:00<00:03,  4.43it/s] 11%|█         | 2/18 [00:00<00:03,  4.03it/s] 17%|█▋        | 3/18 [00:00<00:03,  3.92it/s] 22%|██▏       | 4/18 [00:01<00:03,  3.88it/s] 28%|██▊       | 5/18 [00:01<00:03,  3.85it/s] 33%|███▎      | 6/18 [00:01<00:03,  3.83it/s] 39%|███▉      | 7/18 [00:01<00:02,  3.82it/s] 44%|████▍     | 8/18 [00:02<00:02,  3.82it/s] 50%|█████     | 9/18 [00:02<00:02,  3.81it/s] 56%|█████▌    | 10/18 [00:02<00:02,  3.81it/s] 61%|██████    | 11/18 [00:02<00:01,  3.81it/s] 67%|██████▋   | 12/18 [00:03<00:01,  3.80it/s] 72%|███████▏  | 13/18 [00:03<00:01,  3.80it/s] 78%|███████▊  | 14/18 [00:03<00:01,  3.80it/s] 83%|████████▎ | 15/18 [00:03<00:00,  3.80it/s] 89%|████████▉ | 16/18 [00:04<00:00,  3.80it/s] 94%|█████████▍| 17/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.80it/s]100%|██████████| 18/18 [00:04<00:00,  3.83it/s]
+sending off prediction to background worker for resampling and export
+done with sub-stroke0189
+GPU prediction completed. Waiting for remaining segmentation exports to finish...
+Collecting results:   0%|          | 0/30 [00:00<?, ?it/s]Collecting results: 100%|██████████| 30/30 [00:03<00:00,  8.19it/s]Collecting results: 100%|██████████| 30/30 [00:03<00:00,  8.19it/s]
+Segmentation export complete.

@@ -1,0 +1,6 @@
+tier,state,files,gb
+"1 notebooks, plans, receipts, manifests, notes",fingerprinted,3086,0.19
+"1 notebooks, plans, receipts, manifests, notes",not yet fingerprinted,1,0.0
+"2 results tables, bundles, documents, figures",fingerprinted,1887,0.78
+3 saved scores and fitted models,fingerprinted,240,1.41
+4 network checkpoints,fingerprinted,855,700.83

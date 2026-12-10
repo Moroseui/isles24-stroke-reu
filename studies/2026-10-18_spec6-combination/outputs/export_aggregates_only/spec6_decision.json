@@ -1,0 +1,21 @@
+{
+ "case": "B",
+ "why": "neither A nor A'; the ensemble-diagnostics r2 run names the case-B candidate A1_histeq (qualifying set ['A1_histeq', 'A1_L']; largest gain +0.0068; tied within 0.003 of it: ['A1_histeq', 'A1_L']; cheapest tied candidate chosen)",
+ "frozen recipe for folds 2-4": "mean(A1, A1_repeat, A1_histeq)",
+ "training it would need": "A1_repeat and the case-B member X on folds 2-4, about 23 A100 h (about 46 h if X is A1_L)",
+ "criteria": {
+  "A: Router - E_plain": {
+   "gain >= +0.01": false,
+   "lower bound > -0.005": false,
+   "guardrail (mean Dice change >= -0.01)": true
+  },
+  "A': E_spec - E_plain": {
+   "gain >= +0.01": false,
+   "lower bound > -0.005": false,
+   "guardrail (mean Dice change >= -0.01)": true
+  },
+  "Router - E_spec (tie-break)": -0.0018
+ },
+ "amounts": "primary S everywhere (section 3 kept S); secondary E reported only",
+ "note": "nothing is trained automatically; Partho approves any GPU cost; on folds 2-4 the frozen recipe's primary amount is S"
+}

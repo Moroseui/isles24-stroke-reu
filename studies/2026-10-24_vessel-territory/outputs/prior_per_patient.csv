@@ -1,0 +1,595 @@
+case,pseudonym,fold,group,true_ml,S,status,registration_ok,applicable_TAR,applicable_UNION,applicable_HEMI,recipe,prior_applied,tp,k,n_true,dice,lesion_f1
+sub-stroke0002,P01,3,50 ml or more,184.352,1379,applicable,True,True,True,True,current recipe,False,1312,1379,23044,0.10743970847152275,0.0
+sub-stroke0002,P01,3,50 ml or more,184.352,1379,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1312,1379,23044,0.10743970847152275,0.0
+sub-stroke0002,P01,3,50 ml or more,184.352,1379,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1312,1379,23044,0.10743970847152275,0.0
+sub-stroke0002,P01,3,50 ml or more,184.352,1379,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1312,1379,23044,0.10743970847152275,0.0
+sub-stroke0002,P01,3,50 ml or more,184.352,1379,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1312,1379,23044,0.10743970847152275,0.0
+sub-stroke0002,P01,3,50 ml or more,184.352,1379,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1312,1379,23044,0.10743970847152275,0.0
+sub-stroke0005,P02,4,50 ml or more,55.936,2030,applicable,True,True,True,True,current recipe,False,1185,2030,6992,0.2626911992906229,0.0
+sub-stroke0005,P02,4,50 ml or more,55.936,2030,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1178,2030,6992,0.26113943693194414,0.0
+sub-stroke0005,P02,4,50 ml or more,55.936,2030,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1172,2030,6992,0.25980935491021945,0.0
+sub-stroke0005,P02,4,50 ml or more,55.936,2030,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1170,2030,6992,0.25936599423631124,0.0
+sub-stroke0005,P02,4,50 ml or more,55.936,2030,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1183,2030,6992,0.2622478386167147,0.0
+sub-stroke0005,P02,4,50 ml or more,55.936,2030,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1172,2030,6992,0.25980935491021945,0.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,current recipe,False,4750,8435,11055,0.4874294510005131,1.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,"territory prior, alpha 0.75",True,4742,8435,11055,0.48660851718830167,1.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,"territory prior, alpha 0.5",True,4739,8435,11055,0.48630066700872243,1.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,"territory prior, alpha 0.25",True,4734,8435,11055,0.4857875833760903,1.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,4735,8435,11055,0.48589020010261674,1.0
+sub-stroke0006,P03,1,50 ml or more,88.44,8435,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,4739,8435,11055,0.48630066700872243,1.0
+sub-stroke0008,P04,2,5 to 50 ml,15.84,1715,uncertain: far (heuristic),True,False,False,False,current recipe,False,102,1715,1980,0.055209742895805144,0.0
+sub-stroke0008,P04,2,5 to 50 ml,15.84,1715,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,102,1715,1980,0.055209742895805144,0.0
+sub-stroke0008,P04,2,5 to 50 ml,15.84,1715,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,102,1715,1980,0.055209742895805144,0.0
+sub-stroke0008,P04,2,5 to 50 ml,15.84,1715,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,102,1715,1980,0.055209742895805144,0.0
+sub-stroke0008,P04,2,5 to 50 ml,15.84,1715,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,102,1715,1980,0.055209742895805144,0.0
+sub-stroke0008,P04,2,5 to 50 ml,15.84,1715,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,102,1715,1980,0.055209742895805144,0.0
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,current recipe,False,785,2570,1399,0.3955656336608718,0.15384615384615385
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,"territory prior, alpha 0.75",True,784,2570,1399,0.3950617283950617,0.15384615384615385
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,"territory prior, alpha 0.5",True,784,2570,1399,0.3950617283950617,0.15384615384615385
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,"territory prior, alpha 0.25",True,780,2570,1399,0.3930461073318216,0.15384615384615385
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,785,2570,1399,0.3955656336608718,0.15384615384615385
+sub-stroke0009,P05,0,5 to 50 ml,11.192,2570,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,784,2570,1399,0.3950617283950617,0.15384615384615385
+sub-stroke0012,P06,3,5 to 50 ml,18.368000000000002,2551,applicable,True,True,True,True,current recipe,False,939,2551,2296,0.3874561584485249,0.2
+sub-stroke0012,P06,3,5 to 50 ml,18.368000000000002,2551,applicable,True,True,True,True,"territory prior, alpha 0.75",True,943,2551,2296,0.3891066639158242,0.2
+sub-stroke0012,P06,3,5 to 50 ml,18.368000000000002,2551,applicable,True,True,True,True,"territory prior, alpha 0.5",True,949,2551,2296,0.39158242211677324,0.2
+sub-stroke0012,P06,3,5 to 50 ml,18.368000000000002,2551,applicable,True,True,True,True,"territory prior, alpha 0.25",True,946,2551,2296,0.39034454301629873,0.2
+sub-stroke0012,P06,3,5 to 50 ml,18.368000000000002,2551,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,939,2551,2296,0.3874561584485249,0.2
+sub-stroke0012,P06,3,5 to 50 ml,18.368000000000002,2551,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,949,2551,2296,0.39158242211677324,0.2
+sub-stroke0013,P07,4,under 5 ml,0.9520000000000001,2413,applicable,True,True,True,True,current recipe,False,16,2413,119,0.01263823064770932,0.0
+sub-stroke0013,P07,4,under 5 ml,0.9520000000000001,2413,applicable,True,True,True,True,"territory prior, alpha 0.75",True,16,2413,119,0.01263823064770932,0.0
+sub-stroke0013,P07,4,under 5 ml,0.9520000000000001,2413,applicable,True,True,True,True,"territory prior, alpha 0.5",True,16,2413,119,0.01263823064770932,0.0
+sub-stroke0013,P07,4,under 5 ml,0.9520000000000001,2413,applicable,True,True,True,True,"territory prior, alpha 0.25",True,16,2413,119,0.01263823064770932,0.0
+sub-stroke0013,P07,4,under 5 ml,0.9520000000000001,2413,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,17,2413,119,0.013428120063191154,0.0
+sub-stroke0013,P07,4,under 5 ml,0.9520000000000001,2413,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,16,2413,119,0.01263823064770932,0.0
+sub-stroke0014,P08,3,50 ml or more,222.632,10748,applicable,True,True,True,True,current recipe,False,10663,10748,27829,0.5528164450320139,0.2222222222222222
+sub-stroke0014,P08,3,50 ml or more,222.632,10748,applicable,True,True,True,True,"territory prior, alpha 0.75",True,10662,10748,27829,0.5527646006687923,0.2222222222222222
+sub-stroke0014,P08,3,50 ml or more,222.632,10748,applicable,True,True,True,True,"territory prior, alpha 0.5",True,10659,10748,27829,0.5526090675791274,0.2222222222222222
+sub-stroke0014,P08,3,50 ml or more,222.632,10748,applicable,True,True,True,True,"territory prior, alpha 0.25",True,10658,10748,27829,0.5525572232159058,0.2222222222222222
+sub-stroke0014,P08,3,50 ml or more,222.632,10748,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,10663,10748,27829,0.5528164450320139,0.2222222222222222
+sub-stroke0014,P08,3,50 ml or more,222.632,10748,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,10659,10748,27829,0.5526090675791274,0.2222222222222222
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,current recipe,False,199,3467,455,0.10147883732789394,0.0
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,"territory prior, alpha 0.75",False,199,3467,455,0.10147883732789394,0.0
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,"territory prior, alpha 0.5",False,199,3467,455,0.10147883732789394,0.0
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,"territory prior, alpha 0.25",False,199,3467,455,0.10147883732789394,0.0
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,199,3467,455,0.10147883732789394,0.0
+sub-stroke0015,P09,0,under 5 ml,3.64,3467,"uncertain: ambiguous junction, far (heuristic)",False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,199,3467,455,0.10147883732789394,0.0
+sub-stroke0019,P10,3,under 5 ml,4.448,996,uncertain: far (heuristic),True,False,False,False,current recipe,False,72,996,556,0.09278350515463918,0.0
+sub-stroke0019,P10,3,under 5 ml,4.448,996,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,72,996,556,0.09278350515463918,0.0
+sub-stroke0019,P10,3,under 5 ml,4.448,996,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,72,996,556,0.09278350515463918,0.0
+sub-stroke0019,P10,3,under 5 ml,4.448,996,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,72,996,556,0.09278350515463918,0.0
+sub-stroke0019,P10,3,under 5 ml,4.448,996,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,72,996,556,0.09278350515463918,0.0
+sub-stroke0019,P10,3,under 5 ml,4.448,996,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,72,996,556,0.09278350515463918,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,current recipe,False,69,718,879,0.08641202254226675,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,"territory prior, alpha 0.75",True,69,718,879,0.08641202254226675,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,"territory prior, alpha 0.5",True,69,718,879,0.08641202254226675,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,"territory prior, alpha 0.25",True,69,718,879,0.08641202254226675,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,69,718,879,0.08641202254226675,0.0
+sub-stroke0021,P11,0,5 to 50 ml,7.032,718,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,69,718,879,0.08641202254226675,0.0
+sub-stroke0022,P12,3,5 to 50 ml,28.712,6843,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,current recipe,False,2307,6843,3589,0.4422929447852761,0.5
+sub-stroke0022,P12,3,5 to 50 ml,28.712,6843,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior, alpha 0.75",False,2307,6843,3589,0.4422929447852761,0.5
+sub-stroke0022,P12,3,5 to 50 ml,28.712,6843,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior, alpha 0.5",False,2307,6843,3589,0.4422929447852761,0.5
+sub-stroke0022,P12,3,5 to 50 ml,28.712,6843,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior, alpha 0.25",False,2307,6843,3589,0.4422929447852761,0.5
+sub-stroke0022,P12,3,5 to 50 ml,28.712,6843,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,2307,6843,3589,0.4422929447852761,0.5
+sub-stroke0022,P12,3,5 to 50 ml,28.712,6843,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,2307,6843,3589,0.4422929447852761,0.5
+sub-stroke0025,P13,4,50 ml or more,76.47200000000001,4526,applicable,True,True,True,True,current recipe,False,4235,4526,9559,0.6013489527866525,0.4
+sub-stroke0025,P13,4,50 ml or more,76.47200000000001,4526,applicable,True,True,True,True,"territory prior, alpha 0.75",True,4235,4526,9559,0.6013489527866525,0.4
+sub-stroke0025,P13,4,50 ml or more,76.47200000000001,4526,applicable,True,True,True,True,"territory prior, alpha 0.5",True,4235,4526,9559,0.6013489527866525,0.4
+sub-stroke0025,P13,4,50 ml or more,76.47200000000001,4526,applicable,True,True,True,True,"territory prior, alpha 0.25",True,4234,4526,9559,0.6012069577564785,0.4
+sub-stroke0025,P13,4,50 ml or more,76.47200000000001,4526,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,4235,4526,9559,0.6013489527866525,0.4
+sub-stroke0025,P13,4,50 ml or more,76.47200000000001,4526,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,4235,4526,9559,0.6013489527866525,0.4
+sub-stroke0026,P14,2,5 to 50 ml,29.536,1341,applicable,True,True,True,True,current recipe,False,0,1341,3692,0.0,0.0
+sub-stroke0026,P14,2,5 to 50 ml,29.536,1341,applicable,True,True,True,True,"territory prior, alpha 0.75",True,0,1341,3692,0.0,0.0
+sub-stroke0026,P14,2,5 to 50 ml,29.536,1341,applicable,True,True,True,True,"territory prior, alpha 0.5",True,0,1341,3692,0.0,0.0
+sub-stroke0026,P14,2,5 to 50 ml,29.536,1341,applicable,True,True,True,True,"territory prior, alpha 0.25",True,0,1341,3692,0.0,0.0
+sub-stroke0026,P14,2,5 to 50 ml,29.536,1341,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,0,1341,3692,0.0,0.0
+sub-stroke0026,P14,2,5 to 50 ml,29.536,1341,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,0,1341,3692,0.0,0.0
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,current recipe,False,865,1588,1826,0.5067369654364382,0.6666666666666666
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,"territory prior, alpha 0.75",False,865,1588,1826,0.5067369654364382,0.6666666666666666
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,"territory prior, alpha 0.5",False,865,1588,1826,0.5067369654364382,0.6666666666666666
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,"territory prior, alpha 0.25",False,865,1588,1826,0.5067369654364382,0.6666666666666666
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,865,1588,1826,0.5067369654364382,0.6666666666666666
+sub-stroke0028,P15,1,5 to 50 ml,14.608,1588,applicable,False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,865,1588,1826,0.5067369654364382,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,current recipe,False,1425,2551,1747,0.6630991158678455,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1415,2551,1747,0.6584457887389483,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1399,2551,1747,0.6510004653327129,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1372,2551,1747,0.6384364820846905,0.4
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1426,2551,1747,0.6635644485807353,0.6666666666666666
+sub-stroke0030,P16,1,5 to 50 ml,13.976,2551,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1399,2551,1747,0.6510004653327129,0.6666666666666666
+sub-stroke0033,P17,2,5 to 50 ml,5.672,1524,uncertain: ambiguous junction,True,False,False,False,current recipe,False,60,1524,709,0.05373936408419167,0.0
+sub-stroke0033,P17,2,5 to 50 ml,5.672,1524,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.75",False,60,1524,709,0.05373936408419167,0.0
+sub-stroke0033,P17,2,5 to 50 ml,5.672,1524,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.5",False,60,1524,709,0.05373936408419167,0.0
+sub-stroke0033,P17,2,5 to 50 ml,5.672,1524,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.25",False,60,1524,709,0.05373936408419167,0.0
+sub-stroke0033,P17,2,5 to 50 ml,5.672,1524,uncertain: ambiguous junction,True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,60,1524,709,0.05373936408419167,0.0
+sub-stroke0033,P17,2,5 to 50 ml,5.672,1524,uncertain: ambiguous junction,True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,60,1524,709,0.05373936408419167,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,current recipe,False,26,1706,787,0.020858403529883673,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,"territory prior, alpha 0.75",True,25,1706,787,0.020056157240272765,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,"territory prior, alpha 0.5",True,25,1706,787,0.020056157240272765,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,"territory prior, alpha 0.25",True,25,1706,787,0.020056157240272765,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,26,1706,787,0.020858403529883673,0.0
+sub-stroke0036,P18,1,5 to 50 ml,6.296,1706,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,25,1706,787,0.020056157240272765,0.0
+sub-stroke0037,P19,2,5 to 50 ml,22.04,2613,applicable,True,True,True,True,current recipe,False,1444,2613,2755,0.5380029806259314,0.18181818181818182
+sub-stroke0037,P19,2,5 to 50 ml,22.04,2613,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1483,2613,2755,0.5525335320417287,0.2
+sub-stroke0037,P19,2,5 to 50 ml,22.04,2613,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1462,2613,2755,0.5447093889716841,0.2
+sub-stroke0037,P19,2,5 to 50 ml,22.04,2613,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1427,2613,2755,0.5316691505216096,0.2
+sub-stroke0037,P19,2,5 to 50 ml,22.04,2613,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1441,2613,2755,0.5368852459016393,0.18181818181818182
+sub-stroke0037,P19,2,5 to 50 ml,22.04,2613,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1462,2613,2755,0.5447093889716841,0.2
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,current recipe,False,44,550,186,0.11956521739130435,0.0
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,"territory prior, alpha 0.75",True,44,550,186,0.11956521739130435,0.0
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,"territory prior, alpha 0.5",True,45,550,186,0.12228260869565218,0.0
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,"territory prior, alpha 0.25",True,45,550,186,0.12228260869565218,0.0
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,44,550,186,0.11956521739130435,0.0
+sub-stroke0038,P20,0,under 5 ml,1.488,550,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,45,550,186,0.12228260869565218,0.0
+sub-stroke0045,P21,3,5 to 50 ml,14.36,1247,applicable,True,True,True,True,current recipe,False,7,1247,1795,0.0046022353714661405,0.0
+sub-stroke0045,P21,3,5 to 50 ml,14.36,1247,applicable,True,True,True,True,"territory prior, alpha 0.75",True,5,1247,1795,0.003287310979618672,0.0
+sub-stroke0045,P21,3,5 to 50 ml,14.36,1247,applicable,True,True,True,True,"territory prior, alpha 0.5",True,2,1247,1795,0.0013149243918474688,0.0
+sub-stroke0045,P21,3,5 to 50 ml,14.36,1247,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1,1247,1795,0.0006574621959237344,0.0
+sub-stroke0045,P21,3,5 to 50 ml,14.36,1247,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,10,1247,1795,0.006574621959237344,0.0
+sub-stroke0045,P21,3,5 to 50 ml,14.36,1247,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,2,1247,1795,0.0013149243918474688,0.0
+sub-stroke0047,P22,3,5 to 50 ml,5.672,1670,applicable,True,True,True,True,current recipe,False,547,1670,709,0.4598570828079025,0.5
+sub-stroke0047,P22,3,5 to 50 ml,5.672,1670,applicable,True,True,True,True,"territory prior, alpha 0.75",True,553,1670,709,0.46490121899957965,0.5
+sub-stroke0047,P22,3,5 to 50 ml,5.672,1670,applicable,True,True,True,True,"territory prior, alpha 0.5",True,559,1670,709,0.46994535519125685,0.5
+sub-stroke0047,P22,3,5 to 50 ml,5.672,1670,applicable,True,True,True,True,"territory prior, alpha 0.25",True,563,1670,709,0.47330811265237493,0.5
+sub-stroke0047,P22,3,5 to 50 ml,5.672,1670,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,547,1670,709,0.4598570828079025,0.5
+sub-stroke0047,P22,3,5 to 50 ml,5.672,1670,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,559,1670,709,0.46994535519125685,0.5
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,current recipe,False,0,1864,176,0.0,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,"territory prior, alpha 0.75",True,0,1864,176,0.0,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,"territory prior, alpha 0.5",True,0,1864,176,0.0,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,"territory prior, alpha 0.25",True,0,1864,176,0.0,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,0,1864,176,0.0,0.0
+sub-stroke0048,P23,1,under 5 ml,1.408,1864,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,0,1864,176,0.0,0.0
+sub-stroke0055,P24,2,under 5 ml,3.176,1299,applicable,True,True,True,True,current recipe,False,44,1299,397,0.05188679245283019,0.0
+sub-stroke0055,P24,2,under 5 ml,3.176,1299,applicable,True,True,True,True,"territory prior, alpha 0.75",True,44,1299,397,0.05188679245283019,0.0
+sub-stroke0055,P24,2,under 5 ml,3.176,1299,applicable,True,True,True,True,"territory prior, alpha 0.5",True,44,1299,397,0.05188679245283019,0.0
+sub-stroke0055,P24,2,under 5 ml,3.176,1299,applicable,True,True,True,True,"territory prior, alpha 0.25",True,44,1299,397,0.05188679245283019,0.0
+sub-stroke0055,P24,2,under 5 ml,3.176,1299,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,44,1299,397,0.05188679245283019,0.0
+sub-stroke0055,P24,2,under 5 ml,3.176,1299,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,44,1299,397,0.05188679245283019,0.0
+sub-stroke0057,P25,2,under 5 ml,0.8240000000000001,1702,applicable,True,True,True,True,current recipe,False,18,1702,103,0.019944598337950138,0.0
+sub-stroke0057,P25,2,under 5 ml,0.8240000000000001,1702,applicable,True,True,True,True,"territory prior, alpha 0.75",True,16,1702,103,0.01772853185595568,0.0
+sub-stroke0057,P25,2,under 5 ml,0.8240000000000001,1702,applicable,True,True,True,True,"territory prior, alpha 0.5",True,15,1702,103,0.01662049861495845,0.0
+sub-stroke0057,P25,2,under 5 ml,0.8240000000000001,1702,applicable,True,True,True,True,"territory prior, alpha 0.25",True,15,1702,103,0.01662049861495845,0.0
+sub-stroke0057,P25,2,under 5 ml,0.8240000000000001,1702,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,18,1702,103,0.019944598337950138,0.0
+sub-stroke0057,P25,2,under 5 ml,0.8240000000000001,1702,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,15,1702,103,0.01662049861495845,0.0
+sub-stroke0068,P26,2,5 to 50 ml,6.904,1830,applicable,True,True,True,True,current recipe,False,153,1830,863,0.1136279242480505,0.0
+sub-stroke0068,P26,2,5 to 50 ml,6.904,1830,applicable,True,True,True,True,"territory prior, alpha 0.75",True,156,1830,863,0.11585592276271815,0.0
+sub-stroke0068,P26,2,5 to 50 ml,6.904,1830,applicable,True,True,True,True,"territory prior, alpha 0.5",True,158,1830,863,0.11734125510582993,0.0
+sub-stroke0068,P26,2,5 to 50 ml,6.904,1830,applicable,True,True,True,True,"territory prior, alpha 0.25",True,158,1830,863,0.11734125510582993,0.0
+sub-stroke0068,P26,2,5 to 50 ml,6.904,1830,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,153,1830,863,0.1136279242480505,0.0
+sub-stroke0068,P26,2,5 to 50 ml,6.904,1830,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,158,1830,863,0.11734125510582993,0.0
+sub-stroke0070,P27,2,50 ml or more,211.44,8731,uncertain: far (heuristic),True,False,False,False,current recipe,False,7867,8731,26430,0.4474844287705128,0.5
+sub-stroke0070,P27,2,50 ml or more,211.44,8731,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,7867,8731,26430,0.4474844287705128,0.5
+sub-stroke0070,P27,2,50 ml or more,211.44,8731,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,7867,8731,26430,0.4474844287705128,0.5
+sub-stroke0070,P27,2,50 ml or more,211.44,8731,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,7867,8731,26430,0.4474844287705128,0.5
+sub-stroke0070,P27,2,50 ml or more,211.44,8731,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,7867,8731,26430,0.4474844287705128,0.5
+sub-stroke0070,P27,2,50 ml or more,211.44,8731,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,7867,8731,26430,0.4474844287705128,0.5
+sub-stroke0071,P28,3,5 to 50 ml,7.296,1946,applicable,True,True,True,True,current recipe,False,445,1946,912,0.311406578026592,0.0
+sub-stroke0071,P28,3,5 to 50 ml,7.296,1946,applicable,True,True,True,True,"territory prior, alpha 0.75",True,441,1946,912,0.3086074177746676,0.0
+sub-stroke0071,P28,3,5 to 50 ml,7.296,1946,applicable,True,True,True,True,"territory prior, alpha 0.5",True,442,1946,912,0.3093072078376487,0.0
+sub-stroke0071,P28,3,5 to 50 ml,7.296,1946,applicable,True,True,True,True,"territory prior, alpha 0.25",True,438,1946,912,0.3065080475857243,0.0
+sub-stroke0071,P28,3,5 to 50 ml,7.296,1946,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,446,1946,912,0.31210636808957315,0.0
+sub-stroke0071,P28,3,5 to 50 ml,7.296,1946,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,442,1946,912,0.3093072078376487,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,current recipe,False,0,708,378,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.75",False,0,708,378,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.5",False,0,708,378,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.25",False,0,708,378,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,708,378,0.0,0.0
+sub-stroke0074,P29,0,under 5 ml,3.024,708,uncertain: ambiguous junction,True,False,True,False,"territory prior incl. ambiguous (union), alpha 0.5",True,6,708,378,0.011049723756906077,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,current recipe,False,162,1968,340,0.14038128249566725,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior, alpha 0.75",False,162,1968,340,0.14038128249566725,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior, alpha 0.5",False,162,1968,340,0.14038128249566725,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior, alpha 0.25",False,162,1968,340,0.14038128249566725,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,162,1968,340,0.14038128249566725,0.0
+sub-stroke0075,P30,0,under 5 ml,2.72,1968,"uncertain: ambiguous junction, far (heuristic)",True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,162,1968,340,0.14038128249566725,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,current recipe,False,12,1135,672,0.013281682346430549,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.75",False,12,1135,672,0.013281682346430549,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.5",False,12,1135,672,0.013281682346430549,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.25",False,12,1135,672,0.013281682346430549,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,12,1135,672,0.013281682346430549,0.0
+sub-stroke0077,P31,1,5 to 50 ml,5.376,1135,uncertain: far (heuristic),False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,12,1135,672,0.013281682346430549,0.0
+sub-stroke0078,P32,2,50 ml or more,110.16,13320,uncertain: far (heuristic),True,False,False,False,current recipe,False,8165,13320,13770,0.6028054632705796,0.6666666666666666
+sub-stroke0078,P32,2,50 ml or more,110.16,13320,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,8165,13320,13770,0.6028054632705796,0.6666666666666666
+sub-stroke0078,P32,2,50 ml or more,110.16,13320,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,8165,13320,13770,0.6028054632705796,0.6666666666666666
+sub-stroke0078,P32,2,50 ml or more,110.16,13320,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,8165,13320,13770,0.6028054632705796,0.6666666666666666
+sub-stroke0078,P32,2,50 ml or more,110.16,13320,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,8165,13320,13770,0.6028054632705796,0.6666666666666666
+sub-stroke0078,P32,2,50 ml or more,110.16,13320,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,8165,13320,13770,0.6028054632705796,0.6666666666666666
+sub-stroke0079,P33,3,under 5 ml,4.5680000000000005,2563,applicable,True,True,True,True,current recipe,False,0,2563,571,0.0,0.0
+sub-stroke0079,P33,3,under 5 ml,4.5680000000000005,2563,applicable,True,True,True,True,"territory prior, alpha 0.75",True,0,2563,571,0.0,0.0
+sub-stroke0079,P33,3,under 5 ml,4.5680000000000005,2563,applicable,True,True,True,True,"territory prior, alpha 0.5",True,0,2563,571,0.0,0.0
+sub-stroke0079,P33,3,under 5 ml,4.5680000000000005,2563,applicable,True,True,True,True,"territory prior, alpha 0.25",True,0,2563,571,0.0,0.0
+sub-stroke0079,P33,3,under 5 ml,4.5680000000000005,2563,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,0,2563,571,0.0,0.0
+sub-stroke0079,P33,3,under 5 ml,4.5680000000000005,2563,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,0,2563,571,0.0,0.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,current recipe,False,13104,22158,17028,0.6688102893890675,1.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,13104,22158,17028,0.6688102893890675,1.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,13104,22158,17028,0.6688102893890675,1.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,13104,22158,17028,0.6688102893890675,1.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,13104,22158,17028,0.6688102893890675,1.0
+sub-stroke0080,P34,0,50 ml or more,136.224,22158,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,13104,22158,17028,0.6688102893890675,1.0
+sub-stroke0081,P35,2,5 to 50 ml,25.0,1056,posterior circulation (not applied),True,False,False,False,current recipe,False,334,1056,3125,0.15977038985888545,0.0
+sub-stroke0081,P35,2,5 to 50 ml,25.0,1056,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.75",False,334,1056,3125,0.15977038985888545,0.0
+sub-stroke0081,P35,2,5 to 50 ml,25.0,1056,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.5",False,334,1056,3125,0.15977038985888545,0.0
+sub-stroke0081,P35,2,5 to 50 ml,25.0,1056,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.25",False,334,1056,3125,0.15977038985888545,0.0
+sub-stroke0081,P35,2,5 to 50 ml,25.0,1056,posterior circulation (not applied),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,334,1056,3125,0.15977038985888545,0.0
+sub-stroke0081,P35,2,5 to 50 ml,25.0,1056,posterior circulation (not applied),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,334,1056,3125,0.15977038985888545,0.0
+sub-stroke0082,P36,4,50 ml or more,118.208,9227,applicable,False,False,False,False,current recipe,False,7397,9227,14776,0.61633962421364,0.6666666666666666
+sub-stroke0082,P36,4,50 ml or more,118.208,9227,applicable,False,False,False,False,"territory prior, alpha 0.75",False,7397,9227,14776,0.61633962421364,0.6666666666666666
+sub-stroke0082,P36,4,50 ml or more,118.208,9227,applicable,False,False,False,False,"territory prior, alpha 0.5",False,7397,9227,14776,0.61633962421364,0.6666666666666666
+sub-stroke0082,P36,4,50 ml or more,118.208,9227,applicable,False,False,False,False,"territory prior, alpha 0.25",False,7397,9227,14776,0.61633962421364,0.6666666666666666
+sub-stroke0082,P36,4,50 ml or more,118.208,9227,applicable,False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,7397,9227,14776,0.61633962421364,0.6666666666666666
+sub-stroke0082,P36,4,50 ml or more,118.208,9227,applicable,False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,7397,9227,14776,0.61633962421364,0.6666666666666666
+sub-stroke0083,P37,3,5 to 50 ml,10.528,2139,applicable,True,True,True,True,current recipe,False,710,2139,1316,0.4109985528219971,0.2
+sub-stroke0083,P37,3,5 to 50 ml,10.528,2139,applicable,True,True,True,True,"territory prior, alpha 0.75",True,713,2139,1316,0.4127351664254703,0.2
+sub-stroke0083,P37,3,5 to 50 ml,10.528,2139,applicable,True,True,True,True,"territory prior, alpha 0.5",True,713,2139,1316,0.4127351664254703,0.2
+sub-stroke0083,P37,3,5 to 50 ml,10.528,2139,applicable,True,True,True,True,"territory prior, alpha 0.25",True,716,2139,1316,0.4144717800289436,0.2
+sub-stroke0083,P37,3,5 to 50 ml,10.528,2139,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,710,2139,1316,0.4109985528219971,0.2
+sub-stroke0083,P37,3,5 to 50 ml,10.528,2139,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,713,2139,1316,0.4127351664254703,0.2
+sub-stroke0084,P38,2,under 5 ml,1.264,1111,applicable,True,True,True,True,current recipe,False,78,1111,158,0.12293144208037825,0.0
+sub-stroke0084,P38,2,under 5 ml,1.264,1111,applicable,True,True,True,True,"territory prior, alpha 0.75",True,77,1111,158,0.12135539795114263,0.0
+sub-stroke0084,P38,2,under 5 ml,1.264,1111,applicable,True,True,True,True,"territory prior, alpha 0.5",True,77,1111,158,0.12135539795114263,0.0
+sub-stroke0084,P38,2,under 5 ml,1.264,1111,applicable,True,True,True,True,"territory prior, alpha 0.25",True,75,1111,158,0.1182033096926714,0.0
+sub-stroke0084,P38,2,under 5 ml,1.264,1111,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,78,1111,158,0.12293144208037825,0.0
+sub-stroke0084,P38,2,under 5 ml,1.264,1111,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,77,1111,158,0.12135539795114263,0.0
+sub-stroke0086,P39,3,under 5 ml,0.32,2354,uncertain: communicating or variant segment,True,False,False,False,current recipe,False,0,2354,40,0.0,0.0
+sub-stroke0086,P39,3,under 5 ml,0.32,2354,uncertain: communicating or variant segment,True,False,False,False,"territory prior, alpha 0.75",False,0,2354,40,0.0,0.0
+sub-stroke0086,P39,3,under 5 ml,0.32,2354,uncertain: communicating or variant segment,True,False,False,False,"territory prior, alpha 0.5",False,0,2354,40,0.0,0.0
+sub-stroke0086,P39,3,under 5 ml,0.32,2354,uncertain: communicating or variant segment,True,False,False,False,"territory prior, alpha 0.25",False,0,2354,40,0.0,0.0
+sub-stroke0086,P39,3,under 5 ml,0.32,2354,uncertain: communicating or variant segment,True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,2354,40,0.0,0.0
+sub-stroke0086,P39,3,under 5 ml,0.32,2354,uncertain: communicating or variant segment,True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,2354,40,0.0,0.0
+sub-stroke0088,P40,4,5 to 50 ml,11.816,1211,applicable,True,True,True,True,current recipe,False,215,1211,1477,0.15997023809523808,0.0
+sub-stroke0088,P40,4,5 to 50 ml,11.816,1211,applicable,True,True,True,True,"territory prior, alpha 0.75",True,246,1211,1477,0.18303571428571427,0.0
+sub-stroke0088,P40,4,5 to 50 ml,11.816,1211,applicable,True,True,True,True,"territory prior, alpha 0.5",True,274,1211,1477,0.20386904761904762,0.0
+sub-stroke0088,P40,4,5 to 50 ml,11.816,1211,applicable,True,True,True,True,"territory prior, alpha 0.25",True,289,1211,1477,0.21502976190476192,0.0
+sub-stroke0088,P40,4,5 to 50 ml,11.816,1211,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,274,1211,1477,0.20386904761904762,0.0
+sub-stroke0088,P40,4,5 to 50 ml,11.816,1211,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,274,1211,1477,0.20386904761904762,0.0
+sub-stroke0089,P41,4,5 to 50 ml,19.976,1421,applicable,True,True,True,True,current recipe,False,290,1421,2497,0.14803471158754467,0.0
+sub-stroke0089,P41,4,5 to 50 ml,19.976,1421,applicable,True,True,True,True,"territory prior, alpha 0.75",True,306,1421,2497,0.1562021439509954,0.0
+sub-stroke0089,P41,4,5 to 50 ml,19.976,1421,applicable,True,True,True,True,"territory prior, alpha 0.5",True,315,1421,2497,0.16079632465543645,0.0
+sub-stroke0089,P41,4,5 to 50 ml,19.976,1421,applicable,True,True,True,True,"territory prior, alpha 0.25",True,327,1421,2497,0.1669218989280245,0.0
+sub-stroke0089,P41,4,5 to 50 ml,19.976,1421,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,290,1421,2497,0.14803471158754467,0.0
+sub-stroke0089,P41,4,5 to 50 ml,19.976,1421,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,315,1421,2497,0.16079632465543645,0.0
+sub-stroke0090,P42,4,5 to 50 ml,45.416000000000004,2187,applicable,True,True,True,True,current recipe,False,613,2187,5677,0.1559003051881994,0.0
+sub-stroke0090,P42,4,5 to 50 ml,45.416000000000004,2187,applicable,True,True,True,True,"territory prior, alpha 0.75",True,620,2187,5677,0.15768056968463887,0.0
+sub-stroke0090,P42,4,5 to 50 ml,45.416000000000004,2187,applicable,True,True,True,True,"territory prior, alpha 0.5",True,629,2187,5677,0.15996948118006105,0.0
+sub-stroke0090,P42,4,5 to 50 ml,45.416000000000004,2187,applicable,True,True,True,True,"territory prior, alpha 0.25",True,637,2187,5677,0.16200406917599186,0.0
+sub-stroke0090,P42,4,5 to 50 ml,45.416000000000004,2187,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,613,2187,5677,0.1559003051881994,0.0
+sub-stroke0090,P42,4,5 to 50 ml,45.416000000000004,2187,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,629,2187,5677,0.15996948118006105,0.0
+sub-stroke0092,P43,4,under 5 ml,1.416,594,applicable,True,True,True,True,current recipe,False,7,594,177,0.018158236057068743,0.0
+sub-stroke0092,P43,4,under 5 ml,1.416,594,applicable,True,True,True,True,"territory prior, alpha 0.75",True,7,594,177,0.018158236057068743,0.0
+sub-stroke0092,P43,4,under 5 ml,1.416,594,applicable,True,True,True,True,"territory prior, alpha 0.5",True,7,594,177,0.018158236057068743,0.0
+sub-stroke0092,P43,4,under 5 ml,1.416,594,applicable,True,True,True,True,"territory prior, alpha 0.25",True,7,594,177,0.018158236057068743,0.0
+sub-stroke0092,P43,4,under 5 ml,1.416,594,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,7,594,177,0.018158236057068743,0.0
+sub-stroke0092,P43,4,under 5 ml,1.416,594,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,7,594,177,0.018158236057068743,0.0
+sub-stroke0093,P44,4,5 to 50 ml,19.44,1173,applicable,True,True,True,True,current recipe,False,8,1173,2430,0.004440743824590619,0.0
+sub-stroke0093,P44,4,5 to 50 ml,19.44,1173,applicable,True,True,True,True,"territory prior, alpha 0.75",True,12,1173,2430,0.006661115736885929,0.0
+sub-stroke0093,P44,4,5 to 50 ml,19.44,1173,applicable,True,True,True,True,"territory prior, alpha 0.5",True,16,1173,2430,0.008881487649181239,0.0
+sub-stroke0093,P44,4,5 to 50 ml,19.44,1173,applicable,True,True,True,True,"territory prior, alpha 0.25",True,20,1173,2430,0.011101859561476548,0.0
+sub-stroke0093,P44,4,5 to 50 ml,19.44,1173,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,8,1173,2430,0.004440743824590619,0.0
+sub-stroke0093,P44,4,5 to 50 ml,19.44,1173,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,16,1173,2430,0.008881487649181239,0.0
+sub-stroke0094,P45,3,under 5 ml,0.112,2473,applicable,False,False,False,False,current recipe,False,0,2473,14,0.0,0.0
+sub-stroke0094,P45,3,under 5 ml,0.112,2473,applicable,False,False,False,False,"territory prior, alpha 0.75",False,0,2473,14,0.0,0.0
+sub-stroke0094,P45,3,under 5 ml,0.112,2473,applicable,False,False,False,False,"territory prior, alpha 0.5",False,0,2473,14,0.0,0.0
+sub-stroke0094,P45,3,under 5 ml,0.112,2473,applicable,False,False,False,False,"territory prior, alpha 0.25",False,0,2473,14,0.0,0.0
+sub-stroke0094,P45,3,under 5 ml,0.112,2473,applicable,False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,2473,14,0.0,0.0
+sub-stroke0094,P45,3,under 5 ml,0.112,2473,applicable,False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,2473,14,0.0,0.0
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,current recipe,False,5115,5479,14681,0.5074404761904762,0.16666666666666666
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,"territory prior, alpha 0.75",True,5116,5479,14681,0.5075396825396825,0.16666666666666666
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,"territory prior, alpha 0.5",True,5116,5479,14681,0.5075396825396825,0.16666666666666666
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,"territory prior, alpha 0.25",True,5119,5479,14681,0.5078373015873016,0.16666666666666666
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,5115,5479,14681,0.5074404761904762,0.16666666666666666
+sub-stroke0095,P46,1,50 ml or more,117.44800000000001,5479,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,5116,5479,14681,0.5075396825396825,0.16666666666666666
+sub-stroke0096,P47,2,50 ml or more,76.264,6759,no artery near an occlusion component,True,False,False,False,current recipe,False,5483,6759,9533,0.6730910876503805,0.3333333333333333
+sub-stroke0096,P47,2,50 ml or more,76.264,6759,no artery near an occlusion component,True,False,False,False,"territory prior, alpha 0.75",False,5483,6759,9533,0.6730910876503805,0.3333333333333333
+sub-stroke0096,P47,2,50 ml or more,76.264,6759,no artery near an occlusion component,True,False,False,False,"territory prior, alpha 0.5",False,5483,6759,9533,0.6730910876503805,0.3333333333333333
+sub-stroke0096,P47,2,50 ml or more,76.264,6759,no artery near an occlusion component,True,False,False,False,"territory prior, alpha 0.25",False,5483,6759,9533,0.6730910876503805,0.3333333333333333
+sub-stroke0096,P47,2,50 ml or more,76.264,6759,no artery near an occlusion component,True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,5483,6759,9533,0.6730910876503805,0.3333333333333333
+sub-stroke0096,P47,2,50 ml or more,76.264,6759,no artery near an occlusion component,True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,5483,6759,9533,0.6730910876503805,0.3333333333333333
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,current recipe,False,1306,1487,12662,0.18460668598487526,0.0
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1305,1487,12662,0.18446533323909817,0.0
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1306,1487,12662,0.18460668598487526,0.0
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1304,1487,12662,0.18432398049332108,0.0
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1306,1487,12662,0.18460668598487526,0.0
+sub-stroke0098,P48,0,50 ml or more,101.296,1487,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1306,1487,12662,0.18460668598487526,0.0
+sub-stroke0100,P49,3,under 5 ml,0.512,736,"no occlusion annotated (file present, empty)",True,False,False,False,current recipe,False,0,736,64,0.0,0.0
+sub-stroke0100,P49,3,under 5 ml,0.512,736,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.75",False,0,736,64,0.0,0.0
+sub-stroke0100,P49,3,under 5 ml,0.512,736,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.5",False,0,736,64,0.0,0.0
+sub-stroke0100,P49,3,under 5 ml,0.512,736,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.25",False,0,736,64,0.0,0.0
+sub-stroke0100,P49,3,under 5 ml,0.512,736,"no occlusion annotated (file present, empty)",True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,736,64,0.0,0.0
+sub-stroke0100,P49,3,under 5 ml,0.512,736,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,736,64,0.0,0.0
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,current recipe,False,370,859,534,0.5312275664034458,0.14285714285714285
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,"territory prior, alpha 0.75",True,370,859,534,0.5312275664034458,0.14285714285714285
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,"territory prior, alpha 0.5",True,370,859,534,0.5312275664034458,0.13333333333333333
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,"territory prior, alpha 0.25",True,373,859,534,0.5355348169418521,0.13333333333333333
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,370,859,534,0.5312275664034458,0.15384615384615385
+sub-stroke0102,P50,1,under 5 ml,4.272,859,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,370,859,534,0.5312275664034458,0.13333333333333333
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,current recipe,False,485,4157,1837,0.16182849516182848,0.0
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,"territory prior, alpha 0.75",True,485,4157,1837,0.16182849516182848,0.0
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,"territory prior, alpha 0.5",True,485,4157,1837,0.16182849516182848,0.0
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,"territory prior, alpha 0.25",True,485,4157,1837,0.16182849516182848,0.0
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,485,4157,1837,0.16182849516182848,0.0
+sub-stroke0104,P51,1,5 to 50 ml,14.696,4157,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,485,4157,1837,0.16182849516182848,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,current recipe,False,2,1020,1710,0.0014652014652014652,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.75",False,2,1020,1710,0.0014652014652014652,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.5",False,2,1020,1710,0.0014652014652014652,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.25",False,2,1020,1710,0.0014652014652014652,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,2,1020,1710,0.0014652014652014652,0.0
+sub-stroke0105,P52,1,5 to 50 ml,13.68,1020,posterior circulation (not applied),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,2,1020,1710,0.0014652014652014652,0.0
+sub-stroke0106,P53,3,under 5 ml,3.64,1627,uncertain: ambiguous junction,True,False,True,False,current recipe,False,44,1627,455,0.04226705091258405,0.0
+sub-stroke0106,P53,3,under 5 ml,3.64,1627,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.75",False,44,1627,455,0.04226705091258405,0.0
+sub-stroke0106,P53,3,under 5 ml,3.64,1627,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.5",False,44,1627,455,0.04226705091258405,0.0
+sub-stroke0106,P53,3,under 5 ml,3.64,1627,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.25",False,44,1627,455,0.04226705091258405,0.0
+sub-stroke0106,P53,3,under 5 ml,3.64,1627,uncertain: ambiguous junction,True,False,True,False,"atlas-defined hemisphere prior, alpha 0.5",False,44,1627,455,0.04226705091258405,0.0
+sub-stroke0106,P53,3,under 5 ml,3.64,1627,uncertain: ambiguous junction,True,False,True,False,"territory prior incl. ambiguous (union), alpha 0.5",True,48,1627,455,0.04610951008645533,0.0
+sub-stroke0107,P54,4,50 ml or more,99.976,1433,applicable,True,True,True,True,current recipe,False,1165,1433,12497,0.167264895908112,0.0
+sub-stroke0107,P54,4,50 ml or more,99.976,1433,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1170,1433,12497,0.16798277099784636,0.0
+sub-stroke0107,P54,4,50 ml or more,99.976,1433,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1173,1433,12497,0.168413496051687,0.0
+sub-stroke0107,P54,4,50 ml or more,99.976,1433,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1168,1433,12497,0.16769562096195262,0.0
+sub-stroke0107,P54,4,50 ml or more,99.976,1433,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1165,1433,12497,0.167264895908112,0.0
+sub-stroke0107,P54,4,50 ml or more,99.976,1433,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1173,1433,12497,0.168413496051687,0.0
+sub-stroke0109,P55,4,under 5 ml,1.24,1627,applicable,True,True,True,True,current recipe,False,0,1627,155,0.0,0.0
+sub-stroke0109,P55,4,under 5 ml,1.24,1627,applicable,True,True,True,True,"territory prior, alpha 0.75",True,0,1627,155,0.0,0.0
+sub-stroke0109,P55,4,under 5 ml,1.24,1627,applicable,True,True,True,True,"territory prior, alpha 0.5",True,0,1627,155,0.0,0.0
+sub-stroke0109,P55,4,under 5 ml,1.24,1627,applicable,True,True,True,True,"territory prior, alpha 0.25",True,0,1627,155,0.0,0.0
+sub-stroke0109,P55,4,under 5 ml,1.24,1627,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,0,1627,155,0.0,0.0
+sub-stroke0109,P55,4,under 5 ml,1.24,1627,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,0,1627,155,0.0,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,current recipe,False,671,5197,2614,0.17180898732556651,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,"territory prior, alpha 0.75",True,671,5197,2614,0.17180898732556651,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,"territory prior, alpha 0.5",True,671,5197,2614,0.17180898732556651,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,"territory prior, alpha 0.25",True,671,5197,2614,0.17180898732556651,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,671,5197,2614,0.17180898732556651,0.0
+sub-stroke0111,P56,0,5 to 50 ml,20.912,5197,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,671,5197,2614,0.17180898732556651,0.0
+sub-stroke0112,P57,2,under 5 ml,4.224,1899,applicable,True,True,True,True,current recipe,False,342,1899,528,0.28182941903584674,0.0
+sub-stroke0112,P57,2,under 5 ml,4.224,1899,applicable,True,True,True,True,"territory prior, alpha 0.75",True,343,1899,528,0.2826534816646065,0.0
+sub-stroke0112,P57,2,under 5 ml,4.224,1899,applicable,True,True,True,True,"territory prior, alpha 0.5",True,345,1899,528,0.2843016069221261,0.0
+sub-stroke0112,P57,2,under 5 ml,4.224,1899,applicable,True,True,True,True,"territory prior, alpha 0.25",True,345,1899,528,0.2843016069221261,0.0
+sub-stroke0112,P57,2,under 5 ml,4.224,1899,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,342,1899,528,0.28182941903584674,0.0
+sub-stroke0112,P57,2,under 5 ml,4.224,1899,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,345,1899,528,0.2843016069221261,0.0
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,current recipe,False,3695,8973,4177,0.5619771863117871,0.3333333333333333
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,"territory prior, alpha 0.75",True,3695,8973,4177,0.5619771863117871,0.3333333333333333
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,"territory prior, alpha 0.5",True,3695,8973,4177,0.5619771863117871,0.3333333333333333
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,"territory prior, alpha 0.25",True,3668,8973,4177,0.55787072243346,0.25
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,3695,8973,4177,0.5619771863117871,0.3333333333333333
+sub-stroke0113,P58,0,5 to 50 ml,33.416000000000004,8973,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,3695,8973,4177,0.5619771863117871,0.3333333333333333
+sub-stroke0114,P59,3,5 to 50 ml,45.848,1486,uncertain: far (heuristic),True,False,False,False,current recipe,False,869,1486,5731,0.24082028543716225,0.0
+sub-stroke0114,P59,3,5 to 50 ml,45.848,1486,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,869,1486,5731,0.24082028543716225,0.0
+sub-stroke0114,P59,3,5 to 50 ml,45.848,1486,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,869,1486,5731,0.24082028543716225,0.0
+sub-stroke0114,P59,3,5 to 50 ml,45.848,1486,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,869,1486,5731,0.24082028543716225,0.0
+sub-stroke0114,P59,3,5 to 50 ml,45.848,1486,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,869,1486,5731,0.24082028543716225,0.0
+sub-stroke0114,P59,3,5 to 50 ml,45.848,1486,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,869,1486,5731,0.24082028543716225,0.0
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,current recipe,False,264,1158,798,0.26993865030674846,0.4
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,"territory prior, alpha 0.75",False,264,1158,798,0.26993865030674846,0.4
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,"territory prior, alpha 0.5",False,264,1158,798,0.26993865030674846,0.4
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,"territory prior, alpha 0.25",False,264,1158,798,0.26993865030674846,0.4
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,264,1158,798,0.26993865030674846,0.4
+sub-stroke0117,P60,1,5 to 50 ml,6.384,1158,posterior circulation (not applied),False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,264,1158,798,0.26993865030674846,0.4
+sub-stroke0119,P61,3,under 5 ml,0.352,2346,applicable,True,True,True,True,current recipe,False,6,2346,44,0.00502092050209205,0.0
+sub-stroke0119,P61,3,under 5 ml,0.352,2346,applicable,True,True,True,True,"territory prior, alpha 0.75",True,6,2346,44,0.00502092050209205,0.0
+sub-stroke0119,P61,3,under 5 ml,0.352,2346,applicable,True,True,True,True,"territory prior, alpha 0.5",True,7,2346,44,0.005857740585774059,0.0
+sub-stroke0119,P61,3,under 5 ml,0.352,2346,applicable,True,True,True,True,"territory prior, alpha 0.25",True,7,2346,44,0.005857740585774059,0.0
+sub-stroke0119,P61,3,under 5 ml,0.352,2346,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,6,2346,44,0.00502092050209205,0.0
+sub-stroke0119,P61,3,under 5 ml,0.352,2346,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,7,2346,44,0.005857740585774059,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,current recipe,False,230,715,2511,0.1425914445133292,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,"territory prior, alpha 0.75",True,230,715,2511,0.1425914445133292,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,"territory prior, alpha 0.5",True,230,715,2511,0.1425914445133292,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,"territory prior, alpha 0.25",True,230,715,2511,0.1425914445133292,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,230,715,2511,0.1425914445133292,0.0
+sub-stroke0133,P62,0,5 to 50 ml,20.088,715,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,230,715,2511,0.1425914445133292,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,current recipe,False,105,1121,1022,0.09799346710219319,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,"territory prior, alpha 0.75",True,107,1121,1022,0.09986000933271115,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,"territory prior, alpha 0.5",True,112,1121,1022,0.10452636490900606,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,"territory prior, alpha 0.25",True,112,1121,1022,0.10452636490900606,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,105,1121,1022,0.09799346710219319,0.0
+sub-stroke0134,P63,0,5 to 50 ml,8.176,1121,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,112,1121,1022,0.10452636490900606,0.0
+sub-stroke0136,P64,4,5 to 50 ml,5.04,419,uncertain: far (heuristic),False,False,False,False,current recipe,False,257,419,630,0.4899904671115348,0.5714285714285714
+sub-stroke0136,P64,4,5 to 50 ml,5.04,419,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.75",False,257,419,630,0.4899904671115348,0.5714285714285714
+sub-stroke0136,P64,4,5 to 50 ml,5.04,419,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.5",False,257,419,630,0.4899904671115348,0.5714285714285714
+sub-stroke0136,P64,4,5 to 50 ml,5.04,419,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.25",False,257,419,630,0.4899904671115348,0.5714285714285714
+sub-stroke0136,P64,4,5 to 50 ml,5.04,419,uncertain: far (heuristic),False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,257,419,630,0.4899904671115348,0.5714285714285714
+sub-stroke0136,P64,4,5 to 50 ml,5.04,419,uncertain: far (heuristic),False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,257,419,630,0.4899904671115348,0.5714285714285714
+sub-stroke0137,P65,2,50 ml or more,151.008,14470,uncertain: ambiguous junction,True,False,False,False,current recipe,False,11548,14470,18876,0.6926168056138667,0.3333333333333333
+sub-stroke0137,P65,2,50 ml or more,151.008,14470,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.75",False,11548,14470,18876,0.6926168056138667,0.3333333333333333
+sub-stroke0137,P65,2,50 ml or more,151.008,14470,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.5",False,11548,14470,18876,0.6926168056138667,0.3333333333333333
+sub-stroke0137,P65,2,50 ml or more,151.008,14470,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.25",False,11548,14470,18876,0.6926168056138667,0.3333333333333333
+sub-stroke0137,P65,2,50 ml or more,151.008,14470,uncertain: ambiguous junction,True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,11548,14470,18876,0.6926168056138667,0.3333333333333333
+sub-stroke0137,P65,2,50 ml or more,151.008,14470,uncertain: ambiguous junction,True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,11548,14470,18876,0.6926168056138667,0.3333333333333333
+sub-stroke0138,P66,2,5 to 50 ml,39.96,7649,uncertain: far (heuristic),True,False,False,False,current recipe,False,3297,7649,4995,0.5215121796899715,0.25
+sub-stroke0138,P66,2,5 to 50 ml,39.96,7649,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,3297,7649,4995,0.5215121796899715,0.25
+sub-stroke0138,P66,2,5 to 50 ml,39.96,7649,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,3297,7649,4995,0.5215121796899715,0.25
+sub-stroke0138,P66,2,5 to 50 ml,39.96,7649,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,3297,7649,4995,0.5215121796899715,0.25
+sub-stroke0138,P66,2,5 to 50 ml,39.96,7649,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,3297,7649,4995,0.5215121796899715,0.25
+sub-stroke0138,P66,2,5 to 50 ml,39.96,7649,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,3297,7649,4995,0.5215121796899715,0.25
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,current recipe,False,1699,4614,1807,0.529201059025074,0.6666666666666666
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1687,4614,1807,0.5254633234698645,0.6666666666666666
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1670,4614,1807,0.5201681980999844,0.6666666666666666
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1656,4614,1807,0.5158075066189067,0.6666666666666666
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1699,4614,1807,0.529201059025074,0.6666666666666666
+sub-stroke0139,P67,1,5 to 50 ml,14.456,4614,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1670,4614,1807,0.5201681980999844,0.6666666666666666
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,current recipe,False,3390,5387,5549,0.6199707388441843,0.3333333333333333
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,"territory prior, alpha 0.75",True,3217,5387,5549,0.5883321141185077,0.3333333333333333
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,"territory prior, alpha 0.5",True,2947,5387,5549,0.5389539136795903,0.3333333333333333
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,"territory prior, alpha 0.25",True,2203,5387,5549,0.4028895391367959,0.3333333333333333
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,3375,5387,5549,0.6172275054864668,0.3333333333333333
+sub-stroke0140,P68,0,5 to 50 ml,44.392,5387,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,2947,5387,5549,0.5389539136795903,0.3333333333333333
+sub-stroke0141,P69,3,no infarct,0.0,966,"no occlusion annotated (file present, empty)",True,False,False,False,current recipe,False,0,966,0,0.0,0.0
+sub-stroke0141,P69,3,no infarct,0.0,966,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.75",False,0,966,0,0.0,0.0
+sub-stroke0141,P69,3,no infarct,0.0,966,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.5",False,0,966,0,0.0,0.0
+sub-stroke0141,P69,3,no infarct,0.0,966,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.25",False,0,966,0,0.0,0.0
+sub-stroke0141,P69,3,no infarct,0.0,966,"no occlusion annotated (file present, empty)",True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,966,0,0.0,0.0
+sub-stroke0141,P69,3,no infarct,0.0,966,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,966,0,0.0,0.0
+sub-stroke0142,P70,4,under 5 ml,0.36,515,uncertain: far (heuristic),True,False,False,False,current recipe,False,0,515,45,0.0,0.0
+sub-stroke0142,P70,4,under 5 ml,0.36,515,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,0,515,45,0.0,0.0
+sub-stroke0142,P70,4,under 5 ml,0.36,515,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,0,515,45,0.0,0.0
+sub-stroke0142,P70,4,under 5 ml,0.36,515,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,0,515,45,0.0,0.0
+sub-stroke0142,P70,4,under 5 ml,0.36,515,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,515,45,0.0,0.0
+sub-stroke0142,P70,4,under 5 ml,0.36,515,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,515,45,0.0,0.0
+sub-stroke0145,P71,4,under 5 ml,1.016,2103,uncertain: far (heuristic),True,False,False,False,current recipe,False,0,2103,127,0.0,0.0
+sub-stroke0145,P71,4,under 5 ml,1.016,2103,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,0,2103,127,0.0,0.0
+sub-stroke0145,P71,4,under 5 ml,1.016,2103,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,0,2103,127,0.0,0.0
+sub-stroke0145,P71,4,under 5 ml,1.016,2103,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,0,2103,127,0.0,0.0
+sub-stroke0145,P71,4,under 5 ml,1.016,2103,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,2103,127,0.0,0.0
+sub-stroke0145,P71,4,under 5 ml,1.016,2103,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,2103,127,0.0,0.0
+sub-stroke0147,P72,3,under 5 ml,2.584,797,"no occlusion annotated (file present, empty)",True,False,False,False,current recipe,False,0,797,323,0.0,0.0
+sub-stroke0147,P72,3,under 5 ml,2.584,797,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.75",False,0,797,323,0.0,0.0
+sub-stroke0147,P72,3,under 5 ml,2.584,797,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.5",False,0,797,323,0.0,0.0
+sub-stroke0147,P72,3,under 5 ml,2.584,797,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.25",False,0,797,323,0.0,0.0
+sub-stroke0147,P72,3,under 5 ml,2.584,797,"no occlusion annotated (file present, empty)",True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,797,323,0.0,0.0
+sub-stroke0147,P72,3,under 5 ml,2.584,797,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,797,323,0.0,0.0
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,current recipe,False,595,2451,1381,0.3105427974947808,0.0
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,"territory prior, alpha 0.75",True,595,2451,1381,0.3105427974947808,0.0
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,"territory prior, alpha 0.5",True,598,2451,1381,0.31210855949895616,0.0
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,"territory prior, alpha 0.25",True,592,2451,1381,0.3089770354906054,0.0
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,593,2451,1381,0.3094989561586639,0.0
+sub-stroke0148,P73,1,5 to 50 ml,11.048,2451,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,598,2451,1381,0.31210855949895616,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,current recipe,False,28,1812,176,0.028169014084507043,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,28,1812,176,0.028169014084507043,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,28,1812,176,0.028169014084507043,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,28,1812,176,0.028169014084507043,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,28,1812,176,0.028169014084507043,0.0
+sub-stroke0151,P74,1,under 5 ml,1.408,1812,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,28,1812,176,0.028169014084507043,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,current recipe,False,2126,2230,22602,0.17123067010309279,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,2126,2230,22602,0.17123067010309279,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,2126,2230,22602,0.17123067010309279,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,2126,2230,22602,0.17123067010309279,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,2126,2230,22602,0.17123067010309279,0.0
+sub-stroke0153,P75,0,50 ml or more,180.816,2230,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,2126,2230,22602,0.17123067010309279,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,current recipe,False,153,975,1717,0.11367013372956909,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,"territory prior, alpha 0.75",True,164,975,1717,0.12184249628528974,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,"territory prior, alpha 0.5",True,172,975,1717,0.1277860326894502,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,"territory prior, alpha 0.25",True,180,975,1717,0.1337295690936107,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,153,975,1717,0.11367013372956909,0.0
+sub-stroke0154,P76,0,5 to 50 ml,13.736,975,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,172,975,1717,0.1277860326894502,0.0
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,current recipe,False,4141,6617,8478,0.5486584961907917,0.3333333333333333
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,"territory prior, alpha 0.75",False,4141,6617,8478,0.5486584961907917,0.3333333333333333
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,"territory prior, alpha 0.5",False,4141,6617,8478,0.5486584961907917,0.3333333333333333
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,"territory prior, alpha 0.25",False,4141,6617,8478,0.5486584961907917,0.3333333333333333
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,4141,6617,8478,0.5486584961907917,0.3333333333333333
+sub-stroke0155,P77,1,50 ml or more,67.824,6617,applicable,False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,4141,6617,8478,0.5486584961907917,0.3333333333333333
+sub-stroke0156,P78,3,5 to 50 ml,36.68,2195,uncertain: far (heuristic),True,False,False,False,current recipe,False,1975,2195,4585,0.5825958702064897,0.5
+sub-stroke0156,P78,3,5 to 50 ml,36.68,2195,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,1975,2195,4585,0.5825958702064897,0.5
+sub-stroke0156,P78,3,5 to 50 ml,36.68,2195,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,1975,2195,4585,0.5825958702064897,0.5
+sub-stroke0156,P78,3,5 to 50 ml,36.68,2195,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,1975,2195,4585,0.5825958702064897,0.5
+sub-stroke0156,P78,3,5 to 50 ml,36.68,2195,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,1975,2195,4585,0.5825958702064897,0.5
+sub-stroke0156,P78,3,5 to 50 ml,36.68,2195,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,1975,2195,4585,0.5825958702064897,0.5
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,current recipe,False,2813,3237,5553,0.6400455062571103,0.16666666666666666
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.75",False,2813,3237,5553,0.6400455062571103,0.16666666666666666
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.5",False,2813,3237,5553,0.6400455062571103,0.16666666666666666
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.25",False,2813,3237,5553,0.6400455062571103,0.16666666666666666
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,2813,3237,5553,0.6400455062571103,0.16666666666666666
+sub-stroke0157,P79,0,5 to 50 ml,44.424,3237,posterior circulation (not applied),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,2813,3237,5553,0.6400455062571103,0.16666666666666666
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,current recipe,False,2591,3172,6044,0.5622829861111112,0.1111111111111111
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,2591,3172,6044,0.5622829861111112,0.1111111111111111
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,2591,3172,6044,0.5622829861111112,0.1111111111111111
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,2591,3172,6044,0.5622829861111112,0.1111111111111111
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,2591,3172,6044,0.5622829861111112,0.1111111111111111
+sub-stroke0161,P80,1,5 to 50 ml,48.352000000000004,3172,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,2591,3172,6044,0.5622829861111112,0.1111111111111111
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,current recipe,False,0,451,1671,0.0,0.0
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.75",False,0,451,1671,0.0,0.0
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.5",False,0,451,1671,0.0,0.0
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior, alpha 0.25",False,0,451,1671,0.0,0.0
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,451,1671,0.0,0.0
+sub-stroke0163,P81,0,5 to 50 ml,13.368,451,"no occlusion annotated (file present, empty)",True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,451,1671,0.0,0.0
+sub-stroke0164,P82,2,50 ml or more,63.208,7411,applicable,True,True,True,True,current recipe,False,5166,7411,7901,0.6747648902821317,0.2
+sub-stroke0164,P82,2,50 ml or more,63.208,7411,applicable,True,True,True,True,"territory prior, alpha 0.75",True,5155,7411,7901,0.6733281086729362,0.2
+sub-stroke0164,P82,2,50 ml or more,63.208,7411,applicable,True,True,True,True,"territory prior, alpha 0.5",True,5146,7411,7901,0.6721525600835946,0.2
+sub-stroke0164,P82,2,50 ml or more,63.208,7411,applicable,True,True,True,True,"territory prior, alpha 0.25",True,5147,7411,7901,0.6722831765935214,0.2222222222222222
+sub-stroke0164,P82,2,50 ml or more,63.208,7411,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,5166,7411,7901,0.6747648902821317,0.2
+sub-stroke0164,P82,2,50 ml or more,63.208,7411,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,5146,7411,7901,0.6721525600835946,0.2
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,current recipe,False,112,538,4684,0.04289544235924933,0.0
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.75",False,112,538,4684,0.04289544235924933,0.0
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.5",False,112,538,4684,0.04289544235924933,0.0
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,"territory prior, alpha 0.25",False,112,538,4684,0.04289544235924933,0.0
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,112,538,4684,0.04289544235924933,0.0
+sub-stroke0166,P83,0,5 to 50 ml,37.472,538,uncertain: far (heuristic),False,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,112,538,4684,0.04289544235924933,0.0
+sub-stroke0167,P84,4,50 ml or more,54.808,3767,applicable,True,True,True,True,current recipe,False,2849,3767,6851,0.5366359012996798,0.13333333333333333
+sub-stroke0167,P84,4,50 ml or more,54.808,3767,applicable,True,True,True,True,"territory prior, alpha 0.75",True,2833,3767,6851,0.5336221510642305,0.13333333333333333
+sub-stroke0167,P84,4,50 ml or more,54.808,3767,applicable,True,True,True,True,"territory prior, alpha 0.5",True,2818,3767,6851,0.5307967602184969,0.13333333333333333
+sub-stroke0167,P84,4,50 ml or more,54.808,3767,applicable,True,True,True,True,"territory prior, alpha 0.25",True,2806,3767,6851,0.52853644754191,0.13333333333333333
+sub-stroke0167,P84,4,50 ml or more,54.808,3767,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,2846,3767,6851,0.536070823130533,0.13333333333333333
+sub-stroke0167,P84,4,50 ml or more,54.808,3767,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,2818,3767,6851,0.5307967602184969,0.13333333333333333
+sub-stroke0169,P85,3,5 to 50 ml,12.52,2005,uncertain: far (heuristic),True,False,False,False,current recipe,False,226,2005,1565,0.12661064425770308,0.0
+sub-stroke0169,P85,3,5 to 50 ml,12.52,2005,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,226,2005,1565,0.12661064425770308,0.0
+sub-stroke0169,P85,3,5 to 50 ml,12.52,2005,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,226,2005,1565,0.12661064425770308,0.0
+sub-stroke0169,P85,3,5 to 50 ml,12.52,2005,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,226,2005,1565,0.12661064425770308,0.0
+sub-stroke0169,P85,3,5 to 50 ml,12.52,2005,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,226,2005,1565,0.12661064425770308,0.0
+sub-stroke0169,P85,3,5 to 50 ml,12.52,2005,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,226,2005,1565,0.12661064425770308,0.0
+sub-stroke0170,P86,4,5 to 50 ml,8.464,581,applicable,True,True,True,True,current recipe,False,12,581,1058,0.01464307504575961,0.0
+sub-stroke0170,P86,4,5 to 50 ml,8.464,581,applicable,True,True,True,True,"territory prior, alpha 0.75",True,8,581,1058,0.009762050030506406,0.0
+sub-stroke0170,P86,4,5 to 50 ml,8.464,581,applicable,True,True,True,True,"territory prior, alpha 0.5",True,3,581,1058,0.0036607687614399025,0.0
+sub-stroke0170,P86,4,5 to 50 ml,8.464,581,applicable,True,True,True,True,"territory prior, alpha 0.25",True,0,581,1058,0.0,0.0
+sub-stroke0170,P86,4,5 to 50 ml,8.464,581,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,3,581,1058,0.0036607687614399025,0.0
+sub-stroke0170,P86,4,5 to 50 ml,8.464,581,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,3,581,1058,0.0036607687614399025,0.0
+sub-stroke0174,P87,2,5 to 50 ml,28.36,3667,applicable,True,True,True,True,current recipe,False,2626,3667,3545,0.7282307265668331,0.3333333333333333
+sub-stroke0174,P87,2,5 to 50 ml,28.36,3667,applicable,True,True,True,True,"territory prior, alpha 0.75",True,2627,3667,3545,0.728508042151969,0.3333333333333333
+sub-stroke0174,P87,2,5 to 50 ml,28.36,3667,applicable,True,True,True,True,"territory prior, alpha 0.5",True,2627,3667,3545,0.728508042151969,0.3333333333333333
+sub-stroke0174,P87,2,5 to 50 ml,28.36,3667,applicable,True,True,True,True,"territory prior, alpha 0.25",True,2627,3667,3545,0.728508042151969,0.3333333333333333
+sub-stroke0174,P87,2,5 to 50 ml,28.36,3667,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,2626,3667,3545,0.7282307265668331,0.3333333333333333
+sub-stroke0174,P87,2,5 to 50 ml,28.36,3667,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,2627,3667,3545,0.728508042151969,0.3333333333333333
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,current recipe,False,6,527,705,0.00974025974025974,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,"territory prior, alpha 0.75",True,15,527,705,0.024350649350649352,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,"territory prior, alpha 0.5",True,31,527,705,0.05032467532467533,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,"territory prior, alpha 0.25",True,42,527,705,0.06818181818181818,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,6,527,705,0.00974025974025974,0.0
+sub-stroke0175,P88,0,5 to 50 ml,5.64,527,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,31,527,705,0.05032467532467533,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,current recipe,False,33,605,419,0.064453125,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,"territory prior, alpha 0.75",True,33,605,419,0.064453125,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,"territory prior, alpha 0.5",True,32,605,419,0.0625,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,"territory prior, alpha 0.25",True,32,605,419,0.0625,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,33,605,419,0.064453125,0.0
+sub-stroke0179,P89,1,under 5 ml,3.352,605,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,32,605,419,0.0625,0.0
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,current recipe,False,38,975,555,0.04967320261437908,0.0
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,38,975,555,0.04967320261437908,0.0
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,38,975,555,0.04967320261437908,0.0
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,38,975,555,0.04967320261437908,0.0
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,38,975,555,0.04967320261437908,0.0
+sub-stroke0180,P90,0,under 5 ml,4.44,975,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,38,975,555,0.04967320261437908,0.0
+sub-stroke0181,P91,4,50 ml or more,129.816,2565,no artery near an occlusion component,True,False,False,False,current recipe,False,2048,2565,16227,0.21796509152830992,0.0
+sub-stroke0181,P91,4,50 ml or more,129.816,2565,no artery near an occlusion component,True,False,False,False,"territory prior, alpha 0.75",False,2048,2565,16227,0.21796509152830992,0.0
+sub-stroke0181,P91,4,50 ml or more,129.816,2565,no artery near an occlusion component,True,False,False,False,"territory prior, alpha 0.5",False,2048,2565,16227,0.21796509152830992,0.0
+sub-stroke0181,P91,4,50 ml or more,129.816,2565,no artery near an occlusion component,True,False,False,False,"territory prior, alpha 0.25",False,2048,2565,16227,0.21796509152830992,0.0
+sub-stroke0181,P91,4,50 ml or more,129.816,2565,no artery near an occlusion component,True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,2048,2565,16227,0.21796509152830992,0.0
+sub-stroke0181,P91,4,50 ml or more,129.816,2565,no artery near an occlusion component,True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,2048,2565,16227,0.21796509152830992,0.0
+sub-stroke0182,P92,2,under 5 ml,2.464,2439,uncertain: ambiguous junction,True,False,True,False,current recipe,False,26,2439,308,0.01892974153622133,0.0
+sub-stroke0182,P92,2,under 5 ml,2.464,2439,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.75",False,26,2439,308,0.01892974153622133,0.0
+sub-stroke0182,P92,2,under 5 ml,2.464,2439,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.5",False,26,2439,308,0.01892974153622133,0.0
+sub-stroke0182,P92,2,under 5 ml,2.464,2439,uncertain: ambiguous junction,True,False,True,False,"territory prior, alpha 0.25",False,26,2439,308,0.01892974153622133,0.0
+sub-stroke0182,P92,2,under 5 ml,2.464,2439,uncertain: ambiguous junction,True,False,True,False,"atlas-defined hemisphere prior, alpha 0.5",False,26,2439,308,0.01892974153622133,0.0
+sub-stroke0182,P92,2,under 5 ml,2.464,2439,uncertain: ambiguous junction,True,False,True,False,"territory prior incl. ambiguous (union), alpha 0.5",True,27,2439,308,0.019657808518383692,0.0
+sub-stroke0183,P93,2,5 to 50 ml,28.96,1357,applicable,True,True,True,True,current recipe,False,1105,1357,3620,0.4440425959413301,0.18181818181818182
+sub-stroke0183,P93,2,5 to 50 ml,28.96,1357,applicable,True,True,True,True,"territory prior, alpha 0.75",True,1101,1357,3620,0.4424352019288728,0.18181818181818182
+sub-stroke0183,P93,2,5 to 50 ml,28.96,1357,applicable,True,True,True,True,"territory prior, alpha 0.5",True,1098,1357,3620,0.4412296564195298,0.18181818181818182
+sub-stroke0183,P93,2,5 to 50 ml,28.96,1357,applicable,True,True,True,True,"territory prior, alpha 0.25",True,1096,1357,3620,0.4404259594133012,0.18181818181818182
+sub-stroke0183,P93,2,5 to 50 ml,28.96,1357,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,1105,1357,3620,0.4440425959413301,0.18181818181818182
+sub-stroke0183,P93,2,5 to 50 ml,28.96,1357,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,1098,1357,3620,0.4412296564195298,0.18181818181818182
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,current recipe,False,27,1030,417,0.03731859018659295,0.0
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.75",False,27,1030,417,0.03731859018659295,0.0
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.5",False,27,1030,417,0.03731859018659295,0.0
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,"territory prior, alpha 0.25",False,27,1030,417,0.03731859018659295,0.0
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,27,1030,417,0.03731859018659295,0.0
+sub-stroke0184,P94,1,under 5 ml,3.336,1030,uncertain: far (heuristic),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,27,1030,417,0.03731859018659295,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,current recipe,False,0,881,1123,0.0,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.75",False,0,881,1123,0.0,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.5",False,0,881,1123,0.0,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,"territory prior, alpha 0.25",False,0,881,1123,0.0,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,0,881,1123,0.0,0.0
+sub-stroke0185,P95,1,5 to 50 ml,8.984,881,uncertain: ambiguous junction,True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,0,881,1123,0.0,0.0
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,current recipe,False,580,1750,1073,0.41091037902940136,0.3333333333333333
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.75",False,580,1750,1073,0.41091037902940136,0.3333333333333333
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.5",False,580,1750,1073,0.41091037902940136,0.3333333333333333
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,"territory prior, alpha 0.25",False,580,1750,1073,0.41091037902940136,0.3333333333333333
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,"atlas-defined hemisphere prior, alpha 0.5",False,580,1750,1073,0.41091037902940136,0.3333333333333333
+sub-stroke0186,P96,1,5 to 50 ml,8.584,1750,posterior circulation (not applied),True,False,False,False,"territory prior incl. ambiguous (union), alpha 0.5",False,580,1750,1073,0.41091037902940136,0.3333333333333333
+sub-stroke0187,P97,4,50 ml or more,98.32000000000001,8827,applicable,True,True,True,True,current recipe,False,6895,8827,12290,0.6530283657716531,0.16666666666666666
+sub-stroke0187,P97,4,50 ml or more,98.32000000000001,8827,applicable,True,True,True,True,"territory prior, alpha 0.75",True,6918,8827,12290,0.65520670549794,0.16666666666666666
+sub-stroke0187,P97,4,50 ml or more,98.32000000000001,8827,applicable,True,True,True,True,"territory prior, alpha 0.5",True,6936,8827,12290,0.6569114931098168,0.16666666666666666
+sub-stroke0187,P97,4,50 ml or more,98.32000000000001,8827,applicable,True,True,True,True,"territory prior, alpha 0.25",True,6951,8827,12290,0.6583321494530473,0.16666666666666666
+sub-stroke0187,P97,4,50 ml or more,98.32000000000001,8827,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,6894,8827,12290,0.6529336553487711,0.16666666666666666
+sub-stroke0187,P97,4,50 ml or more,98.32000000000001,8827,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,6936,8827,12290,0.6569114931098168,0.16666666666666666
+sub-stroke0188,P98,2,5 to 50 ml,12.072000000000001,1652,applicable,True,True,True,True,current recipe,False,820,1652,1509,0.5188231572287251,0.13333333333333333
+sub-stroke0188,P98,2,5 to 50 ml,12.072000000000001,1652,applicable,True,True,True,True,"territory prior, alpha 0.75",True,824,1652,1509,0.5213540018981335,0.13333333333333333
+sub-stroke0188,P98,2,5 to 50 ml,12.072000000000001,1652,applicable,True,True,True,True,"territory prior, alpha 0.5",True,824,1652,1509,0.5213540018981335,0.13333333333333333
+sub-stroke0188,P98,2,5 to 50 ml,12.072000000000001,1652,applicable,True,True,True,True,"territory prior, alpha 0.25",True,826,1652,1509,0.5226194242328377,0.13333333333333333
+sub-stroke0188,P98,2,5 to 50 ml,12.072000000000001,1652,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,820,1652,1509,0.5188231572287251,0.13333333333333333
+sub-stroke0188,P98,2,5 to 50 ml,12.072000000000001,1652,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,824,1652,1509,0.5213540018981335,0.13333333333333333
+sub-stroke0189,P99,4,5 to 50 ml,20.712,1846,applicable,True,True,True,True,current recipe,False,402,1846,2589,0.18128523111612177,0.0
+sub-stroke0189,P99,4,5 to 50 ml,20.712,1846,applicable,True,True,True,True,"territory prior, alpha 0.75",True,405,1846,2589,0.1826381059751973,0.0
+sub-stroke0189,P99,4,5 to 50 ml,20.712,1846,applicable,True,True,True,True,"territory prior, alpha 0.5",True,407,1846,2589,0.18354002254791432,0.0
+sub-stroke0189,P99,4,5 to 50 ml,20.712,1846,applicable,True,True,True,True,"territory prior, alpha 0.25",True,410,1846,2589,0.18489289740698986,0.0
+sub-stroke0189,P99,4,5 to 50 ml,20.712,1846,applicable,True,True,True,True,"atlas-defined hemisphere prior, alpha 0.5",True,403,1846,2589,0.18173618940248026,0.0
+sub-stroke0189,P99,4,5 to 50 ml,20.712,1846,applicable,True,True,True,True,"territory prior incl. ambiguous (union), alpha 0.5",True,407,1846,2589,0.18354002254791432,0.0

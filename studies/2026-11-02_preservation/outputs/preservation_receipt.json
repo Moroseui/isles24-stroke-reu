@@ -1,0 +1,153 @@
+{
+ "checks": {
+  "cohort: Sprint 8's development patients, each held out once": {
+   "failed": 0,
+   "passed": 1
+  }
+ },
+ "code_sha256": "66af89ab8e0dc1d34c39bb6209cfc4fce7ba23feb1f2ff541ff25ddc2154dcfa",
+ "notebook": "preservation-fingerprints-cpu-r1b",
+ "results": {
+  "coverage": {
+   "by_tier_and_state": [
+    {
+     "files": 3086,
+     "gb": 0.19,
+     "state": "fingerprinted",
+     "tier": "1 notebooks, plans, receipts, manifests, notes"
+    },
+    {
+     "files": 1,
+     "gb": 0.0,
+     "state": "not yet fingerprinted",
+     "tier": "1 notebooks, plans, receipts, manifests, notes"
+    },
+    {
+     "files": 1887,
+     "gb": 0.78,
+     "state": "fingerprinted",
+     "tier": "2 results tables, bundles, documents, figures"
+    },
+    {
+     "files": 240,
+     "gb": 1.41,
+     "state": "fingerprinted",
+     "tier": "3 saved scores and fitted models"
+    },
+    {
+     "files": 855,
+     "gb": 700.83,
+     "state": "fingerprinted",
+     "tier": "4 network checkpoints"
+    }
+   ],
+   "files_in_identical_groups": 1224,
+   "identical_content_groups": 416
+  },
+  "hashing": {
+   "already_done": 5352,
+   "errors_this_run": 1,
+   "hashed_this_run": 716,
+   "selected": 6069,
+   "stopped": "all selected files done"
+  },
+  "listing": {
+   "by_reason": {
+    "file type outside the inclusion list: size only": 50,
+    "locked or reserve folder: skipped, contents not listed": 2,
+    "per-patient file (images, caches, predictions): size only": 13782,
+    "selected for hashing": 6069,
+    "source mirror (public dataset copy): size only": 1287,
+    "test material: size and date only, never opened": 1845
+   },
+   "entries": 23035,
+   "listed_bytes_gb": 890.03
+  },
+  "resume": {
+   "quarantined": 0,
+   "valid_rows_kept": 6776
+  },
+  "rules": {
+   "access_rule": "wind-down r3b access_class, verbatim; test material never opened (HASH_TEST_MATERIAL False)",
+   "budget_minutes": 300.0,
+   "budget_rule": "no new file is started once the elapsed time plus the file's estimated read time would exceed the budget; a file already being read finishes",
+   "excluded_folders": [
+    "this notebook's own preservation-PRIVATE folder",
+    "any folder whose name contains LOCKED or reserve (not listed)"
+   ],
+   "hash_tiers_in_priority_order": [
+    {
+     "extensions": [
+      ".cfg",
+      ".ipynb",
+      ".json",
+      ".log",
+      ".md",
+      ".patch",
+      ".py",
+      ".toml",
+      ".txt",
+      ".yaml",
+      ".yml"
+     ],
+     "tier": "1 notebooks, plans, receipts, manifests, notes"
+    },
+    {
+     "extensions": [
+      ".csv",
+      ".docx",
+      ".html",
+      ".pdf",
+      ".png",
+      ".pptx",
+      ".svg",
+      ".tsv",
+      ".xlsx",
+      ".zip"
+     ],
+     "tier": "2 results tables, bundles, documents, figures"
+    },
+    {
+     "extensions": [
+      ".bin",
+      ".joblib",
+      ".npy",
+      ".npz",
+      ".pkl",
+      ".pt",
+      ".ubj"
+     ],
+     "tier": "3 saved scores and fitted models"
+    },
+    {
+     "extensions": [
+      ".pth"
+     ],
+     "tier": "4 network checkpoints"
+    }
+   ],
+   "missing_roots": [],
+   "not_hashed": [
+    "test material (size and date only)",
+    "source mirror (size only)",
+    "per-patient files whose names carry a patient ID (size only)",
+    "file types outside the tiers (size only)"
+   ],
+   "note": "Fingerprints let later copies be matched and checked; they are not a backup.",
+   "roots": [
+    "isles-pilot",
+    "Colab Notebooks",
+    "research-system",
+    "concept-research-scout-results"
+   ]
+  },
+  "sections": {
+   "A inventory and inclusion rules": "completed",
+   "B resumable hashing": "completed",
+   "C coverage summary": "completed"
+  }
+ },
+ "stamp": "20261102-050540",
+ "test_mode": false,
+ "warnings": []
+}

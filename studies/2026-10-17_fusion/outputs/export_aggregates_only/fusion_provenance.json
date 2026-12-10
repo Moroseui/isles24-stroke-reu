@@ -1,0 +1,22 @@
+{
+ "notebook_version": "fusion-r2",
+ "cohort": "99 development patients, split 101 (seed 1); screen set = folds 0-1 (40 patients); LOCKED folders never entered",
+ "endpoint": "PRIMARY pooled Dice = 2 * sum TP / (sum predicted + sum true) over patients; it weights patients by predicted plus true volume. Chosen after earlier results, for this experiment. Per-patient mean Dice is the guardrail; mean Dice at >= 50 ml and under 5 ml and under-5-ml false-positive volume are reported separately because the overall guardrail can hide small-lesion losses",
+ "primary comparison": "max(tree raw score, A1 probability) minus mean(tree, A1), each smoothed inside the tissue region with the tree's fold width (Sprint 14), ranked, marking the same fixed amount (round of the current average's whole-grid summed probability)",
+ "operators": "mean, max, rank-max (max of within-patient percentile ranks; ranks are never thresholded), noisy-OR, geometric mean (floor 1e-6); none is treated as a calibrated probability; every recipe marks a fixed amount",
+ "singles": "the tree uses its saved smoothed scores (Sprint 14); U-Net and nnU-Nets are smoothed with the tree's fold width (the same processing as the fusions)",
+ "selection": "no recipe is selected inside the notebook; the out-of-fold predictions came from models trained with the other folds' labels, so picking the best recipe is development model selection, not an unbiased estimate; a chosen recipe must be frozen before the reserved evaluation",
+ "complementarity": "each model marks the same amount; unique capture = true voxels captured by exactly one listed model; benchmark = the observed A1 vs A1_repeat disagreement (one pair, different CUDA/PyTorch builds; descriptive, not a noise distribution); the union of the evaluated masks and the best-existing-mask oracle are NOT bounds on probability fusion; consensus = strict majority; infarct outside the tissue region has its own depth category; ensembles are used only with all their members, with exact membership printed; the random orders are drawn once and shared by all patients; descriptors at true voxels only (perfusion state from Sprint 8 rules, 6 mm surface band, thirds of the region's world extent, distance to the majority-vote consensus mask); ensemble growth uses the mean of smoothed scores (smoothing is linear, so this equals smoothing the mean up to rounding)",
+ "two-fold models": "13B screen arms verified by run reference and fold receipts; interim pnorm arms only if their validation probabilities and plans are listed in a hash-verified run summary (earlier pipeline version)",
+ "under-1 ml components": "computed on the 2 mm grid (specks can merge or vanish compared with the native grid); the mean per-patient share approximates the share of nnU-Net foreground-centred patches that land in them, assuming a patient is drawn uniformly and then a foreground voxel uniformly; it measures a possible sampling contribution, not gradient influence or wasted capacity",
+ "reading rule": {
+  "min_pooled_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "guardrail_mean_dice": -0.01
+ },
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "pooled": "ratio recomputed in every patient resample"
+ }
+}

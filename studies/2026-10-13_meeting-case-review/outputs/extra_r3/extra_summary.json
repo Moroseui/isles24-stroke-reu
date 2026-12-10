@@ -1,0 +1,375 @@
+{
+ "cases": [
+  {
+   "case": 1,
+   "infarct_side": "left",
+   "lvo_nearest_label": 7,
+   "lvo_nearest_mm": 3.6,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.01,
+   "lvo_side": "left",
+   "labels_within_3mm_of_lvo": [],
+   "slab_slices": [
+    9,
+    30
+   ],
+   "low_flow_ml": 110.8,
+   "delayed_ml": 117.4,
+   "true_ml": 0.9,
+   "low_flow_dice": 0.001,
+   "delayed_dice": 0.005,
+   "truth_fraction_inside_tissue": 0.732,
+   "reference_cbf": 9.52,
+   "tmax_p50_p99_tissue": [
+    3.0,
+    16.2
+   ],
+   "tissue_ml": 969.9
+  },
+  {
+   "case": 2,
+   "infarct_side": "left",
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": false,
+   "lvo_ml": 0.0,
+   "lvo_side": null,
+   "labels_within_3mm_of_lvo": [],
+   "slab_slices": [
+    13,
+    21
+   ],
+   "low_flow_ml": 74.6,
+   "delayed_ml": 65.9,
+   "true_ml": 2.6,
+   "low_flow_dice": 0.029,
+   "delayed_dice": 0.005,
+   "truth_fraction_inside_tissue": 0.918,
+   "reference_cbf": 17.85,
+   "tmax_p50_p99_tissue": [
+    1.7,
+    22.5
+   ],
+   "tissue_ml": 1086.8
+  },
+  {
+   "case": 3,
+   "infarct_side": "left",
+   "lvo_nearest_label": 7,
+   "lvo_nearest_mm": 3.8,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.011,
+   "lvo_side": "left",
+   "labels_within_3mm_of_lvo": [],
+   "slab_slices": [
+    7,
+    29
+   ],
+   "low_flow_ml": 120.9,
+   "delayed_ml": 78.0,
+   "true_ml": 1.4,
+   "low_flow_dice": 0.001,
+   "delayed_dice": 0.004,
+   "truth_fraction_inside_tissue": 0.918,
+   "reference_cbf": 15.23,
+   "tmax_p50_p99_tissue": [
+    2.2,
+    12.4
+   ],
+   "tissue_ml": 1129.5
+  },
+  {
+   "case": 4,
+   "infarct_side": "left",
+   "lvo_nearest_label": 11,
+   "lvo_nearest_mm": 0.0,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.006,
+   "lvo_side": "left",
+   "labels_within_3mm_of_lvo": [
+    11
+   ],
+   "slab_slices": [
+    12,
+    30
+   ],
+   "low_flow_ml": 94.5,
+   "delayed_ml": 98.3,
+   "true_ml": 11.7,
+   "low_flow_dice": 0.014,
+   "delayed_dice": 0.124,
+   "truth_fraction_inside_tissue": 0.945,
+   "reference_cbf": 16.05,
+   "tmax_p50_p99_tissue": [
+    3.1,
+    12.2
+   ],
+   "tissue_ml": 944.5
+  },
+  {
+   "case": 5,
+   "infarct_side": "left",
+   "lvo_nearest_label": 7,
+   "lvo_nearest_mm": 0.0,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.007,
+   "lvo_side": "left",
+   "labels_within_3mm_of_lvo": [
+    7
+   ],
+   "slab_slices": [
+    9,
+    30
+   ],
+   "low_flow_ml": 136.5,
+   "delayed_ml": 144.3,
+   "true_ml": 14.7,
+   "low_flow_dice": 0.025,
+   "delayed_dice": 0.144,
+   "truth_fraction_inside_tissue": 0.982,
+   "reference_cbf": 17.36,
+   "tmax_p50_p99_tissue": [
+    2.5,
+    16.7
+   ],
+   "tissue_ml": 1171.1
+  },
+  {
+   "case": 6,
+   "infarct_side": "left",
+   "lvo_nearest_label": 7,
+   "lvo_nearest_mm": 0.7,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.018,
+   "lvo_side": "left",
+   "labels_within_3mm_of_lvo": [
+    7
+   ],
+   "slab_slices": [
+    12,
+    32
+   ],
+   "low_flow_ml": 107.3,
+   "delayed_ml": 19.6,
+   "true_ml": 7.2,
+   "low_flow_dice": 0.001,
+   "delayed_dice": 0.097,
+   "truth_fraction_inside_tissue": 0.902,
+   "reference_cbf": 16.36,
+   "tmax_p50_p99_tissue": [
+    2.0,
+    7.0
+   ],
+   "tissue_ml": 940.5
+  },
+  {
+   "case": 7,
+   "infarct_side": "right",
+   "lvo_nearest_label": 5,
+   "lvo_nearest_mm": 20.5,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.013,
+   "lvo_side": "right",
+   "labels_within_3mm_of_lvo": [],
+   "slab_slices": [
+    6,
+    17
+   ],
+   "low_flow_ml": 85.3,
+   "delayed_ml": 78.8,
+   "true_ml": 181.1,
+   "low_flow_dice": 0.094,
+   "delayed_dice": 0.349,
+   "truth_fraction_inside_tissue": 0.886,
+   "reference_cbf": 14.08,
+   "tmax_p50_p99_tissue": [
+    3.0,
+    11.5
+   ],
+   "tissue_ml": 1220.0
+  },
+  {
+   "case": 8,
+   "infarct_side": "right",
+   "lvo_nearest_label": 5,
+   "lvo_nearest_mm": 0.0,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.012,
+   "lvo_side": "right",
+   "labels_within_3mm_of_lvo": [
+    5
+   ],
+   "slab_slices": [
+    5,
+    15
+   ],
+   "low_flow_ml": 102.1,
+   "delayed_ml": 231.1,
+   "true_ml": 67.9,
+   "low_flow_dice": 0.155,
+   "delayed_dice": 0.412,
+   "truth_fraction_inside_tissue": 0.96,
+   "reference_cbf": 12.12,
+   "tmax_p50_p99_tissue": [
+    3.8,
+    16.6
+   ],
+   "tissue_ml": 1105.4
+  },
+  {
+   "case": 9,
+   "infarct_side": "right",
+   "lvo_nearest_label": 5,
+   "lvo_nearest_mm": 0.0,
+   "cow_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    11,
+    12
+   ],
+   "label_names": "numeric only: ISLES'24 does not publish its label table",
+   "lvo_present": true,
+   "lvo_ml": 0.008,
+   "lvo_side": "right",
+   "labels_within_3mm_of_lvo": [
+    5
+   ],
+   "slab_slices": [
+    20,
+    41
+   ],
+   "low_flow_ml": 150.8,
+   "delayed_ml": 180.4,
+   "true_ml": 98.1,
+   "low_flow_dice": 0.1,
+   "delayed_dice": 0.481,
+   "truth_fraction_inside_tissue": 0.896,
+   "reference_cbf": 8.35,
+   "tmax_p50_p99_tissue": [
+    1.2,
+    16.7
+   ],
+   "tissue_ml": 1146.9
+  }
+ ],
+ "warnings": [],
+ "definitions": {
+  "tissue": "brain mask at least 3 mm inside its edge, admission CT 15-60 HU (drops CSF, bone and the rim), all four perfusion maps numeric and not all zero",
+  "reference": "median CBF of tissue voxels with Tmax below 4 (stored units)",
+  "low_flow": "tissue with CBF below 30% of the reference",
+  "delayed": "tissue with Tmax above 6 (stored units; ISLES does not document the unit)",
+  "status": "exploratory, not a reproduction of a published or clinical pipeline"
+ },
+ "nearby_distance_mm": 3.0,
+ "review_run": "20261013-214026",
+ "version": "extra-scans-r3"
+}

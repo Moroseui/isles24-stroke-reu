@@ -1,0 +1,6 @@
+comparison,patients,Dice,better / worse / tied,lesion F1,"median per-patient change in abs. volume error, ml"
+"N13_cta_window_histeq − reference tree (Sprint 8, seed 1)",40,0.012 (-0.035 to 0.055),17 / 20 / 3,0.014 (-0.040 to 0.075),-5.4 (-7.0 to 1.7)
+"N13_cta_window_histeq − image-only U-Net (Sprint 9, seed 1)",40,0.019 (-0.038 to 0.078),16 / 22 / 2,0.024 (-0.025 to 0.075),-22.2 (-30.7 to -10.4)
+"N13_cta_window_histeq − Sprint 12 A1: windows only, M (baseline)",40,0.012 (-0.020 to 0.048),15 / 18 / 7,0.014 (-0.024 to 0.046),0.1 (-0.4 to 0.5)
+N13_cta_window_histeq − N13_cta_multiwindow (this sprint),40,-0.001 (-0.026 to 0.029),13 / 20 / 7,-0.014 (-0.052 to 0.023),0.3 (-0.1 to 1.2)
+N13_cta_window_histeq − N13_cta_repeat (this sprint),40,0.008 (-0.019 to 0.042),14 / 20 / 6,0.024 (-0.001 to 0.047),0.0 (-0.2 to 0.2)

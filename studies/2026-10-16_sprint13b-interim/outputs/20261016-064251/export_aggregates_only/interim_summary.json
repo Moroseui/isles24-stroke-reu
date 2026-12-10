@@ -1,0 +1,190 @@
+{
+ "notebook_version": "13b-interim-paired-r2",
+ "stamp": "20261016-064251",
+ "decision_rule": {
+  "min_gain": 0.02,
+  "folds": "majority of the arm's expected finished folds",
+  "expected_folds": {
+   "A1_pnormct": [
+    0,
+    1,
+    2
+   ],
+   "A1_pnorm_v2": [
+    0,
+    1
+   ]
+  },
+  "nature": "practical spending criterion, not a scientific success/failure boundary",
+  "fixed": "chosen by Partho on 16 Oct 2026, before extraction"
+ },
+ "arms": {
+  "A1_pnormct": {
+   "folds": [
+    0,
+    1,
+    2
+   ],
+   "n_patients": 60,
+   "mean_dice_arm": 0.21456726180260519,
+   "mean_dice_a1": 0.23180465177351842,
+   "mean_paired_diff": -0.017237389970913213,
+   "diff_ci95_patient_bootstrap_descriptive": [
+    -0.049005311405587976,
+    0.014873339019595921
+   ],
+   "median_paired_diff": 0.0,
+   "patients_better": 20,
+   "patients_worse": 27,
+   "patients_tied": 13,
+   "precision_diff": -0.007474206871475837,
+   "precision_n_both_defined": 59,
+   "recall_diff": -0.019960017540660163,
+   "recall_n_both_defined": 60,
+   "empty_predictions": {
+    "arm": 1,
+    "a1": 0
+   },
+   "median_abs_volume_error_ml": {
+    "arm": 7.248000000000001,
+    "a1": 8.944
+   },
+   "empty_reference": {
+    "n": 0,
+    "mean_dice_arm": null,
+    "mean_dice_a1": null
+   },
+   "small_0_to_5ml": {
+    "n": 15,
+    "mean_diff": -0.019989472683490956,
+    "mean_dice_arm": 0.04449418032892276,
+    "mean_dice_a1": 0.06448365301241371
+   },
+   "per_fold": [
+    {
+     "fold": 0,
+     "n": 20,
+     "dice_arm": 0.19963763619932026,
+     "dice_a1": 0.1781897629930842,
+     "diff": 0.021447873206236045,
+     "patients_better": 8,
+     "patients_worse": 7
+    },
+    {
+     "fold": 1,
+     "n": 20,
+     "dice_arm": 0.19291952189502815,
+     "dice_a1": 0.2231671975716542,
+     "diff": -0.030247675676626097,
+     "patients_better": 8,
+     "patients_worse": 10
+    },
+    {
+     "fold": 2,
+     "n": 20,
+     "dice_arm": 0.25114462731346726,
+     "dice_a1": 0.2940569947558168,
+     "diff": -0.04291236744234959,
+     "patients_better": 4,
+     "patients_worse": 10
+    }
+   ],
+   "folds_won": 1,
+   "rule": {
+    "min_gain": 0.02,
+    "meets_gain": false,
+    "meets_majority_of_folds": false,
+    "verdict": "INCONCLUSIVE; paused for resource priorities"
+   }
+  },
+  "A1_pnorm_v2": {
+   "folds": [
+    0,
+    1
+   ],
+   "n_patients": 40,
+   "mean_dice_arm": 0.20329060984647446,
+   "mean_dice_a1": 0.2006784802823692,
+   "mean_paired_diff": 0.0026121295641052616,
+   "diff_ci95_patient_bootstrap_descriptive": [
+    -0.026738230551745863,
+    0.035938938745512225
+   ],
+   "median_paired_diff": 0.0,
+   "patients_better": 14,
+   "patients_worse": 19,
+   "patients_tied": 7,
+   "precision_diff": 0.017490436969752606,
+   "precision_n_both_defined": 38,
+   "recall_diff": -0.01391520485469451,
+   "recall_n_both_defined": 40,
+   "empty_predictions": {
+    "arm": 2,
+    "a1": 0
+   },
+   "median_abs_volume_error_ml": {
+    "arm": 7.956000000000001,
+    "a1": 8.828
+   },
+   "empty_reference": {
+    "n": 0,
+    "mean_dice_arm": null,
+    "mean_dice_a1": null
+   },
+   "small_0_to_5ml": {
+    "n": 10,
+    "mean_diff": 0.0190136705281826,
+    "mean_dice_arm": 0.0758358045204101,
+    "mean_dice_a1": 0.056822133992227485
+   },
+   "per_fold": [
+    {
+     "fold": 0,
+     "n": 20,
+     "dice_arm": 0.2070177015827328,
+     "dice_a1": 0.1781897629930842,
+     "diff": 0.028827938589648595,
+     "patients_better": 10,
+     "patients_worse": 7
+    },
+    {
+     "fold": 1,
+     "n": 20,
+     "dice_arm": 0.19956351811021616,
+     "dice_a1": 0.2231671975716542,
+     "diff": -0.02360367946143807,
+     "patients_better": 4,
+     "patients_worse": 12
+    }
+   ],
+   "folds_won": 1,
+   "rule": {
+    "min_gain": 0.02,
+    "meets_gain": false,
+    "meets_majority_of_folds": false,
+    "verdict": "INCONCLUSIVE; paused for resource priorities"
+   }
+  }
+ },
+ "head_to_head": {
+  "first": "A1_pnormct",
+  "second": "A1_pnorm_v2",
+  "shared_folds": [
+   0,
+   1
+  ],
+  "n": 40,
+  "mean_diff_first_minus_second": -0.007012030799300286,
+  "ci95_descriptive": [
+   -0.029408400597339016,
+   0.01466041871415781
+  ],
+  "first_better": 18,
+  "second_better": 13
+ },
+ "caveats": [
+  "development patients only, already examined repeatedly; interim look at 2-3 of 5 folds",
+  "intervals are descriptive patient bootstraps and omit training variance; no significance claim is made",
+  "an 'inconclusive' verdict means paused for resource priorities, not that normalisation failed"
+ ]
+}

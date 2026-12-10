@@ -1,0 +1,25 @@
+ordering,true group,patients,"score AUC inside the region (tie-aware), mean",patients with a defined AUC,50% recall: reached / unreachable,50% recall: median ml needed,50% recall: median x tree amount,50% recall: median precision,50% recall: median false-positive ml,80% recall: reached / unreachable,80% recall: median ml needed,80% recall: median x tree amount,80% recall: median precision,80% recall: median false-positive ml
+tree (smoothed),under 5 ml,28,0.799,27,27 / 1,164.3,9.47,0.009,162.8,24 / 4,299.6,13.66,0.006,297.7
+tree (smoothed),5 to 50 ml,50,0.875,50,49 / 1,59.4,2.75,0.16,43.6,47 / 3,158.8,7.36,0.082,140.0
+tree (smoothed),50 ml or more,20,0.933,20,20 / 0,96.1,1.57,0.678,26.4,20 / 0,203.3,3.61,0.483,96.4
+tree (smoothed),all patients with infarct,98,0.866,97,96 / 2,84.0,3.11,0.117,55.4,91 / 7,203.3,7.53,0.078,140.0
+nnU-Net + CTA (smoothed),under 5 ml,28,0.81,27,27 / 1,120.1,6.78,0.006,118.9,24 / 4,296.8,9.98,0.005,295.3
+nnU-Net + CTA (smoothed),5 to 50 ml,50,0.899,50,49 / 1,60.9,2.4,0.166,50.6,47 / 3,179.0,6.87,0.062,167.1
+nnU-Net + CTA (smoothed),50 ml or more,20,0.947,20,20 / 0,81.5,1.3,0.704,27.6,20 / 0,188.8,3.24,0.498,90.8
+nnU-Net + CTA (smoothed),all patients with infarct,98,0.884,97,96 / 2,78.1,2.67,0.154,48.3,91 / 7,189.7,6.7,0.067,153.5
+"average, probability ranking",under 5 ml,28,0.812,27,27 / 1,106.4,6.21,0.01,105.7,24 / 4,280.5,11.72,0.008,277.8
+"average, probability ranking",5 to 50 ml,50,0.887,50,49 / 1,42.8,2.05,0.198,31.6,47 / 3,128.2,6.78,0.089,116.5
+"average, probability ranking",50 ml or more,20,0.949,20,20 / 0,81.3,1.33,0.757,18.5,20 / 0,184.8,3.02,0.541,76.3
+"average, probability ranking",all patients with infarct,98,0.879,97,96 / 2,68.3,2.65,0.175,42.4,91 / 7,165.0,6.78,0.086,117.2
+"FRONT: geodesic, cost 1/(0.05 + p)",under 5 ml,28,0.812,27,27 / 1,106.4,6.21,0.01,105.7,24 / 4,280.5,11.72,0.008,277.8
+"FRONT: geodesic, cost 1/(0.05 + p)",5 to 50 ml,50,0.889,50,49 / 1,42.8,2.05,0.198,32.2,47 / 3,132.5,6.08,0.085,116.9
+"FRONT: geodesic, cost 1/(0.05 + p)",50 ml or more,20,0.943,20,20 / 0,88.9,1.51,0.661,29.1,20 / 0,205.2,3.44,0.428,103.2
+"FRONT: geodesic, cost 1/(0.05 + p)",all patients with infarct,98,0.879,97,96 / 2,72.8,2.66,0.169,46.3,91 / 7,185.9,6.28,0.081,136.2
+distance growth from the same seeds,under 5 ml,28,0.811,27,27 / 1,106.4,6.21,0.01,105.7,24 / 4,280.5,11.72,0.008,277.8
+distance growth from the same seeds,5 to 50 ml,50,0.884,50,49 / 1,52.7,2.05,0.175,34.8,47 / 3,154.5,6.89,0.086,142.0
+distance growth from the same seeds,50 ml or more,20,0.912,20,20 / 0,106.7,1.76,0.55,39.1,20 / 0,263.1,4.87,0.344,168.8
+distance growth from the same seeds,all patients with infarct,98,0.869,97,96 / 2,77.0,2.7,0.167,52.3,91 / 7,222.8,7.52,0.075,169.3
+"geodesic, Tmax-based cost (secondary)",under 5 ml,28,0.812,27,27 / 1,106.4,6.21,0.01,105.7,24 / 4,280.5,11.72,0.008,277.8
+"geodesic, Tmax-based cost (secondary)",5 to 50 ml,50,0.878,50,49 / 1,52.7,2.38,0.175,40.0,47 / 3,158.0,7.62,0.081,141.2
+"geodesic, Tmax-based cost (secondary)",50 ml or more,20,0.907,20,20 / 0,107.2,1.62,0.592,34.7,20 / 0,251.0,4.29,0.384,151.8
+"geodesic, Tmax-based cost (secondary)",all patients with infarct,98,0.866,97,96 / 2,78.7,2.78,0.145,52.4,91 / 7,207.2,7.62,0.079,152.4

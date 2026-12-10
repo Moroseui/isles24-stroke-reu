@@ -1,0 +1,12 @@
+{
+ "passed": true,
+ "arms": {
+  "A1_multiwin": true,
+  "A1_bigspec": true
+ },
+ "projection_h": {
+  "A1_multiwin": 3.5440972222222222,
+  "A1_bigspec": 2.595833333333333
+ },
+ "utc": "2026-10-26T00:25:35.335963"
+}

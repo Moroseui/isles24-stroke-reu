@@ -1,0 +1,123 @@
+{
+ "centre_counts": {
+  "predicted": {
+   "1": 16,
+   "2": 9
+  },
+  "with_mrs": {
+   "1": 15,
+   "2": 7
+  }
+ },
+ "comparisons": {
+  "primary": [
+   {
+    "auc_ci": [
+     -0.16071428571428575,
+     -0.008928571428571397
+    ],
+    "auc_difference": -0.07142857142857151,
+    "comparison": "AL minus A3",
+    "mae_reduction": 0.0,
+    "reading": "evidence of worse performance"
+   }
+  ],
+  "secondary": [
+   {
+    "auc_ci": [
+     -0.0357142857142857,
+     0.1071428571428572
+    ],
+    "auc_difference": 0.026785714285714413,
+    "comparison": "RL minus RV",
+    "mae_reduction": 0.18181818181818188,
+    "reading": "inconclusive"
+   },
+   {
+    "auc_ci": [
+     -0.0267857142857143,
+     0.2946428571428572
+    ],
+    "auc_difference": 0.11607142857142849,
+    "comparison": "RV minus A3",
+    "mae_reduction": 0.18181818181818188,
+    "reading": "inconclusive"
+   }
+  ]
+ },
+ "good": 14,
+ "interval": "paired, class-stratified percentile bootstrap, 2000 resamples, seed 0 (both models on the same resampled patients)",
+ "label": "held-out test: 22 of 25 predicted test patients have a 3-month mRS (14 good)",
+ "location_available": 13,
+ "location_unavailable_all_predicted": 11,
+ "manual_unavailable": 7,
+ "patients_with_mrs": 22,
+ "reporting_floor_met": true,
+ "sets": {
+  "A3": {
+   "auc": 0.5535714285714286,
+   "brier": 0.2315952480909038,
+   "calibration_bootstrap_failed_fits": 0,
+   "calibration_in_the_large": -0.001558152719825845,
+   "calibration_slope": 0.4489325079827906,
+   "calibration_slope_ci": [
+    -1.872373030716439,
+    2.4676970734203794
+   ],
+   "mae_0_6": 1.9090909090909092,
+   "qwk": 0.1311475409836066
+  },
+  "AL": {
+   "auc": 0.4821428571428571,
+   "brier": 0.24503954099840242,
+   "calibration_bootstrap_failed_fits": 0,
+   "calibration_in_the_large": -0.0032071910747779597,
+   "calibration_slope": 0.11558083808415194,
+   "calibration_slope_ci": [
+    -2.6827222077396002,
+    1.7099882942030433
+   ],
+   "mae_0_6": 1.9090909090909092,
+   "qwk": 0.1311475409836066
+  },
+  "AL (E6 masks, descriptive)": {
+   "auc": 0.4642857142857143,
+   "brier": 0.24899343732652415,
+   "calibration_bootstrap_failed_fits": 0,
+   "calibration_in_the_large": -0.001263034975530597,
+   "calibration_slope": 0.02574360140203389,
+   "calibration_slope_ci": [
+    -2.8647427554135763,
+    1.6237431164826268
+   ],
+   "mae_0_6": 1.9090909090909092,
+   "qwk": 0.1311475409836066
+  },
+  "RL": {
+   "auc": 0.6964285714285715,
+   "brier": 0.19713773765224898,
+   "calibration_bootstrap_failed_fits": 0,
+   "calibration_in_the_large": 0.00758970739093201,
+   "calibration_slope": 1.4136580657426172,
+   "calibration_slope_ci": [
+    -0.26746750720541984,
+    5.813963588630846
+   ],
+   "mae_0_6": 1.5454545454545454,
+   "qwk": 0.35889570552147243
+  },
+  "RV": {
+   "auc": 0.6696428571428571,
+   "brier": 0.2069830749923933,
+   "calibration_bootstrap_failed_fits": 0,
+   "calibration_in_the_large": -0.003648947461762253,
+   "calibration_slope": 1.162600602441865,
+   "calibration_slope_ci": [
+    -0.537183521325776,
+    4.723580394850136
+   ],
+   "mae_0_6": 1.7272727272727273,
+   "qwk": 0.21550387596899234
+  }
+ }
+}

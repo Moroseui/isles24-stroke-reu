@@ -1,0 +1,29 @@
+method,lesion size,lesions,patients contributing,detected (IoU >= 0.2),touched at all
+"tree, as reported",under 1 ml,850,92,0.0,0.096
+"tree, as reported",1 to 5 ml,59,43,0.017,0.458
+"tree, as reported",5 to 50 ml,47,44,0.34,0.872
+"tree, as reported",50 ml or more,19,19,0.684,1.0
+"small U-Net, as reported",under 1 ml,850,92,0.0,0.12
+"small U-Net, as reported",1 to 5 ml,59,43,0.017,0.492
+"small U-Net, as reported",5 to 50 ml,47,44,0.149,0.787
+"small U-Net, as reported",50 ml or more,19,19,0.789,1.0
+"nnU-Net + CTA, as reported",under 1 ml,850,92,0.004,0.027
+"nnU-Net + CTA, as reported",1 to 5 ml,59,43,0.0,0.203
+"nnU-Net + CTA, as reported",5 to 50 ml,47,44,0.34,0.745
+"nnU-Net + CTA, as reported",50 ml or more,19,19,0.737,1.0
+"nnU-Net + CTA, 50% rule after resampling",under 1 ml,850,92,0.002,0.028
+"nnU-Net + CTA, 50% rule after resampling",1 to 5 ml,59,43,0.0,0.169
+"nnU-Net + CTA, 50% rule after resampling",5 to 50 ml,47,44,0.34,0.745
+"nnU-Net + CTA, 50% rule after resampling",50 ml or more,19,19,0.737,1.0
+"average tree + nnU-Net, self-volume",under 1 ml,850,92,0.002,0.099
+"average tree + nnU-Net, self-volume",1 to 5 ml,59,43,0.051,0.576
+"average tree + nnU-Net, self-volume",5 to 50 ml,47,44,0.404,0.936
+"average tree + nnU-Net, self-volume",50 ml or more,19,19,0.737,1.0
+union of tree and nnU-Net,under 1 ml,850,92,0.002,0.112
+union of tree and nnU-Net,1 to 5 ml,59,43,0.017,0.525
+union of tree and nnU-Net,5 to 50 ml,47,44,0.404,0.915
+union of tree and nnU-Net,50 ml or more,19,19,0.737,1.0
+"size router (union if tree predicts under 5 ml, else tree)",under 1 ml,850,92,0.0,0.096
+"size router (union if tree predicts under 5 ml, else tree)",1 to 5 ml,59,43,0.017,0.458
+"size router (union if tree predicts under 5 ml, else tree)",5 to 50 ml,47,44,0.34,0.872
+"size router (union if tree predicts under 5 ml, else tree)",50 ml or more,19,19,0.684,1.0

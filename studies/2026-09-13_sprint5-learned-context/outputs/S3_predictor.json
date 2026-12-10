@@ -1,0 +1,258 @@
+{
+ "architecture": {
+  "class": "SmallUNet3D",
+  "in_channels": 21,
+  "width": 16
+ },
+ "weights_file": "S3_unet_state.pt",
+ "features": [
+  "cbf",
+  "cbv",
+  "mtt",
+  "tmax",
+  "ncct_hu",
+  "rel_cbf",
+  "rel_tmax",
+  "rel_hu",
+  "tissue_class",
+  "z_cbf",
+  "z_cbv",
+  "z_tmax",
+  "z_hu",
+  "dist_occlusion_mm",
+  "affected_side",
+  "core_rule",
+  "penumbra_rule",
+  "local_mean_tmax",
+  "local_std_tmax",
+  "local_mean_relcbf"
+ ],
+ "feature_idx": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "mask_channel": "last",
+ "clip_sigma": 6.0,
+ "normative": {
+  "cbf": {
+   "0": [
+    9.682568550109863,
+    6.231021881103516
+   ],
+   "1": [
+    15.168365478515625,
+    4.848621368408203
+   ],
+   "2": [
+    15.723591804504395,
+    5.212541580200195
+   ]
+  },
+  "cbv": {
+   "0": [
+    2.2245020866394043,
+    1.8156310319900513
+   ],
+   "1": [
+    3.2471518516540527,
+    1.1598337888717651
+   ],
+   "2": [
+    2.877631187438965,
+    1.1850779056549072
+   ]
+  },
+  "tmax": {
+   "0": [
+    3.0005314350128174,
+    2.5314712524414062
+   ],
+   "1": [
+    2.279609203338623,
+    0.8550132513046265
+   ],
+   "2": [
+    2.0007853507995605,
+    0.9773446321487427
+   ]
+  },
+  "ncct_hu": {
+   "0": [
+    10.171390533447266,
+    4.073953151702881
+   ],
+   "1": [
+    26.9553165435791,
+    2.7738780975341797
+   ],
+   "2": [
+    38.2856559753418,
+    4.765043258666992
+   ]
+  }
+ },
+ "robust_scale": {
+  "med": [
+   14.778751373291016,
+   3.064413547515869,
+   12.069072723388672,
+   2.5099101066589355,
+   29.585269927978516,
+   0.972193717956543,
+   0.8706364631652832,
+   0.9546103477478027,
+   1.0,
+   -0.056865986436605453,
+   0.010087837465107441,
+   0.2535902261734009,
+   -0.015195182524621487,
+   150.0,
+   1.0,
+   0.0,
+   0.0,
+   2.2672390937805176,
+   1.4663944244384766,
+   0.9843801259994507
+  ],
+  "iqr": [
+   10.969054222106934,
+   2.669391393661499,
+   5.157235145568848,
+   2.5064010620117188,
+   12.369132995605469,
+   0.8325666189193726,
+   1.0716285705566406,
+   0.4343158006668091,
+   1.0,
+   1.4440991878509521,
+   1.4761793613433838,
+   1.7886933088302612,
+   1.3612995147705078,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   3.0191125869750977,
+   6.322351455688477,
+   0.6143977642059326
+  ]
+ },
+ "grid_mm": 2.0,
+ "patch": [
+  48,
+  48,
+  32
+ ],
+ "stride": [
+  24,
+  24,
+  16
+ ],
+ "padding": "zeros to patch size",
+ "decision_rules": [
+  "topk_lexsort by own expected volume",
+  "topk_lexsort by incumbent expected volume",
+  "smoothed 2 mm then topk_lexsort by own expected volume"
+ ],
+ "training": {
+  "inner_train": [
+   "sub-stroke0002",
+   "sub-stroke0005",
+   "sub-stroke0006",
+   "sub-stroke0014",
+   "sub-stroke0015",
+   "sub-stroke0022",
+   "sub-stroke0033",
+   "sub-stroke0037",
+   "sub-stroke0045",
+   "sub-stroke0048",
+   "sub-stroke0068",
+   "sub-stroke0070",
+   "sub-stroke0077",
+   "sub-stroke0078",
+   "sub-stroke0079",
+   "sub-stroke0080",
+   "sub-stroke0081",
+   "sub-stroke0083",
+   "sub-stroke0084",
+   "sub-stroke0086",
+   "sub-stroke0089",
+   "sub-stroke0092",
+   "sub-stroke0093",
+   "sub-stroke0094",
+   "sub-stroke0098",
+   "sub-stroke0104",
+   "sub-stroke0105",
+   "sub-stroke0106",
+   "sub-stroke0107",
+   "sub-stroke0111",
+   "sub-stroke0112",
+   "sub-stroke0113",
+   "sub-stroke0133",
+   "sub-stroke0136",
+   "sub-stroke0137",
+   "sub-stroke0138",
+   "sub-stroke0139",
+   "sub-stroke0140",
+   "sub-stroke0141",
+   "sub-stroke0145",
+   "sub-stroke0148",
+   "sub-stroke0151",
+   "sub-stroke0156",
+   "sub-stroke0161",
+   "sub-stroke0163",
+   "sub-stroke0164",
+   "sub-stroke0166",
+   "sub-stroke0170",
+   "sub-stroke0175",
+   "sub-stroke0179",
+   "sub-stroke0180",
+   "sub-stroke0181",
+   "sub-stroke0182",
+   "sub-stroke0184",
+   "sub-stroke0185"
+  ],
+  "inner_val": [
+   "sub-stroke0021",
+   "sub-stroke0028",
+   "sub-stroke0047",
+   "sub-stroke0057",
+   "sub-stroke0074",
+   "sub-stroke0075",
+   "sub-stroke0096",
+   "sub-stroke0102",
+   "sub-stroke0117",
+   "sub-stroke0119",
+   "sub-stroke0134",
+   "sub-stroke0155",
+   "sub-stroke0167",
+   "sub-stroke0186"
+  ],
+  "best_epoch": 8,
+  "best_inner_val": 0.2237958228706052,
+  "selection_metric": "val_dice_self_volume",
+  "regime": "3D U-Net, retrained on 69 dev for 8 epochs (epoch selected on the inner split by val_dice_self_volume)",
+  "batch": 8
+ },
+ "config_hash": "0c119b29b0a1",
+ "fingerprint": "5557190555fc",
+ "torch": "2.11.0+cu128"
+}

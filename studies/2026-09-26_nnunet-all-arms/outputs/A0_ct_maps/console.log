@@ -1,0 +1,80 @@
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset722_ISLES24_A0_ct_maps | trainer nnUNetTrainer_250epochs_ckpt10 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity c9372ea3ab: 99 patients, 5 fold(s); local working folder /content/work-sprint12/A0_ct_maps-c9372ea3ab
+[+   1.2 min] preflight passed for 99 patients in 1.0 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+   1.2 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+   2.2 min]   wrote 10/99 patients (1.1 min)
+[+   3.2 min]   wrote 20/99 patients (2.1 min)
+[+   4.3 min]   wrote 30/99 patients (3.1 min)
+[+   5.3 min]   wrote 40/99 patients (4.1 min)
+[+   6.3 min]   wrote 50/99 patients (5.2 min)
+[+   7.3 min]   wrote 60/99 patients (6.2 min)
+[+   8.2 min]   wrote 70/99 patients (7.0 min)
+[+   9.0 min]   wrote 80/99 patients (7.8 min)
+[+   9.9 min]   wrote 90/99 patients (8.7 min)
+[+  10.8 min]   wrote 99/99 patients (9.6 min)
+[+  10.9 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A0_ct_maps/qc (smallest, median, largest lesion)
+[+  10.9 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  10.9 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 9% (median), 0 patients >98% clipped; cbf clipped low 14% / high 9% (median), 0 patients >98% clipped; cbv clipped low 18% / high 6% (median), 0 patients >98% clipped; mtt clipped low 19% / high 3% (median), 0 patients >98% clipped; tmax clipped low 27% / high 8% (median), 0 patients >98% clipped
+[+  15.8 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+  15.8 min]   imported plans from A1_ct_maps_cta run 92a75bb3d6 (plans digest 46838066a978)
+[+  15.8 min]   planned and preprocessed in 5 min
+[+  15.8 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  15.8 min] fold 0: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 171.9 min]     final checkpoint mirrored to Drive
+[+ 173.0 min]     final checkpoint mirrored to Drive
+[+ 174.6 min] fold 0: done in 2.65 h (training from scratch); 250 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 174.6 min] fold 1: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 328.8 min]     final checkpoint mirrored to Drive
+[+ 330.0 min]     final checkpoint mirrored to Drive
+[+ 331.5 min] fold 1: done in 2.61 h (training from scratch); 250 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 331.5 min] fold 2: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 486.2 min]     final checkpoint mirrored to Drive
+[+ 487.4 min]     final checkpoint mirrored to Drive
+[+ 488.6 min] fold 2: done in 2.62 h (training from scratch); 250 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 488.6 min] fold 3: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset722_ISLES24_A0_ct_maps | trainer nnUNetTrainer_250epochs_ckpt10 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity c9372ea3ab: 99 patients, 5 fold(s); local working folder /content/work-sprint12/A0_ct_maps-c9372ea3ab
+[+  15.4 min] preflight passed for 99 patients in 15.2 min: every file on the plain-CT grid, brain masks 400-2500 ml, lesion agreement with the scoring cache min Dice 1.0000
+[+  15.4 min] true infarct inside the brain mask: min 62.2% of its voxels, median 100.0%
+[+  19.1 min]   wrote 10/99 patients (3.7 min)
+[+  22.6 min]   wrote 20/99 patients (7.3 min)
+[+  26.0 min]   wrote 30/99 patients (10.6 min)
+[+  29.1 min]   wrote 40/99 patients (13.7 min)
+[+  32.3 min]   wrote 50/99 patients (16.9 min)
+[+  35.5 min]   wrote 60/99 patients (20.1 min)
+[+  38.7 min]   wrote 70/99 patients (23.3 min)
+[+  41.7 min]   wrote 80/99 patients (26.3 min)
+[+  44.8 min]   wrote 90/99 patients (29.4 min)
+[+  47.7 min]   wrote 99/99 patients (32.3 min)
+[+  47.8 min] overlays for a visual check saved in /content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/A0_ct_maps/qc (smallest, median, largest lesion)
+[+  47.8 min] true infarct inside the brain mask (reported only, not a rule): min 62.2%
+[+  47.9 min] input check (clipping reported for inspection, not a rule): ncct clipped low 0% / high 9% (median), 0 patients >98% clipped; cbf clipped low 14% / high 9% (median), 0 patients >98% clipped; cbv clipped low 18% / high 6% (median), 0 patients >98% clipped; mtt clipped low 19% / high 3% (median), 0 patients >98% clipped; tmax clipped low 27% / high 8% (median), 0 patients >98% clipped
+[+  52.7 min]   plans reused from A1_ct_maps_cta: patch, spacing, batch size and architecture identical
+[+  52.7 min]   imported plans from A1_ct_maps_cta run 92a75bb3d6 (plans digest 46838066a978)
+[+  52.7 min]   planned and preprocessed in 5 min
+[+  52.7 min] realised plan: spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[+  54.2 min] fold 0: already complete on Drive; not retrained
+[+  55.7 min] fold 1: already complete on Drive; not retrained
+[+  57.1 min] fold 2: already complete on Drive; not retrained
+[+  57.5 min] fold 3: resuming unfinished training (nnUNetTrainer_250epochs_ckpt10)
+[+ 170.5 min]     final checkpoint mirrored to Drive
+[+ 171.7 min]     final checkpoint mirrored to Drive
+[+ 172.8 min]     final checkpoint mirrored to Drive
+[+ 173.9 min] fold 3: done in 1.94 h (resuming unfinished training); 253 epochs in the local logs, median 35 s per epoch; peak GPU memory used 7.8 GB (nvidia-smi, sampled each minute)
+[+ 173.9 min] fold 4: training from scratch (nnUNetTrainer_250epochs_ckpt10)
+[+ 326.1 min]     final checkpoint mirrored to Drive
+[+ 327.2 min]     final checkpoint mirrored to Drive
+[+ 328.7 min] fold 4: done in 2.58 h (training from scratch); 250 epochs in the local logs, median 34 s per epoch; peak GPU memory used 7.7 GB (nvidia-smi, sampled each minute)
+[+ 329.5 min] fold 0: scored 20 held-out patients; mean Dice 0.195 (2 mm grid), 0.195 (native grid)
+[+ 330.2 min] fold 1: scored 20 held-out patients; mean Dice 0.232 (2 mm grid), 0.233 (native grid)
+[+ 330.9 min] fold 2: scored 20 held-out patients; mean Dice 0.269 (2 mm grid), 0.269 (native grid)
+[+ 331.7 min] fold 3: scored 20 held-out patients; mean Dice 0.125 (2 mm grid), 0.125 (native grid)
+[+ 332.4 min] fold 4: scored 19 held-out patients; mean Dice 0.153 (2 mm grid), 0.153 (native grid)
+[+ 332.4 min] scored folds: [np.int64(0), np.int64(1), np.int64(2), np.int64(3), np.int64(4)] (99 patients)
+[+ 332.6 min] stage A0_ct_maps full: PASSED
+[+   0.1 min] arm A0_ct_maps (N_ct_maps) | dataset Dataset722_ISLES24_A0_ct_maps | trainer nnUNetTrainer_250epochs_ckpt10 | GPU NVIDIA A100-SXM4-80GB | RAM 179 GB, 12 CPUs -> 6 preprocessing and 10 augmentation workers | full run | env {'nnunetv2': '2.8.1', 'torch': '2.11.0+cu128', 'cuda': '12.8', 'numpy': '2.1.3', 'nibabel': '5.4.2'}
+[+   0.1 min] lesion-wise metric fixtures (F1, count difference): {'both_empty': (1.0, 0), 'truth_only': (0.0, 1), 'diagonal_contact_one_piece': (1.0, 0), 'truth_one_pred_two_split': (0.6666666666666666, 1), 'one_matched_one_fp': (0.6666666666666666, 1), 'iou_0.2_boundary': (1.0, 0)}
+[+   0.1 min] run identity c9372ea3ab: 99 patients, 5 fold(s); local working folder /content/work-sprint12/A0_ct_maps-c9372ea3ab
+[+   4.4 min] stage A0_ct_maps full already complete under this identity, saved outputs verified (/content/drive/MyDrive/isles-pilot/sprint12-nnunet-r8-PRIVATE/stages/A0_ct_maps.json); skipping

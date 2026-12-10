@@ -1,0 +1,88 @@
+{
+ "notebook_version": "amount-r2",
+ "cohort": "99 development patients, split 101 (seed 1); LOCKED folders never entered",
+ "ranking (fixed)": "Sprint 14 smoothed average of tree and nnU-Net + CTA inside the Sprint 8 tissue region (primary); smoothed nnU-Net (descriptive)",
+ "evaluation": "per patient, Dice for any amount from the cumulative true-positive curve along the fixed ranking; checked against explicit masks; curves and Dice-optimal amounts are evaluation-only",
+ "fixed rules": {
+  "T": "tree's predicted voxel count",
+  "S": "round(sum of the unsmoothed average over the grid)",
+  "G": "round(sqrt(T * S))",
+  "C": "low-relative-CBF volume proxy: Sprint 8 rule 0 < rel. CBF < 0.3 (smoothed mirrored-voxel reference) inside the region; not a clinical core estimate"
+ },
+ "learned rule": {
+  "target": "log(1 + true infarct ml), whole grid",
+  "model": "median imputation with missing indicators, standardisation, ridge; penalty by inner stratified 5-fold CV (strata: true-volume group from training targets) on log-volume squared error",
+  "alpha grid": [
+   0.01,
+   0.015848931924611134,
+   0.025118864315095794,
+   0.039810717055349734,
+   0.06309573444801933,
+   0.1,
+   0.1584893192461114,
+   0.25118864315095807,
+   0.3981071705534973,
+   0.6309573444801932,
+   1.0,
+   1.584893192461114,
+   2.5118864315095824,
+   3.981071705534973,
+   6.309573444801936,
+   10.0,
+   15.848931924611142,
+   25.11886431509582,
+   39.810717055349734,
+   63.095734448019364,
+   100.0,
+   158.48931924611142,
+   251.18864315095823,
+   398.1071705534977,
+   630.9573444801943,
+   1000.0
+  ],
+  "outer folds": "the split-101 folds that produced each held-out ranking",
+  "inputs": {
+   "L": [
+    "log_nihss",
+    "age",
+    "wake_up",
+    "log_lowrcbf",
+    "log_tmax6",
+    "log_tmax10",
+    "hir",
+    "hir_undefined"
+   ],
+   "L_nihss": [
+    "log_nihss"
+   ],
+   "L_img": [
+    "log_lowrcbf",
+    "log_tmax6",
+    "log_tmax10",
+    "hir",
+    "hir_undefined"
+   ]
+  },
+  "imaging inputs": "inside the tissue region, excluding all-zero perfusion: low-rel-CBF proxy volume, Tmax > 6.0 s volume, Tmax > 10.0 s volume, HIR = V(Tmax>10.0)/V(Tmax>6.0) set to 0 with an indicator when the denominator is 0",
+  "excluded inputs": "tree amount, summed probabilities, nnU-Net volume (non-nested model outputs)",
+  "amount": "expm1(prediction) ml -> voxels, clipped to [0, region]; under half a voxel = empty mask"
+ },
+ "context rows (outcome-informed)": [
+  "true amount",
+  "Dice-optimal amount"
+ ],
+ "reading rule": {
+  "min_mean_gain": 0.01,
+  "min_lower_bound": -0.005,
+  "worst_group_mean": -0.01,
+  "groups_with_at_least": 10,
+  "vs_S_min_mean_gain": 0.0,
+  "vs_S_min_lower_bound": -0.005
+ },
+ "reading meaning": "PROMISING = further work worthwhile, not established superiority; a negative result means only that this prespecified feature set and log-volume ridge did not improve segmentation with the ranking held fixed",
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "intervals": "95% percentile, patient resampling, conditional on the fitted folds"
+ }
+}

@@ -1,0 +1,434 @@
+[16:09:09 +  0.0m] start | config fde97c7f7335 | feature config 6e63b7e4349d
+[16:10:54 +  1.8m] hardware/versions: {'gpu': 'NVIDIA A100-SXM4-80GB', 'gpu_gb': 85.1, 'host_ram_gb': 179.4, 'local_disk_free_gb': 201.4, 'torch': '2.11.0+cu128', 'nnunet_installed': True, 'nnunet_version': '2.8.1', 'nnunet_error': None, 'surfa': True, 'panoptica': '1.1.19', 'nibabel': '5.4.2', 'xgboost': '3.4.1', 'trainer_variants': {'nnUNetTrainer_250epochs_ckpt10': '/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_250epochs_ckpt10.py', 'nnUNetTrainer_5epochs_ckpt2': '/usr/local/lib/python3.13/dist-packages/nnunetv2/training/nnUNetTrainer/variants/training_length/nnUNetTrainer_5epochs_ckpt2.py'}, 'apt_tools': True, 'panoptica_installed': True}
+[16:10:55 +  1.8m] NOTE: CONFIG differs from the run's frozen configuration (e41eaa3acd9a -> fde97c7f7335); stages refingerprint and incompatible inner artifacts are rebuilt
+[16:10:55 +  1.8m] official-metric backend: fixture-checked fallback aligned with the pinned evaluator (official backend unavailable or rejected: ModuleNotFoundError("No module named 'ruamel'"))
+[16:10:56 +  1.8m] stage complete: preflight
+[16:13:38 +  4.5m]   roster: {'dev_train': 69, 'dev_val': 30, 'test': 25, 'reserve': 24} | freshness scan: hits 0, folders missing 0, unreadable 0
+[16:13:38 +  4.5m] stage complete: P_roster
+[16:13:38 +  4.5m] ===== ROSTER: 69 dev-train / 30 dev-val / 25 fresh test (labels locked) / 24 reserve | roster hash fc4abbdd0185 =====
+[16:41:16 + 32.1m]   restored 1314 file(s) from the validated mirror
+[16:41:16 + 32.1m]   inventory: 1314 members, 12.96 GB | route mirror {'payload_gb': 12.964189975, 'space_needed_gb': 12.964189975} | free 201 GB
+[16:41:26 + 32.3m] stage complete: D_data
+[16:41:31 + 32.4m]   SynthStrip assets verified by size/SHA-256; safe checkpoint load passed
+[16:46:39 + 37.5m]   QC note sub-stroke0016/cow: extent (512, 610, 43) vs NCCT (512, 610, 80); same affine; metadata-only exception recorded
+[16:47:16 + 38.2m]   QC passed: 1289 volumes checked; strict prediction/label checks passed; 1 metadata-only CoW extent exception(s)
+[16:47:16 + 38.2m]   follow-up DWI/ADC non-finite fraction median 0.00 (diagnostic only; finite support reported)
+[16:47:17 + 38.2m]   brain mask 1/124: sub-stroke0002 (synthstrip; per-patient timeout 15 min)
+[16:47:29 + 38.4m]     completed: synthstrip in 12.1 s
+[16:47:29 + 38.4m]   brain mask 2/124: sub-stroke0005 (synthstrip; per-patient timeout 15 min)
+[16:47:39 + 38.5m]     completed: synthstrip in 10.5 s
+[16:47:39 + 38.5m]   brain mask 3/124: sub-stroke0006 (synthstrip; per-patient timeout 15 min)
+[16:47:49 + 38.7m]     completed: synthstrip in 9.9 s
+[16:47:49 + 38.7m]   brain mask 4/124: sub-stroke0014 (synthstrip; per-patient timeout 15 min)
+[16:48:00 + 38.9m]     completed: synthstrip in 10.8 s
+[16:48:00 + 38.9m]   brain mask 5/124: sub-stroke0015 (synthstrip; per-patient timeout 15 min)
+[16:48:11 + 39.1m]     completed: synthstrip in 10.3 s
+[16:48:11 + 39.1m]   brain mask 6/124: sub-stroke0021 (synthstrip; per-patient timeout 15 min)
+[16:48:21 + 39.2m]     completed: synthstrip in 10.9 s
+[16:48:21 + 39.2m]   brain mask 7/124: sub-stroke0022 (synthstrip; per-patient timeout 15 min)
+[16:48:33 + 39.4m]     completed: synthstrip in 11.2 s
+[16:48:33 + 39.4m]   brain mask 8/124: sub-stroke0028 (synthstrip; per-patient timeout 15 min)
+[16:48:45 + 39.6m]     completed: synthstrip in 12.1 s
+[16:48:45 + 39.6m]   brain mask 9/124: sub-stroke0033 (synthstrip; per-patient timeout 15 min)
+[16:48:57 + 39.8m]     completed: synthstrip in 11.5 s
+[16:48:57 + 39.8m]   brain mask 10/124: sub-stroke0037 (synthstrip; per-patient timeout 15 min)
+[16:49:06 + 40.0m]     completed: synthstrip in 9.3 s
+[16:49:06 + 40.0m]   brain mask 11/124: sub-stroke0045 (synthstrip; per-patient timeout 15 min)
+[16:49:17 + 40.2m]     completed: synthstrip in 11.4 s
+[16:49:17 + 40.2m]   brain mask 12/124: sub-stroke0047 (synthstrip; per-patient timeout 15 min)
+[16:49:28 + 40.3m]     completed: synthstrip in 10.5 s
+[16:49:28 + 40.3m]   brain mask 13/124: sub-stroke0048 (synthstrip; per-patient timeout 15 min)
+[16:49:39 + 40.5m]     completed: synthstrip in 10.8 s
+[16:49:39 + 40.5m]   brain mask 14/124: sub-stroke0057 (synthstrip; per-patient timeout 15 min)
+[16:49:50 + 40.7m]     completed: synthstrip in 10.8 s
+[16:49:50 + 40.7m]   brain mask 15/124: sub-stroke0068 (synthstrip; per-patient timeout 15 min)
+[16:50:01 + 40.9m]     completed: synthstrip in 11.0 s
+[16:50:01 + 40.9m]   brain mask 16/124: sub-stroke0070 (synthstrip; per-patient timeout 15 min)
+[16:50:11 + 41.1m]     completed: synthstrip in 10.6 s
+[16:50:11 + 41.1m]   brain mask 17/124: sub-stroke0074 (synthstrip; per-patient timeout 15 min)
+[16:50:22 + 41.2m]     completed: synthstrip in 10.2 s
+[16:50:22 + 41.2m]   brain mask 18/124: sub-stroke0075 (synthstrip; per-patient timeout 15 min)
+[16:50:32 + 41.4m]     completed: synthstrip in 10.8 s
+[16:50:32 + 41.4m]   brain mask 19/124: sub-stroke0077 (synthstrip; per-patient timeout 15 min)
+[16:50:43 + 41.6m]     completed: synthstrip in 10.2 s
+[16:50:43 + 41.6m]   brain mask 20/124: sub-stroke0078 (synthstrip; per-patient timeout 15 min)
+[16:50:54 + 41.8m]     completed: synthstrip in 10.9 s
+[16:50:54 + 41.8m]   brain mask 21/124: sub-stroke0079 (synthstrip; per-patient timeout 15 min)
+[16:51:05 + 42.0m]     completed: synthstrip in 11.1 s
+[16:51:05 + 42.0m]   brain mask 22/124: sub-stroke0080 (synthstrip; per-patient timeout 15 min)
+[16:51:16 + 42.1m]     completed: synthstrip in 11.0 s
+[16:51:16 + 42.1m]   brain mask 23/124: sub-stroke0081 (synthstrip; per-patient timeout 15 min)
+[16:51:27 + 42.3m]     completed: synthstrip in 10.7 s
+[16:51:27 + 42.3m]   brain mask 24/124: sub-stroke0083 (synthstrip; per-patient timeout 15 min)
+[16:51:37 + 42.5m]     completed: synthstrip in 10.2 s
+[16:51:37 + 42.5m]   brain mask 25/124: sub-stroke0084 (synthstrip; per-patient timeout 15 min)
+[16:51:47 + 42.7m]     completed: synthstrip in 10.2 s
+[16:51:47 + 42.7m]   brain mask 26/124: sub-stroke0086 (synthstrip; per-patient timeout 15 min)
+[16:51:58 + 42.8m]     completed: synthstrip in 10.5 s
+[16:51:58 + 42.8m]   brain mask 27/124: sub-stroke0089 (synthstrip; per-patient timeout 15 min)
+[16:52:09 + 43.0m]     completed: synthstrip in 10.9 s
+[16:52:09 + 43.0m]   brain mask 28/124: sub-stroke0092 (synthstrip; per-patient timeout 15 min)
+[16:52:20 + 43.2m]     completed: synthstrip in 11.3 s
+[16:52:20 + 43.2m]   brain mask 29/124: sub-stroke0093 (synthstrip; per-patient timeout 15 min)
+[16:52:31 + 43.4m]     completed: synthstrip in 10.7 s
+[16:52:31 + 43.4m]   brain mask 30/124: sub-stroke0094 (synthstrip; per-patient timeout 15 min)
+[16:52:43 + 43.6m]     completed: synthstrip in 12.3 s
+[16:52:43 + 43.6m]   brain mask 31/124: sub-stroke0096 (synthstrip; per-patient timeout 15 min)
+[16:52:54 + 43.8m]     completed: synthstrip in 10.8 s
+[16:52:54 + 43.8m]   brain mask 32/124: sub-stroke0098 (synthstrip; per-patient timeout 15 min)
+[16:53:05 + 44.0m]     completed: synthstrip in 11.0 s
+[16:53:05 + 44.0m]   brain mask 33/124: sub-stroke0102 (synthstrip; per-patient timeout 15 min)
+[16:53:15 + 44.1m]     completed: synthstrip in 10.1 s
+[16:53:15 + 44.1m]   brain mask 34/124: sub-stroke0104 (synthstrip; per-patient timeout 15 min)
+[16:53:26 + 44.3m]     completed: synthstrip in 10.3 s
+[16:53:26 + 44.3m]   brain mask 35/124: sub-stroke0105 (synthstrip; per-patient timeout 15 min)
+[16:53:37 + 44.5m]     completed: synthstrip in 11.2 s
+[16:53:37 + 44.5m]   brain mask 36/124: sub-stroke0106 (synthstrip; per-patient timeout 15 min)
+[16:53:48 + 44.7m]     completed: synthstrip in 10.5 s
+[16:53:48 + 44.7m]   brain mask 37/124: sub-stroke0107 (synthstrip; per-patient timeout 15 min)
+[16:53:58 + 44.9m]     completed: synthstrip in 10.9 s
+[16:53:58 + 44.9m]   brain mask 38/124: sub-stroke0111 (synthstrip; per-patient timeout 15 min)
+[16:54:09 + 45.0m]     completed: synthstrip in 10.1 s
+[16:54:09 + 45.0m]   brain mask 39/124: sub-stroke0112 (synthstrip; per-patient timeout 15 min)
+[16:54:19 + 45.2m]     completed: synthstrip in 10.6 s
+[16:54:19 + 45.2m]   brain mask 40/124: sub-stroke0113 (synthstrip; per-patient timeout 15 min)
+[16:54:30 + 45.4m]     completed: synthstrip in 11.0 s
+[16:54:30 + 45.4m]   brain mask 41/124: sub-stroke0117 (synthstrip; per-patient timeout 15 min)
+[16:54:41 + 45.6m]     completed: synthstrip in 10.9 s
+[16:54:41 + 45.6m]   brain mask 42/124: sub-stroke0119 (synthstrip; per-patient timeout 15 min)
+[16:54:52 + 45.8m]     completed: synthstrip in 10.8 s
+[16:54:52 + 45.8m]   brain mask 43/124: sub-stroke0133 (synthstrip; per-patient timeout 15 min)
+[16:55:02 + 45.9m]     completed: synthstrip in 9.7 s
+[16:55:02 + 45.9m]   brain mask 44/124: sub-stroke0134 (synthstrip; per-patient timeout 15 min)
+[16:55:11 + 46.1m]     completed: synthstrip in 9.3 s
+[16:55:11 + 46.1m]   brain mask 45/124: sub-stroke0136 (synthstrip; per-patient timeout 15 min)
+[16:55:21 + 46.2m]     completed: synthstrip in 9.6 s
+[16:55:21 + 46.2m]   brain mask 46/124: sub-stroke0137 (synthstrip; per-patient timeout 15 min)
+[16:55:33 + 46.4m]     completed: synthstrip in 11.6 s
+[16:55:33 + 46.4m]   brain mask 47/124: sub-stroke0138 (synthstrip; per-patient timeout 15 min)
+[16:55:43 + 46.6m]     completed: synthstrip in 9.9 s
+[16:55:43 + 46.6m]   brain mask 48/124: sub-stroke0139 (synthstrip; per-patient timeout 15 min)
+[16:55:52 + 46.7m]     completed: synthstrip in 9.1 s
+[16:55:52 + 46.7m]   brain mask 49/124: sub-stroke0140 (synthstrip; per-patient timeout 15 min)
+[16:56:01 + 46.9m]     completed: synthstrip in 9.1 s
+[16:56:01 + 46.9m]   brain mask 50/124: sub-stroke0141 (synthstrip; per-patient timeout 15 min)
+[16:56:10 + 47.1m]     completed: synthstrip in 9.5 s
+[16:56:10 + 47.1m]   brain mask 51/124: sub-stroke0145 (synthstrip; per-patient timeout 15 min)
+[16:56:20 + 47.2m]     completed: synthstrip in 9.5 s
+[16:56:20 + 47.2m]   brain mask 52/124: sub-stroke0148 (synthstrip; per-patient timeout 15 min)
+[16:56:30 + 47.4m]     completed: synthstrip in 10.0 s
+[16:56:30 + 47.4m]   brain mask 53/124: sub-stroke0151 (synthstrip; per-patient timeout 15 min)
+[16:56:39 + 47.5m]     completed: synthstrip in 9.3 s
+[16:56:39 + 47.5m]   brain mask 54/124: sub-stroke0155 (synthstrip; per-patient timeout 15 min)
+[16:56:48 + 47.7m]     completed: synthstrip in 9.1 s
+[16:56:48 + 47.7m]   brain mask 55/124: sub-stroke0156 (synthstrip; per-patient timeout 15 min)
+[16:56:58 + 47.8m]     completed: synthstrip in 9.5 s
+[16:56:58 + 47.8m]   brain mask 56/124: sub-stroke0161 (synthstrip; per-patient timeout 15 min)
+[16:57:07 + 48.0m]     completed: synthstrip in 9.3 s
+[16:57:07 + 48.0m]   brain mask 57/124: sub-stroke0163 (synthstrip; per-patient timeout 15 min)
+[16:57:17 + 48.2m]     completed: synthstrip in 9.1 s
+[16:57:17 + 48.2m]   brain mask 58/124: sub-stroke0164 (synthstrip; per-patient timeout 15 min)
+[16:57:27 + 48.3m]     completed: synthstrip in 10.0 s
+[16:57:27 + 48.3m]   brain mask 59/124: sub-stroke0166 (synthstrip; per-patient timeout 15 min)
+[16:57:36 + 48.5m]     completed: synthstrip in 9.4 s
+[16:57:36 + 48.5m]   brain mask 60/124: sub-stroke0167 (synthstrip; per-patient timeout 15 min)
+[16:57:45 + 48.6m]     completed: synthstrip in 9.2 s
+[16:57:45 + 48.6m]   brain mask 61/124: sub-stroke0170 (synthstrip; per-patient timeout 15 min)
+[16:57:56 + 48.8m]     completed: synthstrip in 11.0 s
+[16:57:56 + 48.8m]   brain mask 62/124: sub-stroke0175 (synthstrip; per-patient timeout 15 min)
+[16:58:06 + 49.0m]     completed: synthstrip in 9.4 s
+[16:58:06 + 49.0m]   brain mask 63/124: sub-stroke0179 (synthstrip; per-patient timeout 15 min)
+[16:58:16 + 49.1m]     completed: synthstrip in 9.9 s
+[16:58:16 + 49.1m]   brain mask 64/124: sub-stroke0180 (synthstrip; per-patient timeout 15 min)
+[16:58:24 + 49.3m]     completed: synthstrip in 8.7 s
+[16:58:24 + 49.3m]   brain mask 65/124: sub-stroke0181 (synthstrip; per-patient timeout 15 min)
+[16:58:34 + 49.4m]     completed: synthstrip in 9.3 s
+[16:58:34 + 49.4m]   brain mask 66/124: sub-stroke0182 (synthstrip; per-patient timeout 15 min)
+[16:58:44 + 49.6m]     completed: synthstrip in 10.0 s
+[16:58:44 + 49.6m]   brain mask 67/124: sub-stroke0184 (synthstrip; per-patient timeout 15 min)
+[16:58:55 + 49.8m]     completed: synthstrip in 10.9 s
+[16:58:55 + 49.8m]   brain mask 68/124: sub-stroke0185 (synthstrip; per-patient timeout 15 min)
+[16:59:06 + 50.0m]     completed: synthstrip in 10.6 s
+[16:59:06 + 50.0m]   brain mask 69/124: sub-stroke0186 (synthstrip; per-patient timeout 15 min)
+[16:59:16 + 50.2m]     completed: synthstrip in 10.6 s
+[16:59:16 + 50.2m]   brain mask 70/124: sub-stroke0008 (synthstrip; per-patient timeout 15 min)
+[16:59:27 + 50.3m]     completed: synthstrip in 11.0 s
+[16:59:27 + 50.3m]   brain mask 71/124: sub-stroke0009 (synthstrip; per-patient timeout 15 min)
+[16:59:38 + 50.5m]     completed: synthstrip in 10.3 s
+[16:59:38 + 50.5m]   brain mask 72/124: sub-stroke0012 (synthstrip; per-patient timeout 15 min)
+[16:59:49 + 50.7m]     completed: synthstrip in 11.5 s
+[16:59:49 + 50.7m]   brain mask 73/124: sub-stroke0013 (synthstrip; per-patient timeout 15 min)
+[17:00:01 + 50.9m]     completed: synthstrip in 11.8 s
+[17:00:01 + 50.9m]   brain mask 74/124: sub-stroke0019 (synthstrip; per-patient timeout 15 min)
+[17:00:13 + 51.1m]     completed: synthstrip in 11.9 s
+[17:00:13 + 51.1m]   brain mask 75/124: sub-stroke0025 (synthstrip; per-patient timeout 15 min)
+[17:00:24 + 51.3m]     completed: synthstrip in 10.9 s
+[17:00:24 + 51.3m]   brain mask 76/124: sub-stroke0026 (synthstrip; per-patient timeout 15 min)
+[17:00:36 + 51.5m]     completed: synthstrip in 11.3 s
+[17:00:36 + 51.5m]   brain mask 77/124: sub-stroke0030 (synthstrip; per-patient timeout 15 min)
+[17:00:46 + 51.6m]     completed: synthstrip in 10.2 s
+[17:00:46 + 51.6m]   brain mask 78/124: sub-stroke0036 (synthstrip; per-patient timeout 15 min)
+[17:00:56 + 51.8m]     completed: synthstrip in 10.3 s
+[17:00:56 + 51.8m]   brain mask 79/124: sub-stroke0038 (synthstrip; per-patient timeout 15 min)
+[17:01:07 + 52.0m]     completed: synthstrip in 10.3 s
+[17:01:07 + 52.0m]   brain mask 80/124: sub-stroke0055 (synthstrip; per-patient timeout 15 min)
+[17:01:18 + 52.2m]     completed: synthstrip in 11.1 s
+[17:01:18 + 52.2m]   brain mask 81/124: sub-stroke0071 (synthstrip; per-patient timeout 15 min)
+[17:01:29 + 52.4m]     completed: synthstrip in 10.9 s
+[17:01:29 + 52.4m]   brain mask 82/124: sub-stroke0082 (synthstrip; per-patient timeout 15 min)
+[17:01:39 + 52.5m]     completed: synthstrip in 10.5 s
+[17:01:39 + 52.5m]   brain mask 83/124: sub-stroke0088 (synthstrip; per-patient timeout 15 min)
+[17:01:50 + 52.7m]     completed: synthstrip in 10.3 s
+[17:01:50 + 52.7m]   brain mask 84/124: sub-stroke0090 (synthstrip; per-patient timeout 15 min)
+[17:02:00 + 52.9m]     completed: synthstrip in 10.3 s
+[17:02:00 + 52.9m]   brain mask 85/124: sub-stroke0095 (synthstrip; per-patient timeout 15 min)
+[17:02:11 + 53.1m]     completed: synthstrip in 10.6 s
+[17:02:11 + 53.1m]   brain mask 86/124: sub-stroke0100 (synthstrip; per-patient timeout 15 min)
+[17:02:22 + 53.2m]     completed: synthstrip in 11.0 s
+[17:02:22 + 53.2m]   brain mask 87/124: sub-stroke0109 (synthstrip; per-patient timeout 15 min)
+[17:02:34 + 53.5m]     completed: synthstrip in 12.7 s
+[17:02:34 + 53.5m]   brain mask 88/124: sub-stroke0114 (synthstrip; per-patient timeout 15 min)
+[17:02:45 + 53.6m]     completed: synthstrip in 10.5 s
+[17:02:45 + 53.6m]   brain mask 89/124: sub-stroke0142 (synthstrip; per-patient timeout 15 min)
+[17:02:54 + 53.8m]     completed: synthstrip in 9.4 s
+[17:02:54 + 53.8m]   brain mask 90/124: sub-stroke0147 (synthstrip; per-patient timeout 15 min)
+[17:03:04 + 53.9m]     completed: synthstrip in 9.5 s
+[17:03:04 + 53.9m]   brain mask 91/124: sub-stroke0153 (synthstrip; per-patient timeout 15 min)
+[17:03:13 + 54.1m]     completed: synthstrip in 9.3 s
+[17:03:13 + 54.1m]   brain mask 92/124: sub-stroke0154 (synthstrip; per-patient timeout 15 min)
+[17:03:25 + 54.3m]     completed: synthstrip in 11.7 s
+[17:03:25 + 54.3m]   brain mask 93/124: sub-stroke0157 (synthstrip; per-patient timeout 15 min)
+[17:03:34 + 54.4m]     completed: synthstrip in 8.9 s
+[17:03:34 + 54.4m]   brain mask 94/124: sub-stroke0169 (synthstrip; per-patient timeout 15 min)
+[17:03:43 + 54.6m]     completed: synthstrip in 9.3 s
+[17:03:43 + 54.6m]   brain mask 95/124: sub-stroke0174 (synthstrip; per-patient timeout 15 min)
+[17:03:53 + 54.8m]     completed: synthstrip in 9.1 s
+[17:03:53 + 54.8m]   brain mask 96/124: sub-stroke0183 (synthstrip; per-patient timeout 15 min)
+[17:04:04 + 54.9m]     completed: synthstrip in 11.2 s
+[17:04:04 + 54.9m]   brain mask 97/124: sub-stroke0187 (synthstrip; per-patient timeout 15 min)
+[17:04:15 + 55.1m]     completed: synthstrip in 11.4 s
+[17:04:15 + 55.1m]   brain mask 98/124: sub-stroke0188 (synthstrip; per-patient timeout 15 min)
+[17:04:26 + 55.3m]     completed: synthstrip in 11.0 s
+[17:04:26 + 55.3m]   brain mask 99/124: sub-stroke0189 (synthstrip; per-patient timeout 15 min)
+[17:04:38 + 55.5m]     completed: synthstrip in 11.8 s
+[17:04:38 + 55.5m]   brain mask 100/124: sub-stroke0003 (synthstrip; per-patient timeout 15 min)
+[17:04:49 + 55.7m]     completed: synthstrip in 11.0 s
+[17:04:49 + 55.7m]   brain mask 101/124: sub-stroke0007 (synthstrip; per-patient timeout 15 min)
+[17:05:00 + 55.9m]     completed: synthstrip in 10.7 s
+[17:05:00 + 55.9m]   brain mask 102/124: sub-stroke0011 (synthstrip; per-patient timeout 15 min)
+[17:05:11 + 56.1m]     completed: synthstrip in 11.2 s
+[17:05:11 + 56.1m]   brain mask 103/124: sub-stroke0016 (synthstrip; per-patient timeout 15 min)
+[17:05:23 + 56.3m]     completed: synthstrip in 11.6 s
+[17:05:23 + 56.3m]   brain mask 104/124: sub-stroke0017 (synthstrip; per-patient timeout 15 min)
+[17:05:34 + 56.4m]     completed: synthstrip in 11.0 s
+[17:05:34 + 56.4m]   brain mask 105/124: sub-stroke0020 (synthstrip; per-patient timeout 15 min)
+[17:05:46 + 56.6m]     completed: synthstrip in 11.5 s
+[17:05:46 + 56.6m]   brain mask 106/124: sub-stroke0054 (synthstrip; per-patient timeout 15 min)
+[17:05:56 + 56.8m]     completed: synthstrip in 10.8 s
+[17:05:56 + 56.8m]   brain mask 107/124: sub-stroke0062 (synthstrip; per-patient timeout 15 min)
+[17:06:07 + 57.0m]     completed: synthstrip in 10.6 s
+[17:06:07 + 57.0m]   brain mask 108/124: sub-stroke0097 (synthstrip; per-patient timeout 15 min)
+[17:06:18 + 57.2m]     completed: synthstrip in 10.4 s
+[17:06:18 + 57.2m]   brain mask 109/124: sub-stroke0099 (synthstrip; per-patient timeout 15 min)
+[17:06:28 + 57.3m]     completed: synthstrip in 10.2 s
+[17:06:28 + 57.3m]   brain mask 110/124: sub-stroke0101 (synthstrip; per-patient timeout 15 min)
+[17:06:39 + 57.5m]     completed: synthstrip in 10.9 s
+[17:06:39 + 57.5m]   brain mask 111/124: sub-stroke0103 (synthstrip; per-patient timeout 15 min)
+[17:06:50 + 57.7m]     completed: synthstrip in 11.6 s
+[17:06:50 + 57.7m]   brain mask 112/124: sub-stroke0108 (synthstrip; per-patient timeout 15 min)
+[17:07:01 + 57.9m]     completed: synthstrip in 11.0 s
+[17:07:01 + 57.9m]   brain mask 113/124: sub-stroke0110 (synthstrip; per-patient timeout 15 min)
+[17:07:12 + 58.1m]     completed: synthstrip in 11.0 s
+[17:07:12 + 58.1m]   brain mask 114/124: sub-stroke0115 (synthstrip; per-patient timeout 15 min)
+[17:07:23 + 58.3m]     completed: synthstrip in 10.4 s
+[17:07:23 + 58.3m]   brain mask 115/124: sub-stroke0116 (synthstrip; per-patient timeout 15 min)
+[17:07:34 + 58.4m]     completed: synthstrip in 10.6 s
+[17:07:34 + 58.4m]   brain mask 116/124: sub-stroke0135 (synthstrip; per-patient timeout 15 min)
+[17:07:44 + 58.6m]     completed: synthstrip in 10.8 s
+[17:07:44 + 58.6m]   brain mask 117/124: sub-stroke0144 (synthstrip; per-patient timeout 15 min)
+[17:07:54 + 58.8m]     completed: synthstrip in 9.1 s
+[17:07:54 + 58.8m]   brain mask 118/124: sub-stroke0150 (synthstrip; per-patient timeout 15 min)
+[17:08:05 + 59.0m]     completed: synthstrip in 11.7 s
+[17:08:05 + 59.0m]   brain mask 119/124: sub-stroke0158 (synthstrip; per-patient timeout 15 min)
+[17:08:17 + 59.2m]     completed: synthstrip in 12.1 s
+[17:08:17 + 59.2m]   brain mask 120/124: sub-stroke0165 (synthstrip; per-patient timeout 15 min)
+[17:08:26 + 59.3m]     completed: synthstrip in 8.8 s
+[17:08:26 + 59.3m]   brain mask 121/124: sub-stroke0168 (synthstrip; per-patient timeout 15 min)
+[17:08:36 + 59.5m]     completed: synthstrip in 9.6 s
+[17:08:36 + 59.5m]   brain mask 122/124: sub-stroke0171 (synthstrip; per-patient timeout 15 min)
+[17:08:47 + 59.7m]     completed: synthstrip in 11.1 s
+[17:08:47 + 59.7m]   brain mask 123/124: sub-stroke0172 (synthstrip; per-patient timeout 15 min)
+[17:08:57 + 59.8m]     completed: synthstrip in 10.1 s
+[17:08:57 + 59.8m]   brain mask 124/124: sub-stroke0176 (synthstrip; per-patient timeout 15 min)
+[17:09:07 + 60.0m]     completed: synthstrip in 9.6 s
+[17:09:12 + 60.1m]   brain masks: {'synthstrip': 124}
+[17:10:05 + 61.0m]   window check: {'cbf': {'window': [0, 35], 'observed_p1_p50_p99': [0.0, 13.9609375, 120.71875]}, 'cbv': {'window': [0, 10], 'observed_p1_p50_p99': [-8.333984375, 2.7431640625, 28.8671875]}, 'mtt': {'window': [0, 20], 'observed_p1_p50_p99': [-64.203125, 11.44140625, 24.9140625]}, 'tmax': {'window': [0, 7], 'observed_p1_p50_p99': [-30.0, 2.0654296875, 16.5078125]}, 'cta': {'window': [0, 90], 'observed_p1_p50_p99': [0.0, 45.5, 651.0]}}
+[17:10:44 + 61.6m]   lesion coverage by the brain mask (dev): median 1.000, below 0.9: 7
+[17:14:59 + 65.9m]     [1 min] 5,  2.58s/it] | Preprocessing cases:  75%|███████▌  | 3/4 [00:10<00:03,  3.32s/it] | Preprocessing cases: 100%|██████████| 4/4 [00:10<00:00,  2.17s/it] | Preprocessing cases: 100%|██████████| 4/4 [00:10<00:00,  2.73s/it]
+[17:15:59 + 66.9m]     [1 min] 2026-09-14 17:15:13.280469: This split has 3 training and 1 validation cases. | using pin_memory on device 0
+[17:16:59 + 67.9m]     [2 min] warnings.warn(
+[17:17:59 + 68.9m]     [3 min] warnings.warn(
+[17:18:59 + 69.9m]     [4 min] warnings.warn(
+[17:19:59 + 70.9m]     [5 min] warnings.warn(
+[17:20:59 + 71.9m]     [6 min] 2026-09-14 17:20:37.331525: Yayy! New best EMA pseudo Dice: 0.6155999898910522 | 2026-09-14 17:20:41.880738: Training done.
+[17:21:59 + 72.9m]     [7 min] 2026-09-14 17:21:34.225137: Validation complete | 2026-09-14 17:21:34.225389: Mean Validation Dice:  0.626548273244649
+[17:23:32 + 74.4m]     [1 min] [00:01<00:03,  4.32it/s] |  33%|███▎      | 6/18 [00:01<00:02,  4.31it/s] |  39%|███▉      | 7/18 [00:01<00:02,  4.29it/s] |  44%|████▍     | 8/18 [00:01<00:02,  4.29it/s] |  50%|█████     | 9/18 [00:02<00:02,  4.28it/s]
+[17:24:32 + 75.4m]     [2 min] cting results:   0%|          | 0/4 [00:00<?, ?it/s] | Collecting results: 100%|██████████| 4/4 [00:04<00:00,  1.15s/it] | Collecting results: 100%|██████████| 4/4 [00:04<00:00,  1.15s/it] | Segmentation export complete.
+[17:26:04 + 76.9m]   nnU-Net smoke OK on NVIDIA A100-SXM4-80GB: median epoch 33 s -> 250 epochs ≈ 2.3 h per arm; reader SimpleITKIO -> layout {'transpose_210'}; production trainer contract {'ok': True, 'epoch': 1, 'loss': 0.5717359781265259, 'save_every': 10}; patch [28, 256, 192]
+[17:26:04 + 76.9m] stage complete: Q_qc
+[17:36:22 + 87.3m]   [H_tree_2mm/smoothed_native_grid] n=30 | Dice 0.215 (0.148-0.287) | official Dice 0.215, AVD 22.2 ml, lesion F1 0.059 | median abs vol err 15.3 ml [zero-pred baseline 14.0] (signed +9.9) | <5ml 0.010 (n=8) >=5ml 0.289 | ASD 16.2 mm (n=30, empty 0)
+[17:36:22 + 87.3m]   [H_tree_2mm/raw_native_grid] n=30 | Dice 0.194 (0.132-0.261) | official Dice 0.194, AVD 22.2 ml, lesion F1 0.008 | median abs vol err 15.3 ml [zero-pred baseline 14.0] (signed +9.8) | <5ml 0.011 (n=8) >=5ml 0.260 | ASD 15.9 mm (n=30, empty 0)
+[17:36:22 + 87.3m] stage complete: H_tree
+[17:37:34 + 88.5m]     feature build at 1 mm: ~24 s per patient (~39 min); process RSS 2.2 GB
+[18:10:55 +121.8m]     H1 trained on 4,140,000 sampled voxels (2.8% positive); RSS 2.2 GB
+[18:16:13 +127.1m]   [H1_tree_1mm/smoothed_native_grid] n=30 | Dice 0.211 (0.146-0.281) | official Dice 0.211, AVD 22.8 ml, lesion F1 0.050 | median abs vol err 14.3 ml [zero-pred baseline 14.0] (signed +8.2) | <5ml 0.020 (n=8) >=5ml 0.280 | ASD 16.2 mm (n=30, empty 0)
+[18:16:13 +127.1m] stage complete: H1_tree_1mm
+[18:25:31 +136.4m]     [2 min] n': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}, 'batch_dice': False} |  | Preprocessing cases:   0%|          | 0/99 [00:00<?, ?it/s]
+[18:27:31 +138.4m]     [4 min] 26s/it] | Preprocessing cases:  85%|████████▍ | 84/99 [01:56<00:14,  1.06it/s] | Preprocessing cases:  86%|████████▌ | 85/99 [01:58<00:17,  1.23s/it] | Preprocessing cases:  87%|████████▋ | 86/99 [02:04<00:35,  2.73s/it]
+[18:29:31 +140.4m]     [6 min] 08s/it] | Preprocessing cases:  99%|█████████▉| 98/99 [02:17<00:01,  1.17s/it] | Preprocessing cases: 100%|██████████| 99/99 [02:18<00:00,  1.03s/it] | Preprocessing cases: 100%|██████████| 99/99 [02:18<00:00,  1.40s/it]
+[18:29:31 +140.4m]   R0_maps: plan/preprocess 6 min
+[18:29:31 +140.4m]   R0_maps: realized plan spacing [2.0, 0.41015625, 0.41015625], patch [32, 256, 192], batch 2
+[18:29:31 +140.4m]   R0_maps: training from scratch with nnUNetTrainer_250epochs_ckpt10
+[18:34:31 +145.4m]     [5 min] warnings.warn(
+[18:39:31 +150.4m]     [10 min] warnings.warn(
+[18:39:48 +150.7m]     checkpoint sync: 2 file(s) published; durable 11
+[18:44:31 +155.4m]     [15 min] warnings.warn(
+[18:44:57 +155.8m]     checkpoint sync: 1 file(s) published; durable 19
+[18:49:31 +160.4m]     [20 min] warnings.warn(
+[18:50:14 +161.1m]     checkpoint sync: 2 file(s) published; durable 26
+[18:54:31 +165.4m]     [25 min] warnings.warn(
+[18:56:06 +167.0m]     checkpoint sync: 2 file(s) published; durable 35
+[18:59:31 +170.4m]     [30 min] warnings.warn(
+[19:01:57 +172.8m]     checkpoint sync: 2 file(s) published; durable 41
+[19:04:31 +175.4m]     [35 min] warnings.warn(
+[19:07:07 +178.0m]     checkpoint sync: 1 file(s) published; durable 50
+[19:09:31 +180.4m]     [40 min] warnings.warn(
+[19:12:21 +183.2m]     checkpoint sync: 2 file(s) published; durable 60
+[19:14:39 +185.5m]     [45 min] warnings.warn(
+[19:19:39 +190.5m]     [50 min] warnings.warn(
+[19:22:33 +193.4m]     checkpoint sync: 1 file(s) published; durable 70
+[19:24:39 +195.5m]     [55 min] warnings.warn(
+[19:27:43 +198.6m]     checkpoint sync: 1 file(s) published; durable 80
+[19:29:39 +200.5m]     [60 min] warnings.warn(
+[19:32:53 +203.8m]     checkpoint sync: 1 file(s) published; durable 90
+[19:34:39 +205.5m]     [65 min] warnings.warn(
+[19:38:03 +208.9m]     checkpoint sync: 1 file(s) published; durable 100
+[19:39:39 +210.5m]     [70 min] warnings.warn(
+[19:44:39 +215.5m]     [75 min] warnings.warn(
+[19:48:15 +219.1m]     checkpoint sync: 1 file(s) published; durable 110
+[19:49:39 +220.5m]     [80 min] warnings.warn(
+[19:53:25 +224.3m]     checkpoint sync: 1 file(s) published; durable 120
+[19:54:42 +225.6m]     [85 min] warnings.warn(
+[19:58:34 +229.5m]     checkpoint sync: 1 file(s) published; durable 130
+[19:59:51 +230.7m]     [90 min] warnings.warn(
+[20:03:44 +234.6m]     checkpoint sync: 1 file(s) published; durable 140
+[20:05:01 +235.9m]     [96 min] warnings.warn(
+[20:10:01 +240.9m]     [101 min] warnings.warn(
+[20:13:57 +244.8m]     checkpoint sync: 1 file(s) published; durable 150
+[20:15:16 +246.1m]     [106 min] warnings.warn(
+[20:19:06 +250.0m]     checkpoint sync: 1 file(s) published; durable 160
+[20:20:23 +251.3m]     [111 min] warnings.warn(
+[20:24:16 +255.1m]     checkpoint sync: 1 file(s) published; durable 170
+[20:25:32 +256.4m]     [116 min] warnings.warn(
+[20:29:25 +260.3m]     checkpoint sync: 1 file(s) published; durable 180
+[20:30:43 +261.6m]     [121 min] warnings.warn(
+[20:35:43 +266.6m]     [126 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[20:39:38 +270.5m]     checkpoint sync: 1 file(s) published; durable 190
+[20:40:56 +271.8m]     [131 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[20:44:48 +275.7m]     checkpoint sync: 1 file(s) published; durable 200
+[20:46:04 +277.0m]     [137 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[20:49:58 +280.8m]     checkpoint sync: 1 file(s) published; durable 210
+[20:51:13 +282.1m]     [142 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[20:55:08 +286.0m]     checkpoint sync: 1 file(s) published; durable 220
+[20:56:24 +287.3m]     [147 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[21:01:24 +292.3m]     [152 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[21:05:21 +296.2m]     checkpoint sync: 1 file(s) published; durable 230
+[21:06:38 +297.5m]     [157 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[21:10:31 +301.4m]     checkpoint sync: 1 file(s) published; durable 240
+[21:11:50 +302.7m]     [162 min] 2026-09-14 20:15:47.450027: Epoch time: 37.21 s | 2026-09-14 20:15:50.464792:
+[21:15:38 +306.5m]     checkpoint sync: 1 file(s) published; durable 250
+[21:16:50 +307.7m]     [167 min] 2026-09-14 21:16:34.014678: predicting sub-stroke0189 | 2026-09-14 21:16:34.116346: sub-stroke0189, shape torch.Size([4, 45, 408, 356]), rank 0
+[21:21:50 +312.7m]     [172 min] 2026-09-14 21:16:51.633881: Validation complete | 2026-09-14 21:16:51.634076: Mean Validation Dice:  0.13790622584443263
+[21:21:56 +312.8m]   R0_maps: model bundle saved to Drive (6 files, identity folder 41985b109134)
+[21:24:09 +315.0m]     [2 min] 03<00:03,  3.80it/s] |  56%|█████▌    | 15/27 [00:03<00:03,  3.80it/s] |  59%|█████▉    | 16/27 [00:04<00:02,  3.80it/s] |  63%|██████▎   | 17/27 [00:04<00:02,  3.80it/s] |  67%|██████▋   | 18/27 [00:04<00:02,  3.80it/s]
+[21:26:09 +317.0m]     [4 min]  results:   0%|          | 0/30 [00:00<?, ?it/s] | Collecting results: 100%|██████████| 30/30 [00:03<00:00,  8.19it/s] | Collecting results: 100%|██████████| 30/30 [00:03<00:00,  8.19it/s] | Segmentation export complete.
+[21:33:44 +324.6m]   [R0_maps/argmax_native_grid] n=30 | Dice 0.138 (0.075-0.209) | official Dice 0.138, AVD 24.8 ml, lesion F1 0.056 | median abs vol err 12.3 ml [zero-pred baseline 14.0] (signed -12.3) | <5ml 0.003 (n=8) >=5ml 0.187 | ASD 17.5 mm (n=26, empty 4)
+[21:33:44 +324.6m]   [R0_maps/smoothed2mm_native_grid] n=30 | Dice 0.124 (0.064-0.194) | official Dice 0.124, AVD 25.8 ml, lesion F1 0.054 | median abs vol err 13.0 ml [zero-pred baseline 14.0] (signed -13.0) | <5ml 0.001 (n=8) >=5ml 0.169 | ASD 18.6 mm (n=22, empty 8)
+[21:33:44 +324.6m]   R0_maps: {'spacing': [2.0, 0.41015625, 0.41015625], 'patch_size': [32, 256, 192], 'batch_size': 2, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}} | parameters 381293738 | epochs 250
+[21:33:45 +324.6m] stage complete: R0_maps
+[21:44:44 +335.6m]     [2 min] It is up to you to decide whether that's a problem. You should run nnUNetv2_plot_overlay_pngs to verify that segmentations and data overlap. | Experiment planning...
+[21:46:44 +337.6m]     [4 min] 67s/it] | Preprocessing cases:  57%|█████▋    | 56/99 [01:31<00:53,  1.25s/it] | Preprocessing cases:  58%|█████▊    | 57/99 [01:37<01:40,  2.40s/it] | Preprocessing cases:  59%|█████▊    | 58/99 [01:38<01:25,  2.08s/it]
+[21:48:44 +339.6m]     [6 min] unet/raw/Dataset602_ISLES24_R1_maps_cta/imagesTr/sub-stroke0179_0004.nii.gz'] | It is up to you to decide whether that's a problem. You should run nnUNetv2_plot_overlay_pngs to verify that segmentations and data overlap.
+[21:48:44 +339.6m]   R1_maps_cta: plan/preprocess 6 min
+[21:48:44 +339.6m]   R1_maps_cta: realized plan spacing [2.0, 0.41015625, 0.41015625], patch [32, 224, 192], batch 2
+[21:48:44 +339.6m]   R1_maps_cta: training from scratch with nnUNetTrainer_250epochs_ckpt10
+[21:53:44 +344.6m]     [5 min] warnings.warn(
+[21:53:51 +344.7m]     checkpoint sync: 1 file(s) published; durable 4
+[21:58:45 +349.6m]     [10 min] warnings.warn(
+[21:59:06 +350.0m]     checkpoint sync: 2 file(s) published; durable 12
+[22:03:45 +354.6m]     [15 min] warnings.warn(
+[22:04:24 +355.3m]     checkpoint sync: 2 file(s) published; durable 20
+[22:08:45 +359.6m]     [20 min] warnings.warn(
+[22:09:35 +360.5m]     checkpoint sync: 1 file(s) published; durable 26
+[22:13:45 +364.6m]     [25 min] warnings.warn(
+[22:15:28 +366.4m]     checkpoint sync: 2 file(s) published; durable 31
+[22:18:45 +369.6m]     [30 min] warnings.warn(
+[22:20:39 +371.5m]     checkpoint sync: 1 file(s) published; durable 40
+[22:23:45 +374.6m]     [35 min] warnings.warn(
+[22:25:50 +376.7m]     checkpoint sync: 1 file(s) published; durable 50
+[22:28:45 +379.6m]     [40 min] warnings.warn(
+[22:31:01 +381.9m]     checkpoint sync: 1 file(s) published; durable 60
+[22:33:45 +384.6m]     [45 min] warnings.warn(
+[22:36:12 +387.1m]     checkpoint sync: 1 file(s) published; durable 70
+[22:38:45 +389.6m]     [50 min] warnings.warn(
+[22:41:23 +392.3m]     checkpoint sync: 1 file(s) published; durable 80
+[22:43:45 +394.6m]     [55 min] warnings.warn(
+[22:46:34 +397.4m]     checkpoint sync: 1 file(s) published; durable 90
+[22:48:45 +399.6m]     [60 min] warnings.warn(
+[22:53:45 +404.6m]     [65 min] warnings.warn(
+[22:56:50 +407.7m]     checkpoint sync: 1 file(s) published; durable 100
+[22:58:45 +409.6m]     [70 min] warnings.warn(
+[23:02:01 +412.9m]     checkpoint sync: 1 file(s) published; durable 110
+[23:03:45 +414.6m]     [75 min] warnings.warn(
+[23:07:12 +418.1m]     checkpoint sync: 1 file(s) published; durable 120
+[23:08:45 +419.6m]     [80 min] warnings.warn(
+[23:12:22 +423.2m]     checkpoint sync: 1 file(s) published; durable 130
+[23:13:45 +424.6m]     [85 min] warnings.warn(
+[23:17:34 +428.4m]     checkpoint sync: 1 file(s) published; durable 140
+[23:18:49 +429.7m]     [90 min] warnings.warn(
+[23:23:49 +434.7m]     [95 min] warnings.warn(
+[23:27:48 +438.7m]     checkpoint sync: 1 file(s) published; durable 150
+[23:29:03 +439.9m]     [100 min] warnings.warn(
+[23:32:58 +443.8m]     checkpoint sync: 1 file(s) published; durable 160
+[23:34:16 +445.1m]     [106 min] warnings.warn(
+[23:38:09 +449.0m]     checkpoint sync: 1 file(s) published; durable 170
+[23:39:25 +450.3m]     [111 min] warnings.warn(
+[23:43:19 +454.2m]     checkpoint sync: 1 file(s) published; durable 180
+[23:44:36 +455.5m]     [116 min] warnings.warn(
+[23:48:30 +459.4m]     checkpoint sync: 1 file(s) published; durable 190
+[23:49:45 +460.6m]     [121 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[23:53:40 +464.6m]     checkpoint sync: 1 file(s) published; durable 200
+[23:54:58 +465.9m]     [126 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[23:59:58 +470.9m]     [131 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[00:03:55 +474.8m]     checkpoint sync: 1 file(s) published; durable 210
+[00:05:11 +476.1m]     [136 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[00:09:05 +480.0m]     checkpoint sync: 1 file(s) published; durable 220
+[00:10:22 +481.2m]     [142 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[00:14:16 +485.1m]     checkpoint sync: 1 file(s) published; durable 230
+[00:15:32 +486.4m]     [147 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[00:19:26 +490.3m]     checkpoint sync: 1 file(s) published; durable 240
+[00:20:43 +491.6m]     [152 min] 2026-09-14 23:29:19.907831: train_loss -0.4989 | 2026-09-14 23:29:19.909849:
+[00:24:34 +495.4m]     checkpoint sync: 1 file(s) published; durable 250
+[00:25:43 +496.6m]     [157 min] 2026-09-15 00:23:33.157256: Epoch time: 34.23 s | 2026-09-15 00:23:36.875299: Training done.
+[00:30:43 +501.6m]     [162 min] 2026-09-15 00:26:43.800174: Validation complete | 2026-09-15 00:26:43.800404: Mean Validation Dice:  0.1746087926958638
+[00:30:49 +501.7m]   R1_maps_cta: model bundle saved to Drive (6 files, identity folder 49361d5b9449)
+[00:32:59 +503.9m]     [2 min] perform_everything_on_device: True |  |   0%|          | 0/27 [00:00<?, ?it/s]
+[00:34:59 +505.9m]     [4 min] 05<00:00,  4.27it/s] |  93%|█████████▎| 25/27 [00:05<00:00,  4.27it/s] |  96%|█████████▋| 26/27 [00:06<00:00,  4.27it/s] | 100%|██████████| 27/27 [00:06<00:00,  4.27it/s] | 100%|██████████| 27/27 [00:06<00:00,  4.29it/s]
+[00:36:59 +507.9m]     [6 min]  results:   0%|          | 0/30 [00:00<?, ?it/s] | Collecting results: 100%|██████████| 30/30 [00:05<00:00,  5.83it/s] | Collecting results: 100%|██████████| 30/30 [00:05<00:00,  5.83it/s] | Segmentation export complete.
+[00:45:39 +516.5m]   [R1_maps_cta/argmax_native_grid] n=30 | Dice 0.175 (0.100-0.261) | official Dice 0.175, AVD 23.2 ml, lesion F1 0.041 | median abs vol err 12.1 ml [zero-pred baseline 14.0] (signed -11.6) | <5ml 0.007 (n=8) >=5ml 0.236 | ASD 19.7 mm (n=30, empty 0)
+[00:45:40 +516.5m]   [R1_maps_cta/smoothed2mm_native_grid] n=30 | Dice 0.165 (0.088-0.252) | official Dice 0.165, AVD 24.0 ml, lesion F1 0.054 | median abs vol err 12.7 ml [zero-pred baseline 14.0] (signed -12.1) | <5ml 0.001 (n=8) >=5ml 0.224 | ASD 24.0 mm (n=25, empty 5)
+[00:45:40 +516.5m]   R1_maps_cta: {'spacing': [2.0, 0.41015625, 0.41015625], 'patch_size': [32, 224, 192], 'batch_size': 2, 'architecture': {'network_class_name': 'dynamic_network_architectures.architectures.unet.ResidualEncoderUNet', 'arch_kwargs': {'n_stages': 6, 'features_per_stage': [32, 64, 128, 256, 320, 320], 'conv_op': 'torch.nn.modules.conv.Conv3d', 'kernel_sizes': [[1, 3, 3], [1, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3], [3, 3, 3]], 'strides': [[1, 1, 1], [1, 2, 2], [1, 2, 2], [2, 2, 2], [2, 2, 2], [2, 2, 2]], 'n_blocks_per_stage': [1, 3, 4, 6, 6, 6], 'n_conv_per_stage_decoder': [1, 1, 1, 1, 1], 'conv_bias': True, 'norm_op': 'torch.nn.modules.instancenorm.InstanceNorm3d', 'norm_op_kwargs': {'eps': 1e-05, 'affine': True}, 'dropout_op': None, 'dropout_op_kwargs': None, 'nonlin': 'torch.nn.LeakyReLU', 'nonlin_kwargs': {'inplace': True}}, '_kw_requires_import': ['conv_op', 'norm_op', 'dropout_op', 'nonlin']}} | parameters 381294890 | epochs 250
+[00:45:40 +516.6m] stage complete: R1_maps_cta
+[00:45:40 +516.6m]   R0 vs R1 realized plans DIFFER: {'patch_size': ([32, 256, 192], [32, 224, 192])} (report; CTA is then not the only change)
+[00:45:43 +516.6m] stage complete: C_compare
+[00:45:43 +516.6m] stage complete: F_final

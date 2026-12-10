@@ -1,0 +1,19 @@
+m1,m2,group,double fault (share of true infarct missed by both),disagreement on true infarct (share found by exactly one),shared false-alarm rate (both / either)
+A1,A1_bigspec,5 to 50 ml,0.572,0.099,0.346
+A1,A1_bigspec,50 ml or more,0.616,0.085,0.652
+A1,A1_bigspec,under 5 ml,0.622,0.225,0.194
+A1,A1_repeat,5 to 50 ml,0.579,0.076,0.423
+A1,A1_repeat,50 ml or more,0.624,0.064,0.675
+A1,A1_repeat,under 5 ml,0.671,0.139,0.302
+A1,tree,5 to 50 ml,0.566,0.186,0.186
+A1,tree,50 ml or more,0.583,0.163,0.435
+A1,tree,under 5 ml,0.687,0.293,0.049
+A1_bigspec,tree,5 to 50 ml,0.551,0.204,0.182
+A1_bigspec,tree,50 ml or more,0.577,0.172,0.454
+A1_bigspec,tree,under 5 ml,0.669,0.249,0.089
+A1_repeat,A1_bigspec,5 to 50 ml,0.551,0.123,0.32
+A1_repeat,A1_bigspec,50 ml or more,0.61,0.088,0.716
+A1_repeat,A1_bigspec,under 5 ml,0.608,0.186,0.222
+A1_repeat,tree,5 to 50 ml,0.55,0.198,0.183
+A1_repeat,tree,50 ml or more,0.575,0.171,0.452
+A1_repeat,tree,under 5 ml,0.674,0.251,0.08

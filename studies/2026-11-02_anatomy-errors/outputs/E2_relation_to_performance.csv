@@ -1,0 +1,15 @@
+measure,n,spearman_with_mean_dice,ci95,spearman_with_size_adjusted_mean_dice,ci95_size_adjusted,spearman_with_log_volume
+reference__outside_mask_0_5mm,98,0.443,"[0.268, 0.587]",0.023,"[-0.163, 0.213]",0.617
+reference__inside_0_5mm,98,0.218,"[0.007, 0.411]",-0.043,"[-0.209, 0.135]",0.389
+false_mark__outside_mask_0_5mm,98,0.006,"[-0.218, 0.221]",0.11,"[-0.089, 0.3]",-0.006
+false_mark__inside_0_5mm,98,0.213,"[0.023, 0.397]",0.091,"[-0.098, 0.275]",0.34
+missed__inside_0_5mm,98,0.251,"[0.029, 0.447]",-0.001,"[-0.182, 0.171]",0.389
+missed__inside_over_15mm,98,-0.047,"[-0.24, 0.161]",0.03,"[-0.158, 0.22]",-0.231
+reference__tmax_0_2_share_of_valid,97,-0.019,"[-0.225, 0.177]",-0.011,"[-0.2, 0.187]",0.039
+reference__tmax_2_4_share_of_valid,97,-0.362,"[-0.527, -0.179]",-0.239,"[-0.402, -0.044]",-0.25
+reference__tmax_4_6_share_of_valid,97,-0.348,"[-0.547, -0.133]",-0.311,"[-0.461, -0.119]",-0.225
+reference__rel_cbf_median,97,-0.7,"[-0.806, -0.56]",-0.626,"[-0.728, -0.476]",-0.363
+reference__hu_minus_reference,98,-0.221,"[-0.415, -0.006]",-0.081,"[-0.27, 0.111]",-0.126
+reference__occl_dist_median_mm,95,-0.35,"[-0.528, -0.15]",-0.268,"[-0.473, -0.064]",-0.066
+reference__occl_dist_over_40mm_share,95,-0.38,"[-0.547, -0.186]",-0.274,"[-0.464, -0.069]",-0.098
+reference_piece_centroids_over_40mm_share,95,-0.212,"[-0.408, 0.003]",-0.208,"[-0.391, -0.018]",0.012

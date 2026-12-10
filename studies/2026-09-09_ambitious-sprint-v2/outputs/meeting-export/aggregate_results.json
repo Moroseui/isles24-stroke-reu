@@ -1,0 +1,73 @@
+{
+  "run": "ambitious-sprint-v2",
+  "profile": "full",
+  "session": "20260909T053021Z",
+  "grid_mm": 2.0,
+  "seed": 20260908,
+  "cohort_counts": {
+    "planned_dev": 69,
+    "planned_test": 30,
+    "folds": 5,
+    "cached_dev": 69,
+    "cached_test": 30
+  },
+  "n_cache_failures": 0,
+  "decision_settings": {
+    "m1_cutoff": 0.2,
+    "m2_offset_mm": 4.0
+  },
+  "caveats": [
+    "Dice vs complete follow-up lesion; prediction=0 outside feature mask",
+    "Model-1 outputs are ranking scores, not calibrated probabilities",
+    "development metrics are OOF-tuned; pseudo-test is the headline",
+    "2 mm grid / cohort differ from the ISLES24 challenge evaluation",
+    "LVO annotation masks are inputs to two features"
+  ],
+  "pseudo_test_m1_dice": {
+    "n": 30,
+    "mean": 0.17320763120993002,
+    "median": 0.1189654321305193,
+    "ci95": [
+      0.1094810459359342,
+      0.24543537588823974
+    ]
+  },
+  "pseudo_test_m2_dice": {
+    "n": 30,
+    "mean": 0.14656291020596987,
+    "median": 0.0607148408741119,
+    "ci95": [
+      0.08395878091464964,
+      0.217220853818593
+    ]
+  },
+  "pseudo_test_m1_abs_vol_err_ml": {
+    "n": 30,
+    "mean": 36.133333333333326,
+    "median": 32.504000000000005,
+    "ci95": [
+      27.546026666666666,
+      45.80477333333333
+    ]
+  },
+  "pseudo_test_m2_abs_vol_err_ml": {
+    "n": 30,
+    "mean": 21.028800000000004,
+    "median": 9.968,
+    "ci95": [
+      10.918953333333333,
+      34.36275999999999
+    ]
+  },
+  "pseudo_test_lesion_fraction_inside_feature_mask": {
+    "n": 30,
+    "mean": 0.9025273291939963,
+    "median": 0.967162870557241,
+    "ci95": [
+      0.8457571791951923,
+      0.9477964737427724
+    ]
+  },
+  "pseudo_test_m1_penumbra_auc_mean": 0.7037430641988264,
+  "dev_oof_tuned_m1_dice_mean": 0.1734635016777249
+}

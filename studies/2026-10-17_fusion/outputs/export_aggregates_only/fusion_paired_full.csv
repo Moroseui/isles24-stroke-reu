@@ -1,0 +1,26 @@
+role,comparison,amount,pooled Dice (95% CI),mean Dice per patient (95% CI),"mean Dice, 50 ml or more","mean Dice, under 5 ml","false-positive ml change, under 5 ml patients (pooled)",better / worse / tied
+PRIMARY,"max(tree, A1) minus mean(tree, A1)",S,-0.002 (-0.004 to +0.001),-0.003 (-0.005 to -0.001),-0.001 (20 patients),-0.002 (28 patients),0.3,28 / 47 / 24
+exploratory (development selection),"tree alone minus mean(tree, A1)",S,-0.039 (-0.056 to -0.024),-0.043 (-0.059 to -0.028),-0.034 (20 patients),-0.030 (28 patients),4.9,26 / 55 / 18
+exploratory (development selection),"U-Net alone minus mean(tree, A1)",S,-0.062 (-0.090 to -0.038),-0.061 (-0.088 to -0.036),-0.047 (20 patients),-0.031 (28 patients),4.9,25 / 63 / 11
+exploratory (development selection),"A1 nnU-Net alone minus mean(tree, A1)",S,-0.009 (-0.018 to -0.001),-0.008 (-0.021 to +0.004),-0.011 (20 patients),+0.003 (28 patients),0.7,37 / 50 / 12
+exploratory (development selection),"max(tree, A1) minus mean(tree, A1)",S,-0.002 (-0.004 to +0.001),-0.003 (-0.005 to -0.001),-0.001 (20 patients),-0.002 (28 patients),0.3,28 / 47 / 24
+exploratory (development selection),"rank-max(tree, A1) minus mean(tree, A1)",S,-0.007 (-0.014 to -0.002),-0.012 (-0.025 to +0.001),-0.006 (20 patients),-0.021 (28 patients),3.5,37 / 53 / 9
+exploratory (development selection),"noisy-OR(tree, A1) minus mean(tree, A1)",S,-0.001 (-0.003 to +0.001),-0.002 (-0.003 to -0.000),-0.000 (20 patients),-0.001 (28 patients),0.1,23 / 46 / 30
+exploratory (development selection),"geometric mean(tree, A1) minus mean(tree, A1)",S,+0.002 (-0.004 to +0.009),+0.006 (-0.006 to +0.017),-0.003 (20 patients),+0.008 (28 patients),-1.5,49 / 39 / 11
+exploratory (development selection),"mean(tree, U-Net) minus mean(tree, A1)",S,-0.040 (-0.060 to -0.023),-0.041 (-0.062 to -0.022),-0.028 (20 patients),-0.027 (28 patients),4.1,26 / 60 / 13
+exploratory (development selection),"max(tree, U-Net) minus mean(tree, A1)",S,-0.049 (-0.073 to -0.031),-0.049 (-0.071 to -0.028),-0.035 (20 patients),-0.031 (28 patients),4.9,25 / 61 / 13
+exploratory (development selection),"rank-max(tree, U-Net) minus mean(tree, A1)",S,-0.053 (-0.079 to -0.033),-0.053 (-0.077 to -0.030),-0.038 (20 patients),-0.027 (28 patients),4.2,25 / 61 / 13
+exploratory (development selection),"noisy-OR(tree, U-Net) minus mean(tree, A1)",S,-0.046 (-0.069 to -0.028),-0.046 (-0.067 to -0.025),-0.033 (20 patients),-0.027 (28 patients),4.2,25 / 61 / 13
+exploratory (development selection),"geometric mean(tree, U-Net) minus mean(tree, A1)",S,-0.037 (-0.056 to -0.021),-0.039 (-0.060 to -0.019),-0.026 (20 patients),-0.023 (28 patients),3.6,31 / 55 / 13
+exploratory (development selection),"mean(U-Net, A1) minus mean(tree, A1)",S,-0.008 (-0.017 to -0.001),-0.006 (-0.016 to +0.004),-0.008 (20 patients),-0.003 (28 patients),-0.2,40 / 45 / 14
+exploratory (development selection),"max(U-Net, A1) minus mean(tree, A1)",S,-0.017 (-0.031 to -0.005),-0.015 (-0.029 to -0.003),-0.011 (20 patients),-0.007 (28 patients),0.8,37 / 49 / 13
+exploratory (development selection),"rank-max(U-Net, A1) minus mean(tree, A1)",S,-0.015 (-0.025 to -0.006),-0.014 (-0.027 to -0.000),-0.013 (20 patients),-0.021 (28 patients),3.1,38 / 50 / 11
+exploratory (development selection),"noisy-OR(U-Net, A1) minus mean(tree, A1)",S,-0.014 (-0.027 to -0.003),-0.013 (-0.026 to -0.001),-0.010 (20 patients),-0.007 (28 patients),0.7,38 / 48 / 13
+exploratory (development selection),"geometric mean(U-Net, A1) minus mean(tree, A1)",S,-0.002 (-0.010 to +0.007),+0.005 (-0.006 to +0.017),-0.011 (20 patients),+0.012 (28 patients),-1.9,43 / 44 / 12
+exploratory (development selection),"mean(tree, U-Net, A1) minus mean(tree, A1)",S,-0.006 (-0.013 to +0.001),-0.005 (-0.013 to +0.004),-0.003 (20 patients),-0.005 (28 patients),0.3,36 / 48 / 15
+exploratory (development selection),"max(tree, U-Net, A1) minus mean(tree, A1)",S,-0.015 (-0.029 to -0.004),-0.014 (-0.026 to -0.002),-0.008 (20 patients),-0.011 (28 patients),1.6,31 / 55 / 13
+exploratory (development selection),"rank-max(tree, U-Net, A1) minus mean(tree, A1)",S,-0.013 (-0.022 to -0.005),-0.013 (-0.026 to +0.001),-0.010 (20 patients),-0.021 (28 patients),3.0,33 / 54 / 12
+exploratory (development selection),"noisy-OR(tree, U-Net, A1) minus mean(tree, A1)",S,-0.013 (-0.026 to -0.003),-0.013 (-0.025 to -0.001),-0.006 (20 patients),-0.010 (28 patients),1.3,32 / 53 / 14
+exploratory (development selection),"geometric mean(tree, U-Net, A1) minus mean(tree, A1)",S,+0.002 (-0.005 to +0.011),+0.013 (+0.001 to +0.026),-0.008 (20 patients),+0.013 (28 patients),-2.6,41 / 44 / 14
+exploratory (development selection),"mean(tree, A1) with D1 amount (decoding r2, rescored) minus mean(tree, A1)",S,-0.007 (-0.024 to +0.007),+0.001 (-0.004 to +0.007),+0.017 (20 patients),-0.006 (28 patients),211.4,51 / 36 / 12
+primary pair at the tree's amount (secondary),"max(tree, A1) minus mean(tree, A1)",T,-0.003 (-0.005 to -0.001),-0.002 (-0.004 to -0.001),-0.003 (20 patients),-0.001 (28 patients),0.3,26 / 49 / 24

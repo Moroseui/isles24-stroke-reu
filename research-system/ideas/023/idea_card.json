@@ -1,0 +1,126 @@
+{
+  "id": "isles24-scout-002-c07",
+  "track": "wide",
+  "search_mode": "C",
+  "title": "The joint CBV/MTT compensation state at matched flow",
+  "question": "Does a specified map-input final-infarct model use the joint CBV/MTT compensation state at matched CBF deficit when that state has a precise outcome relationship in the training cohort?",
+  "deliverable_original": "The final-infarct model is using the autoregulatory blood-volume reserve -- capillary volume held at or above mirror-normal while flow falls -- as its tissue-salvageability signal, distinguishing the still-compensating penumbra from the collapsed core at matched flow deficit.",
+  "deliverable_sentence": "This map-input final-infarct model is using the joint CBV/MTT compensation state at matched CBF deficit when it predicts tissue fate in this ISLES'24 cohort.",
+  "rung": "Rung 1 conditional on the Stage 0 and edit-validity gates. Rung 2 requires reconstruction across map-generation variants or independent validation that the response is not peculiar to icobrain cva. Rung 3 would require an independently measured autoregulatory endpoint; the present study must not call the state autoregulatory reserve.",
+  "scientific_uncertainty": "At the same relative CBF deficit, does the model use the remaining one-degree-of-freedom joint CBV/MTT state, or does it ignore that state and rely on other inputs?",
+  "X_measurement": "For each voxel, measure mirror-normalized CBF and CBV from the released registered maps. Within prespecified rCBF-deficit strata, X is the position along the native joint CBV/MTT curve. If the released maps obey the central-volume identity, CBV and MTT are treated as one joint degree of freedom, never as separable concepts. Automatic midsagittal estimation and released maps make X computable without an annotator.",
+  "mechanism": "Preserved versus reduced blood volume at matched flow is a named hemodynamic state. The biological cause may be autoregulatory dilation, collateral filling, reperfusion, or their mixture; this experiment does not separate them.",
+  "analogy_audit": "The Little's-law and control-engineering analogy has been removed. Dropping it changes no measurement or experiment; central-volume terminology is sufficient.",
+  "keystone_prerequisite": "Before model work, final-infarct membership must show a precise, directionally stable relationship with the continuous joint CBV/MTT state within matched-rCBF strata, with adequate within-patient support and separation from the empirical support boundary.",
+  "keystone_status": "NOT_INSPECTED",
+  "keystone_residual_assumption": "If I have only verified the nearest checkable thing, what am I still assuming? The inspected release schema proves that all four maps coexist in NCCT space, but it does not prove that the outcome contains a learnable joint-state relationship, that both sides of any response change are supported, or that the maps share directly compatible grids. Those are load-bearing Stage 0 gates.",
+  "existing_legwork": "The official ISLES'24 release documents 149 training cases with Tmax, CBF, CBV, and MTT derivatives in NCCT space (Zenodo 16731717; official repository). The challenge report documents icobrain cva tracer-kinetics deconvolution (arXiv:2408.10966). Wintermark et al. motivate CBV/CBF interaction physiologically (DOI 10.1161/01.STR.0000209238.61459.39), while Campbell et al. support rCBF as a core marker (DOI 10.1161/STROKEAHA.111.618355).",
+  "closest_prior_work": "Robben et al. predict final infarct from native CTP and treatment variables and use input/metadata ablations (PMID 31683091; arXiv:1812.02496). Amador et al. use clinical-variable counterfactuals (article S1532046423002885). The exact delta is a within-case, native-support-bounded edit along the joint CBV/MTT state at fixed CBF and Tmax. This is a targeted gap statement, not a verified novelty claim.",
+  "dies_like_prior": "No prior failure mode is yet escaped. It risks idea-009/016 IDENTIFIABILITY_FAILURE if the joint state cannot be separated from support density, map generation, or treatment; Stage 0 pauses rather than interprets that case. It differs from idea-006 only if native support and discriminator/sham gates establish that the edits are in distribution. ANNOTATION_PROVENANCE is not dominant because X and the primary paired model-output delta require no reader labels; outcome labels enter the prerequisite census and model training with documented provenance.",
+  "stage_0": {
+    "freeze_first": "Before inspecting outcomes, freeze patient splits, rCBF strata, minimum patients and within-patient voxels per state, CI-width requirement, directional-consistency rule, flexible monotone and change-point candidate models, support-edge separation rule, and handling of released treatment/reperfusion variables.",
+    "schema_gate": "Pin release version and file hashes; census missing files, dimensions, voxel sizes, affines, coverage, map units, mirror quality, and the residual of the central-volume identity.",
+    "outcome_gate": "On census-only patients, estimate patient-clustered final-infarct risk continuously over the joint CBV/MTT state within matched-rCBF strata. Require adequate joint support, precision, directional stability, and an outcome feature distinguishable from the support edge. Do not assume a kink at mirror-normal CBV.",
+    "native_support_gate": "Define all edit targets from native conditional quantiles and require support on both sides of every confirmatory contrast. If the outcome feature and support boundary cannot be separated, exit indeterminate.",
+    "model_gate": "Inventory released participant weights and exact inputs. Otherwise freeze a reproducible self-trained maps-only model; any conclusion is limited to that model family and recipe. Multimodal models, if used, are separate secondary analyses.",
+    "failure_consequence": "Failure of the outcome, support, grid, or model gate pauses this candidate. It does not justify silently substituting an autoregulatory-reserve claim or treating a later null as decisive."
+  },
+  "smallest_decisive_experiment": "After Stage 0 passes, use held-out patients excluded from the outcome census. Within eroded deficit tissue and prespecified rCBF strata, move CBV and MTT together along the native conditional joint curve while holding CBF, Tmax, anatomy, scanner, site, protocol, positioning, and all other voxels fixed. Use several native-support-bounded doses in both directions. The primary endpoint is the patient-clustered paired change in predicted infarct probability mass as a function of joint-state displacement. Off-deficit edits, zero-dose repeats, matched sham edits, and an independently specified Tmax positive control gate interpretability. Identity-violating edits are exploratory and never pooled.",
+  "confirmatory_separation": "The confirmatory question is use versus non-use of the joint state, not reserve versus generic CBV use. A flexible response curve is reported without assigning a physiological ceiling. CBV-channel versus MTT-channel attribution is prohibited when the central-volume identity holds.",
+  "claim_identifiability": {
+    "positive": "A gated, dose-ordered paired response identifies use of the joint CBV/MTT state by the tested model at matched CBF. It does not identify autoregulation, collateral inflow, or a particular input channel.",
+    "alternatives": [
+      "Edit artifact or out-of-distribution response: addressed by native conditional bounds, zero-dose repeat, shams, off-deficit edits, and discriminator gates.",
+      "Scanner, vendor, site, acquisition protocol, reconstruction, positioning, body habitus, prevalence, referral pathway, or report-label leakage: held fixed by within-case editing; vendor map-generation dependence remains a rung-2 limit.",
+      "Support-density or calibration saturation: not interpreted physiologically; any response feature coincident with the support boundary is indeterminate.",
+      "Other modalities dominate: prevented in the primary maps-only model; multimodal results are secondary and model-specific."
+    ]
+  },
+  "anticipated_negative": {
+    "classification": "Decisive, conditional",
+    "meaning": "If the outcome, support, model-performance, positive-control, and edit-validity gates all pass, an equivalence-bounded near-zero response decisively weakens the claim that this tested model uses the joint CBV/MTT state at matched CBF. It does not show that benchmark models generally 'side with rCBF,' and it does not show the state lacks biological importance.",
+    "equivalence_requirement": "Freeze a minimum detectable paired response and equivalence margin from validation-only sham variability and a scientifically justified effect scale before held-out inference; simple non-rejection is sensitivity-limited, not decisive."
+  },
+  "prohibited_conclusions": [
+    "Do not call the measured state autoregulatory blood-volume reserve without an independent autoregulatory endpoint or external physiological validation.",
+    "Do not attribute a response to CBV rather than MTT when the central-volume identity makes them one degree of freedom at fixed CBF.",
+    "Do not generalize from a self-trained model to challenge winners or benchmark models.",
+    "Do not interpret a response change point as physiology when it coincides with the native support boundary.",
+    "Do not interpret a failed Stage 0 gate or invalid edit as a scientific negative."
+  ],
+  "data_and_compute": "Public ISLES'24 training data, CC BY-NC-SA 4.0, no DUA. Stage 0 is CPU-first but may require the approximately 99 GB archive unless derivative-only retrieval is confirmed. Model training and held-out inference must fit single-GPU sessions; exact forward-pass count follows the frozen dose grid rather than the obsolete 320-pass estimate.",
+  "verified_facts": [
+    "Official release schema: 149 cases and per-case Tmax/CBF/CBV/MTT derivatives co-registered to NCCT space (Zenodo 16731717 and official repository, inspected 2026-08-17).",
+    "Challenge report: perfusion maps were generated with icobrain cva using conventional tracer-kinetics deconvolution (arXiv:2408.10966, inspected during critique)."
+  ],
+  "unverified_claims": [
+    "Outcome relationship and precision at matched rCBF",
+    "Adequate native joint support away from its boundary",
+    "Exact grid compatibility and usable map scaling",
+    "Mirror-estimation quality",
+    "Availability of released participant weights and exact channel specifications",
+    "In-distribution validity and sensitivity of joint-state edits",
+    "Novelty beyond the searched neighbors"
+  ],
+  "design_template": "counterfactual-synthesis",
+  "scores": {
+    "clarity": {
+      "value": 4,
+      "why": "One model-use question, one measured joint state, and explicit boundaries on interpretation."
+    },
+    "identifiability": {
+      "value": 3,
+      "why": "Within-case edits isolate joint-state use if validity gates pass, but vendor map generation and edit validity prevent a stronger score."
+    },
+    "medical_relevance": {
+      "value": 4,
+      "why": "It tests whether tissue-fate prediction uses hemodynamic information beyond matched flow deficit, without overstating the biology."
+    },
+    "interest": {
+      "value": 4,
+      "why": "It revisits the CBV-versus-CBF question inside a learned predictor with a direct use test."
+    },
+    "prior_legwork": {
+      "value": 3,
+      "why": "Maps, outcome labels, physiology, and model recipes exist, but the load-bearing census and exact model asset do not."
+    },
+    "feasibility": {
+      "value": 3,
+      "why": "Capped because the keystone is NOT_INSPECTED; Stage 0 is practical but has several legitimate pause gates."
+    },
+    "data_readiness": {
+      "value": 3,
+      "why": "Public data and schema are verified, but archive retrieval, headers, covariates, and derivative-only access still require inspection."
+    },
+    "evaluation_readiness": {
+      "value": 3,
+      "why": "Paired endpoints and controls are clear, but equivalence margin, dose grid, and support criteria must be frozen."
+    },
+    "negative_result_value": {
+      "value": 4,
+      "why": "Conditional on all gates and a prespecified equivalence margin, a null decisively rejects joint-state use for the tested model."
+    },
+    "novelty_confidence": {
+      "value": 3,
+      "why": "Capped by the uninspected keystone and because targeted search found no duplicate but cannot prove novelty."
+    },
+    "regret": {
+      "value": 4,
+      "why": "A CPU-first census can cheaply prevent wasted model work and the valid probe would answer a neglected mechanism question."
+    },
+    "mechanism_clarity": {
+      "value": 4,
+      "why": "The joint CBV/MTT state at matched CBF and its intervention are explicit; its biological cause is intentionally not identified."
+    }
+  },
+  "mode_c_priority_score": {
+    "value": 3.75,
+    "why": "0.30*4 mechanism clarity + 0.25*3 identifiability + 0.20*4 interest + 0.15*4 medical relevance + 0.10*4 clarity."
+  },
+  "charter": "isles24",
+  "related_ideas": [
+    "idea-045 (successor: tissue-normalized matched-flow)",
+    "idea-046 (successor: reversal carriers + clinical join)",
+    "idea-047 (successor: keystone-ten clinical characterization)"
+  ]
+}

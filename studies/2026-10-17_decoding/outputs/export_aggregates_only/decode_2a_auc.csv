@@ -1,0 +1,31 @@
+set,measure,eligible patients,mean AUC (95% CI),median AUC,patients with AUC > 0.5,patients flagged (|AUC - 0.5| >= 0.2),missed ml in the eligible patients (pooled)
+"missed, neither perfusion rule",CBF,88,0.425 (0.395 to 0.454),0.439,31,19,933.0
+"missed, neither perfusion rule",CBV,88,0.473 (0.446 to 0.500),0.472,41,10,933.0
+"missed, neither perfusion rule",MTT,88,0.583 (0.549 to 0.613),0.585,60,27,933.0
+"missed, neither perfusion rule",Tmax,88,0.615 (0.577 to 0.651),0.654,63,41,933.0
+"missed, neither perfusion rule",NCCT HU,88,0.464 (0.442 to 0.486),0.47,36,7,933.0
+"missed, neither perfusion rule",rel. CBF (Sprint 8),88,0.482 (0.454 to 0.511),0.469,36,12,933.0
+"missed, neither perfusion rule",rel. Tmax (Sprint 8),88,0.537 (0.506 to 0.569),0.521,47,25,933.0
+"missed, neither perfusion rule",rel. HU (Sprint 8),88,0.473 (0.445 to 0.502),0.476,39,16,933.0
+"missed, neither perfusion rule",CBF minus mirror,88,0.454 (0.427 to 0.482),0.456,34,14,731.4
+"missed, neither perfusion rule",CBV minus mirror,88,0.510 (0.483 to 0.539),0.51,45,14,731.4
+"missed, neither perfusion rule",MTT minus mirror,88,0.611 (0.579 to 0.643),0.612,66,32,731.4
+"missed, neither perfusion rule",Tmax minus mirror,88,0.584 (0.546 to 0.620),0.588,57,35,731.4
+"missed, neither perfusion rule",HU minus mirror,88,0.471 (0.447 to 0.496),0.463,34,13,731.4
+"missed, neither perfusion rule",average probability (unsmoothed),88,0.658 (0.627 to 0.687),0.688,74,44,933.0
+"missed, neither perfusion rule",average score (smoothed),88,0.699 (0.665 to 0.732),0.737,75,54,933.0
+all missed (perfusion-available proxy),CBF,92,0.424 (0.398 to 0.451),0.421,29,21,1882.7
+all missed (perfusion-available proxy),CBV,92,0.492 (0.465 to 0.518),0.516,49,12,1882.7
+all missed (perfusion-available proxy),MTT,92,0.620 (0.589 to 0.650),0.641,74,26,1882.7
+all missed (perfusion-available proxy),Tmax,92,0.669 (0.632 to 0.702),0.711,77,52,1882.7
+all missed (perfusion-available proxy),NCCT HU,92,0.467 (0.445 to 0.490),0.472,37,8,1882.7
+all missed (perfusion-available proxy),rel. CBF (Sprint 8),92,0.471 (0.443 to 0.498),0.462,35,14,1882.7
+all missed (perfusion-available proxy),rel. Tmax (Sprint 8),92,0.564 (0.531 to 0.598),0.555,63,28,1882.7
+all missed (perfusion-available proxy),rel. HU (Sprint 8),92,0.479 (0.451 to 0.506),0.488,40,14,1882.7
+all missed (perfusion-available proxy),CBF minus mirror,91,0.442 (0.415 to 0.469),0.442,31,15,1576.5
+all missed (perfusion-available proxy),CBV minus mirror,91,0.509 (0.484 to 0.536),0.522,52,13,1576.5
+all missed (perfusion-available proxy),MTT minus mirror,91,0.636 (0.607 to 0.665),0.66,76,34,1576.5
+all missed (perfusion-available proxy),Tmax minus mirror,91,0.645 (0.610 to 0.681),0.671,72,49,1576.5
+all missed (perfusion-available proxy),HU minus mirror,91,0.483 (0.457 to 0.511),0.474,37,15,1576.5
+all missed (perfusion-available proxy),average probability (unsmoothed),92,0.661 (0.629 to 0.691),0.674,78,43,1882.7
+all missed (perfusion-available proxy),average score (smoothed),92,0.691 (0.657 to 0.724),0.72,78,52,1882.7
