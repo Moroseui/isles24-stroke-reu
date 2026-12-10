@@ -36,6 +36,7 @@ The largest groups are the network training runs: `2026-10-12_pnormct-arm` (494)
 Every added file has its own row in [`INVENTORY.csv`](../INVENTORY.csv), with kind `Drive record`, its Drive location, its original SHA-256 and its path here, and a row in its study's `MANIFEST.csv`.
 
 - 36 rows that already named one of these files were changed to `included` and now point to it. Their earlier reasons were: early pictures of individual patients' scans (11), earlier or superseded runs, an input record with local computer paths (`cohort.json`), an input-lock record, and unexecuted or output-free notebook copies.
+- `cohort.json` in `studies/2026-10-11_a1-repeat-rerun/drive-record/package/` had three local paths starting with a home folder. That start was removed, so the paths read relative to it. Its `MANIFEST.csv` row keeps the original SHA-256.
 - 40 rows that described a whole group of files (for example "142 files from the smoke runs") now have the disposition `added as files`; their note says where the files are and keeps the earlier reason.
 
 ## What is still not here

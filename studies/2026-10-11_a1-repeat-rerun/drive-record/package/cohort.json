@@ -110,15 +110,15 @@
   "scope": "Membership only; no images, labels or clinical data copied. Original mixed-membership split stays local/private; do not include it in a transfer.",
   "sources": {
     "accepted_comparison_cases": {
-      "local_path": "/home/partho/private-sprint10-original/compare-875c56c278-0a60362503/all_percase.csv",
+      "local_path": "private-sprint10-original/compare-875c56c278-0a60362503/all_percase.csv",
       "sha256": "ca6a08951e2453c1ccdeab9d7513f3f63332d24179097d751913f589d19e9df9"
     },
     "exclusions": {
-      "local_path": "/home/partho/concept-research-scout-v4/isles-pilot-private-evidence/recovery-20260910/context-budget-step-c-20260925/round2-private/sprint10-inputs-PRIVATE/excluded_cases.json",
+      "local_path": "concept-research-scout-v4/isles-pilot-private-evidence/recovery-20260910/context-budget-step-c-20260925/round2-private/sprint10-inputs-PRIVATE/excluded_cases.json",
       "sha256": "ee8d4f96b0c16620450c0e7e2e6a56993d2ee68e20913c78a1bb8fe7af0f1ab2"
     },
     "split": {
-      "local_path": "/home/partho/concept-research-scout-v4/isles-pilot-private-evidence/recovery-20260910/context-budget-step-c-20260925/round2-private/sprint10-inputs-PRIVATE/split_manifest.csv",
+      "local_path": "concept-research-scout-v4/isles-pilot-private-evidence/recovery-20260910/context-budget-step-c-20260925/round2-private/sprint10-inputs-PRIVATE/split_manifest.csv",
       "sha256": "da79e94bdae3f59d23db497d5f26f0d57aa4f279847fe57ec9a8d05ebcf18843"
     }
   },

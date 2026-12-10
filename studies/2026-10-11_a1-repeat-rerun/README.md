@@ -38,7 +38,7 @@
 | `outputs/results-full250/A1_repeat/fold*/attempts/*/` | Start, input-verification, preprocessing, step and end records of the three attempts; the fold-0 attempt also has its prepared `dataset.json`, `splits_final.json` and nnU-Net plans |
 | `MANIFEST.csv` | Each file's source in Drive, size and SHA-256, before and after any change |
 
-Left out: `package/cohort.json` (it holds personal home-directory paths), `package/accepted-input-reference.json` (an input-lock record that lists bare Drive file IDs; kept in Drive), the unexecuted package copy of the notebook and `execution.py` (code), and the two other executed notebook copies (same notebook, no outputs). All are listed in `INVENTORY.csv`.
+Left out here: `package/accepted-input-reference.json` (an input-lock record that lists bare Drive file IDs; kept in Drive), the unexecuted package copy of the notebook and `execution.py` (code), and the two other executed notebook copies (same notebook, no outputs). All are listed in `INVENTORY.csv`. `package/cohort.json` was added on 10 Dec 2026 as `drive-record/package/cohort.json`, with the home-folder start of its three local paths removed (see `MANIFEST.csv`).
 
 The specification and records name private Drive folders by path. These are paths only; nothing from those folders is in this repository.
 
