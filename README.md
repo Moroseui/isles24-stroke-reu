@@ -26,7 +26,7 @@ On 10 Dec 2026 about 3,300 more files from the project's Drive were added to the
 - **A second, smaller batch from Drive:** about 110 files of earlier runs (mostly September) and Colab notebooks, and a few large PDFs of scan pictures.
 - **A data release with the trained models:** the final networks and tree, the saved predictions, masks and caches, which are too large for GitHub. They will be published separately and linked here.
 
-Left out on purpose: the ISLES'24 scans, labels and clinical tables (download them from the dataset), a third-party brain atlas under its own licence (linked instead), and exact copies of files already here. [`INVENTORY.csv`](INVENTORY.csv) gives the status of every source.
+Left out on purpose: the ISLES'24 scan volumes, label masks and whole clinical tables (download them from the dataset; pictures of single slices and a few clinical values in per-case tables are here, as [`data/NOTICE.md`](data/NOTICE.md) explains), a third-party brain atlas under its own licence (linked instead), and exact copies of files already here. [`INVENTORY.csv`](INVENTORY.csv) gives the status of every source.
 
 ## Where things came from
 
@@ -37,6 +37,7 @@ Left out on purpose: the ISLES'24 scans, labels and clinical tables (download th
 - Code (the .py files, `tools/`, `research-system/code/` and the code cells of the notebooks): MIT ([`LICENSE`](LICENSE))
 - Anything computed from ISLES'24 (run outputs, tables, notebook outputs, figures drawn from the data): CC BY-NC-SA 4.0, as the dataset requires ([`LICENSE-data-and-report`](LICENSE-data-and-report))
 - Report, the project's own figures and the other written pages: CC BY-NC-SA 4.0 by the author's choice
+- The `drive-record/` folders in `studies/` follow the same split: archived code is MIT, and outputs, tables and pictures computed from ISLES'24 are CC BY-NC-SA 4.0. Anything there from another source, such as package metadata that pip recorded, keeps its own terms.
 
 ## Credits
 

@@ -1,11 +1,11 @@
 # Data notice
 
-The ISLES'24 scans are not copied into this repository. Material here adapted from the dataset (processed maps or per-case tables built from it) is shared under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/ . Code and the project's own results are covered by their own licences (see the repository's licence files).
+No original ISLES'24 scan volume is copied into this repository; pictures show single slices (see below). Material here adapted from the dataset (processed maps or per-case tables built from it) is shared under CC BY-NC-SA 4.0: https://creativecommons.org/licenses/by-nc-sa/4.0/ . Code and the project's own results are covered by their own licences (see the repository's licence files).
 
 ## ISLES'24 (ischemic stroke)
 
 - **Source:** ISLES'24 training release, Zenodo record 16813698 (version 3): https://zenodo.org/records/16813698 (DOI https://doi.org/10.5281/zenodo.16813698). Licence: CC BY-NC-SA 4.0, https://creativecommons.org/licenses/by-nc-sa/4.0/ .
-- **Clinical tables:** not copied here. They come with the release at the record above; the notebooks download them with the scans.
+- **Clinical tables:** no whole table is copied here; some per-case tables and pictures repeat a few values (see below). They come with the release at the record above; the notebooks download them with the scans.
 - **Please cite both works:**
   1. de la Rosa, Su, Reyes et al. "ISLES'24: Final stroke infarct prediction with multimodal imaging and clinical data. Where do we stand?" *Medical Image Analysis* 116 (2027), 104362. https://doi.org/10.1016/j.media.2026.104362 (earlier version: arXiv 2408.10966).
   2. Riedel, de la Rosa et al. "ISLES'24 – A Real-World Longitudinal Multimodal Stroke Dataset." arXiv 2408.11142 (2024). Also described in *Radiology: Artificial Intelligence* 8(3):e250603 (2026), https://doi.org/10.1148/ryai.250603.
