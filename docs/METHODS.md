@@ -11,7 +11,7 @@ In an ischaemic stroke, a blocked artery starves part of the brain of blood. On 
 
 ## The data
 
-ISLES'24 (the Ischemic Stroke Lesion Segmentation challenge of 2024) released 149 training patients from two centres. This work used version 3 of the release from Zenodo (record 16813698), licensed CC BY-NC-SA 4.0; see [`data/NOTICE.md`](../data/NOTICE.md). How the archive was downloaded and checked is in [`studies/2026-09-05_data-and-setup`](../studies/2026-09-05_data-and-setup/). Each patient has:
+ISLES'24 (the Ischemic Stroke Lesion Segmentation challenge of 2024) released 149 training patients from two centres. One of them (sub-stroke0043) could not be read in the downloaded archive (a corrupt CBF file) and was left out of every run, leaving 148 usable patients: 99 for development and 49 held out. This is why the release is described as 149 patients and the project's analyses as 148. This work used version 3 of the release from Zenodo (record 16813698), licensed CC BY-NC-SA 4.0; see [`data/NOTICE.md`](../data/NOTICE.md). How the archive was downloaded and checked is in [`studies/2026-09-05_data-and-setup`](../studies/2026-09-05_data-and-setup/). Each patient has:
 
 - **Admission scans:** a plain CT, a CT angiogram, and four perfusion maps: blood flow (CBF), blood volume (CBV), mean transit time (MTT) and the delay before blood arrives (Tmax).
 - **A mark on the blocked vessel** (the occlusion).
