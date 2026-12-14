@@ -1,0 +1,59 @@
+{
+ "run_id": "20261214T052235Z",
+ "minutes": 82.2,
+ "warn_after_minutes": 120,
+ "warnings": [],
+ "gpu": {
+  "A1": {
+   "idle_mib": 6.0,
+   "peak_mib": 2384.0,
+   "peak_util_pct": 100.0,
+   "samples": 431
+  },
+  "A1b": {
+   "idle_mib": 6.0,
+   "peak_mib": 2384.0,
+   "peak_util_pct": 100.0,
+   "samples": 415
+  },
+  "A1_multiwin": {
+   "idle_mib": 6.0,
+   "peak_mib": 2876.0,
+   "peak_util_pct": 100.0,
+   "samples": 486
+  },
+  "A1_histeq": {
+   "idle_mib": 6.0,
+   "peak_mib": 2384.0,
+   "peak_util_pct": 100.0,
+   "samples": 415
+  },
+  "A1_L": {
+   "idle_mib": 6.0,
+   "peak_mib": 6912.0,
+   "peak_util_pct": 100.0,
+   "samples": 349
+  },
+  "A1_bigspec": {
+   "idle_mib": 6.0,
+   "peak_mib": 2384.0,
+   "peak_util_pct": 100.0,
+   "samples": 415
+  }
+ },
+ "seconds": {
+  "A1": 443.0,
+  "A1b": 426.4,
+  "A1_multiwin": 499.4,
+  "A1_histeq": 426.8,
+  "A1_L": 358.9,
+  "A1_bigspec": 425.8
+ },
+ "files": [
+  "RECHECK_result_v2.json",
+  "RUN_LOG.json",
+  "RUN_STARTED.json",
+  "per_output_recheck_PRIVATE.csv"
+ ],
+ "verdict": "DIFFERS"
+}

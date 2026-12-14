@@ -1,0 +1,26 @@
+{
+ "run_id": "20261214T052235Z",
+ "utc": "2026-12-14T07:09:25.569439Z",
+ "commit": "42c47748003329d7eb66aa1a57fd123fdce362b9",
+ "inventory_sha256": "30339c533c5b48b089121b52bf9b0cef2936dc513310ed653a2b7fbaf1f06c1c",
+ "files_checked": 730,
+ "missing": [],
+ "hash_mismatches": [],
+ "unlisted_extra": [
+  "code/__pycache__/load_safetensors_model.cpython-313.pyc"
+ ],
+ "by_type": {
+  ".md": 9,
+  "LICENSE": 1,
+  ".py": 6,
+  ".json": 20,
+  ".safetensors": 6,
+  ".nii.gz": 294,
+  ".npz": 392,
+  ".ubj": 1,
+  ".txt": 1
+ },
+ "issues": {},
+ "text_strings_found": {},
+ "method": "every file opened with a non-executing reader: safetensors header + safe_open; npz with allow_pickle=False and all members .npy; NIfTI header; JSON parse; XGBoost UBJ load; text as UTF-8; no file may start with a pickle header. Text files searched for local paths, PRIVATE, email and token markers."
+}

@@ -1,0 +1,22 @@
+{
+ "run_id": "20261214T052235Z",
+ "repeat_of": null,
+ "utc": "2026-12-14T05:23:23.759837Z",
+ "repo": "moroseui/isles24-stroke-reu",
+ "commit": "42c47748003329d7eb66aa1a57fd123fdce362b9",
+ "inventory_sha256": "30339c533c5b48b089121b52bf9b0cef2936dc513310ed653a2b7fbaf1f06c1c",
+ "environment": {
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.14.1+cu130",
+  "python": "3.13.18",
+  "nnunetv2": "2.8.1",
+  "safetensors": "0.8.0",
+  "numpy": "2.4.6",
+  "nibabel": "5.5.0",
+  "huggingface_hub": "2.7.0"
+ },
+ "warn_after_minutes": 120,
+ "gpu_min_mib": 1000,
+ "labels_opened": false,
+ "approved": "Partho, 14 Dec: this re-check on the test patients, on an A100"
+}

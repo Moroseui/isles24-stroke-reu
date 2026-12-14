@@ -99,6 +99,7 @@ The one-line answers below are short summaries; each study's README gives the nu
 - [test case review](studies/2026-10-27_test-case-review/) (27 Oct). Do case-mix differences explain why segmentation rose and the clinical model fell on the interim test patients? Only partly: the size mix accounts for +0.022 of E6's +0.054 Dice rise, every interval includes zero, and A3 AUC fell from 0.751 to 0.554.
 - [fold transfer](studies/2026-10-28_fold-transfer/) (28 Oct). Why did every model score higher on the interim test set than in development? Most of the observed increase was already present when the same fold models were applied to the interim set, before final retraining; this does not establish why the scores were higher.
 - [reserve check](studies/2026-12-01_reserve-check/) (1 Dec). On 24 untouched final test patients, does the six-network ensemble beat A1 alone, does higher relative blood flow in the infarct again go with lower Dice, and how well do admission data rank 3-month recovery? E6 beat A1 alone (+0.014 Dice, evidence of improvement; against mean(tree, A1) inconclusive); the blood-flow relation held (-0.669); recovery AUC 0.630 against 0.579 for NIHSS alone, descriptive.
+- [model recheck](studies/2026-12-14_model-recheck/) (14 Dec). Do the six networks published on Hugging Face reproduce the saved test-set outputs when downloaded and run again? Close but not bit-for-bit: 66 of 294 segmentations were identical, the rest differed by 1 to 21 voxels whose probabilities were close to the 0.5 cut-off, and the four reported A1 and E6 mean Dice values were unchanged at three decimals.
 
 ### Hospital (centre) checks
 
@@ -193,6 +194,7 @@ The ISLES'24 patients come from two hospitals, recorded as centre 1 and centre 2
 | 11 Nov 2026 | [test hard profile](studies/2026-11-11_test-hard-profile/) |
 | 1 Dec 2026 | [reserve check](studies/2026-12-01_reserve-check/) |
 | 4 Dec 2026 | [hard outcome overlap](studies/2026-12-04_hard-outcome-overlap/) |
+| 14 Dec 2026 | [model recheck](studies/2026-12-14_model-recheck/) |
 
 ## Words used throughout
 

@@ -1,0 +1,45 @@
+{
+ "run_id": "20261214T052235Z",
+ "utc": "2026-12-14T06:57:45.743575Z",
+ "labels_opened": true,
+ "new_prediction": false,
+ "recorded_reproduced_from_scored_masks": "98 of 98",
+ "dice": {
+  "interim-test A1": {
+   "recorded_mean": 0.320587,
+   "new_mean": 0.320584,
+   "mean_change": -3e-06,
+   "card_value": 0.321,
+   "new_mean_3dp_equals_card": true,
+   "patients_changed": 19,
+   "largest_per_patient_change": 0.00010012339020437633
+  },
+  "interim-test E6": {
+   "recorded_mean": 0.316719,
+   "new_mean": 0.316722,
+   "mean_change": 4e-06,
+   "card_value": 0.317,
+   "new_mean_3dp_equals_card": true,
+   "patients_changed": 17,
+   "largest_per_patient_change": 0.00010875241861138529
+  },
+  "final-test A1": {
+   "recorded_mean": 0.257253,
+   "new_mean": 0.257253,
+   "mean_change": 0.0,
+   "card_value": 0.257,
+   "new_mean_3dp_equals_card": true,
+   "patients_changed": 17,
+   "largest_per_patient_change": 3.0473987589096918e-05
+  },
+  "final-test E6": {
+   "recorded_mean": 0.268118,
+   "new_mean": 0.268119,
+   "mean_change": 1e-06,
+   "card_value": 0.268,
+   "new_mean_3dp_equals_card": true,
+   "patients_changed": 13,
+   "largest_per_patient_change": 4.1012180617694405e-05
+  }
+ }
+}

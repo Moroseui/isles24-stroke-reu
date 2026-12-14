@@ -4,7 +4,7 @@ This page explains the data, the patient groups, the models and the scoring used
 
 ## The question
 
-In an ischaemic stroke, a blocked artery starves part of the brain of blood. On arrival, a perfusion CT scan maps how much blood reaches each region and how late it arrives. After treatment reopens the artery, a follow-up MRI shows which tissue finally died: the final infarct. The work had two aims:
+In an ischaemic stroke, a blocked artery starves part of the brain of blood. On arrival, a perfusion CT scan maps how much blood reaches each region and how late it arrives. In the ISLES'24 patients, treatment then successfully restored blood flow (mostly near-complete or complete reperfusion), and a follow-up MRI 2 to 9 days later shows which tissue finally died: the final infarct. The work had two aims:
 
 1. **Infarct:** predict from the admission CT scans where the final infarct will be.
 2. **Recovery:** predict from admission data how well the patient will have recovered at three months (modified Rankin Scale, mRS 0 to 2 counted as a good recovery), and ask whether the predicted infarct adds anything to the clinical fields.
