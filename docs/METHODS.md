@@ -109,7 +109,7 @@ Unless a README says otherwise, development tests compared two models on the sam
 - `MANIFEST.csv`: each file's source in Drive, size and SHA-256 before and after any change.
 - `README.md`: the question, how it was tested, the result, and the evidence that it ran.
 
-Files left out of GitHub for size or format (trained networks, feature caches, predicted masks, archives) are listed in [`INVENTORY.csv`](../INVENTORY.csv) with where they are. The six final networks, the XGBoost tree and the saved predictions, scored masks and feature files for the 49 held-out patients are published on Hugging Face at [moroseui/isles24-stroke-reu](https://huggingface.co/moroseui/isles24-stroke-reu), release commit `fec3687a92b84be56181b035fc8f26cf3f0eff78`. Files held back are described in [`held-privately.md`](../held-privately.md).
+Files left out of GitHub for size or format (trained networks, feature caches, predicted masks, archives) are listed in [`INVENTORY.csv`](../INVENTORY.csv) with where they are. The six final networks, the XGBoost tree and the saved predictions, scored masks and feature files for the 49 held-out patients are published on Hugging Face at [moroseui/isles24-stroke-reu](https://huggingface.co/moroseui/isles24-stroke-reu), release commit `5637a1c05fbd2a8b4242def2b79f0b4b9aaa1b23`. Files held back are described in [`held-privately.md`](../held-privately.md).
 
 ## Names in the run records
 
