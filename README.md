@@ -8,6 +8,7 @@ Exploratory research on the ISLES'24 stroke dataset: predicting the final infarc
 - **Notebooks:** [`notebooks/`](notebooks/): five Colab notebooks that rerun selected comparisons from the public data
 - **How the work was done:** [`docs/METHODS.md`](docs/METHODS.md): the data, patient groups, models and scoring, and how each kind of idea was tested, with links to the runs
 - **Every study and result:** [`FIND.md`](FIND.md) leads to the 67 study folders under [`studies/`](studies/), grouped by research question and by date, with the notebook as it ran, its outputs and where each file came from. Those study notebooks are records of past runs, not meant to be run again: they point to the project's private Drive folders. To rerun the work, use the five notebooks in `notebooks/`. [`CLAIMS.csv`](CLAIMS.csv) maps each number to its file; [`INVENTORY.csv`](INVENTORY.csv) lists the sources.
+- **Trained models:** [moroseui/isles24-stroke-reu on Hugging Face](https://huggingface.co/moroseui/isles24-stroke-reu): the six final nnU-Net networks (as safetensors) and the XGBoost tree, with the saved predictions, scored masks and feature files for the 49 held-out patients. Release commit `42c47748003329d7eb66aa1a57fd123fdce362b9`. Research use only, not for clinical use.
 - **Research system:** [`research-system/`](research-system/): how the LLM research system worked, its code, and the [idea graveyard](research-system/idea-graveyard.md)
 - **Full working record:** [concept-research-scout](https://github.com/Moroseui/concept-research-scout), the system's original repository with its complete history
 
@@ -24,7 +25,6 @@ This repository does not copy the ISLES'24 scans. The notebooks download them fr
 On 10 Dec 2026 about 3,300 more files from the project's Drive were added to the study folders, each under `drive-record/`: earlier, failed and smoke runs, run logs and records, per-fold tables, Colab notebook copies, and pictures of scan slices. [docs/DRIVE_RECORDS.md](docs/DRIVE_RECORDS.md) explains what they are and how they were checked. Still to come:
 
 - **A second, smaller batch from Drive:** about 110 files of earlier runs (mostly September) and Colab notebooks, and a few large PDFs of scan pictures.
-- **A data release with the trained models:** the final networks and tree, the saved predictions, masks and caches, which are too large for GitHub. They will be published separately and linked here.
 
 Left out on purpose: the ISLES'24 scan volumes, label masks and whole clinical tables (download them from the dataset; pictures of single slices and a few clinical values in per-case tables are here, as [`data/NOTICE.md`](data/NOTICE.md) explains), a third-party brain atlas under its own licence (linked instead), and exact copies of files already here. [`INVENTORY.csv`](INVENTORY.csv) gives the status of every source.
 
